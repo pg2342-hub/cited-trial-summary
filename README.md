@@ -15,7 +15,7 @@ Every sentence cites the source fields it came from. Plain rules, not a second m
 
 | Step | Code | What it does |
 |---|---|---|
-| Read | `scripts/fetch_studies.py`, `cts/fields.py` | Pulls completed, interventional, phase 2 or 3 studies with posted results from the ClinicalTrials.gov API v2 and flattens each record into fields with stable ids (`STUDY.enrollment`, `ARM1`, `P1.OG000.value`, `P1.A1.p`, `AE.EG001.serious`, `SAE2.EG000`, ...) |
+| Read | `scripts/fetch_studies.py`, `cts/fields.py` | Pulls completed, interventional, phase 2 or 3 studies (phase 1/2 included) with posted results from the ClinicalTrials.gov API v2 and flattens each record into fields with stable ids (`STUDY.enrollment`, `ARM1`, `P1.OG000.value`, `P1.A1.p`, `AE.EG001.serious`, `SAE2.EG000`, ...) |
 | Draft | `cts/drafter.py` | Claude (`claude-opus-5-5`, structured output, server-side fallback) writes both documents; each sentence returns its text and the field ids it relies on |
 | Check | `cts/guard.py`, `cts/trace.py` | No model. A sentence needs at least one citation, every cited id must exist, every number must match a cited field (rounded, as a difference or percentage of two cited numbers, a total across groups, a hedged "about 300", or a ratio like "3 in 4"), and words like significant, superior or effective need a cited p-value below 0.05 |
 | Approve | demo page | Selecting a sentence lights up its source fields; nothing is published without the writer's approval |

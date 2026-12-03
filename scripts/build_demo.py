@@ -86,6 +86,12 @@ def main():
     body = (ROOT / "scripts/demo_body.html").read_text()
     for k in ("WHY", "ERRNOTE", "LIMITS", "FETCHED"):
         body = body.replace(f"/*{k}*/", copy[k.lower()])
+    def _nodash(o, k=None):
+        if isinstance(o, dict): return {kk: _nodash(v, kk) for kk, v in o.items()}
+        if isinstance(o, list): return [_nodash(v, k) for v in o]
+        if isinstance(o, str) and k == "needs_writer": return o.replace("\u2014", "; ").replace("\u2013", " to ")
+        return o
+    data = _nodash(data)  # writer notes only: page text avoids long dashes; drafted sentences stay as recorded
     body = body.replace("/*DATA*/null", json.dumps(data, separators=(",", ":")).replace("</", "<\\/"))
     out = ROOT / "docs/index.html"
     out.parent.mkdir(exist_ok=True)
