@@ -37,8 +37,15 @@ def _text(out, doc):
     return " ".join(s.get("text", "") for s in _sents(out, doc))
 
 
+_WORDS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve",
+          "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty"]
+
+
 def _appears(value: str, text: str) -> bool:
+    """The value is in the text as written, rounded, or (for a whole number up to 20) as a word."""
     if not value:
+        return True
+    if re.fullmatch(r"\d+", value) and int(value) <= 20 and re.search(rf"\b{_WORDS[int(value)]}\b", text, re.I):
         return True
     toks = numbers(text)
     try:

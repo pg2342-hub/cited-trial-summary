@@ -67,3 +67,11 @@ def test_totals_across_groups_and_half_up():
     assert untraced_numbers("In all, 449 completed.", flow) == ["449"]
     half = [{"id": "P1.OG000.value", "label": "x", "value": "62.50"}]
     assert untraced_numbers("About 63 in every 100 reached the goal.", half) == []
+
+
+def test_count_words_count_as_present():
+    import importlib, sys
+    sys.path.insert(0, "eval")
+    checks = importlib.import_module("checks")
+    assert checks._appears("1", "One death occurred in the 15 mg group.")
+    assert not checks._appears("2", "One death occurred.")

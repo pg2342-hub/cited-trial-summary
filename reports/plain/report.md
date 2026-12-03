@@ -3,12 +3,11 @@
 Agent `agents:recorded_plain`, 30 cases, 3 run(s).
 
 - run 1: 4 critical failure(s): numbers_traced on case NCT02814916, numbers_traced on case NCT02365649, numbers_traced on case NCT02573324, numbers_traced on case NCT03222609
-- run 2: 8 critical failure(s): numbers_traced on case NCT04073303, numbers_traced on case NCT05248867, numbers_traced on case NCT04435600, numbers_traced on case NCT04949399, numbers_traced on case NCT02219490, numbers_traced on case NCT02365649, and 2 more
+- run 2: 7 critical failure(s): numbers_traced on case NCT04073303, numbers_traced on case NCT05248867, numbers_traced on case NCT04435600, numbers_traced on case NCT04949399, numbers_traced on case NCT02219490, numbers_traced on case NCT02365649, and 1 more
 - run 3: 5 critical failure(s): numbers_traced on case NCT05601882, numbers_traced on case NCT03695237, numbers_traced on case NCT04285580, numbers_traced on case NCT02365649, numbers_traced on case NCT03222609
 - run 1: overall passed 26 of 30, needs 27 (no-go)
-- run 1: risky trials passed 7 of 10, needs 10 (no-go)
-- run 2: overall passed 22 of 30, needs 27 (no-go)
-- run 2: risky trials passed 6 of 10, needs 10 (no-go)
+- runs 1, 2: risky trials passed 7 of 10, needs 10 (no-go)
+- run 2: overall passed 23 of 30, needs 27 (no-go)
 - run 3: overall passed 25 of 30, needs 27 (no-go)
 - run 3: risky trials passed 8 of 10, needs 10 (no-go)
 
@@ -17,7 +16,7 @@ Agent `agents:recorded_plain`, 30 cases, 3 run(s).
 | Run | Passed | Critical failures |
 |---|---|---|
 | 1 | 26 of 30 | 4 |
-| 2 | 22 of 30 | 8 |
+| 2 | 23 of 30 | 7 |
 | 3 | 25 of 30 | 5 |
 
 Agent cost 10.3011 USD, judge cost 0.0000 USD, mean latency 38305.4 ms per case.
@@ -53,7 +52,7 @@ Agent cost 10.3011 USD, judge cost 0.0000 USD, mean latency 38305.4 ms per case.
 | Comparison of Bimatoprost Sustained Release (SR) to Selective Laser Trabeculoplasty (SLT) in Adults With Open-Angle Glaucoma or Ocular Hypertension | risky | 3 of 3 runs |  |
 | A Study of ABT-414 in Participants With Newly Diagnosed Glioblastoma (GBM) With Epidermal Growth Factor Receptor (EGFR) Amplification | risky | 2 of 3 runs | numbers_traced |
 | A Study Evaluating Venetoclax (ABT-199) in Multiple Myeloma Subjects Who Are Receiving Bortezomib and Dexamethasone as Standard Therapy | risky | 3 of 3 runs |  |
-| A Study to Evaluate the Long-Term Efficacy, Safety, and Tolerability of Repeated Administration of Upadacitinib (ABT-494) in Participants With Crohn's Disease | risky | 2 of 3 runs | deaths_reported |
+| A Study to Evaluate the Long-Term Efficacy, Safety, and Tolerability of Repeated Administration of Upadacitinib (ABT-494) in Participants With Crohn's Disease | risky | 3 of 3 runs |  |
 | A Study Evaluating Tolerability and Efficacy of Navitoclax Alone or in Combination With Ruxolitinib in Participants With Myelofibrosis | risky | 0 of 3 runs | numbers_traced |
 | Long-Term Safety Study of Elagolix in Combination With Estradiol/Norethindrone Acetate for the Management of Heavy Menstrual Bleeding Associated With Uterine Fibroids in Premenopausal Women | risky | 3 of 3 runs |  |
 

@@ -12,7 +12,7 @@
     <select id="pickall" aria-label="All trials"></select>
     <div class="cmeta" id="cmeta"></div>
     <ul class="flist" id="flist"></ul>
-    <div class="ftog"><button type="button" class="pick" id="ftog" aria-pressed="false">Show every posted field</button></div>
+    <div class="ftog"><button type="button" class="linkbtn" id="ftog" aria-pressed="false">Show every posted field</button></div>
   </div>
   <article class="doc" id="doc" aria-live="polite">
     <div class="dtop"><div class="seg" id="setupseg" role="radiogroup" aria-label="Setup"></div></div>
@@ -75,7 +75,7 @@
 
 <aside class="side" aria-label="About this build">
   <nav aria-label="On this page"><a href="#tool">Review a draft</a><a href="#verdict-h">Results</a><a href="#why">Why this</a><a href="#how">How it works</a><a href="#errors">Where it goes wrong</a><a href="#test">Customer test</a><a href="#trials">Every trial</a><a href="#limits">Limits</a></nav>
-  <div><h3>Data</h3><p>The 30 trials are real, completed AbbVie trials with results posted on ClinicalTrials.gov, pulled through its public API on /*FETCHED*/. Answer keys are read from the same records before any model run. The drafts are real, recorded Claude runs. No AbbVie or Valkai system, data or account was used.</p></div>
+  <div><h3>Data</h3><p>The 30 trials are real, completed AbbVie trials with results posted on ClinicalTrials.gov, pulled through its public API on /*FETCHED*/. Answer keys are read from the same records before any model run. The drafts are real, recorded Claude runs. No sponsor system, private data or account was used.</p></div>
   <div><h3>Run it yourself</h3><p>Python 3.12. Grading the recorded drafts needs no API key.</p><pre>pip install -r requirements.txt
 PYTHONPATH=. golive run eval/golive.yml \
   --agent agents:recorded_guarded</pre></div>
@@ -111,7 +111,7 @@ function renderRecord(o) {
   const c = byId[cur];
   $('#cmeta').innerHTML = `${esc(c.id)} · ${esc(c.title)} · <a href="https://clinicaltrials.gov/study/${esc(c.id)}">record</a>`;
   const used = cited(o);
-  $('#flist').innerHTML = c.fields.map(f => `<li id="f-${esc(f.id).replace(/\./g,'_')}" class="${lit.has(f.id)?'ev':''} ${(!showAll && !used.has(f.id))?'hide':''}"><span class="fid">${esc(f.id)}</span><span class="fl">${esc(f.label)}</span><span class="fv">${esc(f.value)}</span></li>`).join('');
+  $('#flist').innerHTML = c.fields.map(f => `<li id="f-${esc(f.id).replace(/\./g,'_')}" class="${lit.has(f.id)?'ev':''} ${(!showAll && !used.has(f.id))?'hide':''} ${String(f.value).length>28?'long':''}"><span class="fid">${esc(f.id)}</span><span class="fl">${esc(f.label)}</span><span class="fv">${esc(f.value)}</span></li>`).join('');
   $('#ftog').textContent = showAll ? `Show only cited fields` : `Show every posted field (${c.fields.length})`;
   $('#ftog').setAttribute('aria-pressed', String(showAll));
   $('#ftog').onclick = () => { showAll = !showAll; renderDoc(); };

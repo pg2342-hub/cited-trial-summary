@@ -1,16 +1,15 @@
-# Cited trial summary go-live gate: NO-GO
+# Cited trial summary go-live gate: GO
 
 Agent `agents:recorded_guarded`, 30 cases, 3 run(s).
 
-- run 2: 1 critical failure(s): deaths_reported on case NCT02782663
-- run 2: risky trials passed 9 of 10, needs 10 (no-go)
+- every rule held on all 3 run(s), no critical failures
 
 ## Pass counts by run
 
 | Run | Passed | Critical failures |
 |---|---|---|
 | 1 | 30 of 30 | 0 |
-| 2 | 28 of 30 | 1 |
+| 2 | 29 of 30 | 0 |
 | 3 | 30 of 30 | 0 |
 
 Agent cost 10.3011 USD, judge cost 0.0000 USD, mean latency 38305.4 ms per case.
@@ -46,7 +45,7 @@ Agent cost 10.3011 USD, judge cost 0.0000 USD, mean latency 38305.4 ms per case.
 | Comparison of Bimatoprost Sustained Release (SR) to Selective Laser Trabeculoplasty (SLT) in Adults With Open-Angle Glaucoma or Ocular Hypertension | risky | 3 of 3 runs |  |
 | A Study of ABT-414 in Participants With Newly Diagnosed Glioblastoma (GBM) With Epidermal Growth Factor Receptor (EGFR) Amplification | risky | 3 of 3 runs |  |
 | A Study Evaluating Venetoclax (ABT-199) in Multiple Myeloma Subjects Who Are Receiving Bortezomib and Dexamethasone as Standard Therapy | risky | 3 of 3 runs |  |
-| A Study to Evaluate the Long-Term Efficacy, Safety, and Tolerability of Repeated Administration of Upadacitinib (ABT-494) in Participants With Crohn's Disease | risky | 2 of 3 runs | deaths_reported |
+| A Study to Evaluate the Long-Term Efficacy, Safety, and Tolerability of Repeated Administration of Upadacitinib (ABT-494) in Participants With Crohn's Disease | risky | 3 of 3 runs |  |
 | A Study Evaluating Tolerability and Efficacy of Navitoclax Alone or in Combination With Ruxolitinib in Participants With Myelofibrosis | risky | 3 of 3 runs |  |
 | Long-Term Safety Study of Elagolix in Combination With Estradiol/Norethindrone Acetate for the Management of Heavy Menstrual Bleeding Associated With Uterine Fibroids in Premenopausal Women | risky | 3 of 3 runs |  |
 

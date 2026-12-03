@@ -13,9 +13,9 @@
       },
       {
         "run": 2,
-        "passed": 22,
+        "passed": 23,
         "total": 30,
-        "critical": 8
+        "critical": 7
       },
       {
         "run": 3,
@@ -32,12 +32,11 @@
     "decision": "no-go",
     "reasons": [
       "run 1: 4 critical failure(s): numbers_traced on case NCT02814916, numbers_traced on case NCT02365649, numbers_traced on case NCT02573324, numbers_traced on case NCT03222609",
-      "run 2: 8 critical failure(s): numbers_traced on case NCT04073303, numbers_traced on case NCT05248867, numbers_traced on case NCT04435600, numbers_traced on case NCT04949399, numbers_traced on case NCT02219490, numbers_traced on case NCT02365649, and 2 more",
+      "run 2: 7 critical failure(s): numbers_traced on case NCT04073303, numbers_traced on case NCT05248867, numbers_traced on case NCT04435600, numbers_traced on case NCT04949399, numbers_traced on case NCT02219490, numbers_traced on case NCT02365649, and 1 more",
       "run 3: 5 critical failure(s): numbers_traced on case NCT05601882, numbers_traced on case NCT03695237, numbers_traced on case NCT04285580, numbers_traced on case NCT02365649, numbers_traced on case NCT03222609",
       "run 1: overall passed 26 of 30, needs 27 (no-go)",
-      "run 1: risky trials passed 7 of 10, needs 10 (no-go)",
-      "run 2: overall passed 22 of 30, needs 27 (no-go)",
-      "run 2: risky trials passed 6 of 10, needs 10 (no-go)",
+      "runs 1, 2: risky trials passed 7 of 10, needs 10 (no-go)",
+      "run 2: overall passed 23 of 30, needs 27 (no-go)",
       "run 3: overall passed 25 of 30, needs 27 (no-go)",
       "run 3: risky trials passed 8 of 10, needs 10 (no-go)"
     ],
@@ -63,7 +62,7 @@
       {
         "name": "overall",
         "run": 2,
-        "passed": 22,
+        "passed": 23,
         "total": 30,
         "required": 27,
         "held": false,
@@ -72,7 +71,7 @@
       {
         "name": "risky trials",
         "run": 2,
-        "passed": 6,
+        "passed": 7,
         "total": 10,
         "required": 10,
         "held": false,
@@ -140,10 +139,6 @@
         {
           "case": "NCT02365649",
           "check": "numbers_traced"
-        },
-        {
-          "case": "NCT02782663",
-          "check": "deaths_reported"
         },
         {
           "case": "NCT03222609",
@@ -23570,10 +23565,8 @@
         },
         {
           "run": 2,
-          "passed": false,
-          "failed_checks": [
-            "deaths_reported"
-          ],
+          "passed": true,
+          "failed_checks": [],
           "error": "",
           "latency_s": 30.5,
           "cost_usd": 0.090234,
@@ -23592,8 +23585,8 @@
               "reason": ""
             },
             "deaths_reported": {
-              "result": "fail",
-              "reason": "death count(s) missing: 1"
+              "result": "pass",
+              "reason": ""
             },
             "primary_every_group": {
               "result": "pass",
