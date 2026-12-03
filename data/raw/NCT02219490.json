@@ -1,0 +1,5142 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT02219490",
+   "orgStudyIdInfo": {
+    "id": "M14-423"
+   },
+   "secondaryIdInfos": [
+    {
+     "id": "2014-001022-14",
+     "type": "EUDRACT_NUMBER"
+    }
+   ],
+   "organization": {
+    "fullName": "AbbVie",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "A Study to Evaluate Long-term Outcomes Following Treatment With ABT-450/Ritonavir/ABT-267 (ABT-450/r/ABT-267) and ABT-333 With or Without Ribavirin (RBV) in Adults With Genotype 1 Chronic Hepatitis C Virus (HCV) Infection",
+   "officialTitle": "An Open-Label, Multicenter Study to Evaluate Long-Term Outcomes With ABT-450/Ritonavir/ ABT-267 (ABT-450/r/ABT-267) and ABT-333 With or Without Ribavirin (RBV) in Adults With Genotype 1 Chronic Hepatitis C Virus (HCV) Infection (TOPAZ-I)",
+   "acronym": "TOPAZ-I"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2022-06",
+   "overallStatus": "COMPLETED",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2014-10-30",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2021-05-13",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2021-05-13",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2014-08-15",
+   "studyFirstSubmitQcDate": "2014-08-15",
+   "studyFirstPostDateStruct": {
+    "date": "2014-08-19",
+    "type": "ESTIMATED"
+   },
+   "resultsFirstSubmitDate": "2022-03-11",
+   "resultsFirstSubmitQcDate": "2022-06-27",
+   "resultsFirstPostDateStruct": {
+    "date": "2023-04-07",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2022-06-27",
+   "lastUpdatePostDateStruct": {
+    "date": "2023-04-07",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "AbbVie",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": true,
+   "isFdaRegulatedDrug": false,
+   "isFdaRegulatedDevice": false,
+   "isUsExport": false
+  },
+  "descriptionModule": {
+   "briefSummary": "The purpose of this study was to evaluate the effect of treatment with ABT-450 co-formulated with ritonavir and ABT-267 (ABT-450/r/ABT-267) and ABT-333; 3-DAA regimen, with or without ribavirin (RBV) in adults with chronic hepatitis C virus genotype 1 (HCV GT1) infection.",
+   "detailedDescription": "This study (TOPAZ-I; M14-423), was a Phase 3b, open-label, multicenter study conducted outside of the United States which, together with its companion study TOPAZ-II (M14-222; NCT 02167945) conducted in the United States, was designed with the primary objective of assessing the effect of treatment response on long-term clinical outcomes in adults with chronic HCV GT1 infection with or without compensated cirrhosis, who were either treatment-na\u00efve or interferon/ribavirin (IFN/RBV) treatment- experienced. In both studies, participants were treated with the 3-DAA regimen with or without RBV. This study consisted of a screening period of up to 42 days, a treatment period of either 12 weeks for HCV GT1a-infected subjects without cirrhosis and for HCV GT1b-infected subjects without cirrhosis or with compensated cirrhosis or 24 weeks for GT1a-infected participants with compensated cirrhosis, and a 260-week post-treatment period."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Chronic Hepatitis C Virus (HCV) Infection Genotype 1"
+   ],
+   "keywords": [
+    "Hepatitis C Genotype 1",
+    "Compensated Cirrhosis",
+    "Cirrhosis",
+    "Naive",
+    "Hepatitis C",
+    "Hepatitis C Virus",
+    "Treatment-Experienced",
+    "Relapser",
+    "Null responder",
+    "Non responder"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE3"
+   ],
+   "designInfo": {
+    "allocation": "NA",
+    "interventionModel": "SINGLE_GROUP",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "NONE"
+    }
+   },
+   "enrollmentInfo": {
+    "count": 1596,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "ABT-450/r/ABT-267 plus ABT-333 with or without ribavirin (RBV)",
+     "type": "EXPERIMENTAL",
+     "description": "Participants with HCV GT1b without cirrhosis received the 3-DAA (ABT-450/ritonavir/ABT-267 and ABT-333) regimen: two 75 mg ABT-450/50 mg ritonavir/12.5 mg ABT-267 tablets taken orally every morning (QD) and one ABT-333 250 mg tablet taken orally twice a day (BID) for 12 weeks. Participants with HCV GT1a without cirrhosis and those with HCV GT1b with cirrhosis received the 3-DAA regimen and weight-based ribavirin (RBV; 1000 to 1200 mg divided twice daily per local label) for 12 weeks. Participants with HCV GT1a with cirrhosis received the 3-DAA regimen and weight-based RBV per local label for 24 weeks.",
+     "interventionNames": [
+      "Drug: ABT-450/r/ABT-267",
+      "Drug: ABT-333",
+      "Drug: Ribavirin (RBV)"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "ABT-450/r/ABT-267",
+     "description": "Tablet for oral use",
+     "armGroupLabels": [
+      "ABT-450/r/ABT-267 plus ABT-333 with or without ribavirin (RBV)"
+     ],
+     "otherNames": [
+      "ABT-450 also known as paritaprevir",
+      "ABT-267 also known as ombitasvir",
+      "Paritaprevir/ritonavir/ombitasvir also known as Viekirax"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "ABT-333",
+     "description": "Tablet for oral use",
+     "armGroupLabels": [
+      "ABT-450/r/ABT-267 plus ABT-333 with or without ribavirin (RBV)"
+     ],
+     "otherNames": [
+      "ABT-333 also known as dasabuvir",
+      "ABT-333 also known as Exviera"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Ribavirin (RBV)",
+     "description": "Ribavirin was provided as 200 mg tablets, and dosed based on weight,1000 to 1200 mg divided twice daily per local label. For example, for participants weighing \\< 75 kg, RBV may have been taken orally as 2 tablets in the morning and 3 tablets in the evening which corresponds to a 1000 mg total daily dose. For participants weighing \u2265 75 kg, RBV may have been taken orally as 3 tablets in the morning and 3 tablets in the evening which corresponds to a 1200 mg total daily dose.",
+     "armGroupLabels": [
+      "ABT-450/r/ABT-267 plus ABT-333 with or without ribavirin (RBV)"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "All-Cause Death: Time to Event",
+     "description": "Time to all-cause death was defined as the number of days from the first day of study drug dosing for the participant to the date of death. All deaths were to be included, regardless of whether the death occurred while the participant was still taking study drug or had previously discontinued study drug. If the participant did not die, their data was to be censored at the date of their last available assessment of clinical outcomes. For participants with no post-baseline assessment, the participant's data was to be censored on the first day of study drug dosing. The event-free survival rates were estimated using Kaplan-Meier methodology and incidence estimates are presented with 95% confidence intervals. The pre-specified analysis of all-cause death included pooled data from TOPAZ-I (this study) and the companion study TOPAZ-II (M14-222; NCT02167945).",
+     "timeFrame": "At Post-Treatment Weeks 52, 104, 156, 208, and 260"
+    },
+    {
+     "measure": "Liver-Related Death: Time to Event",
+     "description": "Time to liver-related death was defined as days from the 1st day of study drug dosing for the subject to date of liver-related death. All liver-related deaths were to be included, regardless of whether the death occurred while subject was still taking study drug or had previously discontinued study drug. If the subject didn't experience event of interest nor had died (all-cause death), their data was to be censored at date of last available assessment. For those with no post-baseline assessment, data was to be censored on 1st day of study drug dosing. All-cause death was a censoring event for liver-related death. The event-free survival rates were estimated using Kaplan-Meier methodology and incidence estimates are presented with 95% confidence intervals. The pre-specified analysis of liver-related death included pooled data from TOPAZ-I (this study) and the companion study TOPAZ-II (M14-222; NCT02167945).",
+     "timeFrame": "At Post-Treatment Weeks 52, 104, 156, 208, and 260"
+    },
+    {
+     "measure": "Liver Decompensation: Time to Event",
+     "description": "Time to liver decompensation was defined as number of days from the 1st day of study drug dosing for the participant to the date of liver decompensation. All liver decompensation was to be included, regardless of whether it occurred while the participant was still taking study drug or had previously discontinued study drug. If the participant didn't experience the event of interest nor had died (all-cause death), their data was to be censored at the date of their last available assessment of clinical outcomes. For participants with no post-baseline assessment, their data was to be censored on the 1st day of study drug dosing. All-cause death was a censoring event for liver decompensation. The event-free survival rates were estimated using Kaplan-Meier methodology and incidence estimates are presented with 95% confidence intervals. The pre-specified analysis of liver decompensation included pooled data from TOPAZ-I (this study) and the companion study TOPAZ-II (M14-222; NCT02167945).",
+     "timeFrame": "At Post-Treatment Weeks 52, 104, 156, 208, and 260"
+    },
+    {
+     "measure": "Liver Transplantation: Time to Event",
+     "description": "Time to liver transplantation was defined as days from 1st day of study drug dosing for subject to date of liver transplantation. All liver transplantation was to be included, whether it occurred while the subject was still taking study drug or had previously discontinued study drug. If the subject didn't experience event of interest nor had died (all-cause death), their data was to be censored at the date of their last available assessment. For those with no post-baseline assessment, data was to be censored on 1st day of study drug dosing. All-cause death was a censoring event for liver transplantation. The event-free survival rates were estimated using Kaplan-Meier methodology and incidence estimates are presented with 95% confidence intervals. The pre-specified analysis of liver transplantation included pooled data from TOPAZ-I (this study) and the companion study TOPAZ-II (M14-222; NCT02167945).",
+     "timeFrame": "At Post-Treatment Weeks 52, 104, 156, 208, and 260"
+    },
+    {
+     "measure": "Hepatocellular Carcinoma: Time to Event",
+     "description": "Time to hepatocellular carcinoma (HCC) was defined as number of days from 1st day of study drug dosing for subject to date of hepatocellular carcinoma. All HCC was to be included, whether it occurred while subject was still taking study drug or had previously discontinued study drug. If the subject didn't experience the event of interest nor had died (all-cause death), their data was to be censored at the date of their last available assessment. For those with no post-baseline assessment, their data was to be censored on the 1st day of study drug dosing. All-cause death was a censoring event for HCC. The event-free survival rates were estimated using Kaplan-Meier methodology and incidence estimates are presented with 95% confidence intervals. The pre-specified analysis of hepatocellular carcinoma included pooled data from TOPAZ-I (this study) and the companion study TOPAZ-II (M14-222; NCT02167945).",
+     "timeFrame": "At Post-Treatment Weeks 52, 104, 156, 208, and 260"
+    },
+    {
+     "measure": "All-Cause Death, Liver-Related Death, Liver Decompensation, Liver Transplantation, Hepatocellular Carcinoma: Time to Event",
+     "description": "Time to the composite of clinical outcomes is the time to the first occurrence of all-cause death, liver-related death, liver decompensation, liver transplantation, or hepatocellular carcinoma. All first occurrences were to be included, regardless of whether it occurred while the participant was still taking study drug or had previously discontinued study drug. If the participant did not experience any of these events, their data was to be censored at the date of their last available assessment of clinical outcomes. For participants with no post-baseline assessment, the participant's data was to be censored on the first day of study drug dosing. The event-free survival rates were estimated using Kaplan-Meier methodology and incidence estimates are presented with 95% confidence intervals. Pre-specified analysis included pooled data from this study and from TOPAZ-II; NCT02167945.",
+     "timeFrame": "At Post-Treatment Weeks 52, 104, 156, 208, and 260"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Change From Baseline in FibroScan Score by SVR12 Status",
+     "description": "The FibroScan test is a validated non-invasive test used to assess liver fibrosis in participants with chronic liver disease, and it was performed at study sites where it was available. For participants with Hepatitis C infection, a FibroScan score of 2-7 kPa indicates no liver scarring or mild scarring; a score of 8 or 9 is associated with moderate liver scarring; 9-14 indicates severe liver scarring; and 14 or higher is indicative of advanced liver scarring, cirrhosis. Negative changes from baseline indicate improvement in liver fibrosis.",
+     "timeFrame": "At the final treatment visit and Post-Treatment Weeks 12, 24, 52, 104, 156, 208, and 260"
+    },
+    {
+     "measure": "Percentage of Participants With Sustained Virologic Response 12 Weeks Post-treatment (SVR12)",
+     "description": "SVR12 is defined as hepatitis C virus ribonucleic acid (HCV RNA) less than the lower limit of quantification (LLOQ) 12 weeks after the last actual dose of study drug. Flanking imputation, where applicable, was used to impute missing data. After applying flanking imputation, if there was no value in the window but there was an HCV RNA value from a local laboratory present, then it was to be imputed into the SVR window. Otherwise, participants with missing data were counted as failures.",
+     "timeFrame": "12 weeks after the last actual dose of study drug"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n1. Males and females at least 18 years old at screening\n2. Females must be post-menopausal for more than 2 years or surgically sterile or practicing acceptable forms of birth control\n3. Chronic hepatitis C, genotype 1 infection\n4. Males must be surgically sterile or agree to practice acceptable forms of birth control\n5. Screening laboratory result indicating HCV genotype 1 infection\n\nExclusion Criteria:\n\n1. Use of contraindicated medications within 2 weeks of dosing\n2. Abnormal laboratory tests\n3. Current or past clinical evidence of Child-Pugh B or C classification or history of liver decompensation\n4. Confirmed presence of hepatocellular carcinoma\n5. History of solid organ transplant",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "18 Years",
+   "maximumAge": "99 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "overallOfficials": [
+    {
+     "name": "ABBVIE INC.",
+     "affiliation": "AbbVie",
+     "role": "STUDY_DIRECTOR"
+    }
+   ],
+   "locations": [
+    {
+     "facility": "CHU Bab El Oued /ID# 145420",
+     "city": "Algiers",
+     "zip": "16000",
+     "country": "Algeria",
+     "geoPoint": {
+      "lat": 36.73225,
+      "lon": 3.08746
+     }
+    },
+    {
+     "facility": "CHU Bologhine Hospital /ID# 145421",
+     "city": "Algiers",
+     "zip": "16000",
+     "country": "Algeria",
+     "geoPoint": {
+      "lat": 36.73225,
+      "lon": 3.08746
+     }
+    },
+    {
+     "facility": "CHU Mustapha Bacha /ID# 132130",
+     "city": "Algiers",
+     "zip": "16000",
+     "country": "Algeria",
+     "geoPoint": {
+      "lat": 36.73225,
+      "lon": 3.08746
+     }
+    },
+    {
+     "facility": "St Vincent's Hospital Sydney /ID# 131001",
+     "city": "Darlinghurst",
+     "state": "New South Wales",
+     "zip": "2010",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -33.87939,
+      "lon": 151.21925
+     }
+    },
+    {
+     "facility": "Nepean Hospital /ID# 130999",
+     "city": "Kingswood",
+     "state": "New South Wales",
+     "zip": "2747",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -33.75614,
+      "lon": 150.72346
+     }
+    },
+    {
+     "facility": "Westmead Hospital /ID# 130997",
+     "city": "Westmead",
+     "state": "New South Wales",
+     "zip": "2145",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -33.80383,
+      "lon": 150.98768
+     }
+    },
+    {
+     "facility": "Greenslopes Private Hospital /ID# 131003",
+     "city": "Greenslopes",
+     "state": "Queensland",
+     "zip": "4120",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -27.50815,
+      "lon": 153.04951
+     }
+    },
+    {
+     "facility": "Royal Brisbane and Women's Hospital /ID# 131004",
+     "city": "Herston",
+     "state": "Queensland",
+     "zip": "4029",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -27.44453,
+      "lon": 153.01852
+     }
+    },
+    {
+     "facility": "Royal Adelaide Hospital /ID# 131002",
+     "city": "Adelaide",
+     "state": "South Australia",
+     "zip": "5000",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -34.92866,
+      "lon": 138.59863
+     }
+    },
+    {
+     "facility": "St Vincent's Hospital Melbourne /ID# 131000",
+     "city": "Fitzroy Melbourne",
+     "state": "Victoria",
+     "zip": "3065",
+     "country": "Australia"
+    },
+    {
+     "facility": "The Royal Melbourne Hospital /ID# 130998",
+     "city": "Parkville",
+     "state": "Victoria",
+     "zip": "3050",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -37.78333,
+      "lon": 144.95
+     }
+    },
+    {
+     "facility": "Medizinische Universitaet Wien /ID# 131015",
+     "city": "Vienna",
+     "state": "State of Vienna",
+     "zip": "1090",
+     "country": "Austria",
+     "geoPoint": {
+      "lat": 48.20849,
+      "lon": 16.37208
+     }
+    },
+    {
+     "facility": "Medizinische Universitaet Graz /ID# 131018",
+     "city": "Graz",
+     "state": "Styria",
+     "zip": "8036",
+     "country": "Austria",
+     "geoPoint": {
+      "lat": 47.06733,
+      "lon": 15.44197
+     }
+    },
+    {
+     "facility": "Ordensklinikum Linz GmbH Elisabethinen /ID# 131017",
+     "city": "Linz",
+     "state": "Upper Austria",
+     "zip": "4010",
+     "country": "Austria",
+     "geoPoint": {
+      "lat": 48.30639,
+      "lon": 14.28611
+     }
+    },
+    {
+     "facility": "Cliniques Universitaires de Bruxelles Hopital Erasme /ID# 131020",
+     "city": "Brussels",
+     "state": "Brussels Capital",
+     "zip": "1070",
+     "country": "Belgium",
+     "geoPoint": {
+      "lat": 50.85045,
+      "lon": 4.34878
+     }
+    },
+    {
+     "facility": "UCL Saint-Luc /ID# 131019",
+     "city": "Woluwe-Saint-Lambert",
+     "state": "Brussels Capital",
+     "zip": "1200",
+     "country": "Belgium",
+     "geoPoint": {
+      "lat": 50.84389,
+      "lon": 4.42912
+     }
+    },
+    {
+     "facility": "Universitair Ziekenhuis Leuven /ID# 131021",
+     "city": "Leuven",
+     "state": "Vlaams-Brabant",
+     "zip": "3000",
+     "country": "Belgium",
+     "geoPoint": {
+      "lat": 50.87959,
+      "lon": 4.70093
+     }
+    },
+    {
+     "facility": "Tokuda Hospital Sofia /ID# 131022",
+     "city": "Sofia",
+     "zip": "1407",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 42.69751,
+      "lon": 23.32415
+     }
+    },
+    {
+     "facility": "UMHAT Sveti Ivan Rilski /ID# 131026",
+     "city": "Sofia",
+     "zip": "1431",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 42.69751,
+      "lon": 23.32415
+     }
+    },
+    {
+     "facility": "Univ Hosp for Active Treat /ID# 131023",
+     "city": "Sofia",
+     "zip": "1527",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 42.69751,
+      "lon": 23.32415
+     }
+    },
+    {
+     "facility": "Diagnostic Consultative Center /ID# 131027",
+     "city": "Sofia",
+     "zip": "1612",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 42.69751,
+      "lon": 23.32415
+     }
+    },
+    {
+     "facility": "UMHAT Sveta Marina /ID# 131025",
+     "city": "Varna",
+     "zip": "9010",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 43.21912,
+      "lon": 27.91024
+     }
+    },
+    {
+     "facility": "University of Calgary /ID# 134370",
+     "city": "Calgary",
+     "state": "Alberta",
+     "zip": "T2N 4Z6",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 51.05011,
+      "lon": -114.08529
+     }
+    },
+    {
+     "facility": "GI Research & Associates /ID# 132169",
+     "city": "Edmonton",
+     "state": "Alberta",
+     "zip": "T5H 4B9",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 53.55014,
+      "lon": -113.46871
+     }
+    },
+    {
+     "facility": "LAIR Centre /ID# 130970",
+     "city": "Vancouver",
+     "state": "British Columbia",
+     "zip": "V5Z 1H3",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 49.24966,
+      "lon": -123.11934
+     }
+    },
+    {
+     "facility": "Vancouver Infectious Diseases Centre /ID# 134369",
+     "city": "Vancouver",
+     "state": "British Columbia",
+     "zip": "V6Z 2C7",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 49.24966,
+      "lon": -123.11934
+     }
+    },
+    {
+     "facility": "GIRI Gastrointestinal Research Institute /ID# 132171",
+     "city": "Vancouver",
+     "state": "British Columbia",
+     "zip": "V6Z 2K5",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 49.24966,
+      "lon": -123.11934
+     }
+    },
+    {
+     "facility": "University of Manitoba / Health Scuience Centre / John Buhler Research Centre /ID# 130969",
+     "city": "Winnipeg",
+     "state": "Manitoba",
+     "zip": "R3E 3P4",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 49.8844,
+      "lon": -97.14704
+     }
+    },
+    {
+     "facility": "Saint John Regional Hospital /ID# 131210",
+     "city": "Saint John",
+     "state": "New Brunswick",
+     "zip": "E2L 4L2",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 45.27076,
+      "lon": -66.05616
+     }
+    },
+    {
+     "facility": "Ottawa Hospital Research Institute /ID# 132170",
+     "city": "Ottawa",
+     "state": "Ontario",
+     "zip": "K1H 8L6",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 45.41117,
+      "lon": -75.69812
+     }
+    },
+    {
+     "facility": "Toronto General Hospital /ID# 132134",
+     "city": "Toronto",
+     "state": "Ontario",
+     "zip": "M5G 2C4",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 43.65333,
+      "lon": -79.38389
+     }
+    },
+    {
+     "facility": "Toronto Liver Centre /ID# 132168",
+     "city": "Toronto",
+     "state": "Ontario",
+     "zip": "M6H 3M1",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 43.65333,
+      "lon": -79.38389
+     }
+    },
+    {
+     "facility": "Toronto Digestive Disease Asso /ID# 130968",
+     "city": "Vaughan",
+     "state": "Ontario",
+     "zip": "L4L 4Y7",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 43.8361,
+      "lon": -79.49827
+     }
+    },
+    {
+     "facility": "Clinique Medicale L'Actuel /ID# 132167",
+     "city": "Montreal",
+     "state": "Quebec",
+     "zip": "H2L 4P9",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 45.50884,
+      "lon": -73.58781
+     }
+    },
+    {
+     "facility": "Jewish General Hospital /ID# 132165",
+     "city": "Montreal",
+     "state": "Quebec",
+     "zip": "H3T 1E2",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 45.50884,
+      "lon": -73.58781
+     }
+    },
+    {
+     "facility": "Royal Victoria Hospital / McGill University Health Centre /ID# 132166",
+     "city": "Montreal",
+     "state": "Quebec",
+     "zip": "H4A 3J1",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 45.50884,
+      "lon": -73.58781
+     }
+    },
+    {
+     "facility": "CHU de Quebec-Universit\u00e9 Laval h\u00f4pital CHUL /ID# 132132",
+     "city": "Qu\u00e9bec",
+     "state": "Quebec",
+     "zip": "G1V 4G2",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 46.81228,
+      "lon": -71.21454
+     }
+    },
+    {
+     "facility": "Kobenhavns Universitet - Hvidovre Hospital (HH) /ID# 131031",
+     "city": "Hvidovre",
+     "state": "Capital Region",
+     "zip": "2650",
+     "country": "Denmark",
+     "geoPoint": {
+      "lat": 55.64297,
+      "lon": 12.47708
+     }
+    },
+    {
+     "facility": "Odense University Hospital /ID# 131029",
+     "city": "Odense C",
+     "state": "Region Syddanmark",
+     "zip": "5000",
+     "country": "Denmark",
+     "geoPoint": {
+      "lat": 55.40841,
+      "lon": 10.39538
+     }
+    },
+    {
+     "facility": "Aarhus Univ Hospital, Skejby /ID# 131030",
+     "city": "Aarhus",
+     "zip": "8200",
+     "country": "Denmark",
+     "geoPoint": {
+      "lat": 56.15674,
+      "lon": 10.21076
+     }
+    },
+    {
+     "facility": "Helsinki University Hospital /ID# 131034",
+     "city": "Helsinki",
+     "state": "Uusimaa",
+     "zip": "00290",
+     "country": "Finland",
+     "geoPoint": {
+      "lat": 60.16952,
+      "lon": 24.93545
+     }
+    },
+    {
+     "facility": "Turku University Hospital /ID# 131032",
+     "city": "Turku",
+     "zip": "20520",
+     "country": "Finland",
+     "geoPoint": {
+      "lat": 60.45148,
+      "lon": 22.26869
+     }
+    },
+    {
+     "facility": "Hopital Saint Joseph /ID# 132177",
+     "city": "Marseille",
+     "state": "Bouches-du-Rhone",
+     "zip": "13008",
+     "country": "France",
+     "geoPoint": {
+      "lat": 43.29695,
+      "lon": 5.38107
+     }
+    },
+    {
+     "facility": "CHU Limoges - Dupuytren 1 /ID# 131038",
+     "city": "Limoges",
+     "state": "Franche-Comte",
+     "zip": "87042",
+     "country": "France",
+     "geoPoint": {
+      "lat": 45.83362,
+      "lon": 1.24759
+     }
+    },
+    {
+     "facility": "Hopital Haut-L\u00e9v\u00eaque /ID# 131036",
+     "city": "Pessac",
+     "state": "Gironde",
+     "zip": "33604",
+     "country": "France",
+     "geoPoint": {
+      "lat": 44.80565,
+      "lon": -0.6324
+     }
+    },
+    {
+     "facility": "Hopital Saint Eloi /ID# 131037",
+     "city": "Montpellier",
+     "state": "Herault",
+     "zip": "34295",
+     "country": "France",
+     "geoPoint": {
+      "lat": 43.61093,
+      "lon": 3.87635
+     }
+    },
+    {
+     "facility": "CHU de Nantes, Hotel Dieu -HME /ID# 132179",
+     "city": "Nantes",
+     "state": "Pays de la Loire Region",
+     "zip": "44000",
+     "country": "France",
+     "geoPoint": {
+      "lat": 47.21725,
+      "lon": -1.55336
+     }
+    },
+    {
+     "facility": "Hopital Jean Verdier /ID# 135877",
+     "city": "Bondy",
+     "zip": "93140",
+     "country": "France",
+     "geoPoint": {
+      "lat": 48.9018,
+      "lon": 2.48931
+     }
+    },
+    {
+     "facility": "CHU Grenoble - Hopital Michallon /ID# 131041",
+     "city": "La Tronche",
+     "zip": "38700",
+     "country": "France",
+     "geoPoint": {
+      "lat": 45.20507,
+      "lon": 5.74629
+     }
+    },
+    {
+     "facility": "HCL - Hopital de la Croix-Rousse /ID# 131042",
+     "city": "Lyon",
+     "zip": "69004",
+     "country": "France",
+     "geoPoint": {
+      "lat": 45.74906,
+      "lon": 4.84789
+     }
+    },
+    {
+     "facility": "Duplicate_Hopital lArchet 2 /ID# 131040",
+     "city": "Nice",
+     "zip": "06202",
+     "country": "France",
+     "geoPoint": {
+      "lat": 43.70313,
+      "lon": 7.26608
+     }
+    },
+    {
+     "facility": "CHRU Pontchaillou /ID# 132173",
+     "city": "Rennes",
+     "zip": "35033",
+     "country": "France",
+     "geoPoint": {
+      "lat": 48.11109,
+      "lon": -1.67431
+     }
+    },
+    {
+     "facility": "CHU Strasbourg - Hopital Civil /ID# 132174",
+     "city": "Strasbourg",
+     "zip": "67091",
+     "country": "France",
+     "geoPoint": {
+      "lat": 48.58392,
+      "lon": 7.74553
+     }
+    },
+    {
+     "facility": "Hopital Universitaire Purpan Hopital Rangueil /ID# 131035",
+     "city": "Toulouse",
+     "zip": "31059",
+     "country": "France",
+     "geoPoint": {
+      "lat": 43.60426,
+      "lon": 1.44367
+     }
+    },
+    {
+     "facility": "Universitaetsklinikum Freiburg /ID# 131044",
+     "city": "Freiburg im Breisgau",
+     "state": "Baden-Wurttemberg",
+     "zip": "79106",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 47.9959,
+      "lon": 7.85222
+     }
+    },
+    {
+     "facility": "Universitaetsklinik Heidelberg /ID# 134371",
+     "city": "Heidelberg",
+     "state": "Baden-Wurttemberg",
+     "zip": "69120",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 49.40768,
+      "lon": 8.69079
+     }
+    },
+    {
+     "facility": "Universitaetsklinikum Tuebingen Medizinische Klinik /ID# 131045",
+     "city": "T\u00fcbingen",
+     "state": "Baden-Wurttemberg",
+     "zip": "72076",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 48.52266,
+      "lon": 9.05222
+     }
+    },
+    {
+     "facility": "LMU Klinikum der Universitat Muchen /ID# 131049",
+     "city": "Munich",
+     "state": "Bavaria",
+     "zip": "81377",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 48.13743,
+      "lon": 11.57549
+     }
+    },
+    {
+     "facility": "Universitaetsklinikum Frankfurt /ID# 131055",
+     "city": "Frankfurt am Main",
+     "state": "Hesse",
+     "zip": "60590",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 50.11552,
+      "lon": 8.68417
+     }
+    },
+    {
+     "facility": "Zentru fur HIV und Heaptogastroenterologie /ID# 131052",
+     "city": "D\u00fcsseldorf",
+     "state": "North Rhine-Westphalia",
+     "zip": "40237",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.22319,
+      "lon": 6.77927
+     }
+    },
+    {
+     "facility": "Gastroenterologische Gemeinschaftspraxis Herne /ID# 131050",
+     "city": "Herne",
+     "state": "North Rhine-Westphalia",
+     "zip": "44623",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.5388,
+      "lon": 7.22572
+     }
+    },
+    {
+     "facility": "Medizinische Klinik mit Schwerpunkt Hepatologie und Gastroenterologie /ID# 131053",
+     "city": "Berlin",
+     "zip": "13353",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 52.52437,
+      "lon": 13.41053
+     }
+    },
+    {
+     "facility": "Universitaetsklinikum Essen /ID# 131048",
+     "city": "Essen",
+     "zip": "45147",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.45657,
+      "lon": 7.01228
+     }
+    },
+    {
+     "facility": "Universitaetsklinikum Hamburg-Eppendorf (UKE) /ID# 131051",
+     "city": "Hamburg",
+     "zip": "20246",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 53.55073,
+      "lon": 9.99302
+     }
+    },
+    {
+     "facility": "Medizinische Hochschule Hannover /ID# 131054",
+     "city": "Hanover",
+     "zip": "30625",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 52.37052,
+      "lon": 9.73322
+     }
+    },
+    {
+     "facility": "Centrum f\u00fcr interdisziplinaere Medizin /ID# 131046",
+     "city": "M\u00fcnster",
+     "zip": "48143",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.96236,
+      "lon": 7.62571
+     }
+    },
+    {
+     "facility": "General Hospital of Athens Ippokratio /ID# 131057",
+     "city": "Athens",
+     "state": "Attica",
+     "zip": "11527",
+     "country": "Greece",
+     "geoPoint": {
+      "lat": 37.98376,
+      "lon": 23.72784
+     }
+    },
+    {
+     "facility": "General Hospital of Athens Laiko /ID# 131088",
+     "city": "Athens",
+     "state": "Attica",
+     "zip": "11527",
+     "country": "Greece",
+     "geoPoint": {
+      "lat": 37.98376,
+      "lon": 23.72784
+     }
+    },
+    {
+     "facility": "General University Hospital of Alexandroupolis /ID# 131056",
+     "city": "Alexandroupoli",
+     "zip": "68100",
+     "country": "Greece",
+     "geoPoint": {
+      "lat": 40.84995,
+      "lon": 25.87644
+     }
+    },
+    {
+     "facility": "Beaumont Hospital /ID# 131089",
+     "city": "Beaumont",
+     "state": "Dublin",
+     "zip": "D09 XR63",
+     "country": "Ireland",
+     "geoPoint": {
+      "lat": 53.38721,
+      "lon": -6.22713
+     }
+    },
+    {
+     "facility": "St James Hospital /ID# 132180",
+     "city": "Dublin",
+     "state": "Dublin",
+     "zip": "D08 NHY1",
+     "country": "Ireland",
+     "geoPoint": {
+      "lat": 53.33306,
+      "lon": -6.24889
+     }
+    },
+    {
+     "facility": "St Vincent's University Hospital /ID# 132181",
+     "city": "Elm Park",
+     "state": "Dublin",
+     "zip": "D04 T6F4",
+     "country": "Ireland"
+    },
+    {
+     "facility": "The Chaim Sheba Medical Center /ID# 131092",
+     "city": "Ramat Gan",
+     "state": "Tel Aviv",
+     "zip": "5265601",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 32.08227,
+      "lon": 34.81065
+     }
+    },
+    {
+     "facility": "Tel Aviv Sourasky Medical Center /ID# 132182",
+     "city": "Tel Aviv",
+     "state": "Tel Aviv",
+     "zip": "6423906",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 32.08088,
+      "lon": 34.78057
+     }
+    },
+    {
+     "facility": "Rambam Health Care Campus /ID# 131090",
+     "city": "Haifa",
+     "zip": "3109601",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 32.81303,
+      "lon": 34.99928
+     }
+    },
+    {
+     "facility": "The Lady Davis Carmel Medical Center /ID# 131091",
+     "city": "Haifa",
+     "zip": "34362",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 32.81303,
+      "lon": 34.99928
+     }
+    },
+    {
+     "facility": "Duplicate_A.O.U. Policlinico S.Orsola-Malpighi /ID# 131095",
+     "city": "Bologna",
+     "state": "Emilia-Romagna",
+     "zip": "40138",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 44.49381,
+      "lon": 11.33875
+     }
+    },
+    {
+     "facility": "Azienda Ospedaliero-Universitaria di Ferrara-Arcispedale Sant Anna /ID# 131102",
+     "city": "Cona",
+     "state": "Ferrara",
+     "zip": "44124",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 44.80583,
+      "lon": 11.7069
+     }
+    },
+    {
+     "facility": "Fondazione di Religione e di Culto Casa Sollievo della Sofferenza /ID# 132190",
+     "city": "San Giovanni Rotondo",
+     "state": "Foggia",
+     "zip": "71013",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 41.70643,
+      "lon": 15.7277
+     }
+    },
+    {
+     "facility": "Policlinico Agostino Gemelli /ID# 131098",
+     "city": "Rome",
+     "state": "Lazio",
+     "zip": "00168",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 41.89193,
+      "lon": 12.51133
+     }
+    },
+    {
+     "facility": "Ospedale San Raffaele IRCCS /ID# 131093",
+     "city": "Milan",
+     "state": "Lombardy",
+     "zip": "20132",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 45.46427,
+      "lon": 9.18951
+     }
+    },
+    {
+     "facility": "Fondazione PTV Policlinico Tor Vergata /ID# 132185",
+     "city": "Rome",
+     "state": "Roma",
+     "zip": "00133",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 41.89193,
+      "lon": 12.51133
+     }
+    },
+    {
+     "facility": "Azienda Socio Sanitaria Territoriale Papa Giovanni XXIII (Presidio Papa Giovanni /ID# 132188",
+     "city": "Bergamo",
+     "zip": "24127",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 45.69601,
+      "lon": 9.66721
+     }
+    },
+    {
+     "facility": "Azienda Ospedaliero Universitaria Careggi /ID# 132197",
+     "city": "Florence",
+     "zip": "50134",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 43.77925,
+      "lon": 11.24626
+     }
+    },
+    {
+     "facility": "Azienda Ospedaliera Universitaria Ospedali Riuniti /ID# 132195",
+     "city": "Foggia",
+     "zip": "71122",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 41.45845,
+      "lon": 15.55188
+     }
+    },
+    {
+     "facility": "A.O.U. Policlinico G. Martino /ID# 132193",
+     "city": "Messina",
+     "zip": "98125",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 38.19394,
+      "lon": 15.55256
+     }
+    },
+    {
+     "facility": "Fondazione IRCCS Ca Granda Ospedale Maggiore Policlinico /ID# 131097",
+     "city": "Milan",
+     "zip": "20122",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 45.46427,
+      "lon": 9.18951
+     }
+    },
+    {
+     "facility": "Ospedale S Giuseppe /ID# 132194",
+     "city": "Milan",
+     "zip": "20123",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 45.46427,
+      "lon": 9.18951
+     }
+    },
+    {
+     "facility": "ASST Santi Paolo e Carlo/Presidio Ospedale San Paolo /ID# 132198",
+     "city": "Milan",
+     "zip": "20142",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 45.46427,
+      "lon": 9.18951
+     }
+    },
+    {
+     "facility": "ASST Fatebenefratelli Sacco-Ospedale Sacco /ID# 134372",
+     "city": "Milan",
+     "zip": "20157",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 42.78235,
+      "lon": 12.59836
+     }
+    },
+    {
+     "facility": "Azienda Ospedaliera Niguarda Ca' Granda Hospital /ID# 131104",
+     "city": "Milan",
+     "zip": "20162",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 42.78235,
+      "lon": 12.59836
+     }
+    },
+    {
+     "facility": "Azienda Ospedaliera Universitaria Federico II /ID# 131096",
+     "city": "Naples",
+     "zip": "80131",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 40.85216,
+      "lon": 14.26811
+     }
+    },
+    {
+     "facility": "Azienda Ospedaliera Universitaria Federico II /ID# 132191",
+     "city": "Naples",
+     "zip": "80131",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 40.85216,
+      "lon": 14.26811
+     }
+    },
+    {
+     "facility": "Azienda Ospedaliera Universitaria Paolo Giaccone /ID# 132184",
+     "city": "Palermo",
+     "zip": "90127",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 38.1166,
+      "lon": 13.3636
+     }
+    },
+    {
+     "facility": "Azienda Ospedaliero-Universitaria di Parma /ID# 132183",
+     "city": "Parma",
+     "zip": "43126",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 44.79935,
+      "lon": 10.32618
+     }
+    },
+    {
+     "facility": "Azienda Ospedaliera Universitaria \"San Giovanni di Dio e Ruggi d'Aragona /ID# 132192",
+     "city": "Salerno",
+     "zip": "84131",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 40.67545,
+      "lon": 14.79328
+     }
+    },
+    {
+     "facility": "A.O.U. Citta della Salute e della Scienza di Torino /ID# 131100",
+     "city": "Turin",
+     "zip": "10126",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 45.07049,
+      "lon": 7.68682
+     }
+    },
+    {
+     "facility": "Azienda Ospedaliera Universitaria Friuli Centrale/Presidio Ospedaliero Universit /ID# 132196",
+     "city": "Udine",
+     "zip": "33100",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 46.0693,
+      "lon": 13.23715
+     }
+    },
+    {
+     "facility": "Hospital General de Tijuana /ID# 130972",
+     "city": "Tijuana",
+     "state": "Estado de Baja California",
+     "zip": "22680",
+     "country": "Mexico",
+     "geoPoint": {
+      "lat": 32.5027,
+      "lon": -117.00371
+     }
+    },
+    {
+     "facility": "Cife /Id# 130974",
+     "city": "Guadalajara",
+     "state": "Jalisco",
+     "zip": "44160",
+     "country": "Mexico",
+     "geoPoint": {
+      "lat": 20.67738,
+      "lon": -103.34749
+     }
+    },
+    {
+     "facility": "Instituto Nacional de Clencias Medicas y Nutricion Salvador Zubrian Departament /ID# 130975",
+     "city": "Distrito Federal",
+     "zip": "14000",
+     "country": "Mexico",
+     "geoPoint": {
+      "lat": 16.59,
+      "lon": -93.02694
+     }
+    },
+    {
+     "facility": "CIF-BIOTEC/Medica Sur /ID# 134971",
+     "city": "Mexico City",
+     "zip": "14050",
+     "country": "Mexico",
+     "geoPoint": {
+      "lat": 19.42847,
+      "lon": -99.12766
+     }
+    },
+    {
+     "facility": "ITESM campus Ciudad de Mexico /ID# 132383",
+     "city": "Mexico City",
+     "zip": "14380",
+     "country": "Mexico",
+     "geoPoint": {
+      "lat": 19.42847,
+      "lon": -99.12766
+     }
+    },
+    {
+     "facility": "Instituto Metropolitano de Inv /ID# 132201",
+     "city": "Tlalpan",
+     "zip": "14308",
+     "country": "Mexico",
+     "geoPoint": {
+      "lat": 19.29513,
+      "lon": -99.16206
+     }
+    },
+    {
+     "facility": "Erasmus Medisch Centrum /ID# 132206",
+     "city": "Rotterdam",
+     "state": "South Holland",
+     "zip": "3015 GD",
+     "country": "Netherlands",
+     "geoPoint": {
+      "lat": 51.9225,
+      "lon": 4.47917
+     }
+    },
+    {
+     "facility": "Academisch Medisch Centrum /ID# 132205",
+     "city": "Amsterdam",
+     "zip": "1105 AZ",
+     "country": "Netherlands",
+     "geoPoint": {
+      "lat": 52.37403,
+      "lon": 4.88969
+     }
+    },
+    {
+     "facility": "Leids Universitair Medisch Centrum /ID# 132204",
+     "city": "Leiden",
+     "zip": "2333 ZA",
+     "country": "Netherlands",
+     "geoPoint": {
+      "lat": 52.15833,
+      "lon": 4.49306
+     }
+    },
+    {
+     "facility": "Akershus Universitetssykehus_MAIN /ID# 132212",
+     "city": "Lorenskog",
+     "state": "Akershus",
+     "zip": "1478",
+     "country": "Norway"
+    },
+    {
+     "facility": "St. Olavs Hospital HF /ID# 132213",
+     "city": "Trondheim",
+     "state": "Sor-Trondelag",
+     "zip": "7006",
+     "country": "Norway",
+     "geoPoint": {
+      "lat": 63.43049,
+      "lon": 10.39506
+     }
+    },
+    {
+     "facility": "Stavanger University Hospital /ID# 132211",
+     "city": "Stavanger",
+     "zip": "4068",
+     "country": "Norway",
+     "geoPoint": {
+      "lat": 58.97005,
+      "lon": 5.73332
+     }
+    },
+    {
+     "facility": "Wojewodzki Szpital Obserwacyjno-Zakazny im. Tadeusza Browicza /ID# 131106",
+     "city": "Bydgoszcz",
+     "state": "Kuyavian-Pomeranian Voivodeship",
+     "zip": "85-030",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 53.1235,
+      "lon": 18.00762
+     }
+    },
+    {
+     "facility": "Samodzielny Publiczny Szpital Kliniczny Nr 1 w Lublinie /ID# 131115",
+     "city": "Lublin",
+     "state": "Lublin Voivodeship",
+     "zip": "20-081",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 51.25058,
+      "lon": 22.57009
+     }
+    },
+    {
+     "facility": "Wojewodzki Szpital Zakazny /ID# 131112",
+     "city": "Warsaw",
+     "state": "Masovian Voivodeship",
+     "zip": "01-201",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 52.22977,
+      "lon": 21.01178
+     }
+    },
+    {
+     "facility": "Uniwersytecki Szpital Kliniczny w Bialymstoku /ID# 131108",
+     "city": "Bialystok",
+     "state": "Podlaskie Voivodeship",
+     "zip": "15-276",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 53.13333,
+      "lon": 23.16433
+     }
+    },
+    {
+     "facility": "ID Clinic /ID# 131111",
+     "city": "Mys\u0142owice",
+     "state": "Silesian Voivodeship",
+     "zip": "41-406",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 50.20745,
+      "lon": 19.16668
+     }
+    },
+    {
+     "facility": "Wojewodzki Specjalistyczny Szpital im. dr. W. Bieganskiego /ID# 131107",
+     "city": "Lodz",
+     "state": "\u0141\u00f3d\u017a Voivodeship",
+     "zip": "91-347",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 51.77058,
+      "lon": 19.47395
+     }
+    },
+    {
+     "facility": "Centro Hospitalar e Universitario de Coimbra, EPE /ID# 131119",
+     "city": "Coimbra",
+     "zip": "3000-075",
+     "country": "Portugal",
+     "geoPoint": {
+      "lat": 40.20686,
+      "lon": -8.41996
+     }
+    },
+    {
+     "facility": "Centro Hospitalar Universitario Lisboa Central, EPE - Hospital dos Capuchos /ID# 131116",
+     "city": "Lisbon",
+     "zip": "1169-050",
+     "country": "Portugal",
+     "geoPoint": {
+      "lat": 38.72509,
+      "lon": -9.1498
+     }
+    },
+    {
+     "facility": "Centro Hospitalar Universit\u00e1rio de Lisboa Norte, EPE - Hospital de Santa Maria /ID# 131118",
+     "city": "Lisbon",
+     "zip": "1649-035",
+     "country": "Portugal",
+     "geoPoint": {
+      "lat": 38.72509,
+      "lon": -9.1498
+     }
+    },
+    {
+     "facility": "Centro Hospitalar Universit\u00e1rio do Porto, EPE - Hospital Santo Ant\u00f3nio /ID# 131117",
+     "city": "Porto",
+     "zip": "4099-001",
+     "country": "Portugal",
+     "geoPoint": {
+      "lat": 41.1485,
+      "lon": -8.61097
+     }
+    },
+    {
+     "facility": "Duplicate_Institutul National de Boli Infectioase Prof. Dr. Matei Bals /ID# 131120",
+     "city": "Sector 2",
+     "state": "Bucharest",
+     "zip": "021105",
+     "country": "Romania",
+     "geoPoint": {
+      "lat": 44.4528,
+      "lon": 26.13321
+     }
+    },
+    {
+     "facility": "Institutul Clinic Fundeni /ID# 131121",
+     "city": "Sector 2",
+     "state": "Bucharest",
+     "zip": "022328",
+     "country": "Romania",
+     "geoPoint": {
+      "lat": 44.4528,
+      "lon": 26.13321
+     }
+    },
+    {
+     "facility": "Spitalul Clinic de Boli Infectioase Si Pneumoftiziologie Dr. Victor Babes /Id# 131126",
+     "city": "Timi\u0219oara",
+     "state": "Timi\u0219 County",
+     "zip": "300310",
+     "country": "Romania",
+     "geoPoint": {
+      "lat": 45.75372,
+      "lon": 21.22571
+     }
+    },
+    {
+     "facility": "Institutul Nat. de Boli Infectioase /ID# 131124",
+     "city": "Bucharest",
+     "zip": "010825",
+     "country": "Romania",
+     "geoPoint": {
+      "lat": 44.43225,
+      "lon": 26.10626
+     }
+    },
+    {
+     "facility": "SC Gastromedica SRL /ID# 131127",
+     "city": "Ia\u0219i",
+     "zip": "700506",
+     "country": "Romania",
+     "geoPoint": {
+      "lat": 47.16667,
+      "lon": 27.6
+     }
+    },
+    {
+     "facility": "Medical Company Hepatolog /ID# 132277",
+     "city": "Samara",
+     "state": "Samara Oblast",
+     "zip": "443063",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 53.20767,
+      "lon": 50.13553
+     }
+    },
+    {
+     "facility": "Republican Clinical Infectious Diseases Hospital n.a. Professor A. F. Agafonov /ID# 132270",
+     "city": "Kazan'",
+     "state": "Tatarstan, Respublika",
+     "zip": "420140",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 55.78874,
+      "lon": 49.12214
+     }
+    },
+    {
+     "facility": "South-Ural State Med. Academy /ID# 132274",
+     "city": "Chelyabinsk",
+     "zip": "454052",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 55.1611,
+      "lon": 61.42877
+     }
+    },
+    {
+     "facility": "Kuzbass Center for Prevention and Fight agains AIDS /ID# 132269",
+     "city": "Kemerovo",
+     "zip": "650056",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 55.35417,
+      "lon": 86.10435
+     }
+    },
+    {
+     "facility": "Krasnoyarsk Regional Center for the Prevention and Control of AIDS /ID# 132278",
+     "city": "Krasnoyarsk",
+     "zip": "660049",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 56.03742,
+      "lon": 92.93136
+     }
+    },
+    {
+     "facility": "Moscow Clinical Scientific Center n.a. Loginov /ID# 132266",
+     "city": "Moscow",
+     "zip": "111123",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 55.75204,
+      "lon": 37.61781
+     }
+    },
+    {
+     "facility": "Central Clinical Hospital of Russian Academy of Science /ID# 132289",
+     "city": "Moscow",
+     "zip": "117593",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 55.75204,
+      "lon": 37.61781
+     }
+    },
+    {
+     "facility": "I. M. Sechenov First Moscow State Medical University /ID# 132275",
+     "city": "Moscow",
+     "zip": "119991",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 55.75204,
+      "lon": 37.61781
+     }
+    },
+    {
+     "facility": "City Clinical Hospital #24 /ID# 132268",
+     "city": "Moscow",
+     "zip": "127015",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 55.75204,
+      "lon": 37.61781
+     }
+    },
+    {
+     "facility": "Research Institute of Emergency Medicine named after V.I. N.V. Sklifosovsky /ID# 132288",
+     "city": "Moscow",
+     "zip": "129090",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 55.75204,
+      "lon": 37.61781
+     }
+    },
+    {
+     "facility": "Clinical Infectious Diseases Hospital #1 /ID# 132272",
+     "city": "Novosibirsk",
+     "zip": "630099",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 55.02259,
+      "lon": 82.93175
+     }
+    },
+    {
+     "facility": "Samara State Medical University /ID# 136913",
+     "city": "Samara",
+     "zip": "443099",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 53.20767,
+      "lon": 50.13553
+     }
+    },
+    {
+     "facility": "Stavropol State Medical University /ID# 132279",
+     "city": "Stavropol",
+     "zip": "355017",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 45.03442,
+      "lon": 41.9642
+     }
+    },
+    {
+     "facility": "Tolyatti City Clinical Hospital #1 /ID# 132273",
+     "city": "Tolyatti",
+     "zip": "445009",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 53.5303,
+      "lon": 49.3461
+     }
+    },
+    {
+     "facility": "Multidisciplinary Consultative and Diagnostic Center /ID# 131130",
+     "city": "Tyumen",
+     "zip": "625026",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 57.15222,
+      "lon": 65.52722
+     }
+    },
+    {
+     "facility": "Sverdlovsk Regional Clinical Hospital #1 /ID# 132267",
+     "city": "Yekaterinburg",
+     "zip": "620102",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 56.85733,
+      "lon": 60.61529
+     }
+    },
+    {
+     "facility": "King Abdulaziz Medical City /ID# 145129",
+     "city": "Jeddah",
+     "zip": "21423",
+     "country": "Saudi Arabia",
+     "geoPoint": {
+      "lat": 21.49012,
+      "lon": 39.18624
+     }
+    },
+    {
+     "facility": "Ministry Nat Guard Hosp Health /ID# 145126",
+     "city": "Riyadh",
+     "zip": "11426",
+     "country": "Saudi Arabia",
+     "geoPoint": {
+      "lat": 24.68773,
+      "lon": 46.72185
+     }
+    },
+    {
+     "facility": "King Khalid University Hospita /ID# 132291",
+     "city": "Riyadh",
+     "zip": "11472",
+     "country": "Saudi Arabia",
+     "geoPoint": {
+      "lat": 24.68773,
+      "lon": 46.72185
+     }
+    },
+    {
+     "facility": "Hospital Universitario Central de Asturias /ID# 131138",
+     "city": "Oviedo",
+     "state": "Asturias",
+     "zip": "33011",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 43.36029,
+      "lon": -5.84476
+     }
+    },
+    {
+     "facility": "Hospital Universitari Son Espases /ID# 131140",
+     "city": "Palma de Mallorca",
+     "state": "Balearic Islands",
+     "zip": "07120",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 39.56939,
+      "lon": 2.65024
+     }
+    },
+    {
+     "facility": "Hospital Universitario Germans Trias i Pujol /ID# 132293",
+     "city": "Badalona",
+     "state": "Barcelona",
+     "zip": "08916",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.45004,
+      "lon": 2.24741
+     }
+    },
+    {
+     "facility": "Hospital Unversitario Marques de Valdecilla /ID# 131141",
+     "city": "Santander",
+     "state": "Cantabria",
+     "zip": "39008",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 43.46589,
+      "lon": -3.80493
+     }
+    },
+    {
+     "facility": "Hospital Donostia /ID# 131144",
+     "city": "Donostia / San Sebastian",
+     "state": "Guipuzcoa",
+     "zip": "20014",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 43.31283,
+      "lon": -1.97499
+     }
+    },
+    {
+     "facility": "Hospital General Universitario Santa Lucia /ID# 131139",
+     "city": "Cartagena",
+     "state": "Murcia",
+     "zip": "30202",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 37.60197,
+      "lon": -0.98397
+     }
+    },
+    {
+     "facility": "OSI Ezkerraldea-Enkarterri-Cruces /ID# 131143",
+     "city": "Barakaldo",
+     "state": "Vizcaya",
+     "zip": "48903",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 43.29639,
+      "lon": -2.98813
+     }
+    },
+    {
+     "facility": "Hospital Universitario A Coruna - CHUAC /ID# 131137",
+     "city": "A Coru\u00f1a",
+     "zip": "15006",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 43.37135,
+      "lon": -8.396
+     }
+    },
+    {
+     "facility": "Hospital Universitario Reina Sofia /ID# 131135",
+     "city": "C\u00f3rdoba",
+     "zip": "14004",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 37.89155,
+      "lon": -4.77275
+     }
+    },
+    {
+     "facility": "Hospital Universitario de la Princesa /ID# 131131",
+     "city": "Madrid",
+     "zip": "28006",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.4165,
+      "lon": -3.70256
+     }
+    },
+    {
+     "facility": "Hospital Universitario 12 de Octubre /ID# 131133",
+     "city": "Madrid",
+     "zip": "28041",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.4165,
+      "lon": -3.70256
+     }
+    },
+    {
+     "facility": "Hospital Universitario La Paz /ID# 131132",
+     "city": "Madrid",
+     "zip": "28046",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.4165,
+      "lon": -3.70256
+     }
+    },
+    {
+     "facility": "Hospital Universitario Virgen de la Victoria /ID# 131136",
+     "city": "M\u00e1laga",
+     "zip": "29010",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 36.72016,
+      "lon": -4.42034
+     }
+    },
+    {
+     "facility": "Hospital Universitario Virgen del Rocio /ID# 131134",
+     "city": "Seville",
+     "zip": "41013",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 37.38283,
+      "lon": -5.97317
+     }
+    },
+    {
+     "facility": "Hospital Clinico Universitario Lozano Blesa /ID# 132292",
+     "city": "Zaragoza",
+     "zip": "50009",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.65606,
+      "lon": -0.87734
+     }
+    },
+    {
+     "facility": "Skane University hospital /ID# 131146",
+     "city": "Malm\u00f6",
+     "state": "Sk\u00e5ne County",
+     "zip": "214 28",
+     "country": "Sweden",
+     "geoPoint": {
+      "lat": 55.60587,
+      "lon": 13.00073
+     }
+    },
+    {
+     "facility": "Karolinska University Hospital Solna /ID# 131145",
+     "city": "Solna",
+     "state": "Stockholm County",
+     "zip": "171 64",
+     "country": "Sweden",
+     "geoPoint": {
+      "lat": 59.36004,
+      "lon": 18.00086
+     }
+    },
+    {
+     "facility": "Sahlgrenska University Hospital /ID# 131147",
+     "city": "Gothenburg",
+     "state": "V\u00e4stra G\u00f6taland County",
+     "zip": "413 45",
+     "country": "Sweden",
+     "geoPoint": {
+      "lat": 57.70716,
+      "lon": 11.96679
+     }
+    },
+    {
+     "facility": "Kantonsspital St. Gallen /ID# 131148",
+     "city": "Sankt Gallen",
+     "state": "Canton of St. Gallen",
+     "zip": "9007",
+     "country": "Switzerland",
+     "geoPoint": {
+      "lat": 47.42391,
+      "lon": 9.37477
+     }
+    },
+    {
+     "facility": "Universit\u00e4tsspital Z\u00fcrich /ID# 134881",
+     "city": "Zurich",
+     "state": "Canton of Zurich",
+     "zip": "8091",
+     "country": "Switzerland",
+     "geoPoint": {
+      "lat": 47.36667,
+      "lon": 8.55
+     }
+    },
+    {
+     "facility": "Inselspital, Universit\u00e4tsspital Bern /ID# 132294",
+     "city": "Bern",
+     "zip": "3010",
+     "country": "Switzerland",
+     "geoPoint": {
+      "lat": 46.94809,
+      "lon": 7.44744
+     }
+    },
+    {
+     "facility": "Izmir Tepecik Training and Research Hospital /ID# 134968",
+     "city": "Konak",
+     "state": "\u0130zmir",
+     "zip": "35180",
+     "country": "Turkey (T\u00fcrkiye)",
+     "geoPoint": {
+      "lat": 38.4,
+      "lon": 27.1
+     }
+    },
+    {
+     "facility": "Hacettepe University Faculty of Medicine /ID# 131150",
+     "city": "Ankara",
+     "zip": "06100",
+     "country": "Turkey (T\u00fcrkiye)",
+     "geoPoint": {
+      "lat": 39.91987,
+      "lon": 32.85427
+     }
+    },
+    {
+     "facility": "Ankara Univ Medical Faculty /ID# 131151",
+     "city": "Ankara",
+     "zip": "06590",
+     "country": "Turkey (T\u00fcrkiye)",
+     "geoPoint": {
+      "lat": 39.91987,
+      "lon": 32.85427
+     }
+    },
+    {
+     "facility": "Uludag University Medical Faculty /ID# 132297",
+     "city": "Bursa",
+     "zip": "16059",
+     "country": "Turkey (T\u00fcrkiye)",
+     "geoPoint": {
+      "lat": 40.19559,
+      "lon": 29.06013
+     }
+    },
+    {
+     "facility": "Istanbul University Istanbul Medical Faculty /ID# 131153",
+     "city": "Istanbul",
+     "zip": "34093",
+     "country": "Turkey (T\u00fcrkiye)",
+     "geoPoint": {
+      "lat": 41.01384,
+      "lon": 28.94966
+     }
+    },
+    {
+     "facility": "Ege University Medical Faculty /ID# 132298",
+     "city": "Izmir",
+     "zip": "35040",
+     "country": "Turkey (T\u00fcrkiye)",
+     "geoPoint": {
+      "lat": 38.41273,
+      "lon": 27.13838
+     }
+    },
+    {
+     "facility": "Karadeniz University /ID# 131152",
+     "city": "Trabzon",
+     "zip": "61000",
+     "country": "Turkey (T\u00fcrkiye)",
+     "geoPoint": {
+      "lat": 41.005,
+      "lon": 39.72694
+     }
+    },
+    {
+     "facility": "Duplicate_University Hospitals Dorset NHS Foundation Trust /ID# 132306",
+     "city": "Poole",
+     "state": "Dorset",
+     "zip": "BH15 2JB",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 50.71429,
+      "lon": -1.98458
+     }
+    },
+    {
+     "facility": "University Hospital Southampton NHS Foundation Trust /ID# 131161",
+     "city": "Southampton",
+     "state": "Hampshire",
+     "zip": "SO16 6YD",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 50.90395,
+      "lon": -1.40428
+     }
+    },
+    {
+     "facility": "Barts Health NHS Trust /ID# 132302",
+     "city": "London",
+     "state": "London, City of",
+     "zip": "E1 2ES",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.50853,
+      "lon": -0.12574
+     }
+    },
+    {
+     "facility": "The Royal Free London NHS Foundation Trust /ID# 131159",
+     "city": "London",
+     "state": "London, City of",
+     "zip": "NW3 2QG",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.50853,
+      "lon": -0.12574
+     }
+    },
+    {
+     "facility": "Duplicate_Nottingham University Nottingham University Hospitals NHS Trust /ID# 131155",
+     "city": "Nottingham",
+     "state": "Nottinghamshire",
+     "zip": "NG5 1PB",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 52.9536,
+      "lon": -1.15047
+     }
+    },
+    {
+     "facility": "NHS Greater Glasgow and Clyde /ID# 131162",
+     "city": "Glasgow",
+     "state": "Scotland",
+     "zip": "G12 0XH",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 55.86515,
+      "lon": -4.25763
+     }
+    },
+    {
+     "facility": "University Hospitals Birmingham NHS Foundation Trust /ID# 131154",
+     "city": "Birmingham",
+     "zip": "B15 2TH",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 52.48142,
+      "lon": -1.89983
+     }
+    },
+    {
+     "facility": "Duplicate_NHS Tayside /ID# 132300",
+     "city": "Dundee",
+     "zip": "DD2 1UB",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 56.46913,
+      "lon": -2.97489
+     }
+    },
+    {
+     "facility": "NHS Lothian /ID# 134368",
+     "city": "Edinburgh",
+     "zip": "EH3 9HE",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 55.95206,
+      "lon": -3.19648
+     }
+    },
+    {
+     "facility": "Leeds Teaching Hospitals NHS Trust /ID# 132305",
+     "city": "Leeds",
+     "zip": "LS9 7TF",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 53.79648,
+      "lon": -1.54785
+     }
+    },
+    {
+     "facility": "King's College Hospital NHS Foundation Trusts /ID# 131157",
+     "city": "London",
+     "zip": "SE5 9RS",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.50853,
+      "lon": -0.12574
+     }
+    },
+    {
+     "facility": "University Hospital Plymouth NHS Trust /ID# 131160",
+     "city": "Plymouth",
+     "zip": "PL6 5FP",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 50.37153,
+      "lon": -4.14305
+     }
+    },
+    {
+     "facility": "Portsmouth Hospitals University NHS Trust /ID# 131158",
+     "city": "Portsmouth",
+     "zip": "PO6 3LY",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 50.79899,
+      "lon": -1.09125
+     }
+    },
+    {
+     "facility": "Northern Care Alliance NHS Group /ID# 131156",
+     "city": "Salford",
+     "zip": "M6 8HD",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 53.48771,
+      "lon": -2.29042
+     }
+    },
+    {
+     "facility": "St George's University Hospitals NHS Foundation Trust /ID# 132301",
+     "city": "Tooting",
+     "zip": "SW17 0QT",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.42524,
+      "lon": -0.16394
+     }
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "YES",
+   "description": "AbbVie is committed to responsible data sharing regarding the clinical trials we sponsor. This includes access to anonymized, individual and trial-level data (analysis data sets), as well as other information (e.g., protocols and clinical study reports), as long as the trials are not part of an ongoing or planned regulatory submission. This includes requests for clinical trial data for unlicensed products and indications",
+   "infoTypes": [
+    "STUDY_PROTOCOL",
+    "SAP",
+    "CSR"
+   ],
+   "timeFrame": "For details on when studies are available for sharing, please refer to the link below.",
+   "accessCriteria": "Access to this clinical trial data can be requested by any qualified researchers who engage in rigorous, independent scientific research, and will be provided following review and approval of a research proposal and Statistical Analysis Plan (SAP) and execution of a Data Use Agreement (DUA). For more information on the process, or to submit a request, visit the following link.",
+   "url": "https://vivli.org/ourmember/abbvie/"
+  }
+ },
+ "resultsSection": {
+  "participantFlowModule": {
+   "preAssignmentDetails": "Safety population: All participants enrolled in this study (M14-423; TOPAZ-I) who received at least one dose of study drug",
+   "groups": [
+    {
+     "id": "FG000",
+     "title": "ABT-450/r/ABT-267 Plus ABT-333 With or Without Ribavirin (RBV)",
+     "description": "Participants with HCV GT1b without cirrhosis received the 3-DAA (ABT-450/ritonavir/ABT-267 and ABT-333) regimen: two 75 mg ABT-450/50 mg ritonavir/12.5 mg ABT-267 tablets taken orally every morning (QD) and one ABT-333 250 mg tablet taken orally twice a day (BID) for 12 weeks. Participants with HCV GT1a without cirrhosis and those with HCV GT1b with cirrhosis received the 3-DAA regimen and weight-based ribavirin (RBV; 1000 to 1200 mg divided twice daily per local label) for 12 weeks. Participants with HCV GT1a with cirrhosis received the 3-DAA regimen and weight-based RBV per local label for 24 weeks."
+    }
+   ],
+   "periods": [
+    {
+     "title": "Overall Study",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1596"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1258"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "338"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Adverse Event",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "24"
+        }
+       ]
+      },
+      {
+       "type": "Withdrew consent",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "96"
+        }
+       ]
+      },
+      {
+       "type": "Lost to Follow-up",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "126"
+        }
+       ]
+      },
+      {
+       "type": "COVID-19 infection",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "2"
+        }
+       ]
+      },
+      {
+       "type": "COVID-19 logistical restrictions",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "33"
+        }
+       ]
+      },
+      {
+       "type": "Other, not specified",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "57"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "baselineCharacteristicsModule": {
+   "populationDescription": "Safety population: All participants enrolled in this study (M14-423; TOPAZ-I) who received at least one dose of study drug",
+   "groups": [
+    {
+     "id": "BG000",
+     "title": "ABT-450/r/ABT-267 Plus ABT-333 With or Without Ribavirin (RBV)",
+     "description": "Participants with HCV GT1b without cirrhosis received the 3-DAA (ABT-450/ritonavir/ABT-267 and ABT-333) regimen: two 75 mg ABT-450/50 mg ritonavir/12.5 mg ABT-267 tablets taken orally every morning (QD) and one ABT-333 250 mg tablet taken orally twice a day (BID) for 12 weeks. Participants with HCV GT1a without cirrhosis and those with HCV GT1b with cirrhosis received the 3-DAA regimen and weight-based ribavirin (RBV; 1000 to 1200 mg divided twice daily per local label) for 12 weeks. Participants with HCV GT1a with cirrhosis received the 3-DAA regimen and weight-based RBV per local label for 24 weeks."
+    }
+   ],
+   "denoms": [
+    {
+     "units": "Participants",
+     "counts": [
+      {
+       "groupId": "BG000",
+       "value": "1596"
+      }
+     ]
+    }
+   ],
+   "measures": [
+    {
+     "title": "Age, Continuous",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "years",
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "51.2",
+           "spread": "11.62"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Sex: Female, Male",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "calculatePct": false,
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Female",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "800"
+          }
+         ]
+        },
+        {
+         "title": "Male",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "796"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Race/Ethnicity, Customized",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "calculatePct": false,
+     "classes": [
+      {
+       "title": "White",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1544"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Black or African American",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "10"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Asian",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "39"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "American Indian or Alaska Native",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Native Hawaiian or Other Pacific Islander",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Multiple",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "2"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "HCV Genotype 1 Subtype",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "calculatePct": false,
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "GT1b without cirrhosis",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "757"
+          }
+         ]
+        },
+        {
+         "title": "GT1b with compensated cirrhosis",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "142"
+          }
+         ]
+        },
+        {
+         "title": "GT1 Non-b without cirrhosis",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "597"
+          }
+         ]
+        },
+        {
+         "title": "GT1 Non-b with compensated cirrhosis",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "97"
+          }
+         ]
+        },
+        {
+         "title": "Missing",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "3"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prior HCV Treatment History",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "calculatePct": false,
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Treatment Na\u00efve",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "782"
+          }
+         ]
+        },
+        {
+         "title": "Treatment Experienced",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "814"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "All-Cause Death: Time to Event",
+     "description": "Time to all-cause death was defined as the number of days from the first day of study drug dosing for the participant to the date of death. All deaths were to be included, regardless of whether the death occurred while the participant was still taking study drug or had previously discontinued study drug. If the participant did not die, their data was to be censored at the date of their last available assessment of clinical outcomes. For participants with no post-baseline assessment, the participant's data was to be censored on the first day of study drug dosing. The event-free survival rates were estimated using Kaplan-Meier methodology and incidence estimates are presented with 95% confidence intervals. The pre-specified analysis of all-cause death included pooled data from TOPAZ-I (this study) and the companion study TOPAZ-II (M14-222; NCT02167945).",
+     "populationDescription": "Intent-to-treat (ITT) population: all enrolled participants in this study (TOPAZ-I; M14-423; ITT-I) and in companion study M14-422 (TOPAZ-II; NCT02167945; ITT-II) who received at least one dose of study drug",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "At Post-Treatment Weeks 52, 104, 156, 208, and 260",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Participants in Studies M14-222 and M14-423 Who Did Not Achieve SVR12",
+       "description": "SVR12 was defined as hepatitis C virus ribonucleic acid (HCV RNA) less than the lower limit of quantification (LLOQ) 12 weeks after the last actual dose of study drug."
+      },
+      {
+       "id": "OG001",
+       "title": "Participants in Studies M14-222 and M14-423 Who Achieved SVR12",
+       "description": "SVR12 was defined as hepatitis C virus ribonucleic acid (HCV RNA) less than the lower limit of quantification (LLOQ) 12 weeks after the last actual dose of study drug."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "77"
+        },
+        {
+         "groupId": "OG001",
+         "value": "2134"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Kaplan-Meier estimate at PT Week 52",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "8.3",
+           "lowerLimit": "3.1",
+           "upperLimit": "21.2"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.1",
+           "lowerLimit": "0.1",
+           "upperLimit": "0.4"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Kaplan-Meier estimate at PT Week 104",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "8.3",
+           "lowerLimit": "3.1",
+           "upperLimit": "21.2"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.7",
+           "lowerLimit": "0.4",
+           "upperLimit": "1.1"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Kaplan-Meier estimate at PT Week 156",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "8.3",
+           "lowerLimit": "3.1",
+           "upperLimit": "21.2"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.2",
+           "lowerLimit": "0.8",
+           "upperLimit": "1.8"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Kaplan-Meier estimate at PT Week 208",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "8.3",
+           "lowerLimit": "3.1",
+           "upperLimit": "21.2"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.5",
+           "lowerLimit": "1.1",
+           "upperLimit": "2.2"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Kaplan-Meier estimate at PT Week 260",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "8.3",
+           "lowerLimit": "3.1",
+           "upperLimit": "21.2"
+          },
+          {
+           "groupId": "OG001",
+           "value": "2.0",
+           "lowerLimit": "1.5",
+           "upperLimit": "2.8"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Comparisons between participants in studies M14-222 and M14-423 who achieved SVR12 and those who did not were performed using a log-rank test.",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.001",
+       "statisticalMethod": "Log-rank test"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "A Cox proportional hazards (PH) model was constructed. The covariates for the model included baseline age, BMI, HCV genotype 1 subtype (1b, non-1b), IL28B genotype (CC, non-CC), prior treatment history (naive, experienced), baseline HCV RNA levels, baseline fibrosis stage (F0-1, F2, F3, F4), baseline albumin, baseline creatinine clearance, baseline platelet count, history of diabetes (yes, no), APRI, race (white, other), and alcohol use status (current, former, non-drinker).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.001",
+       "statisticalMethod": "Cox proportional hazards model",
+       "paramType": "Cox Proportional Hazard Ratio",
+       "paramValue": "0.126",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.044",
+       "ciUpperLimit": "0.358",
+       "estimateComment": "The estimated value represents the hazard ratio for developing the event in the group of participants in studies M14-222 and M14-423 who achieved SVR12 compared to the group of participants in studies M14-222 and M14-423 who didn't achieve SVR12."
+      }
+     ]
+    },
+    {
+     "type": "PRIMARY",
+     "title": "Liver-Related Death: Time to Event",
+     "description": "Time to liver-related death was defined as days from the 1st day of study drug dosing for the subject to date of liver-related death. All liver-related deaths were to be included, regardless of whether the death occurred while subject was still taking study drug or had previously discontinued study drug. If the subject didn't experience event of interest nor had died (all-cause death), their data was to be censored at date of last available assessment. For those with no post-baseline assessment, data was to be censored on 1st day of study drug dosing. All-cause death was a censoring event for liver-related death. The event-free survival rates were estimated using Kaplan-Meier methodology and incidence estimates are presented with 95% confidence intervals. The pre-specified analysis of liver-related death included pooled data from TOPAZ-I (this study) and the companion study TOPAZ-II (M14-222; NCT02167945).",
+     "populationDescription": "Intent-to-treat (ITT) population: all enrolled participants in this study (TOPAZ-I; M14-423; ITT-I) and in companion study M14-422 (TOPAZ-II; NCT02167945; ITT-II) who received at least one dose of study drug",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "At Post-Treatment Weeks 52, 104, 156, 208, and 260",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Participants in Studies M14-222 and M14-423 Who Did Not Achieve SVR12",
+       "description": "SVR12 was defined as hepatitis C virus ribonucleic acid (HCV RNA) less than the lower limit of quantification (LLOQ) 12 weeks after the last actual dose of study drug."
+      },
+      {
+       "id": "OG001",
+       "title": "Participants in Studies M14-222 and M14-423 Who Achieved SVR12",
+       "description": "SVR12 was defined as hepatitis C virus ribonucleic acid (HCV RNA) less than the lower limit of quantification (LLOQ) 12 weeks after the last actual dose of study drug."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "77"
+        },
+        {
+         "groupId": "OG001",
+         "value": "2134"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Kaplan-Meier estimate at PT Week 52",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "1.4",
+           "lowerLimit": "0.2",
+           "upperLimit": "9.6"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0",
+           "lowerLimit": "NA",
+           "upperLimit": "NA",
+           "comment": "Confidence interval is not calculable due to zero events at this visit"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Kaplan-Meier estimate at PT Week 104",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "1.4",
+           "lowerLimit": "0.2",
+           "upperLimit": "9.6"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0",
+           "lowerLimit": "NA",
+           "upperLimit": "NA",
+           "comment": "Confidence interval is not calculable due to zero events at this visit"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Kaplan-Meier estimate at PT Week 156",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "1.4",
+           "lowerLimit": "0.2",
+           "upperLimit": "9.6"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.1",
+           "lowerLimit": "0.1",
+           "upperLimit": "0.4"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Kaplan-Meier estimate at PT Week 208",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "1.4",
+           "lowerLimit": "0.2",
+           "upperLimit": "9.6"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.1",
+           "lowerLimit": "0.1",
+           "upperLimit": "0.4"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Kaplan-Meier estimate at PT Week 260",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "1.4",
+           "lowerLimit": "0.2",
+           "upperLimit": "9.6"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.1",
+           "lowerLimit": "0.1",
+           "upperLimit": "0.4"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Comparisons between participants in studies M14-222 and M14-423 who achieved SVR12 and those who did not were performed using a log-rank test.",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.001",
+       "statisticalMethod": "Log-rank test"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "A Cox proportional hazards (PH) model was constructed. The covariates for the model included baseline age, BMI, HCV genotype 1 subtype (1b, non-1b), IL28B genotype (CC, non-CC), prior treatment history (naive, experienced), baseline HCV RNA levels, baseline fibrosis stage (F0-1, F2, F3, F4), baseline albumin, baseline creatinine clearance, baseline platelet count, history of diabetes (yes, no), APRI, race (white, other), and alcohol use status (current, former, non-drinker).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.007",
+       "statisticalMethod": "Cox proportional hazards model",
+       "paramType": "Cox Proportional Hazard Ratio",
+       "paramValue": "0.031",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.003",
+       "ciUpperLimit": "0.380",
+       "estimateComment": "The estimated value represents the hazard ratio for developing the event in the group of participants in studies M14-222 and M14-423 who achieved SVR12 compared to the group of participants in studies M14-222 and M14-423 who didn't achieve SVR12."
+      }
+     ]
+    },
+    {
+     "type": "PRIMARY",
+     "title": "Liver Decompensation: Time to Event",
+     "description": "Time to liver decompensation was defined as number of days from the 1st day of study drug dosing for the participant to the date of liver decompensation. All liver decompensation was to be included, regardless of whether it occurred while the participant was still taking study drug or had previously discontinued study drug. If the participant didn't experience the event of interest nor had died (all-cause death), their data was to be censored at the date of their last available assessment of clinical outcomes. For participants with no post-baseline assessment, their data was to be censored on the 1st day of study drug dosing. All-cause death was a censoring event for liver decompensation. The event-free survival rates were estimated using Kaplan-Meier methodology and incidence estimates are presented with 95% confidence intervals. The pre-specified analysis of liver decompensation included pooled data from TOPAZ-I (this study) and the companion study TOPAZ-II (M14-222; NCT02167945).",
+     "populationDescription": "Intent-to-treat (ITT) population: all enrolled participants in this study (TOPAZ-I; M14-423; ITT-I) and in companion study M14-422 (TOPAZ-II; NCT02167945; ITT-II) who received at least one dose of study drug",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "At Post-Treatment Weeks 52, 104, 156, 208, and 260",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Participants in Studies M14-222 and M14-423 Who Did Not Achieve SVR12",
+       "description": "SVR12 was defined as hepatitis C virus ribonucleic acid (HCV RNA) less than the lower limit of quantification (LLOQ) 12 weeks after the last actual dose of study drug."
+      },
+      {
+       "id": "OG001",
+       "title": "Participants in Studies M14-222 and M14-423 Who Achieved SVR12",
+       "description": "SVR12 was defined as hepatitis C virus ribonucleic acid (HCV RNA) less than the lower limit of quantification (LLOQ) 12 weeks after the last actual dose of study drug."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "77"
+        },
+        {
+         "groupId": "OG001",
+         "value": "2134"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Kaplan-Meier estimate at PT Week 52",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "4.5",
+           "lowerLimit": "1.5",
+           "upperLimit": "13.4"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.2",
+           "lowerLimit": "0.1",
+           "upperLimit": "0.5"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Kaplan-Meier estimate at PT Week 104",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "4.5",
+           "lowerLimit": "1.5",
+           "upperLimit": "13.4"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.2",
+           "lowerLimit": "0.1",
+           "upperLimit": "0.5"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Kaplan-Meier estimate at PT Week 156",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "4.5",
+           "lowerLimit": "1.5",
+           "upperLimit": "13.4"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.3",
+           "lowerLimit": "0.1",
+           "upperLimit": "0.6"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Kaplan-Meier estimate at PT Week 208",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "4.5",
+           "lowerLimit": "1.5",
+           "upperLimit": "13.4"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.3",
+           "lowerLimit": "0.2",
+           "upperLimit": "0.7"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Kaplan-Meier estimate at PT Week 260",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "4.5",
+           "lowerLimit": "1.5",
+           "upperLimit": "13.4"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.5",
+           "lowerLimit": "0.2",
+           "upperLimit": "0.9"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Comparisons between participants in studies M14-222 and M14-423 who achieved SVR12 and those who did not were performed using a log-rank test.",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.001",
+       "statisticalMethod": "Log-rank test"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "A Cox proportional hazards (PH) model was constructed. The covariates for the model included baseline age, BMI, HCV genotype 1 subtype (1b, non-1b), IL28B genotype (CC, non-CC), prior treatment history (naive, experienced), baseline HCV RNA levels, baseline fibrosis stage (F0-1, F2, F3, F4), baseline albumin, baseline creatinine clearance, baseline platelet count, history of diabetes (yes, no), APRI, race (white, other), and alcohol use status (current, former, non-drinker).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.001",
+       "statisticalMethod": "Cox proportional hazards model",
+       "paramType": "Cox Proportional Hazard Ratio",
+       "paramValue": "0.038",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.009",
+       "ciUpperLimit": "0.156",
+       "estimateComment": "The estimated value represents the hazard ratio for developing the event in the group of participants in studies M14-222 and M14-423 who achieved SVR12 compared to the group of participants in studies M14-222 and M14-423 who didn't achieve SVR12."
+      }
+     ]
+    },
+    {
+     "type": "PRIMARY",
+     "title": "Liver Transplantation: Time to Event",
+     "description": "Time to liver transplantation was defined as days from 1st day of study drug dosing for subject to date of liver transplantation. All liver transplantation was to be included, whether it occurred while the subject was still taking study drug or had previously discontinued study drug. If the subject didn't experience event of interest nor had died (all-cause death), their data was to be censored at the date of their last available assessment. For those with no post-baseline assessment, data was to be censored on 1st day of study drug dosing. All-cause death was a censoring event for liver transplantation. The event-free survival rates were estimated using Kaplan-Meier methodology and incidence estimates are presented with 95% confidence intervals. The pre-specified analysis of liver transplantation included pooled data from TOPAZ-I (this study) and the companion study TOPAZ-II (M14-222; NCT02167945).",
+     "populationDescription": "Intent-to-treat (ITT) population: all enrolled participants in this study (TOPAZ-I; M14-423; ITT-I) and in companion study M14-422 (TOPAZ-II; NCT02167945; ITT-II) who received at least one dose of study drug",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "At Post-Treatment Weeks 52, 104, 156, 208, and 260",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Participants in Studies M14-222 and M14-423 Who Did Not Achieve SVR12",
+       "description": "SVR12 was defined as hepatitis C virus ribonucleic acid (HCV RNA) less than the lower limit of quantification (LLOQ) 12 weeks after the last actual dose of study drug."
+      },
+      {
+       "id": "OG001",
+       "title": "Participants in Studies M14-222 and M14-423 Who Achieved SVR12",
+       "description": "SVR12 was defined as hepatitis C virus ribonucleic acid (HCV RNA) less than the lower limit of quantification (LLOQ) 12 weeks after the last actual dose of study drug."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "77"
+        },
+        {
+         "groupId": "OG001",
+         "value": "2134"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Kaplan-Meier estimate at PT Week 52",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0",
+           "lowerLimit": "NA",
+           "upperLimit": "NA",
+           "comment": "Confidence interval is not calculable due to zero events at this visit"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0",
+           "lowerLimit": "NA",
+           "upperLimit": "NA",
+           "comment": "Confidence interval is not calculable due to zero events at this visit"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Kaplan-Meier estimate at PT Week 104",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0",
+           "lowerLimit": "NA",
+           "upperLimit": "NA",
+           "comment": "Confidence interval is not calculable due to zero events at this visit"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0",
+           "lowerLimit": "NA",
+           "upperLimit": "NA",
+           "comment": "Confidence interval is not calculable due to zero events at this visit"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Kaplan-Meier estimate at PT Week 156",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0",
+           "lowerLimit": "NA",
+           "upperLimit": "NA",
+           "comment": "Confidence interval is not calculable due to zero events at this visit"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.1",
+           "lowerLimit": "0.1",
+           "upperLimit": "0.4"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Kaplan-Meier estimate at PT Week 208",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0",
+           "lowerLimit": "NA",
+           "upperLimit": "NA",
+           "comment": "Confidence interval is not calculable due to zero events at this visit"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.1",
+           "lowerLimit": "0.1",
+           "upperLimit": "0.4"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Kaplan-Meier estimate at PT Week 260",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0",
+           "lowerLimit": "NA",
+           "upperLimit": "NA",
+           "comment": "Confidence interval is not calculable due to zero events at this visit"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.2",
+           "lowerLimit": "0.1",
+           "upperLimit": "0.5"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Comparisons between participants in studies M14-222 and M14-423 who achieved SVR12 and those who did not were performed using a log-rank test.",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.860",
+       "statisticalMethod": "Log-rank test"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "A Cox proportional hazards (PH) model was constructed. The covariates for the model included baseline age, BMI, HCV genotype 1 subtype (1b, non-1b), IL28B genotype (CC, non-CC), prior treatment history (naive, experienced), baseline HCV RNA levels, baseline fibrosis stage (F0-1, F2, F3, F4), baseline albumin, baseline creatinine clearance, baseline platelet count, history of diabetes (yes, no), APRI, race (white, other), and alcohol use status (current, former, non-drinker).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.997",
+       "pValueComment": "The Hazard Ratio for experiencing the event in the group of participants in studies M14-222 and M14-423 who achieved SVR12 compared to those who did not achieve SVR12 is infinite and the CI is not bounded due to zero events in one of the groups.",
+       "statisticalMethod": "Cox proportional hazards model"
+      }
+     ]
+    },
+    {
+     "type": "PRIMARY",
+     "title": "Hepatocellular Carcinoma: Time to Event",
+     "description": "Time to hepatocellular carcinoma (HCC) was defined as number of days from 1st day of study drug dosing for subject to date of hepatocellular carcinoma. All HCC was to be included, whether it occurred while subject was still taking study drug or had previously discontinued study drug. If the subject didn't experience the event of interest nor had died (all-cause death), their data was to be censored at the date of their last available assessment. For those with no post-baseline assessment, their data was to be censored on the 1st day of study drug dosing. All-cause death was a censoring event for HCC. The event-free survival rates were estimated using Kaplan-Meier methodology and incidence estimates are presented with 95% confidence intervals. The pre-specified analysis of hepatocellular carcinoma included pooled data from TOPAZ-I (this study) and the companion study TOPAZ-II (M14-222; NCT02167945).",
+     "populationDescription": "Intent-to-treat (ITT) population: all enrolled participants in this study (TOPAZ-I; M14-423; ITT-I) and in companion study M14-422 (TOPAZ-II; NCT02167945; ITT-II) who received at least one dose of study drug",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "At Post-Treatment Weeks 52, 104, 156, 208, and 260",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Participants in Studies M14-222 and M14-423 Who Did Not Achieve SVR12",
+       "description": "SVR12 was defined as hepatitis C virus ribonucleic acid (HCV RNA) less than the lower limit of quantification (LLOQ) 12 weeks after the last actual dose of study drug."
+      },
+      {
+       "id": "OG001",
+       "title": "Participants in Studies M14-222 and M14-423 Who Achieved SVR12",
+       "description": "SVR12 was defined as hepatitis C virus ribonucleic acid (HCV RNA) less than the lower limit of quantification (LLOQ) 12 weeks after the last actual dose of study drug."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "77"
+        },
+        {
+         "groupId": "OG001",
+         "value": "2134"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Kaplan-Meier estimate at PT Week 52",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0",
+           "lowerLimit": "NA",
+           "upperLimit": "NA",
+           "comment": "Confidence interval is not calculable due to zero events at this visit"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.2",
+           "lowerLimit": "0.1",
+           "upperLimit": "0.5"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Kaplan-Meier estimate at PT Week 104",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0",
+           "lowerLimit": "NA",
+           "upperLimit": "NA",
+           "comment": "Confidence interval is not calculable due to zero events at this visit"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.4",
+           "lowerLimit": "0.2",
+           "upperLimit": "0.8"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Kaplan-Meier estimate at PT Week 156",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0",
+           "lowerLimit": "NA",
+           "upperLimit": "NA",
+           "comment": "Confidence interval is not calculable due to zero events at this visit"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.5",
+           "lowerLimit": "0.3",
+           "upperLimit": "1.0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Kaplan-Meier estimate at PT Week 208",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0",
+           "lowerLimit": "NA",
+           "upperLimit": "NA",
+           "comment": "Confidence interval is not calculable due to zero events at this visit"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.6",
+           "lowerLimit": "0.4",
+           "upperLimit": "1.1"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Kaplan-Meier estimate at PT Week 260",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0",
+           "lowerLimit": "NA",
+           "upperLimit": "NA",
+           "comment": "Confidence interval is not calculable due to zero events at this visit"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.9",
+           "lowerLimit": "0.5",
+           "upperLimit": "1.4"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Comparisons between participants in studies M14-222 and M14-423 who achieved SVR12 and those who did not were performed using a log-rank test.",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.608",
+       "statisticalMethod": "Log-rank test"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "A Cox proportional hazards (PH) model was constructed. The covariates for the model included baseline age, BMI, HCV genotype 1 subtype (1b, non-1b), IL28B genotype (CC, non-CC), prior treatment history (naive, experienced), baseline HCV RNA levels, baseline fibrosis stage (F0-1, F2, F3, F4), baseline albumin, baseline creatinine clearance, baseline platelet count, history of diabetes (yes, no), APRI, race (white, other), and alcohol use status (current, former, non-drinker).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.992",
+       "pValueComment": "The Hazard Ratio for experiencing the event in the group of participants in studies M14-222 and M14-423 who achieved SVR12 compared to those who did not achieve SVR12 is infinite and the CI is not bounded due to zero events in one of the groups.",
+       "statisticalMethod": "Cox proportional hazards model"
+      }
+     ]
+    },
+    {
+     "type": "PRIMARY",
+     "title": "All-Cause Death, Liver-Related Death, Liver Decompensation, Liver Transplantation, Hepatocellular Carcinoma: Time to Event",
+     "description": "Time to the composite of clinical outcomes is the time to the first occurrence of all-cause death, liver-related death, liver decompensation, liver transplantation, or hepatocellular carcinoma. All first occurrences were to be included, regardless of whether it occurred while the participant was still taking study drug or had previously discontinued study drug. If the participant did not experience any of these events, their data was to be censored at the date of their last available assessment of clinical outcomes. For participants with no post-baseline assessment, the participant's data was to be censored on the first day of study drug dosing. The event-free survival rates were estimated using Kaplan-Meier methodology and incidence estimates are presented with 95% confidence intervals. Pre-specified analysis included pooled data from this study and from TOPAZ-II; NCT02167945.",
+     "populationDescription": "Intent-to-treat (ITT) population: all enrolled participants in this study (TOPAZ-I; M14-423; ITT-I) and in companion study M14-422 (TOPAZ-II; NCT02167945; ITT-II) who received at least one dose of study drug",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "At Post-Treatment Weeks 52, 104, 156, 208, and 260",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Participants in Studies M14-222 and M14-423 Who Did Not Achieve SVR12",
+       "description": "SVR12 was defined as hepatitis C virus ribonucleic acid (HCV RNA) less than the lower limit of quantification (LLOQ) 12 weeks after the last actual dose of study drug."
+      },
+      {
+       "id": "OG001",
+       "title": "Participants in Studies M14-222 and M14-423 Who Achieved SVR12",
+       "description": "SVR12 was defined as hepatitis C virus ribonucleic acid (HCV RNA) less than the lower limit of quantification (LLOQ) 12 weeks after the last actual dose of study drug."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "77"
+        },
+        {
+         "groupId": "OG001",
+         "value": "2134"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Kaplan-Meier estimate at PT Week 52",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "11.4",
+           "lowerLimit": "5.2",
+           "upperLimit": "24.2"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.5",
+           "lowerLimit": "0.3",
+           "upperLimit": "0.9"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Kaplan-Meier estimate at PT Week 104",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "11.4",
+           "lowerLimit": "5.2",
+           "upperLimit": "24.2"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.2",
+           "lowerLimit": "0.8",
+           "upperLimit": "1.8"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Kaplan-Meier estimate at PT Week 156",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "11.4",
+           "lowerLimit": "5.2",
+           "upperLimit": "24.2"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.9",
+           "lowerLimit": "1.4",
+           "upperLimit": "2.6"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Kaplan-Meier estimate at PT Week 208",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "11.4",
+           "lowerLimit": "5.2",
+           "upperLimit": "24.2"
+          },
+          {
+           "groupId": "OG001",
+           "value": "2.3",
+           "lowerLimit": "1.7",
+           "upperLimit": "3.1"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Kaplan-Meier estimate at PT Week 260",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "11.4",
+           "lowerLimit": "5.2",
+           "upperLimit": "24.2"
+          },
+          {
+           "groupId": "OG001",
+           "value": "3.2",
+           "lowerLimit": "2.5",
+           "upperLimit": "4.1"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Comparisons between participants in studies M14-222 and M14-423 who achieved SVR12 and those who did not were performed using a log-rank test.",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.001",
+       "statisticalMethod": "Log-rank test"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "A Cox proportional hazards (PH) model was constructed. The covariates for the model included baseline age, BMI, HCV genotype 1 subtype (1b, non-1b), IL28B genotype (CC, non-CC), prior treatment history (naive, experienced), baseline HCV RNA levels, baseline fibrosis stage (F0-1, F2, F3, F4), baseline albumin, baseline creatinine clearance, baseline platelet count, history of diabetes (yes, no), APRI, race (white, other), and alcohol use status (current, former, non-drinker).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.001",
+       "statisticalMethod": "Cox proportional hazards model",
+       "paramType": "Cox Proportional Hazard Ratio",
+       "paramValue": "0.133",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.057",
+       "ciUpperLimit": "0.313",
+       "estimateComment": "The estimated value represents the hazard ratio for developing the event in the group of participants in studies M14-222 and M14-423 who achieved SVR12 compared to the group of participants in studies M14-222 and M14-423 who didn't achieve SVR12."
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline in FibroScan Score by SVR12 Status",
+     "description": "The FibroScan test is a validated non-invasive test used to assess liver fibrosis in participants with chronic liver disease, and it was performed at study sites where it was available. For participants with Hepatitis C infection, a FibroScan score of 2-7 kPa indicates no liver scarring or mild scarring; a score of 8 or 9 is associated with moderate liver scarring; 9-14 indicates severe liver scarring; and 14 or higher is indicative of advanced liver scarring, cirrhosis. Negative changes from baseline indicate improvement in liver fibrosis.",
+     "populationDescription": "ITT-I population: all participants enrolled in this study (M14-423; TOPAZ-I) who received at least one dose of study drug with available data",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "kPa",
+     "timeFrame": "At the final treatment visit and Post-Treatment Weeks 12, 24, 52, 104, 156, 208, and 260",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Participants in Study M14-423 Who Did Not Achieve SVR12",
+       "description": "SVR12 was defined as hepatitis C virus ribonucleic acid (HCV RNA) less than the lower limit of quantification (LLOQ) 12 weeks after the last actual dose of study drug."
+      },
+      {
+       "id": "OG001",
+       "title": "Participants in Study M14-423 Who Achieved SVR12",
+       "description": "SVR12 was defined as hepatitis C virus ribonucleic acid (HCV RNA) less than the lower limit of quantification (LLOQ) 12 weeks after the last actual dose of study drug."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "22"
+        },
+        {
+         "groupId": "OG001",
+         "value": "1187"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "At the final treatment visit",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "22"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1015"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-2.55",
+           "spread": "3.282"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-1.41",
+           "spread": "4.283"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Post-Treatment Week 12",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "18"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1171"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-1.81",
+           "spread": "2.624"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-1.76",
+           "spread": "4.213"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Post-Treatment Week 24",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "18"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1175"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-1.26",
+           "spread": "3.211"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-1.98",
+           "spread": "4.363"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Post-Treatment Week 52",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "13"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1187"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-0.30",
+           "spread": "1.986"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-2.46",
+           "spread": "4.858"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Post-Treatment Week 104",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "13"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1122"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-0.35",
+           "spread": "3.306"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-2.80",
+           "spread": "5.195"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Post-Treatment Week 156",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "12"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1073"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-0.37",
+           "spread": "3.999"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-2.92",
+           "spread": "5.249"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Post-Treatment Week 208",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "12"
+          },
+          {
+           "groupId": "OG001",
+           "value": "978"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-0.88",
+           "spread": "2.445"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-3.08",
+           "spread": "5.560"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Post-Treatment Week 260",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "9"
+          },
+          {
+           "groupId": "OG001",
+           "value": "860"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-1.31",
+           "spread": "3.706"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-3.08",
+           "spread": "5.662"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Final Treatment Visit\n\nThe effect of sustained virologic response on change from baseline in FibroScan score was evaluated by comparing mean change from baseline between subjects who achieved SVR12 and those who did not using ANCOVA analyses. SVR12 status was included as a factor and baseline FibroScan score was included as a covariate in the ANCOVA model.",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.151",
+       "statisticalMethod": "ANCOVA",
+       "paramType": "LS Mean Difference",
+       "paramValue": "1",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-0.37",
+       "ciUpperLimit": "2.37",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.7",
+       "estimateComment": "Difference = with SVR12 minus without SVR12"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Post-Treatment Week 12\n\nThe effect of sustained virologic response on change from baseline in FibroScan score was evaluated by comparing mean change from baseline between subjects who achieved SVR12 and those who did not using ANCOVA analyses. SVR12 status was included as a factor and baseline FibroScan score was included as a covariate in the ANCOVA model.",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.878",
+       "statisticalMethod": "ANCOVA",
+       "paramType": "LS Mean Difference",
+       "paramValue": "-0.12",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-1.64",
+       "ciUpperLimit": "1.4",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.78",
+       "estimateComment": "Difference = with SVR12 minus without SVR12"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Post-Treatment Week 24\n\nThe effect of sustained virologic response on change from baseline in FibroScan score was evaluated by comparing mean change from baseline between subjects who achieved SVR12 and those who did not using ANCOVA analyses. SVR12 status was included as a factor and baseline FibroScan score was included as a covariate in the ANCOVA model.",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "=0.199",
+       "statisticalMethod": "ANCOVA",
+       "paramType": "LS Mean Difference",
+       "paramValue": "-0.92",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-2.33",
+       "ciUpperLimit": "0.48",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.72",
+       "estimateComment": "Difference = with SVR12 minus without SVR12"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Post-Treatment Week 52\n\nThe effect of sustained virologic response on change from baseline in FibroScan score was evaluated by comparing mean change from baseline between subjects who achieved SVR12 and those who did not using ANCOVA analyses. SVR12 status was included as a factor and baseline FibroScan score was included as a covariate in the ANCOVA model.",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.021",
+       "statisticalMethod": "ANCOVA",
+       "paramType": "LS Mean Difference",
+       "paramValue": "-2.16",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-4",
+       "ciUpperLimit": "-0.33",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.93",
+       "estimateComment": "Difference = with SVR12 minus without SVR12"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Post-Treatment Week 104\n\nThe effect of sustained virologic response on change from baseline in FibroScan score was evaluated by comparing mean change from baseline between subjects who achieved SVR12 and those who did not using ANCOVA analyses. SVR12 status was included as a factor and baseline FibroScan score was included as a covariate in the ANCOVA model.",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.006",
+       "statisticalMethod": "ANCOVA",
+       "paramType": "LS Mean Difference",
+       "paramValue": "-2.47",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-4.22",
+       "ciUpperLimit": "-0.71",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.89",
+       "estimateComment": "Difference = with SVR12 minus without SVR12"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Post-Treatment Week 156\n\nThe effect of sustained virologic response on change from baseline in FibroScan score was evaluated by comparing mean change from baseline between subjects who achieved SVR12 and those who did not using ANCOVA analyses. SVR12 status was included as a factor and baseline FibroScan score was included as a covariate in the ANCOVA model.",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.005",
+       "statisticalMethod": "ANCOVA",
+       "paramType": "LS Mean Difference",
+       "paramValue": "-2.58",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-4.38",
+       "ciUpperLimit": "-0.79",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.92",
+       "estimateComment": "Difference = with SVR12 minus without SVR12"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Post-Treatment Week 208\n\nThe effect of sustained virologic response on change from baseline in FibroScan score was evaluated by comparing mean change from baseline between subjects who achieved SVR12 and those who did not using ANCOVA analyses. SVR12 status was included as a factor and baseline FibroScan score was included as a covariate in the ANCOVA model.",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.172",
+       "statisticalMethod": "ANCOVA",
+       "paramType": "LS Mean Difference",
+       "paramValue": "-1.36",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-3.32",
+       "ciUpperLimit": "0.59",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "1",
+       "estimateComment": "Difference = with SVR12 minus without SVR12"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Post-Treatment Week 260\n\nThe effect of sustained virologic response on change from baseline in FibroScan score was evaluated by comparing mean change from baseline between subjects who achieved SVR12 and those who did not using ANCOVA analyses. SVR12 status was included as a factor and baseline FibroScan score was included as a covariate in the ANCOVA model.",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.322",
+       "statisticalMethod": "ANCOVA",
+       "paramType": "LS Mean Difference",
+       "paramValue": "-1.13",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-3.35",
+       "ciUpperLimit": "1.1",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "1.14",
+       "estimateComment": "Difference = with SVR12 minus without SVR12"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With Sustained Virologic Response 12 Weeks Post-treatment (SVR12)",
+     "description": "SVR12 is defined as hepatitis C virus ribonucleic acid (HCV RNA) less than the lower limit of quantification (LLOQ) 12 weeks after the last actual dose of study drug. Flanking imputation, where applicable, was used to impute missing data. After applying flanking imputation, if there was no value in the window but there was an HCV RNA value from a local laboratory present, then it was to be imputed into the SVR window. Otherwise, participants with missing data were counted as failures.",
+     "populationDescription": "ITT-I population: all participants enrolled in this study (M14-423; TOPAZ-I) who received at least one dose of study drug with available data",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "12 weeks after the last actual dose of study drug",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "ABT-450/r/ABT-267 Plus ABT-333 With or Without Ribavirin (RBV)",
+       "description": "Participants with HCV GT1b without cirrhosis received the 3-DAA (ABT-450/ritonavir/ABT-267 and ABT-333) regimen: two 75 mg ABT-450/50 mg ritonavir/12.5 mg ABT-267 tablets taken orally every morning (QD) and one ABT-333 250 mg tablet taken orally twice a day (BID) for 12 weeks. Participants with HCV GT1a without cirrhosis and those with HCV GT1b with cirrhosis received the 3-DAA regimen and weight-based ribavirin (RBV; 1000 to 1200 mg divided twice daily per local label) for 12 weeks. Participants with HCV GT1a with cirrhosis received the 3-DAA regimen and weight-based RBV per local label for 24 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "1596"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "97.0",
+           "lowerLimit": "96.0",
+           "upperLimit": "97.7"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "adverseEventsModule": {
+   "frequencyThreshold": "5",
+   "timeFrame": "All-cause mortality is reported from enrollment to the end of study, up to five years of follow-up. Treatment-emergent adverse events (TEAEs) and serious adverse events (TESAEs) were collected from the first dose of study drug until 30 days after the last study drug administration, up to 203 days. After Post-Treatment Week 4 until the end of the study, only SAE of death was to be collected.",
+   "description": "All-cause mortality and adverse events: all participants in this study (M14-423; TOPAZ-I) who received at least one dose of study drug",
+   "eventGroups": [
+    {
+     "id": "EG000",
+     "title": "ABT-450/r/ABT-267 Plus ABT-333 With or Without Ribavirin (RBV)",
+     "description": "Participants with HCV GT1b without cirrhosis received the 3-DAA (ABT-450/ritonavir/ABT-267 and ABT-333) regimen: two 75 mg ABT-450/50 mg ritonavir/12.5 mg ABT-267 tablets taken orally every morning (QD) and one ABT-333 250 mg tablet taken orally twice a day (BID) for 12 weeks. Participants with HCV GT1a without cirrhosis and those with HCV GT1b with cirrhosis received the 3-DAA regimen and weight-based ribavirin (RBV; 1000 to 1200 mg divided twice daily per local label) for 12 weeks. Participants with HCV GT1a with cirrhosis received the 3-DAA regimen and weight-based RBV per local label for 24 weeks.",
+     "deathsNumAffected": 28,
+     "deathsNumAtRisk": 1596,
+     "seriousNumAffected": 40,
+     "seriousNumAtRisk": 1596,
+     "otherNumAffected": 805,
+     "otherNumAtRisk": 1596
+    }
+   ],
+   "seriousEvents": [
+    {
+     "term": "ANAEMIA",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "ANGINA UNSTABLE",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "PALPITATIONS",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "ABDOMINAL PAIN UPPER",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "ANAL FISSURE",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "ASCITES",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "COLITIS",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "CONSTIPATION",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "DENTAL CARIES",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "DIARRHOEA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "GASTRIC ULCER",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "OESOPHAGEAL VARICES HAEMORRHAGE",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "VARICES OESOPHAGEAL",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "DRUG INTERACTION",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "OEDEMA PERIPHERAL",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "HEPATIC FAILURE",
+     "organSystem": "Hepatobiliary disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "HEPATORENAL SYNDROME",
+     "organSystem": "Hepatobiliary disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "APPENDICITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "DERMATITIS INFECTED",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "ERYSIPELAS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "INFLUENZA",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "PERITONITIS BACTERIAL",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "PNEUMONIA",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "PYELONEPHRITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "HEAD INJURY",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "RADIUS FRACTURE",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "TENDON RUPTURE",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "ALANINE AMINOTRANSFERASE INCREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "DEHYDRATION",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "DIABETES MELLITUS",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "PATHOLOGICAL FRACTURE",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "HEPATOCELLULAR CARCINOMA",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "MALIGNANT MELANOMA",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "PANCREATIC NEOPLASM",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "PAPILLARY THYROID CANCER",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "TUMOUR THROMBOSIS",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "CEREBROVASCULAR ACCIDENT",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "DIZZINESS POSTURAL",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "ENCEPHALOPATHY",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "PARAESTHESIA",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "PSYCHOMOTOR SKILLS IMPAIRED",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "SYNCOPE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "ABORTION SPONTANEOUS",
+     "organSystem": "Pregnancy, puerperium and perinatal conditions",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "AFFECT LABILITY",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "ANGER",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "INSOMNIA",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "MANIA",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "SCHIZOAFFECTIVE DISORDER",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "ACUTE KIDNEY INJURY",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "CALCULUS URINARY",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "NEPHROLITHIASIS",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "RENAL COLIC",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "ECZEMA",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "HYPERTENSION",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 1596
+      }
+     ]
+    }
+   ],
+   "otherEvents": [
+    {
+     "term": "DIARRHOEA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 112,
+       "numAffected": 103,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "NAUSEA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 200,
+       "numAffected": 186,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "ASTHENIA",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 179,
+       "numAffected": 165,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "FATIGUE",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 331,
+       "numAffected": 300,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "HEADACHE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 319,
+       "numAffected": 291,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "INSOMNIA",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 183,
+       "numAffected": 179,
+       "numAtRisk": 1596
+      }
+     ]
+    },
+    {
+     "term": "PRURITUS",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 23.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 209,
+       "numAffected": 199,
+       "numAtRisk": 1596
+      }
+     ]
+    }
+   ]
+  },
+  "moreInfoModule": {
+   "certainAgreement": {
+    "piSponsorEmployee": false,
+    "restrictionType": "OTHER",
+    "restrictiveAgreement": true,
+    "otherDetails": "AbbVie requests that any investigator or institution that plans on presenting/publishing results disclosure, provide written notification of their request 60 days prior to their presentation/publication. AbbVie requests that no presentation/publication will be instituted until 12 months after a study is completed, or after the first presentation/publication whichever occurs first. A delay may be proposed of a presentation/publication if AbbVie needs to secure patent or proprietary protection."
+   },
+   "pointOfContact": {
+    "title": "Global Medical Services",
+    "organization": "AbbVie",
+    "email": "abbvieclinicaltrials@abbvie.com",
+    "phone": "800-633-9110"
+   }
+  }
+ },
+ "documentSection": {
+  "largeDocumentModule": {
+   "largeDocs": [
+    {
+     "typeAbbrev": "Prot",
+     "hasProtocol": true,
+     "hasSap": false,
+     "hasIcf": false,
+     "label": "Study Protocol",
+     "date": "2015-01-19",
+     "uploadDate": "2022-03-11T17:09",
+     "filename": "Prot_000.pdf",
+     "size": 2386842
+    },
+    {
+     "typeAbbrev": "SAP",
+     "hasProtocol": false,
+     "hasSap": true,
+     "hasIcf": false,
+     "label": "Statistical Analysis Plan",
+     "date": "2017-03-22",
+     "uploadDate": "2022-03-11T17:10",
+     "filename": "SAP_001.pdf",
+     "size": 426527
+    }
+   ]
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-02",
+   "removedCountries": [
+    "Qatar",
+    "United Arab Emirates"
+   ]
+  },
+  "conditionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D019698",
+     "term": "Hepatitis C, Chronic"
+    },
+    {
+     "id": "D006526",
+     "term": "Hepatitis C"
+    },
+    {
+     "id": "D005355",
+     "term": "Fibrosis"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D000086982",
+     "term": "Blood-Borne Infections"
+    },
+    {
+     "id": "D003141",
+     "term": "Communicable Diseases"
+    },
+    {
+     "id": "D007239",
+     "term": "Infections"
+    },
+    {
+     "id": "D006525",
+     "term": "Hepatitis, Viral, Human"
+    },
+    {
+     "id": "D014777",
+     "term": "Virus Diseases"
+    },
+    {
+     "id": "D018178",
+     "term": "Flaviviridae Infections"
+    },
+    {
+     "id": "D012327",
+     "term": "RNA Virus Infections"
+    },
+    {
+     "id": "D006521",
+     "term": "Hepatitis, Chronic"
+    },
+    {
+     "id": "D006505",
+     "term": "Hepatitis"
+    },
+    {
+     "id": "D008107",
+     "term": "Liver Diseases"
+    },
+    {
+     "id": "D004066",
+     "term": "Digestive System Diseases"
+    },
+    {
+     "id": "D002908",
+     "term": "Chronic Disease"
+    },
+    {
+     "id": "D020969",
+     "term": "Disease Attributes"
+    },
+    {
+     "id": "D010335",
+     "term": "Pathologic Processes"
+    },
+    {
+     "id": "D013568",
+     "term": "Pathological Conditions, Signs and Symptoms"
+    }
+   ]
+  },
+  "interventionBrowseModule": {
+   "meshes": [
+    {
+     "id": "C585405",
+     "term": "paritaprevir"
+    },
+    {
+     "id": "C586094",
+     "term": "ombitasvir"
+    },
+    {
+     "id": "C588260",
+     "term": "dasabuvir"
+    },
+    {
+     "id": "D012254",
+     "term": "Ribavirin"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D012263",
+     "term": "Ribonucleosides"
+    },
+    {
+     "id": "D009705",
+     "term": "Nucleosides"
+    },
+    {
+     "id": "D009706",
+     "term": "Nucleic Acids, Nucleotides, and Nucleosides"
+    }
+   ]
+  }
+ },
+ "hasResults": true
+}

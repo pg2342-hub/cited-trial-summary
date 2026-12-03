@@ -1,0 +1,4237 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT03941964",
+   "orgStudyIdInfo": {
+    "id": "M19-072"
+   },
+   "organization": {
+    "fullName": "AbbVie",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "A Study of the Effectiveness of Venetoclax in Combination With Azacitidine or Decitabine in an Outpatient Setting in Patients With Acute Myeloid Leukemia (AML) Ineligible for Intensive Chemotherapy",
+   "officialTitle": "A Phase 3b, Single-Arm, Multicenter Open-Label Study of Venetoclax in Combination With Azacitidine or Decitabine in an Outpatient Setting in AML Patients Ineligible for Intensive Chemotherapy"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2023-02",
+   "overallStatus": "COMPLETED",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": true,
+    "nctId": "NCT03123029",
+    "statusForNctId": "AVAILABLE"
+   },
+   "startDateStruct": {
+    "date": "2019-08-15",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2022-03-14",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2022-03-14",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2019-05-03",
+   "studyFirstSubmitQcDate": "2019-05-07",
+   "studyFirstPostDateStruct": {
+    "date": "2019-05-08",
+    "type": "ACTUAL"
+   },
+   "resultsFirstSubmitDate": "2023-02-22",
+   "resultsFirstSubmitQcDate": "2023-02-22",
+   "resultsFirstPostDateStruct": {
+    "date": "2023-03-20",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2023-02-22",
+   "lastUpdatePostDateStruct": {
+    "date": "2023-03-20",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "AbbVie",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": false,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false,
+   "isUsExport": false
+  },
+  "descriptionModule": {
+   "briefSummary": "A study evaluating the effectiveness and safety of venetoclax, in combination with azacitidine or decitabine, in an outpatient setting for treatment-na\u00efve participants with AML who are ineligible for intensive chemotherapy."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Acute Myeloid Leukemia (AML)",
+    "Cancer"
+   ],
+   "keywords": [
+    "Acute Myeloid Leukemia (AML)",
+    "Cancer",
+    "Treatment-na\u00efve",
+    "Venetoclax",
+    "Azacitidine",
+    "Decitabine",
+    "Outpatient setting"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE3"
+   ],
+   "designInfo": {
+    "allocation": "NON_RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "NONE"
+    }
+   },
+   "enrollmentInfo": {
+    "count": 60,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "Venetoclax 400 mg + azacitidine 75 mg",
+     "type": "EXPERIMENTAL",
+     "description": "Participants received venetoclax orally daily for 28-day cycles, for a maximum of 6 cycles, beginning on Cycle 1 Day 1. The venetoclax dosing ramp-up schedule was 100 mg on Cycle 1 Day 1, 200 mg on Cycle 1 Day 2, and 400 mg on Cycle 1 Days 3 -28 and 400 mg daily for each 28-day cycle thereafter. Azacitidine (75 mg/m\\^2) was administered subcutaneously or intravenously per investigator's choice and institutional practice for 7 days beginning on Day 1 of each 28-day cycle.",
+     "interventionNames": [
+      "Drug: Venetoclax",
+      "Drug: Azacitidine"
+     ]
+    },
+    {
+     "label": "Venetoclax 400 mg + decitabine 20 mg",
+     "type": "EXPERIMENTAL",
+     "description": "Participants received venetoclax orally daily for 28-day cycles, for a maximum of 6 cycles, beginning on Cycle 1 Day 1. The venetoclax dosing ramp-up schedule was 100 mg on Cycle 1 Day 1, 200 mg on Cycle 1 Day 2, and 400 mg on Cycle 1 Days 3 -28 and 400 mg daily for each 28-day cycle thereafter. Decitabine (20 mg/m\\^2) was administered intravenously per investigator's choice and institutional practice for 5 days beginning on Day 1 of each cycle.",
+     "interventionNames": [
+      "Drug: Venetoclax",
+      "Drug: Decitabine"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "Venetoclax",
+     "description": "Venetoclax tablets were to be taken orally once daily with a meal and water in the morning at approximately the same time each day. Tablets were to be swallowed whole and not chewed, crushed, or broken prior to swallowing. On the days that the participant received either azacitidine or decitabine, venetoclax was dosed in clinic and administered prior to these agents.",
+     "armGroupLabels": [
+      "Venetoclax 400 mg + azacitidine 75 mg",
+      "Venetoclax 400 mg + decitabine 20 mg"
+     ],
+     "otherNames": [
+      "ABT-199",
+      "VENCLEXTA",
+      "VENCLYXTO"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Azacitidine",
+     "description": "The azacitidine infusion was prepared and administered per the package insert and given either subcutaneously or intravenously, per institutional practice.",
+     "armGroupLabels": [
+      "Venetoclax 400 mg + azacitidine 75 mg"
+     ],
+     "otherNames": [
+      "Vidaza"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Decitabine",
+     "description": "The decitabine infusion was prepared and administered per the package insert and given intravenously, per institutional practice.",
+     "armGroupLabels": [
+      "Venetoclax 400 mg + decitabine 20 mg"
+     ],
+     "otherNames": [
+      "Dacogen"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Percentage of Participants With Complete Remission or Complete Remission With Incomplete Blood Count Recovery (CR + CRi)",
+     "description": "The composite complete remission rate is defined as the percentage of participants with complete remission (CR) or complete remission with incomplete blood count recovery (CRi) at any time during the study as assessed by the investigator. Response was based on bone marrow results and hematology values according to the modified International Working Group (IWG) criteria for AML:\n\nCR: Absolute neutrophil count (ANC) \\> 10\\^3/\u03bcL (1,000/\u03bcL), platelets \\> 10\\^5/\u03bcL (100,000/\u03bcL), red blood cell (RBC) transfusion independence, and bone marrow with \\< 5% blasts\n\nCRi: Bone marrow with \\< 5% blasts, and absolute neutrophils of \u2264 10\\^3/\u03bcL or platelets \u2264 10\\^5/\u03bcL",
+     "timeFrame": "Assessed at Cycle 1 end, at Cycle 2 end if CR/CRi wasn't achieved at Cycle 1 end, or Cycle 4 end if CR/CRi wasn't achieved at Cycle 2 end. Median treatment duration of venetoclax was 16.1 wks (range 3.9-38.1) and 21.1 wks (range 2.7-40.4), respectively."
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Percentage of Participants With Complete Remission (CR)",
+     "description": "The complete remission rate is defined as the percentage of participants with complete remission (CR) at any time during the study as assessed by the investigator. Response was based on bone marrow results and hematology values according to the modified International Working Group (IWG) criteria for AML:\n\nCR: Absolute neutrophil count (ANC) \\> 10\\^3/\u03bcL (1,000/\u03bcL), platelets \\> 10\\^5/\u03bcL (100,000/\u03bcL), red blood cell (RBC) transfusion independence, and bone marrow with \\< 5% blasts",
+     "timeFrame": "Assessed at Cycle 1 end, at Cycle 2 end if CR/CRi wasn't achieved at Cycle 1 end, or Cycle 4 end if CR/CRi wasn't achieved at Cycle 2 end. Median treatment duration of venetoclax was 16.1 wks (range 3.9-38.1) and 21.1 wks (range 2.7-40.4), respectively."
+    },
+    {
+     "measure": "Percentage of Participants With Complete Remission With Incomplete Blood Count Recovery (CRi)",
+     "description": "The complete remission with incomplete blood count recovery rate is defined as the percentage of participants with complete remission with incomplete blood count recovery (CRi) at any time during the study as assessed by the investigator. Response was based on bone marrow results and hematology values according to the modified International Working Group (IWG) criteria for AML:\n\nCRi: Bone marrow with \\< 5% blasts, and absolute neutrophils of \u2264 10\\^3/\u03bcL or platelets \u2264 10\\^5/\u03bcL.",
+     "timeFrame": "Assessed at Cycle 1 end, at Cycle 2 end if CR/CRi wasn't achieved at Cycle 1 end, or Cycle 4 end if CR/CRi wasn't achieved at Cycle 2 end. Median treatment duration of venetoclax was 16.1 wks (range 3.9-38.1) and 21.1 wks (range 2.7-40.4), respectively."
+    },
+    {
+     "measure": "Percentage of Participants With Post-baseline Transfusion Independence",
+     "description": "The transfusion independence rate is defined as the percentage of participants with post-baseline transfusion independence, which is defined as a period of at least 56 days with no transfusion after the first dose of study drug and within 30 days of the last dose of study drug, death, or initiation of post-treatment therapy, whichever is earliest.",
+     "timeFrame": "From the first dose of study drug to the last dose of study drug +30 days, or death, or initiation of post-treatment therapy, whichever occurred earliest. Median time on follow-up was 183.5 days and 195.0 days, respectively."
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n* Participant has confirmation of acute myeloid leukemia (AML) by World Health Organization (WHO) criteria\n* Participant is deemed by the investigator to be an appropriate candidate for outpatient ramp-up of venetoclax\n* Participant is not eligible to receive treatment with standard cytarabine and anthracycline induction regimens\n* Participant has not received prior treatment for AML (treatment na\u00efve) with the exception of hydroxyurea\n* Participant has no evidence of spontaneous tumor lysis syndrome (TLS) at Screening\n* Participant can have progressed from myelodysplastic syndrome (MDS) or be considered to have secondary AML and could have been treated with growth factors or other agents with the exception of hypomethylating agents\n* Participant has adequate kidney, liver, and hematology laboratory values as detailed in the protocol\n* Has an Eastern Cooperative Oncology Group (ECOG) Performance status of 0 to 3\n\nExclusion Criteria:\n\nHas a history of the following conditions:\n\n* Acute promyelocytic leukemia\n* Known active central nervous system involvement with AML\n* Positive for HIV (HIV testing is not required)\n* Positive for hepatitis B or C infection with the exception of those with an undetectable viral load within 3 months\n* Cardiovascular disability status of New York Heart Association Class \\> 2\n* Chronic respiratory disease that requires continuous oxygen or any other medical condition that in the opinion of the investigator would adversely affect his/her participating in this study\n* Malabsorption syndrome or other condition that precludes enteral route of administration\n\nHas a history of other malignancies within 2 years prior to study entry, with the exception of:\n\n* Adequately treated in situ carcinoma of the cervix uteri or carcinoma in situ of breast\n* Basal cell carcinoma of the skin or localized squamous cell carcinoma of the skin\n* Previous malignancy confined and surgically resected (or treated with other modalities) with curative intent",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "12 Years",
+   "stdAges": [
+    "CHILD",
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "overallOfficials": [
+    {
+     "name": "ABBVIE INC.",
+     "affiliation": "AbbVie",
+     "role": "STUDY_DIRECTOR"
+    }
+   ],
+   "locations": [
+    {
+     "facility": "Arizona Oncology Associates, PC-HOPE /ID# 211509",
+     "city": "Tempe",
+     "state": "Arizona",
+     "zip": "85284-1812",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.41477,
+      "lon": -111.90931
+     }
+    },
+    {
+     "facility": "Colorado Blood Cancer Institute /ID# 212800",
+     "city": "Denver",
+     "state": "Colorado",
+     "zip": "80218",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.73915,
+      "lon": -104.9847
+     }
+    },
+    {
+     "facility": "Rocky Mountain Cancer Centers /ID# 211508",
+     "city": "Lone Tree",
+     "state": "Colorado",
+     "zip": "80124",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.55171,
+      "lon": -104.8863
+     }
+    },
+    {
+     "facility": "Fort Wayne Medical Oncology /ID# 223523",
+     "city": "Fort Wayne",
+     "state": "Indiana",
+     "zip": "46804",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.1306,
+      "lon": -85.12886
+     }
+    },
+    {
+     "facility": "Minnesota Oncology Hematology, PA /ID# 212837",
+     "city": "Minneapolis",
+     "state": "Minnesota",
+     "zip": "55404",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 44.97997,
+      "lon": -93.26384
+     }
+    },
+    {
+     "facility": "Oncology Hematology Care, Inc. /ID# 212779",
+     "city": "Cincinnati",
+     "state": "Ohio",
+     "zip": "45236-2725",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.12711,
+      "lon": -84.51439
+     }
+    },
+    {
+     "facility": "Willamette Valley Cancer Institute and Research Center /ID# 211504",
+     "city": "Eugene",
+     "state": "Oregon",
+     "zip": "97401-6043",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 44.05207,
+      "lon": -123.08675
+     }
+    },
+    {
+     "facility": "Charleston Oncology, P.A. /ID# 211471",
+     "city": "Charleston",
+     "state": "South Carolina",
+     "zip": "29414-7710",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.77632,
+      "lon": -79.93275
+     }
+    },
+    {
+     "facility": "Prisma Health Cancer Inst - Eastside /ID# 211466",
+     "city": "Greenville",
+     "state": "South Carolina",
+     "zip": "29615",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.85262,
+      "lon": -82.39401
+     }
+    },
+    {
+     "facility": "Tennessee Oncology - Chattanooga / McCallie /ID# 212717",
+     "city": "Chattanooga",
+     "state": "Tennessee",
+     "zip": "37404-3230",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.04563,
+      "lon": -85.30968
+     }
+    },
+    {
+     "facility": "Tennessee Oncology-Nashville Centennial /ID# 210944",
+     "city": "Nashville",
+     "state": "Tennessee",
+     "zip": "37203-1632",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.16589,
+      "lon": -86.78444
+     }
+    },
+    {
+     "facility": "Texas Oncology - Austin Midtown /ID# 212780",
+     "city": "Austin",
+     "state": "Texas",
+     "zip": "78705",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.26715,
+      "lon": -97.74306
+     }
+    },
+    {
+     "facility": "Texas Oncology - Medical City Dallas /ID# 211503",
+     "city": "Dallas",
+     "state": "Texas",
+     "zip": "75230",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.78306,
+      "lon": -96.80667
+     }
+    },
+    {
+     "facility": "Texas Transplant Institute /ID# 213311",
+     "city": "San Antonio",
+     "state": "Texas",
+     "zip": "78229",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.42412,
+      "lon": -98.49363
+     }
+    },
+    {
+     "facility": "Texas Oncology - San Antonio Medical Center /ID# 211510",
+     "city": "San Antonio",
+     "state": "Texas",
+     "zip": "78240-5251",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.42412,
+      "lon": -98.49363
+     }
+    },
+    {
+     "facility": "Texas Oncology - Northeast Texas /ID# 213908",
+     "city": "Tyler",
+     "state": "Texas",
+     "zip": "75702",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.35126,
+      "lon": -95.30106
+     }
+    }
+   ]
+  },
+  "referencesModule": {
+   "references": [
+    {
+     "pmid": "38711253",
+     "type": "DERIVED",
+     "citation": "Manda S, Anz BM 3rd, Benton C, Broun ER, Yimer HA, Renshaw JS, Geils G Jr, Berdeja J, Cruz J, Melear JM, Fanning S, Fletcher L, Li Y, Duan Y, Werner ME, Potluri J, Pai MV, Donnellan WB. A phase 3b study of venetoclax and azacitidine or decitabine in an outpatient setting in patients with acute myeloid leukemia. Hematol Oncol. 2024 May;42(3):e3274. doi: 10.1002/hon.3274."
+    }
+   ],
+   "seeAlsoLinks": [
+    {
+     "label": "Related Info",
+     "url": "http://www.rxabbvie.com"
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "YES",
+   "description": "AbbVie is committed to responsible data sharing regarding the clinical trials we sponsor. This includes access to anonymized, individual and trial-level data (analysis data sets), as well as other information (e.g., protocols, analyses plans, clinical study reports), as long as the trials are not part of an ongoing or planned regulatory submission. This includes requests for clinical trial data for unlicensed products and indications.",
+   "infoTypes": [
+    "STUDY_PROTOCOL",
+    "SAP",
+    "CSR"
+   ],
+   "timeFrame": "For details on when studies are available for sharing visit https://vivli.org/ourmember/abbvie/",
+   "accessCriteria": "Access to this clinical trial data can be requested by any qualified researchers who engage in rigorous independent scientific research, and will be provided following review and approval of a research proposal and statistical analysis plan and execution of a data sharing statement. Data requests can be submitted at any time after approval in the US and/or EU and a primary manuscript is accepted for publication. For more information on the process, or to submit a request, visit the following link https://www.abbvieclinicaltrials.com/hcp/data-sharing/",
+   "url": "https://vivli.org/ourmember/abbvie/"
+  }
+ },
+ "resultsSection": {
+  "participantFlowModule": {
+   "preAssignmentDetails": "All participants who received at least one dose of venetoclax and azacitidine or decitabine; this study disposition represents the primary reason for venetoclax discontinuation",
+   "groups": [
+    {
+     "id": "FG000",
+     "title": "Venetoclax 400 mg + Azacitidine 75 mg",
+     "description": "Participants received venetoclax orally daily for 28-day cycles, for a maximum of 6 cycles, beginning on Cycle 1 Day 1. The venetoclax dosing ramp-up schedule was 100 mg on Cycle 1 Day 1, 200 mg on Cycle 1 Day 2, and 400 mg on Cycle 1 Days 3 -28 and 400 mg daily for each 28-day cycle thereafter. Azacitidine (75 mg/m\\^2) was administered subcutaneously or intravenously per investigator's choice and institutional practice for 7 days beginning on Day 1 of each 28-day cycle."
+    },
+    {
+     "id": "FG001",
+     "title": "Venetoclax 400 mg + Decitabine 20 mg",
+     "description": "Participants received venetoclax orally daily for 28-day cycles, for a maximum of 6 cycles, beginning on Cycle 1 Day 1. The venetoclax dosing ramp-up schedule was 100 mg on Cycle 1 Day 1, 200 mg on Cycle 1 Day 2, and 400 mg on Cycle 1 Days 3 -28 and 400 mg daily for each 28-day cycle thereafter. Decitabine (20 mg/m\\^2) was administered intravenously per investigator's choice and institutional practice for 5 days beginning on Day 1 of each cycle."
+    }
+   ],
+   "periods": [
+    {
+     "title": "Overall Study",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "30"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "30"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "7"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "11"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "23"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "19"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Adverse Event",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "8"
+        }
+       ]
+      },
+      {
+       "type": "Progressive disease",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "7"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "3"
+        }
+       ]
+      },
+      {
+       "type": "Lack of Efficacy",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "1"
+        }
+       ]
+      },
+      {
+       "type": "Death",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "3"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "1"
+        }
+       ]
+      },
+      {
+       "type": "Withdrew consent",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "3"
+        }
+       ]
+      },
+      {
+       "type": "Physician Decision",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "9"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "2"
+        }
+       ]
+      },
+      {
+       "type": "Other, not specified",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "2"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "1"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "baselineCharacteristicsModule": {
+   "populationDescription": "All participants who received at least one dose of venetoclax and azacitidine or decitabine",
+   "groups": [
+    {
+     "id": "BG000",
+     "title": "Venetoclax 400 mg + Azacitidine 75 mg",
+     "description": "Participants received venetoclax orally daily for 28-day cycles, for a maximum of 6 cycles, beginning on Cycle 1 Day 1. The venetoclax dosing ramp-up schedule was 100 mg on Cycle 1 Day 1, 200 mg on Cycle 1 Day 2, and 400 mg on Cycle 1 Days 3 -28 and 400 mg daily for each 28-day cycle thereafter. Azacitidine (75 mg/m\\^2) was administered subcutaneously or intravenously per investigator's choice and institutional practice for 7 days beginning on Day 1 of each 28-day cycle."
+    },
+    {
+     "id": "BG001",
+     "title": "Venetoclax 400 mg + Decitabine 20 mg",
+     "description": "Participants received venetoclax orally daily for 28-day cycles, for a maximum of 6 cycles, beginning on Cycle 1 Day 1. The venetoclax dosing ramp-up schedule was 100 mg on Cycle 1 Day 1, 200 mg on Cycle 1 Day 2, and 400 mg on Cycle 1 Days 3 -28 and 400 mg daily for each 28-day cycle thereafter. Decitabine (20 mg/m\\^2) was administered intravenously per investigator's choice and institutional practice for 5 days beginning on Day 1 of each cycle."
+    },
+    {
+     "id": "BG002",
+     "title": "Total",
+     "description": "Total of all reporting groups"
+    }
+   ],
+   "denoms": [
+    {
+     "units": "Participants",
+     "counts": [
+      {
+       "groupId": "BG000",
+       "value": "30"
+      },
+      {
+       "groupId": "BG001",
+       "value": "30"
+      },
+      {
+       "groupId": "BG002",
+       "value": "60"
+      }
+     ]
+    }
+   ],
+   "measures": [
+    {
+     "title": "Age, Continuous",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "years",
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "77.0",
+           "spread": "6.31"
+          },
+          {
+           "groupId": "BG001",
+           "value": "76.2",
+           "spread": "6.35"
+          },
+          {
+           "groupId": "BG002",
+           "value": "76.6",
+           "spread": "6.29"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Sex: Female, Male",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "calculatePct": false,
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Female",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "15"
+          },
+          {
+           "groupId": "BG001",
+           "value": "16"
+          },
+          {
+           "groupId": "BG002",
+           "value": "31"
+          }
+         ]
+        },
+        {
+         "title": "Male",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "15"
+          },
+          {
+           "groupId": "BG001",
+           "value": "14"
+          },
+          {
+           "groupId": "BG002",
+           "value": "29"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Race/Ethnicity, Customized",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "calculatePct": false,
+     "classes": [
+      {
+       "title": "White",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "26"
+          },
+          {
+           "groupId": "BG001",
+           "value": "29"
+          },
+          {
+           "groupId": "BG002",
+           "value": "55"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Black or African American",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "4"
+          },
+          {
+           "groupId": "BG001",
+           "value": "1"
+          },
+          {
+           "groupId": "BG002",
+           "value": "5"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Asian",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "American Indian or Alaska Native",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Native Hawaiian or Other Pacific Islander",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Percentage of Participants With Complete Remission or Complete Remission With Incomplete Blood Count Recovery (CR + CRi)",
+     "description": "The composite complete remission rate is defined as the percentage of participants with complete remission (CR) or complete remission with incomplete blood count recovery (CRi) at any time during the study as assessed by the investigator. Response was based on bone marrow results and hematology values according to the modified International Working Group (IWG) criteria for AML:\n\nCR: Absolute neutrophil count (ANC) \\> 10\\^3/\u03bcL (1,000/\u03bcL), platelets \\> 10\\^5/\u03bcL (100,000/\u03bcL), red blood cell (RBC) transfusion independence, and bone marrow with \\< 5% blasts\n\nCRi: Bone marrow with \\< 5% blasts, and absolute neutrophils of \u2264 10\\^3/\u03bcL or platelets \u2264 10\\^5/\u03bcL",
+     "populationDescription": "All participants who received at least one dose of venetoclax and azacitidine or decitabine",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Assessed at Cycle 1 end, at Cycle 2 end if CR/CRi wasn't achieved at Cycle 1 end, or Cycle 4 end if CR/CRi wasn't achieved at Cycle 2 end. Median treatment duration of venetoclax was 16.1 wks (range 3.9-38.1) and 21.1 wks (range 2.7-40.4), respectively.",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Venetoclax 400 mg + Azacitidine 75 mg",
+       "description": "Participants received venetoclax orally daily for 28-day cycles, for a maximum of 6 cycles, beginning on Cycle 1 Day 1. The venetoclax dosing ramp-up schedule was 100 mg on Cycle 1 Day 1, 200 mg on Cycle 1 Day 2, and 400 mg on Cycle 1 Days 3 -28 and 400 mg daily for each 28-day cycle thereafter. Azacitidine (75 mg/m\\^2) was administered subcutaneously or intravenously per investigator's choice and institutional practice for 7 days beginning on Day 1 of each 28-day cycle."
+      },
+      {
+       "id": "OG001",
+       "title": "Venetoclax 400 mg + Decitabine 20 mg",
+       "description": "Participants received venetoclax orally daily for 28-day cycles, for a maximum of 6 cycles, beginning on Cycle 1 Day 1. The venetoclax dosing ramp-up schedule was 100 mg on Cycle 1 Day 1, 200 mg on Cycle 1 Day 2, and 400 mg on Cycle 1 Days 3 -28 and 400 mg daily for each 28-day cycle thereafter. Decitabine (20 mg/m\\^2) was administered intravenously per investigator's choice and institutional practice for 5 days beginning on Day 1 of each cycle."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "30"
+        },
+        {
+         "groupId": "OG001",
+         "value": "30"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "70.0",
+           "lowerLimit": "50.6",
+           "upperLimit": "85.3"
+          },
+          {
+           "groupId": "OG001",
+           "value": "63.3",
+           "lowerLimit": "43.9",
+           "upperLimit": "80.1"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With Complete Remission (CR)",
+     "description": "The complete remission rate is defined as the percentage of participants with complete remission (CR) at any time during the study as assessed by the investigator. Response was based on bone marrow results and hematology values according to the modified International Working Group (IWG) criteria for AML:\n\nCR: Absolute neutrophil count (ANC) \\> 10\\^3/\u03bcL (1,000/\u03bcL), platelets \\> 10\\^5/\u03bcL (100,000/\u03bcL), red blood cell (RBC) transfusion independence, and bone marrow with \\< 5% blasts",
+     "populationDescription": "All participants who received at least one dose of venetoclax and azacitidine or decitabine",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Assessed at Cycle 1 end, at Cycle 2 end if CR/CRi wasn't achieved at Cycle 1 end, or Cycle 4 end if CR/CRi wasn't achieved at Cycle 2 end. Median treatment duration of venetoclax was 16.1 wks (range 3.9-38.1) and 21.1 wks (range 2.7-40.4), respectively.",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Venetoclax 400 mg + Azacitidine 75 mg",
+       "description": "Participants received venetoclax orally daily for 28-day cycles, for a maximum of 6 cycles, beginning on Cycle 1 Day 1. The venetoclax dosing ramp-up schedule was 100 mg on Cycle 1 Day 1, 200 mg on Cycle 1 Day 2, and 400 mg on Cycle 1 Days 3 -28 and 400 mg daily for each 28-day cycle thereafter. Azacitidine (75 mg/m\\^2) was administered subcutaneously or intravenously per investigator's choice and institutional practice for 7 days beginning on Day 1 of each 28-day cycle."
+      },
+      {
+       "id": "OG001",
+       "title": "Venetoclax 400 mg + Decitabine 20 mg",
+       "description": "Participants received venetoclax orally daily for 28-day cycles, for a maximum of 6 cycles, beginning on Cycle 1 Day 1. The venetoclax dosing ramp-up schedule was 100 mg on Cycle 1 Day 1, 200 mg on Cycle 1 Day 2, and 400 mg on Cycle 1 Days 3 -28 and 400 mg daily for each 28-day cycle thereafter. Decitabine (20 mg/m\\^2) was administered intravenously per investigator's choice and institutional practice for 5 days beginning on Day 1 of each cycle."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "30"
+        },
+        {
+         "groupId": "OG001",
+         "value": "30"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "13.3",
+           "lowerLimit": "3.8",
+           "upperLimit": "30.7"
+          },
+          {
+           "groupId": "OG001",
+           "value": "26.7",
+           "lowerLimit": "12.3",
+           "upperLimit": "45.9"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With Complete Remission With Incomplete Blood Count Recovery (CRi)",
+     "description": "The complete remission with incomplete blood count recovery rate is defined as the percentage of participants with complete remission with incomplete blood count recovery (CRi) at any time during the study as assessed by the investigator. Response was based on bone marrow results and hematology values according to the modified International Working Group (IWG) criteria for AML:\n\nCRi: Bone marrow with \\< 5% blasts, and absolute neutrophils of \u2264 10\\^3/\u03bcL or platelets \u2264 10\\^5/\u03bcL.",
+     "populationDescription": "All participants who received at least one dose of venetoclax and azacitidine or decitabine",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Assessed at Cycle 1 end, at Cycle 2 end if CR/CRi wasn't achieved at Cycle 1 end, or Cycle 4 end if CR/CRi wasn't achieved at Cycle 2 end. Median treatment duration of venetoclax was 16.1 wks (range 3.9-38.1) and 21.1 wks (range 2.7-40.4), respectively.",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Venetoclax 400 mg + Azacitidine 75 mg",
+       "description": "Participants received venetoclax orally daily for 28-day cycles, for a maximum of 6 cycles, beginning on Cycle 1 Day 1. The venetoclax dosing ramp-up schedule was 100 mg on Cycle 1 Day 1, 200 mg on Cycle 1 Day 2, and 400 mg on Cycle 1 Days 3 -28 and 400 mg daily for each 28-day cycle thereafter. Azacitidine (75 mg/m\\^2) was administered subcutaneously or intravenously per investigator's choice and institutional practice for 7 days beginning on Day 1 of each 28-day cycle."
+      },
+      {
+       "id": "OG001",
+       "title": "Venetoclax 400 mg + Decitabine 20 mg",
+       "description": "Participants received venetoclax orally daily for 28-day cycles, for a maximum of 6 cycles, beginning on Cycle 1 Day 1. The venetoclax dosing ramp-up schedule was 100 mg on Cycle 1 Day 1, 200 mg on Cycle 1 Day 2, and 400 mg on Cycle 1 Days 3 -28 and 400 mg daily for each 28-day cycle thereafter. Decitabine (20 mg/m\\^2) was administered intravenously per investigator's choice and institutional practice for 5 days beginning on Day 1 of each cycle."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "30"
+        },
+        {
+         "groupId": "OG001",
+         "value": "30"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "56.7",
+           "lowerLimit": "37.4",
+           "upperLimit": "74.5"
+          },
+          {
+           "groupId": "OG001",
+           "value": "36.7",
+           "lowerLimit": "19.9",
+           "upperLimit": "56.1"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With Post-baseline Transfusion Independence",
+     "description": "The transfusion independence rate is defined as the percentage of participants with post-baseline transfusion independence, which is defined as a period of at least 56 days with no transfusion after the first dose of study drug and within 30 days of the last dose of study drug, death, or initiation of post-treatment therapy, whichever is earliest.",
+     "populationDescription": "All participants who received at least one dose of venetoclax and azacitidine or decitabine",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "From the first dose of study drug to the last dose of study drug +30 days, or death, or initiation of post-treatment therapy, whichever occurred earliest. Median time on follow-up was 183.5 days and 195.0 days, respectively.",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Venetoclax 400 mg + Azacitidine 75 mg",
+       "description": "Participants received venetoclax orally daily for 28-day cycles, for a maximum of 6 cycles, beginning on Cycle 1 Day 1. The venetoclax dosing ramp-up schedule was 100 mg on Cycle 1 Day 1, 200 mg on Cycle 1 Day 2, and 400 mg on Cycle 1 Days 3 -28 and 400 mg daily for each 28-day cycle thereafter. Azacitidine (75 mg/m\\^2) was administered subcutaneously or intravenously per investigator's choice and institutional practice for 7 days beginning on Day 1 of each 28-day cycle."
+      },
+      {
+       "id": "OG001",
+       "title": "Venetoclax 400 mg + Decitabine 20 mg",
+       "description": "Participants received venetoclax orally daily for 28-day cycles, for a maximum of 6 cycles, beginning on Cycle 1 Day 1. The venetoclax dosing ramp-up schedule was 100 mg on Cycle 1 Day 1, 200 mg on Cycle 1 Day 2, and 400 mg on Cycle 1 Days 3 -28 and 400 mg daily for each 28-day cycle thereafter. Decitabine (20 mg/m\\^2) was administered intravenously per investigator's choice and institutional practice for 5 days beginning on Day 1 of each cycle."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "30"
+        },
+        {
+         "groupId": "OG001",
+         "value": "30"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Red blood cells (RBC)",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "50.0",
+           "lowerLimit": "31.3",
+           "upperLimit": "68.7"
+          },
+          {
+           "groupId": "OG001",
+           "value": "60.0",
+           "lowerLimit": "40.6",
+           "upperLimit": "77.3"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Platelets",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "73.3",
+           "lowerLimit": "54.1",
+           "upperLimit": "87.7"
+          },
+          {
+           "groupId": "OG001",
+           "value": "73.3",
+           "lowerLimit": "54.1",
+           "upperLimit": "87.7"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "RBC and platelets",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "50.0",
+           "lowerLimit": "31.3",
+           "upperLimit": "68.7"
+          },
+          {
+           "groupId": "OG001",
+           "value": "60.0",
+           "lowerLimit": "40.6",
+           "upperLimit": "77.3"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "adverseEventsModule": {
+   "frequencyThreshold": "5",
+   "timeFrame": "All-cause mortality is reported from enrollment to end of study; median time on follow up was 183.5, 195.0 and 195.0 days, respectively. TEAEs and SAEs were collected from first dose of study drug until 30 days after last dose of study drug; mean time on venetoclax was 18.2, 18.6, and 18.4 weeks, respectively.",
+   "eventGroups": [
+    {
+     "id": "EG000",
+     "title": "Venetoclax 400 mg + Azacitidine 75 mg",
+     "description": "Participants received venetoclax orally daily for 28-day cycles, for a maximum of 6 cycles, beginning on Cycle 1 Day 1. The venetoclax dosing ramp-up schedule was 100 mg on Cycle 1 Day 1, 200 mg on Cycle 1 Day 2, and 400 mg on Cycle 1 Days 3 -28 and 400 mg daily for each 28-day cycle thereafter. Azacitidine (75 mg/m\\^2) was administered subcutaneously or intravenously per investigator's choice and institutional practice for 7 days beginning on Day 1 of each 28-day cycle.",
+     "deathsNumAffected": 5,
+     "deathsNumAtRisk": 30,
+     "seriousNumAffected": 19,
+     "seriousNumAtRisk": 30,
+     "otherNumAffected": 29,
+     "otherNumAtRisk": 30
+    },
+    {
+     "id": "EG001",
+     "title": "Venetoclax 400 mg + Decitabine 20 mg",
+     "description": "Participants received venetoclax orally daily for 28-day cycles, for a maximum of 6 cycles, beginning on Cycle 1 Day 1. The venetoclax dosing ramp-up schedule was 100 mg on Cycle 1 Day 1, 200 mg on Cycle 1 Day 2, and 400 mg on Cycle 1 Days 3 -28 and 400 mg daily for each 28-day cycle thereafter. Decitabine (20 mg/m\\^2) was administered intravenously per investigator's choice and institutional practice for 5 days beginning on Day 1 of each cycle.",
+     "deathsNumAffected": 8,
+     "deathsNumAtRisk": 30,
+     "seriousNumAffected": 22,
+     "seriousNumAtRisk": 30,
+     "otherNumAffected": 30,
+     "otherNumAtRisk": 30
+    },
+    {
+     "id": "EG002",
+     "title": "Venetoclax 400 mg + Azacitidine 75 mg or Decitabine 20 mg",
+     "description": "Participants received venetoclax orally daily for 28-day cycles, for a maximum of 6 cycles, beginning on Cycle 1 Day 1. The venetoclax dosing ramp-up schedule was 100 mg on Cycle 1 Day 1, 200 mg on Cycle 1 Day 2, and 400 mg on Cycle 1 Days 3 -28 and 400 mg daily for each 28-day cycle thereafter. Azacitidine (75 mg/m\\^2) was administered subcutaneously or intravenously per investigator's choice and institutional practice for 7 days beginning on Day 1 of each 28-day cycle. Decitabine (20 mg/m\\^2) was administered intravenously per investigator's choice and institutional practice for 5 days beginning on Day 1 of each cycle.",
+     "deathsNumAffected": 13,
+     "deathsNumAtRisk": 60,
+     "seriousNumAffected": 41,
+     "seriousNumAtRisk": 60,
+     "otherNumAffected": 59,
+     "otherNumAtRisk": 60
+    }
+   ],
+   "seriousEvents": [
+    {
+     "term": "FEBRILE NEUTROPENIA",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 11,
+       "numAffected": 8,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 12,
+       "numAffected": 10,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 23,
+       "numAffected": 18,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "LEUKOPENIA",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 1,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "NEUTROPENIA",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 6,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 6,
+       "numAffected": 1,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "PANCYTOPENIA",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "THROMBOCYTOPENIA",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "ACUTE MYOCARDIAL INFARCTION",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "ATRIAL FIBRILLATION",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "ATRIAL FLUTTER",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "CARDIAC FAILURE",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "CARDIAC FAILURE CONGESTIVE",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 3,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "SINUS TACHYCARDIA",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "VERTIGO",
+     "organSystem": "Ear and labyrinth disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "PROCTALGIA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "ASTHENIA",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "DEATH",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "DISEASE PROGRESSION",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "PYREXIA",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "COVID-19",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "ENTEROCOLITIS INFECTIOUS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "ESCHERICHIA BACTERAEMIA",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "ESCHERICHIA SEPSIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "PERINEAL ABSCESS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "PNEUMONIA",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "SEPSIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 10,
+       "numAffected": 8,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 13,
+       "numAffected": 10,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "SEPTIC SHOCK",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "SKIN INFECTION",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "LUMBAR VERTEBRAL FRACTURE",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "SUBDURAL HAEMATOMA",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "DEHYDRATION",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "HYPERKALAEMIA",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "TUMOUR LYSIS SYNDROME",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "MUSCULAR WEAKNESS",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "MUSCULOSKELETAL CHEST PAIN",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "DIZZINESS",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "GUILLAIN-BARRE SYNDROME",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "ACUTE KIDNEY INJURY",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "DYSPNOEA",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "HYPOTENSION",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 60
+      }
+     ]
+    }
+   ],
+   "otherEvents": [
+    {
+     "term": "ANAEMIA",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 46,
+       "numAffected": 23,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 79,
+       "numAffected": 24,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 125,
+       "numAffected": 47,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "FEBRILE NEUTROPENIA",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "NEUTROPENIA",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 3,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 18,
+       "numAffected": 9,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 23,
+       "numAffected": 12,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "THROMBOCYTOPENIA",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 3,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 23,
+       "numAffected": 10,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 27,
+       "numAffected": 13,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "ATRIAL FIBRILLATION",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "ABDOMINAL PAIN",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 7,
+       "numAffected": 6,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 9,
+       "numAffected": 8,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "CONSTIPATION",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 15,
+       "numAffected": 11,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 10,
+       "numAffected": 8,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 25,
+       "numAffected": 19,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "DIARRHOEA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 15,
+       "numAffected": 12,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 15,
+       "numAffected": 11,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 30,
+       "numAffected": 23,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "GASTROOESOPHAGEAL REFLUX DISEASE",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 4,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 8,
+       "numAffected": 7,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "GINGIVAL BLEEDING",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "HAEMORRHOIDS",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "NAUSEA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 23,
+       "numAffected": 17,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 22,
+       "numAffected": 15,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 45,
+       "numAffected": 32,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "STOMATITIS",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 7,
+       "numAffected": 4,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 10,
+       "numAffected": 7,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "VOMITING",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 15,
+       "numAffected": 13,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 3,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 19,
+       "numAffected": 16,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "CHEST PAIN",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "CHILLS",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "FATIGUE",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 14,
+       "numAffected": 13,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 18,
+       "numAffected": 12,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 32,
+       "numAffected": 25,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "INJECTION SITE REACTION",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "MALAISE",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "OEDEMA PERIPHERAL",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 10,
+       "numAffected": 8,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 8,
+       "numAffected": 7,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 18,
+       "numAffected": 15,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "PYREXIA",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 8,
+       "numAffected": 6,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 8,
+       "numAffected": 7,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 16,
+       "numAffected": 13,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "BRONCHOPULMONARY ASPERGILLOSIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "COVID-19",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "FUNGAL SKIN INFECTION",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "PNEUMONIA",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "SINUSITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 3,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "URINARY TRACT INFECTION",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 4,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 6,
+       "numAffected": 5,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "CONTUSION",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "FALL",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 6,
+       "numAffected": 5,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 6,
+       "numAffected": 5,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 12,
+       "numAffected": 10,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "ALANINE AMINOTRANSFERASE INCREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 5,
+       "numAffected": 4,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "ASPARTATE AMINOTRANSFERASE INCREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 7,
+       "numAffected": 4,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "BLOOD BILIRUBIN INCREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 3,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 4,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 9,
+       "numAffected": 7,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "BLOOD CREATININE INCREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 5,
+       "numAffected": 3,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "LYMPHOCYTE COUNT DECREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 46,
+       "numAffected": 4,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 49,
+       "numAffected": 6,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "NEUTROPHIL COUNT DECREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 54,
+       "numAffected": 19,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 92,
+       "numAffected": 15,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 146,
+       "numAffected": 34,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "PLATELET COUNT DECREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 54,
+       "numAffected": 14,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 80,
+       "numAffected": 16,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 134,
+       "numAffected": 30,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "WEIGHT DECREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 13,
+       "numAffected": 8,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 14,
+       "numAffected": 9,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "WHITE BLOOD CELL COUNT DECREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 45,
+       "numAffected": 15,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 114,
+       "numAffected": 16,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 159,
+       "numAffected": 31,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "DECREASED APPETITE",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 10,
+       "numAffected": 10,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 12,
+       "numAffected": 12,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "DEHYDRATION",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "HYPERGLYCAEMIA",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 5,
+       "numAffected": 3,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "HYPERPHOSPHATAEMIA",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 3,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 5,
+       "numAffected": 4,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "HYPOKALAEMIA",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 11,
+       "numAffected": 7,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 14,
+       "numAffected": 10,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "HYPOMAGNESAEMIA",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 3,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "HYPONATRAEMIA",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 6,
+       "numAffected": 3,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 8,
+       "numAffected": 5,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "ARTHRALGIA",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 7,
+       "numAffected": 7,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "BACK PAIN",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 8,
+       "numAffected": 8,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "BONE PAIN",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 5,
+       "numAffected": 3,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "FLANK PAIN",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "MUSCLE SPASMS",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 3,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "MUSCULAR WEAKNESS",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 7,
+       "numAffected": 7,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "MUSCULOSKELETAL CHEST PAIN",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "NECK PAIN",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "PAIN IN EXTREMITY",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "DIZZINESS",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 6,
+       "numAffected": 5,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 9,
+       "numAffected": 8,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "HEADACHE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 4,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 4,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 10,
+       "numAffected": 8,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "PRESYNCOPE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "ANXIETY",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "CONFUSIONAL STATE",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "DEPRESSION",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "INSOMNIA",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 6,
+       "numAffected": 5,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 7,
+       "numAffected": 6,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 13,
+       "numAffected": 11,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "DYSURIA",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 2,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "COUGH",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "DYSPNOEA",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 11,
+       "numAffected": 11,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "EPISTAXIS",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 3,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 5,
+       "numAffected": 4,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "HYPOXIA",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 3,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 6,
+       "numAffected": 4,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "NASAL CONGESTION",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "OROPHARYNGEAL PAIN",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "PRODUCTIVE COUGH",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "WHEEZING",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "ERYTHEMA",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "PRURITUS",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 3,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 7,
+       "numAffected": 5,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "RASH",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "RASH MACULO-PAPULAR",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 3,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 7,
+       "numAffected": 5,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "DEEP VEIN THROMBOSIS",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 60
+      }
+     ]
+    },
+    {
+     "term": "HYPOTENSION",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 4,
+       "numAtRisk": 30
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 8,
+       "numAffected": 7,
+       "numAtRisk": 60
+      }
+     ]
+    }
+   ]
+  },
+  "moreInfoModule": {
+   "certainAgreement": {
+    "piSponsorEmployee": false,
+    "restrictionType": "OTHER",
+    "restrictiveAgreement": true,
+    "otherDetails": "AbbVie requests that any investigator or institution that plans on presenting/publishing results disclosure, provide written notification of their request 60 days prior to their presentation/publication. AbbVie requests that no presentation/publication will be instituted until 12 months after a study is completed, or after the first presentation/publication whichever occurs first. A delay may be proposed of a presentation/publication if AbbVie needs to secure patent or proprietary protection."
+   },
+   "pointOfContact": {
+    "title": "Global Medical Services",
+    "organization": "AbbVie",
+    "email": "abbvieclinicaltrials@abbvie.com",
+    "phone": "800-633-9110"
+   }
+  }
+ },
+ "documentSection": {
+  "largeDocumentModule": {
+   "largeDocs": [
+    {
+     "typeAbbrev": "Prot",
+     "hasProtocol": true,
+     "hasSap": false,
+     "hasIcf": false,
+     "label": "Study Protocol",
+     "date": "2020-10-29",
+     "uploadDate": "2023-02-22T18:44",
+     "filename": "Prot_000.pdf",
+     "size": 4146298
+    },
+    {
+     "typeAbbrev": "SAP",
+     "hasProtocol": false,
+     "hasSap": true,
+     "hasIcf": false,
+     "label": "Statistical Analysis Plan",
+     "date": "2022-05-11",
+     "uploadDate": "2023-02-22T18:45",
+     "filename": "SAP_001.pdf",
+     "size": 245496
+    }
+   ]
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-02"
+  },
+  "conditionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D015470",
+     "term": "Leukemia, Myeloid, Acute"
+    },
+    {
+     "id": "D009369",
+     "term": "Neoplasms"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D007951",
+     "term": "Leukemia, Myeloid"
+    },
+    {
+     "id": "D007938",
+     "term": "Leukemia"
+    },
+    {
+     "id": "D009370",
+     "term": "Neoplasms by Histologic Type"
+    },
+    {
+     "id": "D006402",
+     "term": "Hematologic Diseases"
+    },
+    {
+     "id": "D006425",
+     "term": "Hemic and Lymphatic Diseases"
+    }
+   ]
+  },
+  "interventionBrowseModule": {
+   "meshes": [
+    {
+     "id": "C579720",
+     "term": "venetoclax"
+    },
+    {
+     "id": "D001374",
+     "term": "Azacitidine"
+    },
+    {
+     "id": "D000077209",
+     "term": "Decitabine"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D001372",
+     "term": "Aza Compounds"
+    },
+    {
+     "id": "D009930",
+     "term": "Organic Chemicals"
+    },
+    {
+     "id": "D003562",
+     "term": "Cytidine"
+    },
+    {
+     "id": "D011741",
+     "term": "Pyrimidine Nucleosides"
+    },
+    {
+     "id": "D011743",
+     "term": "Pyrimidines"
+    },
+    {
+     "id": "D006573",
+     "term": "Heterocyclic Compounds, 1-Ring"
+    },
+    {
+     "id": "D006571",
+     "term": "Heterocyclic Compounds"
+    },
+    {
+     "id": "D009705",
+     "term": "Nucleosides"
+    },
+    {
+     "id": "D009706",
+     "term": "Nucleic Acids, Nucleotides, and Nucleosides"
+    },
+    {
+     "id": "D012263",
+     "term": "Ribonucleosides"
+    }
+   ]
+  }
+ },
+ "hasResults": true
+}

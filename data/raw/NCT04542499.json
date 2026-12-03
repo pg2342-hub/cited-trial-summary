@@ -1,0 +1,5196 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT04542499",
+   "orgStudyIdInfo": {
+    "id": "CVL-751-PD-003"
+   },
+   "secondaryIdInfos": [
+    {
+     "id": "2019-002951-40",
+     "type": "EUDRACT_NUMBER"
+    }
+   ],
+   "organization": {
+    "fullName": "AbbVie",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "Flexible-Dose, Adjunctive Therapy Trial in Adults With Parkinson's Disease With Motor Fluctuations (TEMPO-3)",
+   "officialTitle": "A Phase 3, Double-Blind, Randomized, Placebo-Controlled, Parallel-Group, Flexible-Dose, 27-Week Trial to Evaluate the Efficacy, Safety, and Tolerability of Tavapadon as Adjunctive Therapy for Parkinson's Disease in Levodopa-Treated Adults With Motor Fluctuations (TEMPO-3 Trial)"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2025-04",
+   "overallStatus": "COMPLETED",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2020-09-23",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2024-01-29",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2024-02-15",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2020-09-02",
+   "studyFirstSubmitQcDate": "2020-09-02",
+   "studyFirstPostDateStruct": {
+    "date": "2020-09-09",
+    "type": "ACTUAL"
+   },
+   "resultsFirstSubmitDate": "2025-02-04",
+   "resultsFirstSubmitQcDate": "2025-03-11",
+   "resultsFirstPostDateStruct": {
+    "date": "2025-03-25",
+    "type": "ACTUAL"
+   },
+   "dispFirstSubmitDate": "2024-12-13",
+   "dispFirstPostDateStruct": {
+    "date": "2025-03-25",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2025-04-02",
+   "lastUpdatePostDateStruct": {
+    "date": "2025-04-04",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "AbbVie",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": false,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false,
+   "isUsExport": true
+  },
+  "descriptionModule": {
+   "briefSummary": "The purpose of this study is to assess the effect of tavapadon on the change from baseline in total daily hours of \"on\" time without troublesome dyskinesia in L-Dopa-treated participants with Parkinson's Disease (PD) who are experiencing motor fluctuations."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Parkinson Disease"
+   ],
+   "keywords": [
+    "Parkinsonian Disorders",
+    "Brain Diseases",
+    "Central Nervous System Diseases",
+    "Nervous System Disease",
+    "Movement Disorders",
+    "Neurodegenerative Diseases"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE3"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "DOUBLE",
+     "whoMasked": [
+      "PARTICIPANT",
+      "INVESTIGATOR"
+     ]
+    }
+   },
+   "enrollmentInfo": {
+    "count": 507,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "Tavapadon",
+     "type": "EXPERIMENTAL",
+     "description": "Participants will receive a tavapadon tablet titrated 5 to 15milligrams (mg) once daily (QD)orally for 27 weeks.",
+     "interventionNames": [
+      "Drug: Tavapadon"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "PLACEBO_COMPARATOR",
+     "description": "Participants will receive placebo matching to tavapadon tablet QD orally for 27 weeks.",
+     "interventionNames": [
+      "Drug: Placebo"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "Tavapadon",
+     "description": "Participants will be randomized to receive tavapadon 5 to 15 mg tablet QD orally for 27 weeks.",
+     "armGroupLabels": [
+      "Tavapadon"
+     ],
+     "otherNames": [
+      "PF-06649751",
+      "CVL-751"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Placebo",
+     "description": "Participants will receive placebo matching to tavapadon QD orally for 27 weeks.",
+     "armGroupLabels": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Change From Baseline in the Total \"On\" Time Without Troublesome Dyskinesia Based on the 2-day Average of the Self-completed Home Diary for Motor Function Status (Hauser Diary)",
+     "description": "The Hauser diary assesses participant-defined clinical status over a period of time and provides a tool for assessment of the change in \"off\" time and \"on\" time with troublesome dyskinesia (which is a more accurate reflection of clinical response than \"off\" time alone). The Hauser diary asks participants to rate their mobility for each 30-minute period and to record their status for the majority of the period in 1 of 5 categories as: \"on\" time without dyskinesia, \"on\" time with nontroublesome dyskinesia, \"on\" time with troublesome dyskinesia, \"off\" time, or asleep. The total \"on\" time without troublesome dyskinesia will be assessed and reported at endpoint.",
+     "timeFrame": "Week 26"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Change From Baseline in Total Daily \"Off\" Time Based on the 2-Day Average of the Self-Completed Home Diary for Motor Function Status (Hauser Diary)",
+     "description": "The Hauser diary assesses participant-defined clinical status over a period of time and provides a tool for assessment of the change in \"off\" time and \"on\" time with troublesome dyskinesia (which is a more accurate reflection of clinical response than \"off\" time alone). The Hauser diary asks participants to rate their mobility for each 30-minute period and to record their status for the majority of the period in 1 of 5 categories as: \"on\" time without dyskinesia, \"on\" time with nontroublesome dyskinesia, \"on\" time with troublesome dyskinesia, \"off\" time, or asleep. The total daily \"Off\" time will be assessed and reported at endpoint.",
+     "timeFrame": "Week 26"
+    },
+    {
+     "measure": "Change From Baseline in the Total \"On\" Time Without Troublesome Dyskinesia Based on the 2-day Average of the Self-completed Home Diary for Motor Function Status (Hauser Diary)",
+     "description": "The Hauser diary assesses participant-defined clinical status over a period of time and provides a tool for assessment of the change in \"off\" time and \"on\" time with troublesome dyskinesia (which is a more accurate reflection of clinical response than \"off\" time alone). The Hauser diary asks participants to rate their mobility for each 30-minute period and to record their status for the majority of the period in 1 of 5 categories as: \"on\" time without dyskinesia, \"on\" time with nontroublesome dyskinesia, \"on\" time with troublesome dyskinesia, \"off\" time, or asleep. The total \"on\" time without troublesome dyskinesia will be assessed and reported at different time points.",
+     "timeFrame": "Week 2, 5, 8, 11, 14, 18, 22, and 26"
+    },
+    {
+     "measure": "Change From Baseline in Total Daily \"Off\" Time Based on the 2-Day Average of the Self-Completed Home Diary for Motor Function Status (Hauser Diary)",
+     "description": "The Hauser diary assesses participant-defined clinical status over a period of time and provides a tool for assessment of the change in \"off\" time and \"on\" time with troublesome dyskinesia (which is a more accurate reflection of clinical response than \"off\" time alone). The Hauser diary asks participants to rate their mobility for each 30-minute period and to record their status for the majority of the period in 1 of 5 categories as: \"on\" time without dyskinesia, \"on\" time with nontroublesome dyskinesia, \"on\" time with troublesome dyskinesia, \"off\" time, or asleep. The total daily \"Off\" time will be assessed and reported at different time points.",
+     "timeFrame": "Week 2, 5, 8, 11, 14, 18, 22, and 26"
+    },
+    {
+     "measure": "Change From Baseline in the Movement Disorder Society - Unified Parkinson's Disease Rating Scale (MDS-UPDRS) Parts I, II and III Individual Score",
+     "description": "The MDS-UPDRS rating tool was used to follow longitudinal course of Parkinson's Disease. It was made up of 4 parts: Part 1: Non-motor aspects of experiences of daily living (13 items. Score range: 0-52); Part 2: Motor aspects of experiences of daily living (13 items. Score range: 0-52); Part 3: Motor examination (18 items. Score range: 0-132); Part 4: Motor complications (6 items. Score range: 0-24. Part 4 was not collected in this trial). Each item has 0-4 rating on scale from 0 (normal) to 4 (severe). Higher values represent a worse outcome.",
+     "timeFrame": "Week 26"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Key Inclusion Criteria:\n\n* Male and female participants aged 40 to 80 years, inclusive, at the time of signing the informed consent form (ICF).\n* Sexually active men or women of childbearing potential must agree to use acceptable (at minimum) or highly effective birth control, or remain abstinent during the trial and for 4 weeks after the last dose of trial treatment.\n* Participants who are capable of giving signed informed consent which includes compliance with the requirements and restrictions listed in the ICF and in this protocol.\n* Participants with a diagnosis of PD that is consistent with the UK Parkinson's Disease Society Brain Bank diagnostic criteria, with bradykinesia and motor asymmetry.\n* Participants with modified Hoehn and Yahr stage 2, 2.5, or 3 in the \"on\" state.\n* Participants with a good response to levodopa (L- Dopa) in the judgment of the investigator.\n* Participants who return a completed self-reported home diary for motor function status (Hauser diary) during the screening period (after diary training and concordance testing has occurred), with recordings for 2 consecutive days (ie, 2 consecutive 24-hour periods) showing at least 2 and half hours of \"off\" time on each of the 2 days.\n* Participants who are on a stable dose of L-Dopa for at least 4 weeks prior to screening and are taking a minimum total daily dose of 400 milligram (mg) divided in at least 4 doses per day of standard carbidopa/levodopa or divided in at least 3 doses per day of extended-release carbidopa/levodopa capsules. The carbidopa/levodopa dose and frequency must be maintained for the duration of the trial.\n* Prior and concurrent use of catechol-O-methyltransferase (COMT) inhibitors, monoamine oxidaseB (MAO-B) inhibitors, amantadine, istradefylline or anticholinergic drugs are permitted if the use was initiated greater than (\\>) 90 days before the baseline visit and the dosage will remain stable for the duration of the trial (ie, no change in the COMT,MAO-B inhibitor, amantadine, istradefylline or anticholinergic dose is permitted during the trial).\n\nKey Exclusion Criteria:\n\n* Participants with a history or clinical features consistent with essential tremor, atypical or secondary parkinsonian syndrome (including, but not limited to, progressive supranuclear palsy, multiple system atrophy, cortico-basal degeneration, or drug-induced or post stroke parkinsonism).\n* Participants with a history of nonresponse or insufficient response to L-Dopa at therapeutic dosages.\n* Participants with a history or current diagnosis of a clinically significant impulse control disorder(Disruptive, Impulse Control, and Conduct Disorder per DSM-5).\n* Participants with the presence of or history of brain tumor, hospitalization for severe head trauma, epilepsy (as defined by the International League Against Epilepsy), or seizures.\n* Participants with a history of psychosis or hallucinations within the previous 12 months.\n* Participants who answer \"yes\" on the Columbia-Suicide Severity Rating Scale (C-SSRS) Suicidal Ideation Item 4 or Item 5 (Active Suicidal Ideation with Some Intent to Act, Without Specific Plan, or Active Suicidal Ideation with Specific Plan and Intent)and whose most recent episode meeting the criteria for C-SSRS Item 4 or Item 5 occurred within the last6 months, OR Participants who answer \"yes\" on any of the 5 C-SSRS Suicidal Behavior Items (actual attempt, interrupted attempt, aborted attempt, preparatory acts, or behavior) and whose most recent episode meeting the criteria for any of these 5C-SSRS Suicidal Behavior Items occurred within the last 2 years, OR Participants who, in the opinion of the investigator, present a serious risk of suicide.\n* Participants with substance abuse or dependence disorder, including alcohol, benzodiazepines, and opioids, but excluding nicotine, within the past 6months (180 days).\n* Participants with dementia or cognitive impairment that, in the judgement of the investigator, would exclude the participant from understanding the ICF or participating in the trial.\n* Participants with any condition that could possibly affect drug absorption, including bowel resections, bariatric weight loss surgery, or gastrectomy (this does not include gastric banding).\n* Participants who have a positive result for human immunodeficiency virus (HIV) antibodies, hepatitis B surface antigen (HbsAg), or hepatitis C virus (HCV)antibodies at screening.\n* Participants with a history of myocardial infarction with residual atrial, nodal, or ventricular arrhythmias that are not controlled with medical and/or surgical intervention; second- or third-degree atrioventricular block; sick sinus syndrome; severe or unstable angina; or congestive heart failure within the last 12months. A recent (less than or equal to \\[\\<=12\\]months) history of myocardial infarction with secondary arrhythmias is exclusionary regardless of the therapeutic control.\n* Participants with a history of neuroleptic malignant syndrome.\n* Participants who are currently receiving moderate or strong CYP3A4 inducers or CYP3A4 inhibitors(except for topical administration).\n* Participants with a positive urine drug screen for illicit drugs are excluded and may not be retested or rescreened. Participants with a positive urine drug screen resulting from use of marijuana (any tetrahydrocannabinol-containing product),prescription, or over-the-counter medications or products that, in the investigator's documented opinion, do not signal a clinical condition that would impact the safety of the participant or interpretation of the trial results may continue evaluation for the trial following consultation and approval by the medical monitor\n* Participants with a Montreal Cognitive Assessment(MoCA) score \\<26.\n* Participants with clinically significant orthostatic hypotension (eg, syncope).\n* Participants with a 12-lead ECG demonstrating aQTcF interval \\>450 msec.\n* Participants with moderate or severe renal impairment (creatinine clearance as estimated by Cockcroft-Gault formula \\<30 mL/min or on dialysis).\n* Participants with any of the following abnormalities in clinical laboratory tests at the Screening Visit, as assessed by the central laboratory and confirmed by a single repeat measurement, if deemed necessary:\n* Aspartate Aminotransferase (AST) or Alanine Aminotransferase (ALT) \\>=3 \u00d7 Upper Limit Normal (ULN).\n* Total bilirubin \\>=1.5 \u00d7 ULN. Participants with a history of Gilbert's syndrome may be eligible provided they have a value \\<ULN for direct bilirubin\n* Participants with other abnormal laboratory test results, vital sign results, or ECG findings unless, in the judgment of the investigator, the findings are not medically significant and would not impact the safety of the participants or the interpretation of the trial results.",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "40 Years",
+   "maximumAge": "80 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "overallOfficials": [
+    {
+     "name": "ABBVIE INC.",
+     "affiliation": "AbbVie",
+     "role": "STUDY_DIRECTOR"
+    }
+   ],
+   "locations": [
+    {
+     "facility": "Pheonix, Arizona",
+     "city": "Phoenix",
+     "state": "Arizona",
+     "zip": "85004",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.44838,
+      "lon": -112.07404
+     }
+    },
+    {
+     "facility": "Little Rock, Arkansas",
+     "city": "Little Rock",
+     "state": "Arkansas",
+     "zip": "72205",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.74648,
+      "lon": -92.28959
+     }
+    },
+    {
+     "facility": "Fountain Valley, California",
+     "city": "Fountain Valley",
+     "state": "California",
+     "zip": "92708",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.70918,
+      "lon": -117.95367
+     }
+    },
+    {
+     "facility": "Fresno, California",
+     "city": "Fresno",
+     "state": "California",
+     "zip": "93710",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.74773,
+      "lon": -119.77237
+     }
+    },
+    {
+     "facility": "Long beach, California",
+     "city": "Long Beach",
+     "state": "California",
+     "zip": "90806",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.76696,
+      "lon": -118.18923
+     }
+    },
+    {
+     "facility": "Los Angeles, California",
+     "city": "Los Angeles",
+     "state": "California",
+     "zip": "90048",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.05223,
+      "lon": -118.24368
+     }
+    },
+    {
+     "facility": "Pasadena, California",
+     "city": "Pasadena",
+     "state": "California",
+     "zip": "91105",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.14778,
+      "lon": -118.14452
+     }
+    },
+    {
+     "facility": "Reseda, California",
+     "city": "Reseda",
+     "state": "California",
+     "zip": "91335",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.20112,
+      "lon": -118.53647
+     }
+    },
+    {
+     "facility": "Denver, Colorado",
+     "city": "Denver",
+     "state": "Colorado",
+     "zip": "80210",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.73915,
+      "lon": -104.9847
+     }
+    },
+    {
+     "facility": "Englewood, Colorado",
+     "city": "Englewood",
+     "state": "Colorado",
+     "zip": "80113",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.64777,
+      "lon": -104.98776
+     }
+    },
+    {
+     "facility": "Adventura, Florida",
+     "city": "Adventura",
+     "state": "Florida",
+     "zip": "33180",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.96537,
+      "lon": -80.14282
+     }
+    },
+    {
+     "facility": "Atlantis, Florida",
+     "city": "Atlantis",
+     "state": "Florida",
+     "zip": "33462",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.5909,
+      "lon": -80.10088
+     }
+    },
+    {
+     "facility": "Boca Raton, Florida",
+     "city": "Boca Raton",
+     "state": "Florida",
+     "zip": "33486",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.35869,
+      "lon": -80.0831
+     }
+    },
+    {
+     "facility": "Boca Raton, Florida",
+     "city": "Boca Raton",
+     "state": "Florida",
+     "zip": "33487",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.35869,
+      "lon": -80.0831
+     }
+    },
+    {
+     "facility": "Coral Springs, Florida",
+     "city": "Coral Springs",
+     "state": "Florida",
+     "zip": "33067",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.27119,
+      "lon": -80.2706
+     }
+    },
+    {
+     "facility": "Hallandale Beach, Florida",
+     "city": "Hallandale",
+     "state": "Florida",
+     "zip": "33009",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.9812,
+      "lon": -80.14838
+     }
+    },
+    {
+     "facility": "Maitland, Florida",
+     "city": "Maitland",
+     "state": "Florida",
+     "zip": "32751",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.62778,
+      "lon": -81.36312
+     }
+    },
+    {
+     "facility": "Ocala, Florida",
+     "city": "Ocala",
+     "state": "Florida",
+     "zip": "34470",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.1872,
+      "lon": -82.14009
+     }
+    },
+    {
+     "facility": "Port Charlotte, Florida",
+     "city": "Port Charlotte",
+     "state": "Florida",
+     "zip": "33980",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.97617,
+      "lon": -82.09064
+     }
+    },
+    {
+     "facility": "Port Orange, Florida",
+     "city": "Port Orange",
+     "state": "Florida",
+     "zip": "32127",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.13832,
+      "lon": -80.99561
+     }
+    },
+    {
+     "facility": "Tampa, Florida",
+     "city": "Tampa",
+     "state": "Florida",
+     "zip": "33615",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 27.94752,
+      "lon": -82.45843
+     }
+    },
+    {
+     "facility": "Winter Park, Florida",
+     "city": "Winter Park",
+     "state": "Florida",
+     "zip": "32792",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.6,
+      "lon": -81.33924
+     }
+    },
+    {
+     "facility": "Augusta, Georgia",
+     "city": "Augusta",
+     "state": "Georgia",
+     "zip": "30912",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.47097,
+      "lon": -81.97484
+     }
+    },
+    {
+     "facility": "Chicago, Illinois",
+     "city": "Chicago",
+     "state": "Illinois",
+     "zip": "60612",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.85003,
+      "lon": -87.65005
+     }
+    },
+    {
+     "facility": "Elk Grove Village, Illinois",
+     "city": "Elk Grove Village",
+     "state": "Illinois",
+     "zip": "60007",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.00392,
+      "lon": -87.97035
+     }
+    },
+    {
+     "facility": "Kansas City, Kansas",
+     "city": "Kansas City",
+     "state": "Kansas",
+     "zip": "66160",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.11417,
+      "lon": -94.62746
+     }
+    },
+    {
+     "facility": "Lexington, Kentucky",
+     "city": "Lexington",
+     "state": "Kentucky",
+     "zip": "40536",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.98869,
+      "lon": -84.47772
+     }
+    },
+    {
+     "facility": "Scarborough, Maine",
+     "city": "Scarborough",
+     "state": "Maine",
+     "zip": "04074",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 43.57814,
+      "lon": -70.32172
+     }
+    },
+    {
+     "facility": "Boston, Massachusettes",
+     "city": "Boston",
+     "state": "Massachusetts",
+     "zip": "02215",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.35843,
+      "lon": -71.05977
+     }
+    },
+    {
+     "facility": "Boston Neuro Research Center",
+     "city": "North Dartmouth",
+     "state": "Massachusetts",
+     "zip": "02747",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.63899,
+      "lon": -70.97032
+     }
+    },
+    {
+     "facility": "Farmington Hills, Michigan",
+     "city": "Farmington Hills",
+     "state": "Michigan",
+     "zip": "48334",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.48531,
+      "lon": -83.37716
+     }
+    },
+    {
+     "facility": "West Bloomfield, Michigan",
+     "city": "West Bloomfield",
+     "state": "Michigan",
+     "zip": "48322",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.56891,
+      "lon": -83.38356
+     }
+    },
+    {
+     "facility": "Saint Louis, Missouri",
+     "city": "St Louis",
+     "state": "Missouri",
+     "zip": "63110",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.62727,
+      "lon": -90.19789
+     }
+    },
+    {
+     "facility": "Las Vegas, Nevada",
+     "city": "Las Vegas",
+     "state": "Nevada",
+     "zip": "89106",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.17497,
+      "lon": -115.13722
+     }
+    },
+    {
+     "facility": "Las Vegas, Nevada",
+     "city": "Las Vegas",
+     "state": "Nevada",
+     "zip": "89118",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.17497,
+      "lon": -115.13722
+     }
+    },
+    {
+     "facility": "Syracuse, New York",
+     "city": "Syracuse",
+     "state": "New York",
+     "zip": "13210",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 43.04812,
+      "lon": -76.14742
+     }
+    },
+    {
+     "facility": "Asheville, North Carolina",
+     "city": "Asheville",
+     "state": "North Carolina",
+     "zip": "28806",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.60095,
+      "lon": -82.55402
+     }
+    },
+    {
+     "facility": "Cincinnati, Ohio",
+     "city": "Cincinnati",
+     "state": "Ohio",
+     "zip": "45212",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.12711,
+      "lon": -84.51439
+     }
+    },
+    {
+     "facility": "Cleveland, Ohio",
+     "city": "Cleveland",
+     "state": "Ohio",
+     "zip": "44195",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.4995,
+      "lon": -81.69541
+     }
+    },
+    {
+     "facility": "Columbus, Ohio",
+     "city": "Columbus",
+     "state": "Ohio",
+     "zip": "43221",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.96118,
+      "lon": -82.99879
+     }
+    },
+    {
+     "facility": "Dayton, Ohio",
+     "city": "Dayton",
+     "state": "Ohio",
+     "zip": "45459",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.75895,
+      "lon": -84.19161
+     }
+    },
+    {
+     "facility": "Toledo, Ohio",
+     "city": "Toledo",
+     "state": "Ohio",
+     "zip": "43614",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.66394,
+      "lon": -83.55521
+     }
+    },
+    {
+     "facility": "Memphis, Tennessee",
+     "city": "Memphis",
+     "state": "Tennessee",
+     "zip": "38157",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.14953,
+      "lon": -90.04898
+     }
+    },
+    {
+     "facility": "Cypress, Texas",
+     "city": "Cypress",
+     "state": "Texas",
+     "zip": "77429",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.96911,
+      "lon": -95.69717
+     }
+    },
+    {
+     "facility": "Georgetown, Texas",
+     "city": "Georgetown",
+     "state": "Texas",
+     "zip": "78628",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.63269,
+      "lon": -97.67723
+     }
+    },
+    {
+     "facility": "Houston, Texas",
+     "city": "Houston",
+     "state": "Texas",
+     "zip": "77030",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.76328,
+      "lon": -95.36327
+     }
+    },
+    {
+     "facility": "Lubbock, Texas",
+     "city": "Lubbock",
+     "state": "Texas",
+     "zip": "79410",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.57786,
+      "lon": -101.85517
+     }
+    },
+    {
+     "facility": "Round Rock, Texas",
+     "city": "Round Rock",
+     "state": "Texas",
+     "zip": "78681",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.50826,
+      "lon": -97.6789
+     }
+    },
+    {
+     "facility": "Burlington, Vermont",
+     "city": "Burlington",
+     "state": "Vermont",
+     "zip": "05401",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 44.47588,
+      "lon": -73.21207
+     }
+    },
+    {
+     "facility": "Richmond, Virginia",
+     "city": "Richmond",
+     "state": "Virginia",
+     "zip": "23229",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.55376,
+      "lon": -77.46026
+     }
+    },
+    {
+     "facility": "Richmond, Virginia",
+     "city": "Richmond",
+     "state": "Virginia",
+     "zip": "23233",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.55376,
+      "lon": -77.46026
+     }
+    },
+    {
+     "facility": "Virginia Beach, Virginia",
+     "city": "Virginia Beach",
+     "state": "Virginia",
+     "zip": "23456",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.85293,
+      "lon": -75.97799
+     }
+    },
+    {
+     "facility": "Kirkland, Washington",
+     "city": "Kirkland",
+     "state": "Washington",
+     "zip": "98034",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 47.68149,
+      "lon": -122.20874
+     }
+    },
+    {
+     "facility": "Spokane, Washington",
+     "city": "Spokane",
+     "state": "Washington",
+     "zip": "99202",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 47.65966,
+      "lon": -117.42908
+     }
+    },
+    {
+     "facility": "Clayton VIC",
+     "city": "Clayton",
+     "state": "Clayton VIC",
+     "zip": "3168",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -37.91667,
+      "lon": 145.11667
+     }
+    },
+    {
+     "facility": "Erina, New South Wales",
+     "city": "Erina",
+     "state": "New South Wales",
+     "zip": "2250",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -33.43218,
+      "lon": 151.38972
+     }
+    },
+    {
+     "facility": "Kogarah, New South Wales",
+     "city": "Kogarah",
+     "state": "New South Wales",
+     "zip": "2217",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -33.9681,
+      "lon": 151.13564
+     }
+    },
+    {
+     "facility": "Woolloongabba, Queensland",
+     "city": "Woolloongabba",
+     "state": "Queensland",
+     "zip": "4102",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -27.48855,
+      "lon": 153.03655
+     }
+    },
+    {
+     "facility": "Parkville, Victoria",
+     "city": "Parkville",
+     "state": "Victoria",
+     "zip": "3050",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -37.78333,
+      "lon": 144.95
+     }
+    },
+    {
+     "facility": "Pleven, Bulgaria",
+     "city": "Pleven",
+     "zip": "5800",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 43.41791,
+      "lon": 24.61666
+     }
+    },
+    {
+     "facility": "Pleven",
+     "city": "Pleven",
+     "zip": "5800",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 43.41791,
+      "lon": 24.61666
+     }
+    },
+    {
+     "facility": "Multiprofile Hospital, Sofia",
+     "city": "Sofia",
+     "zip": "1113",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 42.69751,
+      "lon": 23.32415
+     }
+    },
+    {
+     "facility": "Sofia",
+     "city": "Sofia",
+     "zip": "1142",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 42.69751,
+      "lon": 23.32415
+     }
+    },
+    {
+     "facility": "Sofia",
+     "city": "Sofia",
+     "zip": "1407",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 42.69751,
+      "lon": 23.32415
+     }
+    },
+    {
+     "facility": "DCC Neoclinic",
+     "city": "Sofia",
+     "zip": "1408",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 42.69751,
+      "lon": 23.32415
+     }
+    },
+    {
+     "facility": "Sofia",
+     "city": "Sofia",
+     "zip": "1431",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 42.69751,
+      "lon": 23.32415
+     }
+    },
+    {
+     "facility": "Ottawa, Ontario",
+     "city": "Ottawa",
+     "state": "Ontario",
+     "zip": "K1Y4E9",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 45.41117,
+      "lon": -75.69812
+     }
+    },
+    {
+     "facility": "Toronto, Ontario",
+     "city": "Toronto",
+     "state": "Ontario",
+     "zip": "M5T 2S8",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 43.65333,
+      "lon": -79.38389
+     }
+    },
+    {
+     "facility": "Chocen",
+     "city": "Choce\u0148",
+     "state": "Chocen",
+     "zip": "56501",
+     "country": "Czechia",
+     "geoPoint": {
+      "lat": 50.00161,
+      "lon": 16.22303
+     }
+    },
+    {
+     "facility": "Prague, Czech Republic",
+     "city": "Prague",
+     "state": "Czech Republic",
+     "zip": "150 00",
+     "country": "Czechia",
+     "geoPoint": {
+      "lat": 50.08804,
+      "lon": 14.42076
+     }
+    },
+    {
+     "facility": "Prague,",
+     "city": "Prague",
+     "zip": "100 00",
+     "country": "Czechia",
+     "geoPoint": {
+      "lat": 50.08804,
+      "lon": 14.42076
+     }
+    },
+    {
+     "facility": "Prague,",
+     "city": "Prague",
+     "zip": "160 00",
+     "country": "Czechia",
+     "geoPoint": {
+      "lat": 50.08804,
+      "lon": 14.42076
+     }
+    },
+    {
+     "facility": "Rychnov nad Kn\u011b\u017enou",
+     "city": "Rychnov nad Kn\u011b\u017enou",
+     "zip": "516 01",
+     "country": "Czechia",
+     "geoPoint": {
+      "lat": 50.16284,
+      "lon": 16.27488
+     }
+    },
+    {
+     "facility": "Creteil,",
+     "city": "Cr\u00e9teil",
+     "state": "Creteil",
+     "zip": "94010",
+     "country": "France",
+     "geoPoint": {
+      "lat": 48.79266,
+      "lon": 2.46569
+     }
+    },
+    {
+     "facility": "Boulevard Pinel, Bron",
+     "city": "Bron",
+     "zip": "69500",
+     "country": "France",
+     "geoPoint": {
+      "lat": 45.73865,
+      "lon": 4.91303
+     }
+    },
+    {
+     "facility": "Nantes CEDEX 1",
+     "city": "Nantes",
+     "zip": "44093",
+     "country": "France",
+     "geoPoint": {
+      "lat": 47.21725,
+      "lon": -1.55336
+     }
+    },
+    {
+     "facility": "N\u00eemes cedex",
+     "city": "N\u00eemes",
+     "zip": "30029",
+     "country": "France",
+     "geoPoint": {
+      "lat": 43.83665,
+      "lon": 4.35788
+     }
+    },
+    {
+     "facility": "Strasbourg",
+     "city": "Strasbourg",
+     "zip": "67098",
+     "country": "France",
+     "geoPoint": {
+      "lat": 48.58392,
+      "lon": 7.74553
+     }
+    },
+    {
+     "facility": "Toulouse Cedex 9",
+     "city": "Toulouse",
+     "zip": "31059",
+     "country": "France",
+     "geoPoint": {
+      "lat": 43.60426,
+      "lon": 1.44367
+     }
+    },
+    {
+     "facility": "Muenster",
+     "city": "M\u00fcnster",
+     "state": "Muenster",
+     "zip": "48149",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.96236,
+      "lon": 7.62571
+     }
+    },
+    {
+     "facility": "Bad Homburg",
+     "city": "Bad Homburg",
+     "zip": "61348",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 50.22683,
+      "lon": 8.61816
+     }
+    },
+    {
+     "facility": "Berlin",
+     "city": "Berlin",
+     "zip": "12163",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 52.52437,
+      "lon": 13.41053
+     }
+    },
+    {
+     "facility": "Bochum",
+     "city": "Bochum",
+     "zip": "44791",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.48165,
+      "lon": 7.21648
+     }
+    },
+    {
+     "facility": "Brandenburg, Germany",
+     "city": "Brandenburg",
+     "zip": "14547",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 50.69716,
+      "lon": 6.14466
+     }
+    },
+    {
+     "facility": "Duesseldorf,",
+     "city": "D\u00fcsseldorf",
+     "zip": "40225",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.22319,
+      "lon": 6.77927
+     }
+    },
+    {
+     "facility": "Gera",
+     "city": "Gera",
+     "zip": "07551",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 50.88029,
+      "lon": 12.08187
+     }
+    },
+    {
+     "facility": "Haag in Oberbayern",
+     "city": "Haag in Oberbayern",
+     "zip": "83527",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 48.16196,
+      "lon": 12.17942
+     }
+    },
+    {
+     "facility": "Klinikum rechts der Isar der TU M\u00fcnchen",
+     "city": "Munich",
+     "zip": "81675",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 48.13743,
+      "lon": 11.57549
+     }
+    },
+    {
+     "facility": "Muenchen",
+     "city": "M\u00fcnchen",
+     "zip": "81377",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.60698,
+      "lon": 13.31243
+     }
+    },
+    {
+     "facility": "Stadtroda",
+     "city": "Stadtroda",
+     "zip": "07646",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 50.85684,
+      "lon": 11.72677
+     }
+    },
+    {
+     "facility": "Gyor,",
+     "city": "Gy\u0151r",
+     "state": "Gyor",
+     "zip": "9024",
+     "country": "Hungary",
+     "geoPoint": {
+      "lat": 47.68333,
+      "lon": 17.63512
+     }
+    },
+    {
+     "facility": "Budapest",
+     "city": "Budapest",
+     "zip": "1135",
+     "country": "Hungary",
+     "geoPoint": {
+      "lat": 47.49835,
+      "lon": 19.04045
+     }
+    },
+    {
+     "facility": "Pecs",
+     "city": "P\u00e9cs",
+     "zip": "7623",
+     "country": "Hungary",
+     "geoPoint": {
+      "lat": 46.07617,
+      "lon": 18.22814
+     }
+    },
+    {
+     "facility": "Szeged",
+     "city": "Szeged",
+     "zip": "6725",
+     "country": "Hungary",
+     "geoPoint": {
+      "lat": 46.253,
+      "lon": 20.14824
+     }
+    },
+    {
+     "facility": "Ashkelon",
+     "city": "Ashkelon",
+     "zip": "7830406",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 31.66926,
+      "lon": 34.57149
+     }
+    },
+    {
+     "facility": "Haifa",
+     "city": "Haifa",
+     "zip": "3109601",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 32.81303,
+      "lon": 34.99928
+     }
+    },
+    {
+     "facility": "Jerusalem",
+     "city": "Jerusalem",
+     "zip": "91120",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 31.76904,
+      "lon": 35.21633
+     }
+    },
+    {
+     "facility": "Petah Tiqva",
+     "city": "Petah Tikva",
+     "zip": "49100",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 32.0888,
+      "lon": 34.88666
+     }
+    },
+    {
+     "facility": "Shoham",
+     "city": "Shoham",
+     "zip": "6083531",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 31.9987,
+      "lon": 34.94624
+     }
+    },
+    {
+     "facility": "Tel Aviv",
+     "city": "Tel Aviv",
+     "zip": "6100000",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 32.08088,
+      "lon": 34.78057
+     }
+    },
+    {
+     "facility": "Ancona",
+     "city": "Ancona",
+     "zip": "60126",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 43.60717,
+      "lon": 13.5103
+     }
+    },
+    {
+     "facility": "Cassino",
+     "city": "Cassino",
+     "zip": "03043",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 41.48581,
+      "lon": 13.82835
+     }
+    },
+    {
+     "facility": "Milano",
+     "city": "Milan",
+     "zip": "20132",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 42.78235,
+      "lon": 12.59836
+     }
+    },
+    {
+     "facility": "Padova",
+     "city": "Padova",
+     "zip": "35128",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 45.50094,
+      "lon": 9.23458
+     }
+    },
+    {
+     "facility": "Pisa",
+     "city": "Pisa",
+     "zip": "56126",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 43.70853,
+      "lon": 10.4036
+     }
+    },
+    {
+     "facility": "Rome",
+     "city": "Rome",
+     "zip": "00133",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 41.89193,
+      "lon": 12.51133
+     }
+    },
+    {
+     "facility": "Rome",
+     "city": "Rome",
+     "zip": "00163",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 41.89193,
+      "lon": 12.51133
+     }
+    },
+    {
+     "facility": "Rome",
+     "city": "Rome",
+     "zip": "00179",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 41.89193,
+      "lon": 12.51133
+     }
+    },
+    {
+     "facility": "Rozzano Milano",
+     "city": "Rozzano",
+     "zip": "20089",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 45.38193,
+      "lon": 9.1559
+     }
+    },
+    {
+     "facility": "Torino",
+     "city": "Torino",
+     "zip": "10126",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 44.88856,
+      "lon": 11.99138
+     }
+    },
+    {
+     "facility": "Cracow",
+     "city": "Krakow",
+     "state": "Cracow",
+     "zip": "31-505",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 50.06143,
+      "lon": 19.93658
+     }
+    },
+    {
+     "facility": "Krakow",
+     "city": "Krakow",
+     "state": "Krakow",
+     "zip": "30-539",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 50.06143,
+      "lon": 19.93658
+     }
+    },
+    {
+     "facility": "Bydgoszcz, Kujawsko-Pomorskie",
+     "city": "Bydgoszcz",
+     "state": "Kuyavian-Pomeranian Voivodeship",
+     "zip": "85-163",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 53.1235,
+      "lon": 18.00762
+     }
+    },
+    {
+     "facility": "Siemianowice Slaskie",
+     "city": "Siemianowice \u015al\u0105skie",
+     "state": "Siemianowice Slaskie",
+     "zip": "41-100",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 50.32738,
+      "lon": 19.02901
+     }
+    },
+    {
+     "facility": "Katowice",
+     "city": "Katowice",
+     "zip": "40-097",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 50.2597,
+      "lon": 19.02173
+     }
+    },
+    {
+     "facility": "Katowice",
+     "city": "Katowice",
+     "zip": "40-123",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 50.2597,
+      "lon": 19.02173
+     }
+    },
+    {
+     "facility": "Krak\u00f3w",
+     "city": "Krakow",
+     "zip": "30-510",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 50.06143,
+      "lon": 19.93658
+     }
+    },
+    {
+     "facility": "Krakow",
+     "city": "Krakow",
+     "zip": "30-721",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 50.06143,
+      "lon": 19.93658
+     }
+    },
+    {
+     "facility": "Lublin",
+     "city": "Lublin",
+     "zip": "20-016",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 51.25058,
+      "lon": 22.57009
+     }
+    },
+    {
+     "facility": "Centrum Medyczne Hope Clinic Sebastian Szklener",
+     "city": "Lublin",
+     "zip": "20-701",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 51.25058,
+      "lon": 22.57009
+     }
+    },
+    {
+     "facility": "Warsaw",
+     "city": "Warsaw",
+     "zip": "01-868",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 52.22977,
+      "lon": 21.01178
+     }
+    },
+    {
+     "facility": "Singua",
+     "city": "Warsaw",
+     "zip": "02-777",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 52.22977,
+      "lon": 21.01178
+     }
+    },
+    {
+     "facility": "Lodz",
+     "city": "Lodz",
+     "state": "\u0141\u00f3d\u017a Voivodeship",
+     "zip": "90-640",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 51.77058,
+      "lon": 19.47395
+     }
+    },
+    {
+     "facility": "Belgrade, Serbia",
+     "city": "Belgrade",
+     "zip": "11000",
+     "country": "Serbia",
+     "geoPoint": {
+      "lat": 44.80401,
+      "lon": 20.46513
+     }
+    },
+    {
+     "facility": "Belgrade,",
+     "city": "Belgrade",
+     "zip": "11000",
+     "country": "Serbia",
+     "geoPoint": {
+      "lat": 44.80401,
+      "lon": 20.46513
+     }
+    },
+    {
+     "facility": "Belgrade",
+     "city": "Belgrade",
+     "zip": "11000",
+     "country": "Serbia",
+     "geoPoint": {
+      "lat": 44.80401,
+      "lon": 20.46513
+     }
+    },
+    {
+     "facility": "Belgrade, Kragujevac",
+     "city": "Belgrade",
+     "zip": "11060",
+     "country": "Serbia",
+     "geoPoint": {
+      "lat": 44.80401,
+      "lon": 20.46513
+     }
+    },
+    {
+     "facility": "Elche",
+     "city": "Elche",
+     "state": "Alicante",
+     "zip": "03203",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 38.26218,
+      "lon": -0.70107
+     }
+    },
+    {
+     "facility": "Barcelona",
+     "city": "Barcelona",
+     "zip": "08035",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.38879,
+      "lon": 2.15899
+     }
+    },
+    {
+     "facility": "Barcelona",
+     "city": "Barcelona",
+     "zip": "08041",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.38879,
+      "lon": 2.15899
+     }
+    },
+    {
+     "facility": "Barcelona",
+     "city": "Barcelona",
+     "zip": "08190",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.38879,
+      "lon": 2.15899
+     }
+    },
+    {
+     "facility": "San Sebastian",
+     "city": "Donostia / San Sebastian",
+     "zip": "20009",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 43.31283,
+      "lon": -1.97499
+     }
+    },
+    {
+     "facility": "Madrid",
+     "city": "Madrid",
+     "zip": "28006",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.4165,
+      "lon": -3.70256
+     }
+    },
+    {
+     "facility": "Madrid, Spain",
+     "city": "Madrid",
+     "zip": "28036",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.4165,
+      "lon": -3.70256
+     }
+    },
+    {
+     "facility": "Pamplona",
+     "city": "Pamplona",
+     "zip": "31008",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 42.81687,
+      "lon": -1.64323
+     }
+    },
+    {
+     "facility": "Sevilla",
+     "city": "Seville",
+     "zip": "41013",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 37.38283,
+      "lon": -5.97317
+     }
+    },
+    {
+     "facility": "Terrassa",
+     "city": "Terrassa",
+     "zip": "08222",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.56667,
+      "lon": 2.01667
+     }
+    },
+    {
+     "facility": "Valencia",
+     "city": "Valencia",
+     "zip": "46026",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 39.47391,
+      "lon": -0.37966
+     }
+    },
+    {
+     "facility": "Zaporiizhzhya",
+     "city": "Zaporizhzhya",
+     "state": "Zaporiizhzhya",
+     "zip": "69600",
+     "country": "Ukraine",
+     "geoPoint": {
+      "lat": 47.85167,
+      "lon": 35.11714
+     }
+    },
+    {
+     "facility": "Zaporozhya",
+     "city": "Zaporizhzhya",
+     "state": "Zaporozhya",
+     "zip": "69000",
+     "country": "Ukraine",
+     "geoPoint": {
+      "lat": 47.85167,
+      "lon": 35.11714
+     }
+    },
+    {
+     "facility": "Zaporozhya",
+     "city": "Zaporizhzhya",
+     "state": "Zaporozhya",
+     "zip": "69035",
+     "country": "Ukraine",
+     "geoPoint": {
+      "lat": 47.85167,
+      "lon": 35.11714
+     }
+    },
+    {
+     "facility": "Dnipro",
+     "city": "Dnipro",
+     "zip": "49027",
+     "country": "Ukraine",
+     "geoPoint": {
+      "lat": 48.46664,
+      "lon": 35.04066
+     }
+    },
+    {
+     "facility": "Kharkiv",
+     "city": "Kharkiv",
+     "zip": "61058",
+     "country": "Ukraine",
+     "geoPoint": {
+      "lat": 49.98177,
+      "lon": 36.25475
+     }
+    },
+    {
+     "facility": "Kiev",
+     "city": "Kiev",
+     "zip": "04114",
+     "country": "Ukraine",
+     "geoPoint": {
+      "lat": 50.45466,
+      "lon": 30.5238
+     }
+    },
+    {
+     "facility": "Lviv",
+     "city": "Lviv",
+     "zip": "79010",
+     "country": "Ukraine",
+     "geoPoint": {
+      "lat": 49.83826,
+      "lon": 24.02324
+     }
+    },
+    {
+     "facility": "Vinnitsa",
+     "city": "Vinnitsa",
+     "zip": "21050",
+     "country": "Ukraine",
+     "geoPoint": {
+      "lat": 49.84639,
+      "lon": 37.71861
+     }
+    }
+   ]
+  },
+  "referencesModule": {
+   "references": [
+    {
+     "pmid": "41860544",
+     "type": "DERIVED",
+     "citation": "Fernandez HH, Isaacson SH, Hauser RA, Agarwal P, Ondo W, Park A, Kremens D, Leoni M, Duvvuri S, Combs C, Koenig E, Chang I, Pastino G, Tringali S, Golonski N, Sanchez R, Harmer L, Boiser J, Zadikoff C, Mari Z. Tavapadon as Adjunctive Treatment for Parkinson Disease: The TEMPO-3 Randomized Clinical Trial. JAMA Neurol. 2026 May 1;83(5):442-451. doi: 10.1001/jamaneurol.2026.0577."
+    }
+   ]
+  }
+ },
+ "resultsSection": {
+  "participantFlowModule": {
+   "recruitmentDetails": "In this Phase 3, Double-Blind study, a total of 368 subjects with Parkinson's Disease(PD) were be randomized in a 1:1 ratio to receive Tavapadon (5 mg to 15 mg) or Placebo once daily (QD) for 27 Weeks.",
+   "groups": [
+    {
+     "id": "FG000",
+     "title": "Placebo",
+     "description": "Participants will receive placebo matching to tavapadon tablet QD orally for 27 weeks.\n\nPlacebo: Participants will receive placebo matching to tavapadon QD orally for 27 weeks."
+    },
+    {
+     "id": "FG001",
+     "title": "Tavapadon",
+     "description": "Participants will receive a tavapadon tablet titrated 5 to 15milligrams (mg) once daily (QD)orally for 27 weeks.\n\nTavapadon: Participants will be randomized to receive tavapadon 5 to 15 mg tablet QD orally for 27 weeks."
+    }
+   ],
+   "periods": [
+    {
+     "title": "Overall Study",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "255"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "252"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "206"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "159"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "49"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "93"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Adverse Event",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "23"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "43"
+        }
+       ]
+      },
+      {
+       "type": "Lack of Efficacy",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "5"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "2"
+        }
+       ]
+      },
+      {
+       "type": "Lost to Follow-up",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "3"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "4"
+        }
+       ]
+      },
+      {
+       "type": "Failure to Meet Continuation Criteria",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "1"
+        }
+       ]
+      },
+      {
+       "type": "Treatment with Prohibited Concomitant Medications",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Non-Compliance with Study Drug",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "2"
+        }
+       ]
+      },
+      {
+       "type": "Physician Decision",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "1"
+        }
+       ]
+      },
+      {
+       "type": "Site Terminated by Sponsor",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "3"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "5"
+        }
+       ]
+      },
+      {
+       "type": "Withdrawal by Subject",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "12"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "33"
+        }
+       ]
+      },
+      {
+       "type": "Other",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "2"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "2"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "baselineCharacteristicsModule": {
+   "populationDescription": "Includes all enrolled subjects that received at least one dose of study drug.",
+   "groups": [
+    {
+     "id": "BG000",
+     "title": "Placebo",
+     "description": "Participants will receive placebo matching to tavapadon tablet QD orally for 27 weeks.\n\nPlacebo: Participants will receive placebo matching to tavapadon QD orally for 27 weeks."
+    },
+    {
+     "id": "BG001",
+     "title": "Tavapadon",
+     "description": "Participants will receive a tavapadon tablet titrated 5 to 15milligrams (mg) once daily (QD)orally for 27 weeks.\n\nTavapadon: Participants will be randomized to receive tavapadon 5 to 15 mg tablet QD orally for 27 weeks."
+    },
+    {
+     "id": "BG002",
+     "title": "Total",
+     "description": "Total of all reporting groups"
+    }
+   ],
+   "denoms": [
+    {
+     "units": "Participants",
+     "counts": [
+      {
+       "groupId": "BG000",
+       "value": "255"
+      },
+      {
+       "groupId": "BG001",
+       "value": "252"
+      },
+      {
+       "groupId": "BG002",
+       "value": "507"
+      }
+     ]
+    }
+   ],
+   "measures": [
+    {
+     "title": "Age, Continuous",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "years",
+     "classes": [
+      {
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "255"
+          },
+          {
+           "groupId": "BG001",
+           "value": "252"
+          },
+          {
+           "groupId": "BG002",
+           "value": "507"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "64.1",
+           "spread": "8.52"
+          },
+          {
+           "groupId": "BG001",
+           "value": "65.6",
+           "spread": "8.42"
+          },
+          {
+           "groupId": "BG002",
+           "value": "64.9",
+           "spread": "8.49"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Sex: Female, Male",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "255"
+          },
+          {
+           "groupId": "BG001",
+           "value": "252"
+          },
+          {
+           "groupId": "BG002",
+           "value": "507"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "title": "Female",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "85"
+          },
+          {
+           "groupId": "BG001",
+           "value": "101"
+          },
+          {
+           "groupId": "BG002",
+           "value": "186"
+          }
+         ]
+        },
+        {
+         "title": "Male",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "170"
+          },
+          {
+           "groupId": "BG001",
+           "value": "151"
+          },
+          {
+           "groupId": "BG002",
+           "value": "321"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ethnicity (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "255"
+          },
+          {
+           "groupId": "BG001",
+           "value": "252"
+          },
+          {
+           "groupId": "BG002",
+           "value": "507"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "title": "Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "16"
+          },
+          {
+           "groupId": "BG001",
+           "value": "11"
+          },
+          {
+           "groupId": "BG002",
+           "value": "27"
+          }
+         ]
+        },
+        {
+         "title": "Not Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "232"
+          },
+          {
+           "groupId": "BG001",
+           "value": "226"
+          },
+          {
+           "groupId": "BG002",
+           "value": "458"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "7"
+          },
+          {
+           "groupId": "BG001",
+           "value": "15"
+          },
+          {
+           "groupId": "BG002",
+           "value": "22"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Race (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "255"
+          },
+          {
+           "groupId": "BG001",
+           "value": "252"
+          },
+          {
+           "groupId": "BG002",
+           "value": "507"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "title": "American Indian or Alaska Native",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "2"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "2"
+          }
+         ]
+        },
+        {
+         "title": "Asian",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "2"
+          },
+          {
+           "groupId": "BG001",
+           "value": "2"
+          },
+          {
+           "groupId": "BG002",
+           "value": "4"
+          }
+         ]
+        },
+        {
+         "title": "Native Hawaiian or Other Pacific Islander",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Black or African American",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "4"
+          },
+          {
+           "groupId": "BG001",
+           "value": "2"
+          },
+          {
+           "groupId": "BG002",
+           "value": "6"
+          }
+         ]
+        },
+        {
+         "title": "White",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "245"
+          },
+          {
+           "groupId": "BG001",
+           "value": "246"
+          },
+          {
+           "groupId": "BG002",
+           "value": "491"
+          }
+         ]
+        },
+        {
+         "title": "More than one race",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "2"
+          },
+          {
+           "groupId": "BG001",
+           "value": "2"
+          },
+          {
+           "groupId": "BG002",
+           "value": "4"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "ON Time (hours) Without Troublesome Dyskinesia at Baseline",
+     "populationDescription": "Population includes subjects who received at least one dose of study drug and had available data for analysis.",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "hours",
+     "classes": [
+      {
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "248"
+          },
+          {
+           "groupId": "BG001",
+           "value": "247"
+          },
+          {
+           "groupId": "BG002",
+           "value": "495"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "10.148",
+           "spread": "2.637"
+          },
+          {
+           "groupId": "BG001",
+           "value": "9.884",
+           "spread": "2.569"
+          },
+          {
+           "groupId": "BG002",
+           "value": "10.016",
+           "spread": "2.604"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "OFF Time (hours) at Baseline",
+     "populationDescription": "Population includes subjects who received at least one dose of study drug and had available data for analysis.",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "hours",
+     "classes": [
+      {
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "248"
+          },
+          {
+           "groupId": "BG001",
+           "value": "247"
+          },
+          {
+           "groupId": "BG002",
+           "value": "495"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "5.408",
+           "spread": "2.484"
+          },
+          {
+           "groupId": "BG001",
+           "value": "5.638",
+           "spread": "2.246"
+          },
+          {
+           "groupId": "BG002",
+           "value": "5.523",
+           "spread": "2.369"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Movement Disorder Society - Unified Parkinson's Disease Rating Score at Baseline (Parts I, II, III)",
+     "description": "The MDS-UPDRS rating tool was used to follow longitudinal course of Parkinson's Disease. It was made up of 4 parts: Part 1: Non-motor aspects of experiences of daily living (13 items. Score range: 0-52); Part 2: Motor aspects of experiences of daily living (13 items. Score range: 0-52); Part 3: Motor examination (18 items. Score range: 0-132); Part 4: Motor complications (6 items. Score range: 0-24. Part 4 was not collected in this trial). Each item has 0-4 rating on scale from 0 (normal) to 4 (severe). Higher values represent a worse outcome.",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "units on a scale",
+     "classes": [
+      {
+       "title": "Part I",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "255"
+          },
+          {
+           "groupId": "BG001",
+           "value": "252"
+          },
+          {
+           "groupId": "BG002",
+           "value": "507"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "7.5",
+           "spread": "4.93"
+          },
+          {
+           "groupId": "BG001",
+           "value": "8.0",
+           "spread": "5.13"
+          },
+          {
+           "groupId": "BG002",
+           "value": "7.7",
+           "spread": "5.03"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Part II",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "255"
+          },
+          {
+           "groupId": "BG001",
+           "value": "252"
+          },
+          {
+           "groupId": "BG002",
+           "value": "507"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "12.5",
+           "spread": "7.05"
+          },
+          {
+           "groupId": "BG001",
+           "value": "13.3",
+           "spread": "6.54"
+          },
+          {
+           "groupId": "BG002",
+           "value": "12.9",
+           "spread": "6.80"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Part III",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "255"
+          },
+          {
+           "groupId": "BG001",
+           "value": "252"
+          },
+          {
+           "groupId": "BG002",
+           "value": "507"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "32.4",
+           "spread": "14.26"
+          },
+          {
+           "groupId": "BG001",
+           "value": "32.6",
+           "spread": "14.34"
+          },
+          {
+           "groupId": "BG002",
+           "value": "32.5",
+           "spread": "14.29"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Change From Baseline in the Total \"On\" Time Without Troublesome Dyskinesia Based on the 2-day Average of the Self-completed Home Diary for Motor Function Status (Hauser Diary)",
+     "description": "The Hauser diary assesses participant-defined clinical status over a period of time and provides a tool for assessment of the change in \"off\" time and \"on\" time with troublesome dyskinesia (which is a more accurate reflection of clinical response than \"off\" time alone). The Hauser diary asks participants to rate their mobility for each 30-minute period and to record their status for the majority of the period in 1 of 5 categories as: \"on\" time without dyskinesia, \"on\" time with nontroublesome dyskinesia, \"on\" time with troublesome dyskinesia, \"off\" time, or asleep. The total \"on\" time without troublesome dyskinesia will be assessed and reported at endpoint.",
+     "populationDescription": "Population includes subjects who received at least one dose of study drug and had available data for analysis.",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "Standard Error",
+     "unitOfMeasure": "hours",
+     "timeFrame": "Week 26",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants will receive placebo matching to tavapadon tablet QD orally for 27 weeks.\n\nPlacebo: Participants will receive placebo matching to tavapadon QD orally for 27 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Tavapadon",
+       "description": "Participants will receive a tavapadon tablet titrated 5 to 15milligrams (mg) once daily (QD)orally for 27 weeks.\n\nTavapadon: Participants will be randomized to receive tavapadon 5 to 15 mg tablet QD orally for 27 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "201"
+        },
+        {
+         "groupId": "OG001",
+         "value": "153"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.619",
+           "spread": "0.188"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.721",
+           "spread": "0.207"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "pValueComment": "LS Means, SE, difference from placebo, and confidence intervals are estimated using a mixed effects repeated measures model with fixed effects for treatment group, visits, and treatment by visit interaction and baseline as a covariate.",
+       "statisticalMethod": "Mixed-effect Model Repeated Measurement",
+       "paramType": "LS Mean of Difference",
+       "paramValue": "1.103",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.553",
+       "ciUpperLimit": "1.653",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.280"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline in Total Daily \"Off\" Time Based on the 2-Day Average of the Self-Completed Home Diary for Motor Function Status (Hauser Diary)",
+     "description": "The Hauser diary assesses participant-defined clinical status over a period of time and provides a tool for assessment of the change in \"off\" time and \"on\" time with troublesome dyskinesia (which is a more accurate reflection of clinical response than \"off\" time alone). The Hauser diary asks participants to rate their mobility for each 30-minute period and to record their status for the majority of the period in 1 of 5 categories as: \"on\" time without dyskinesia, \"on\" time with nontroublesome dyskinesia, \"on\" time with troublesome dyskinesia, \"off\" time, or asleep. The total daily \"Off\" time will be assessed and reported at endpoint.",
+     "populationDescription": "Population includes subjects who received at least one dose of study drug and had available data for analysis.",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "Standard Error",
+     "unitOfMeasure": "hours",
+     "timeFrame": "Week 26",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants will receive placebo matching to tavapadon tablet QD orally for 27 weeks.\n\nPlacebo: Participants will receive placebo matching to tavapadon QD orally for 27 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Tavapadon",
+       "description": "Participants will receive a tavapadon tablet titrated 5 to 15milligrams (mg) once daily (QD)orally for 27 weeks.\n\nTavapadon: Participants will be randomized to receive tavapadon 5 to 15 mg tablet QD orally for 27 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "201"
+        },
+        {
+         "groupId": "OG001",
+         "value": "153"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-0.933",
+           "spread": "0.182"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-1.876",
+           "spread": "0.200"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.0006",
+       "pValueComment": "LS Means, SE, difference from placebo, and confidence intervals are estimated using a mixed effects repeated measures model with fixed effects for treatment group, visits, and treatment by visit interaction and baseline as a covariate.",
+       "statisticalMethod": "Mixed-effect Model Repeated Measurement",
+       "paramType": "LS Mean of Difference",
+       "paramValue": "-0.943",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-1.475",
+       "ciUpperLimit": "-0.410",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.271"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline in the Total \"On\" Time Without Troublesome Dyskinesia Based on the 2-day Average of the Self-completed Home Diary for Motor Function Status (Hauser Diary)",
+     "description": "The Hauser diary assesses participant-defined clinical status over a period of time and provides a tool for assessment of the change in \"off\" time and \"on\" time with troublesome dyskinesia (which is a more accurate reflection of clinical response than \"off\" time alone). The Hauser diary asks participants to rate their mobility for each 30-minute period and to record their status for the majority of the period in 1 of 5 categories as: \"on\" time without dyskinesia, \"on\" time with nontroublesome dyskinesia, \"on\" time with troublesome dyskinesia, \"off\" time, or asleep. The total \"on\" time without troublesome dyskinesia will be assessed and reported at different time points.",
+     "populationDescription": "Population includes subjects who received at least one dose of study drug and had available data for analysis.",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "Standard Error",
+     "unitOfMeasure": "hours",
+     "timeFrame": "Week 2, 5, 8, 11, 14, 18, 22, and 26",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants will receive placebo matching to tavapadon tablet QD orally for 27 weeks.\n\nPlacebo: Participants will receive placebo matching to tavapadon QD orally for 27 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Tavapadon",
+       "description": "Participants will receive a tavapadon tablet titrated 5 to 15milligrams (mg) once daily (QD)orally for 27 weeks.\n\nTavapadon: Participants will be randomized to receive tavapadon 5 to 15 mg tablet QD orally for 27 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "245"
+        },
+        {
+         "groupId": "OG001",
+         "value": "242"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Week 2",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "239"
+          },
+          {
+           "groupId": "OG001",
+           "value": "239"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.535",
+           "spread": "0.133"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.305",
+           "spread": "0.133"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 5",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "234"
+          },
+          {
+           "groupId": "OG001",
+           "value": "223"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.516",
+           "spread": "0.148"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.616",
+           "spread": "0.151"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 8",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "229"
+          },
+          {
+           "groupId": "OG001",
+           "value": "206"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.470",
+           "spread": "0.162"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.052",
+           "spread": "0.168"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 11",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "218"
+          },
+          {
+           "groupId": "OG001",
+           "value": "192"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.705",
+           "spread": "0.163"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.063",
+           "spread": "0.171"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 14",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "218"
+          },
+          {
+           "groupId": "OG001",
+           "value": "182"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.584",
+           "spread": "0.175"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.282",
+           "spread": "0.187"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 18",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "206"
+          },
+          {
+           "groupId": "OG001",
+           "value": "174"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.623",
+           "spread": "0.174"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.592",
+           "spread": "0.185"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 22",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "202"
+          },
+          {
+           "groupId": "OG001",
+           "value": "163"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.870",
+           "spread": "0.177"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.749",
+           "spread": "0.190"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 26",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "201"
+          },
+          {
+           "groupId": "OG001",
+           "value": "153"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.619",
+           "spread": "0.188"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.721",
+           "spread": "0.207"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Week 2",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.2216",
+       "pValueComment": "LS Means, SE, difference from placebo, and confidence intervals are estimated using a mixed effects repeated measures model with fixed effects for treatment group, visits, and treatment by visit interaction and baseline as a covariate.",
+       "statisticalMethod": "Mixed-effect Model Repeated Measurement",
+       "paramType": "LS Mean of Difference",
+       "paramValue": "-0.230",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-0.600",
+       "ciUpperLimit": "0.139",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.188"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Week 5",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.6379",
+       "pValueComment": "LS Means, SE, difference from placebo, and confidence intervals are estimated using a mixed effects repeated measures model with fixed effects for treatment group, visits, and treatment by visit interaction and baseline as a covariate.",
+       "statisticalMethod": "Mixed-effect Model Repeated Measurement",
+       "paramType": "LS Mean of Difference",
+       "paramValue": "0.099",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-0.316",
+       "ciUpperLimit": "0.515",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.211"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Week 8",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.0132",
+       "pValueComment": "LS Means, SE, difference from placebo, and confidence intervals are estimated using a mixed effects repeated measures model with fixed effects for treatment group, visits, and treatment by visit interaction and baseline as a covariate.",
+       "statisticalMethod": "Mixed-effect Model Repeated Measurement",
+       "paramType": "LS Mean of Difference",
+       "paramValue": "0.582",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.122",
+       "ciUpperLimit": "1.042",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.234"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Week 11",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.1299",
+       "pValueComment": "LS Means, SE, difference from placebo, and confidence intervals are estimated using a mixed effects repeated measures model with fixed effects for treatment group, visits, and treatment by visit interaction and baseline as a covariate.",
+       "statisticalMethod": "Mixed-effect Model Repeated Measurement",
+       "paramType": "LS Mean of Difference",
+       "paramValue": "0.358",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-0.106",
+       "ciUpperLimit": "0.821",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.236"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Week 14",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.0068",
+       "pValueComment": "LS Means, SE, difference from placebo, and confidence intervals are estimated using a mixed effects repeated measures model with fixed effects for treatment group, visits, and treatment by visit interaction and baseline as a covariate.",
+       "statisticalMethod": "Mixed-effect Model Repeated Measurement",
+       "paramType": "LS Mean of Difference",
+       "paramValue": "0.698",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.194",
+       "ciUpperLimit": "1.202",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.257"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Week 18",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.0002",
+       "pValueComment": "LS Means, SE, difference from placebo, and confidence intervals are estimated using a mixed effects repeated measures model with fixed effects for treatment group, visits, and treatment by visit interaction and baseline as a covariate.",
+       "statisticalMethod": "Mixed-effect Model Repeated Measurement",
+       "paramType": "LS Mean of Difference",
+       "paramValue": "0.969",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.469",
+       "ciUpperLimit": "1.469",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.254"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Week 22",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.0008",
+       "pValueComment": "LS Means, SE, difference from placebo, and confidence intervals are estimated using a mixed effects repeated measures model with fixed effects for treatment group, visits, and treatment by visit interaction and baseline as a covariate.",
+       "statisticalMethod": "Mixed-effect Model Repeated Measurement",
+       "paramType": "LS Mean of Difference",
+       "paramValue": "0.879",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.369",
+       "ciUpperLimit": "1.389",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.259"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Week 26",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "pValueComment": "LS Means, SE, difference from placebo, and confidence intervals are estimated using a mixed effects repeated measures model with fixed effects for treatment group, visits, and treatment by visit interaction and baseline as a covariate.",
+       "statisticalMethod": "Mixed-effect Model Repeated Measurement",
+       "paramType": "LS Mean of Difference",
+       "paramValue": "1.103",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.553",
+       "ciUpperLimit": "1.653",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.280"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline in Total Daily \"Off\" Time Based on the 2-Day Average of the Self-Completed Home Diary for Motor Function Status (Hauser Diary)",
+     "description": "The Hauser diary assesses participant-defined clinical status over a period of time and provides a tool for assessment of the change in \"off\" time and \"on\" time with troublesome dyskinesia (which is a more accurate reflection of clinical response than \"off\" time alone). The Hauser diary asks participants to rate their mobility for each 30-minute period and to record their status for the majority of the period in 1 of 5 categories as: \"on\" time without dyskinesia, \"on\" time with nontroublesome dyskinesia, \"on\" time with troublesome dyskinesia, \"off\" time, or asleep. The total daily \"Off\" time will be assessed and reported at different time points.",
+     "populationDescription": "Population includes subjects who received at least one dose of study drug and had available data for analysis.",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "Standard Error",
+     "unitOfMeasure": "hours",
+     "timeFrame": "Week 2, 5, 8, 11, 14, 18, 22, and 26",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants will receive placebo matching to tavapadon tablet QD orally for 27 weeks.\n\nPlacebo: Participants will receive placebo matching to tavapadon QD orally for 27 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Tavapadon",
+       "description": "Participants will receive a tavapadon tablet titrated 5 to 15milligrams (mg) once daily (QD)orally for 27 weeks.\n\nTavapadon: Participants will be randomized to receive tavapadon 5 to 15 mg tablet QD orally for 27 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "245"
+        },
+        {
+         "groupId": "OG001",
+         "value": "242"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Week 2",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "239"
+          },
+          {
+           "groupId": "OG001",
+           "value": "239"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-0.598",
+           "spread": "0.127"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-0.490",
+           "spread": "0.127"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 5",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "234"
+          },
+          {
+           "groupId": "OG001",
+           "value": "223"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-0.612",
+           "spread": "0.144"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-0.849",
+           "spread": "0.146"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 8",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "229"
+          },
+          {
+           "groupId": "OG001",
+           "value": "206"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-0.549",
+           "spread": "0.153"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-1.367",
+           "spread": "0.159"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 11",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "218"
+          },
+          {
+           "groupId": "OG001",
+           "value": "192"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-0.876",
+           "spread": "0.156"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-1.629",
+           "spread": "0.164"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 14",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "218"
+          },
+          {
+           "groupId": "OG001",
+           "value": "182"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-0.779",
+           "spread": "0.173"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-1.682",
+           "spread": "0.185"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 18",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "206"
+          },
+          {
+           "groupId": "OG001",
+           "value": "174"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-0.786",
+           "spread": "0.176"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-1.810",
+           "spread": "0.187"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 22",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "202"
+          },
+          {
+           "groupId": "OG001",
+           "value": "163"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-1.014",
+           "spread": "0.179"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-1.993",
+           "spread": "0.191"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 26",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "201"
+          },
+          {
+           "groupId": "OG001",
+           "value": "153"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-0.933",
+           "spread": "0.182"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-1.876",
+           "spread": "0.200"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Week 2",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.5471",
+       "pValueComment": "LS Means, SE, difference from placebo, and confidence intervals are estimated using a mixed effects repeated measures model with fixed effects for treatment group, visits, and treatment by visit interaction and baseline as a covariate.",
+       "statisticalMethod": "Mixed-effect Model Repeated Measurement",
+       "paramType": "LS Mean of Difference",
+       "paramValue": "0.108",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-0.245",
+       "ciUpperLimit": "0.461",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.180"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Week 5",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.2488",
+       "pValueComment": "LS Means, SE, difference from placebo, and confidence intervals are estimated using a mixed effects repeated measures model with fixed effects for treatment group, visits, and treatment by visit interaction and baseline as a covariate.",
+       "statisticalMethod": "Mixed-effect Model Repeated Measurement",
+       "paramType": "LS Mean of Difference",
+       "paramValue": "-0.237",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-0.640",
+       "ciUpperLimit": "0.166",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.205"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Week 8",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.0002",
+       "pValueComment": "LS Means, SE, difference from placebo, and confidence intervals are estimated using a mixed effects repeated measures model with fixed effects for treatment group, visits, and treatment by visit interaction and baseline as a covariate.",
+       "statisticalMethod": "Mixed-effect Model Repeated Measurement",
+       "paramType": "LS Mean of Difference",
+       "paramValue": "-0.818",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-1.252",
+       "ciUpperLimit": "-0.384",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.221"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Week 11",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.0010",
+       "pValueComment": "LS Means, SE, difference from placebo, and confidence intervals are estimated using a mixed effects repeated measures model with fixed effects for treatment group, visits, and treatment by visit interaction and baseline as a covariate.",
+       "statisticalMethod": "Mixed-effect Model Repeated Measurement",
+       "paramType": "LS Mean of Difference",
+       "paramValue": "-0.753",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-1.199",
+       "ciUpperLimit": "-0.307",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.227"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Week 14",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.0004",
+       "pValueComment": "LS Means, SE, difference from placebo, and confidence intervals are estimated using a mixed effects repeated measures model with fixed effects for treatment group, visits, and treatment by visit interaction and baseline as a covariate.",
+       "statisticalMethod": "Mixed-effect Model Repeated Measurement",
+       "paramType": "LS Mean of Difference",
+       "paramValue": "-0.904",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-1.403",
+       "ciUpperLimit": "-0.405",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.254"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Week 18",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "pValueComment": "LS Means, SE, difference from placebo, and confidence intervals are estimated using a mixed effects repeated measures model with fixed effects for treatment group, visits, and treatment by visit interaction and baseline as a covariate.",
+       "statisticalMethod": "Mixed-effect Model Repeated Measurement",
+       "paramType": "LS Mean of Difference",
+       "paramValue": "-1.024",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-1.528",
+       "ciUpperLimit": "-0.520",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.256"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Week 22",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.0002",
+       "pValueComment": "LS Means, SE, difference from placebo, and confidence intervals are estimated using a mixed effects repeated measures model with fixed effects for treatment group, visits, and treatment by visit interaction and baseline as a covariate.",
+       "statisticalMethod": "Mixed-effect Model Repeated Measurement",
+       "paramType": "LS Mean of Difference",
+       "paramValue": "-0.979",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-1.493",
+       "ciUpperLimit": "-0.465",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.261"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Week 26",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.0006",
+       "pValueComment": "LS Means, SE, difference from placebo, and confidence intervals are estimated using a mixed effects repeated measures model with fixed effects for treatment group, visits, and treatment by visit interaction and baseline as a covariate.",
+       "statisticalMethod": "Mixed-effect Model Repeated Measurement",
+       "paramType": "LS Mean of Difference",
+       "paramValue": "-0.943",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-1.475",
+       "ciUpperLimit": "-0.410",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.271"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline in the Movement Disorder Society - Unified Parkinson's Disease Rating Scale (MDS-UPDRS) Parts I, II and III Individual Score",
+     "description": "The MDS-UPDRS rating tool was used to follow longitudinal course of Parkinson's Disease. It was made up of 4 parts: Part 1: Non-motor aspects of experiences of daily living (13 items. Score range: 0-52); Part 2: Motor aspects of experiences of daily living (13 items. Score range: 0-52); Part 3: Motor examination (18 items. Score range: 0-132); Part 4: Motor complications (6 items. Score range: 0-24. Part 4 was not collected in this trial). Each item has 0-4 rating on scale from 0 (normal) to 4 (severe). Higher values represent a worse outcome.",
+     "populationDescription": "Population includes subjects who received at least one dose of study drug and had available data for analysis.",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "Standard Error",
+     "unitOfMeasure": "units on a scale",
+     "timeFrame": "Week 26",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants will receive placebo matching to tavapadon tablet QD orally for 27 weeks.\n\nPlacebo: Participants will receive placebo matching to tavapadon QD orally for 27 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Tavapadon",
+       "description": "Participants will receive a tavapadon tablet titrated 5 to 15milligrams (mg) once daily (QD)orally for 27 weeks.\n\nTavapadon: Participants will be randomized to receive tavapadon 5 to 15 mg tablet QD orally for 27 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "245"
+        },
+        {
+         "groupId": "OG001",
+         "value": "242"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Part I",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "200"
+          },
+          {
+           "groupId": "OG001",
+           "value": "156"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.0",
+           "spread": "0.27"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.4",
+           "spread": "0.30"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Part II",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "200"
+          },
+          {
+           "groupId": "OG001",
+           "value": "156"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-0.1",
+           "spread": "0.35"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-1.4",
+           "spread": "0.39"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Part III",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "199"
+          },
+          {
+           "groupId": "OG001",
+           "value": "156"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-4.6",
+           "spread": "0.65"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-7.0",
+           "spread": "0.71"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Part I",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.3265",
+       "pValueComment": "LS Means, SE, difference from placebo, and confidence intervals are estimated using a mixed effects repeated measures model with fixed effects for treatment group, visits, and treatment by visit interaction and baseline as a covariate.",
+       "statisticalMethod": "Mixed-effect Model Repeated Measurement",
+       "paramType": "LS Mean of Difference",
+       "paramValue": "0.4",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-0.4",
+       "ciUpperLimit": "1.2",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.40"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Part II",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.0203",
+       "pValueComment": "LS Means, SE, difference from placebo, and confidence intervals are estimated using a mixed effects repeated measures model with fixed effects for treatment group, visits, and treatment by visit interaction and baseline as a covariate.",
+       "statisticalMethod": "Mixed-effect Model Repeated Measurement",
+       "paramType": "LS Mean of Difference",
+       "paramValue": "-1.2",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-2.2",
+       "ciUpperLimit": "-0.2",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.52"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Part III",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.0118",
+       "pValueComment": "LS Means, SE, difference from placebo, and confidence intervals are estimated using a mixed effects repeated measures model with fixed effects for treatment group, visits, and treatment by visit interaction and baseline as a covariate.",
+       "statisticalMethod": "Mixed-effect Model Repeated Measurement",
+       "paramType": "LS Mean of Difference",
+       "paramValue": "-2.4",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-4.3",
+       "ciUpperLimit": "-0.5",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.96"
+      }
+     ]
+    }
+   ]
+  },
+  "adverseEventsModule": {
+   "frequencyThreshold": "2",
+   "timeFrame": "All-cause mortality were reported from enrollment to the end of study, median time on follow up (median time subjects were followed) was 190 and 189 days for Placebo and Tavapadon, respectively. Treatment-emergent adverse events and serious adverse events were collected from first dose of study drug until 4 weeks after the last dose of study drug; mean duration on study drug was 169.6 and 151.7 days for Placebo and Tavapadon, respectively.",
+   "eventGroups": [
+    {
+     "id": "EG000",
+     "title": "Placebo",
+     "description": "Participants will receive placebo matching to tavapadon tablet QD orally for 27 weeks.\n\nPlacebo: Participants will receive placebo matching to tavapadon QD orally for 27 weeks.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 255,
+     "seriousNumAffected": 14,
+     "seriousNumAtRisk": 255,
+     "otherNumAffected": 90,
+     "otherNumAtRisk": 255
+    },
+    {
+     "id": "EG001",
+     "title": "Tavapadon",
+     "description": "Participants will receive a tavapadon tablet titrated 5 to 15milligrams (mg) once daily (QD)orally for 27 weeks.\n\nTavapadon: Participants will be randomized to receive tavapadon 5 to 15 mg tablet QD orally for 27 weeks.",
+     "deathsNumAffected": 1,
+     "deathsNumAtRisk": 252,
+     "seriousNumAffected": 17,
+     "seriousNumAtRisk": 252,
+     "otherNumAffected": 130,
+     "otherNumAtRisk": 252
+    }
+   ],
+   "seriousEvents": [
+    {
+     "term": "ANAEMIA",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "ANGINA PECTORIS",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "ATRIAL FIBRILLATION",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "CARDIAC FAILURE CHRONIC",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "GLAUCOMA",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "ABDOMINAL PAIN",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "DIARRHOEA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "HIATUS HERNIA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "BRONCHITIS BACTERIAL",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "CELLULITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "COVID-19",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "COVID-19 PNEUMONIA",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "EYE INFECTION",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "INFECTIVE ANEURYSM",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "LYME DISEASE",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "SUBACUTE ENDOCARDITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "FALL",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "HIP FRACTURE",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "JOINT DISLOCATION",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "THERMAL BURN",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "HEPATIC ENZYME INCREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "INTERVERTEBRAL DISC DISORDER",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "RHEUMATIC DISORDER",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "B-CELL SMALL LYMPHOCYTIC LYMPHOMA",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "PANCREATIC CARCINOMA METASTATIC",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "COLLOID BRAIN CYST",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "DIZZINESS",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "MIDDLE CEREBRAL ARTERY STROKE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "ON AND OFF PHENOMENON",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "SUBARACHNOID HAEMORRHAGE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "ANXIETY DISORDER",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "HALLUCINATION, VISUAL",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "SUICIDAL IDEATION",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 252
+      }
+     ]
+    }
+   ],
+   "otherEvents": [
+    {
+     "term": "ABDOMINAL PAIN",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "CONSTIPATION",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 9,
+       "numAffected": 8,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 10,
+       "numAffected": 10,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "DRY MOUTH",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 7,
+       "numAffected": 7,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "NAUSEA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 14,
+       "numAffected": 11,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 44,
+       "numAffected": 36,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "ASTHENIA",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 8,
+       "numAffected": 8,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "FATIGUE",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 11,
+       "numAffected": 11,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 11,
+       "numAffected": 10,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "COVID-19",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 7,
+       "numAffected": 7,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 13,
+       "numAffected": 13,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "NASOPHARYNGITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 7,
+       "numAffected": 7,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "URINARY TRACT INFECTION",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 9,
+       "numAffected": 7,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 10,
+       "numAffected": 7,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "CONTUSION",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 7,
+       "numAffected": 6,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "FALL",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 20,
+       "numAffected": 13,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 18,
+       "numAffected": 13,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "WEIGHT DECREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 7,
+       "numAffected": 7,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "DECREASED APPETITE",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "BACK PAIN",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 7,
+       "numAffected": 7,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "DIZZINESS",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 8,
+       "numAffected": 8,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 20,
+       "numAffected": 18,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "DYSGEUSIA",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 7,
+       "numAffected": 7,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "DYSKINESIA",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 7,
+       "numAffected": 4,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 32,
+       "numAffected": 25,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "DYSTONIA",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 9,
+       "numAffected": 7,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "HEADACHE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 7,
+       "numAffected": 7,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 23,
+       "numAffected": 17,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "SOMNOLENCE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 11,
+       "numAffected": 11,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 13,
+       "numAffected": 13,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "ANXIETY",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 7,
+       "numAffected": 7,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 8,
+       "numAffected": 8,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "DEPRESSION",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 7,
+       "numAffected": 6,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "HALLUCINATION, VISUAL",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 14,
+       "numAffected": 13,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "INSOMNIA",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 7,
+       "numAffected": 7,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "HYPERHIDROSIS",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "HYPOTENSION",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 9,
+       "numAffected": 9,
+       "numAtRisk": 252
+      }
+     ]
+    },
+    {
+     "term": "ORTHOSTATIC HYPOTENSION",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 255
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 15,
+       "numAffected": 15,
+       "numAtRisk": 252
+      }
+     ]
+    }
+   ]
+  },
+  "moreInfoModule": {
+   "certainAgreement": {
+    "piSponsorEmployee": false,
+    "restrictiveAgreement": false
+   },
+   "pointOfContact": {
+    "title": "Global Medical Services",
+    "organization": "AbbVie",
+    "email": "abbvieclinicaltrials@abbvie.com",
+    "phone": "800-633-9110"
+   }
+  }
+ },
+ "documentSection": {
+  "largeDocumentModule": {
+   "largeDocs": [
+    {
+     "typeAbbrev": "Prot",
+     "hasProtocol": true,
+     "hasSap": false,
+     "hasIcf": false,
+     "label": "Study Protocol",
+     "date": "2023-07-06",
+     "uploadDate": "2025-02-04T21:06",
+     "filename": "Prot_000.pdf",
+     "size": 3469216
+    },
+    {
+     "typeAbbrev": "SAP",
+     "hasProtocol": false,
+     "hasSap": true,
+     "hasIcf": false,
+     "label": "Statistical Analysis Plan",
+     "date": "2024-03-11",
+     "uploadDate": "2025-02-04T21:09",
+     "filename": "SAP_001.pdf",
+     "size": 21116729
+    }
+   ]
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-02",
+   "submissionTracking": {
+    "firstMcpInfo": {
+     "postDateStruct": {
+      "date": "2025-02-27",
+      "type": "ACTUAL"
+     }
+    }
+   }
+  },
+  "conditionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D010300",
+     "term": "Parkinson Disease"
+    },
+    {
+     "id": "D020734",
+     "term": "Parkinsonian Disorders"
+    },
+    {
+     "id": "D001927",
+     "term": "Brain Diseases"
+    },
+    {
+     "id": "D002493",
+     "term": "Central Nervous System Diseases"
+    },
+    {
+     "id": "D009422",
+     "term": "Nervous System Diseases"
+    },
+    {
+     "id": "D009069",
+     "term": "Movement Disorders"
+    },
+    {
+     "id": "D019636",
+     "term": "Neurodegenerative Diseases"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D001480",
+     "term": "Basal Ganglia Diseases"
+    },
+    {
+     "id": "D000080874",
+     "term": "Synucleinopathies"
+    }
+   ]
+  }
+ },
+ "hasResults": true
+}

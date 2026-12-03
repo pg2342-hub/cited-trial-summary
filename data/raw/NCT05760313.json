@@ -1,0 +1,1896 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT05760313",
+   "orgStudyIdInfo": {
+    "id": "M21-862"
+   },
+   "secondaryIdInfos": [
+    {
+     "id": "2022-501947-34-00",
+     "type": "OTHER",
+     "domain": "EU CT"
+    }
+   ],
+   "organization": {
+    "fullName": "AbbVie",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "A Study to Assess Adverse Events and Change in Disease Activity in Pediatric Participants (Age 6 Months to <2 Years) With Functional Constipation Who Are Treated With Linaclotide",
+   "officialTitle": "A Phase 2 Dose Finding Study Evaluating the Safety and Efficacy of Linaclotide in Pediatric Subjects 6 Months to Less Than 2 Years of Age With Functional Constipation (FC)."
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2026-01",
+   "overallStatus": "COMPLETED",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2023-04-27",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2025-06-09",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2025-06-09",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2023-02-27",
+   "studyFirstSubmitQcDate": "2023-02-27",
+   "studyFirstPostDateStruct": {
+    "date": "2023-03-08",
+    "type": "ACTUAL"
+   },
+   "resultsFirstSubmitDate": "2025-12-03",
+   "resultsFirstSubmitQcDate": "2026-01-05",
+   "resultsFirstPostDateStruct": {
+    "date": "2026-01-06",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2026-01-05",
+   "lastUpdatePostDateStruct": {
+    "date": "2026-01-06",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "AbbVie",
+    "class": "INDUSTRY"
+   },
+   "collaborators": [
+    {
+     "name": "Ironwood Pharmaceuticals, Inc.",
+     "class": "INDUSTRY"
+    }
+   ]
+  },
+  "oversightModule": {
+   "oversightHasDmc": true,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false,
+   "isUsExport": true
+  },
+  "descriptionModule": {
+   "briefSummary": "Functional constipation (FC) is a common healthcare problem in children of all ages, potentially due to genetic predisposition, inadequate fiber and fluid intake, and immobility. Currently, there are no pharmacological therapies approved for the treatment of FC. This study will assess adverse events and change in disease activity with linaclotide therapy in participants with FC.\n\nLinaclotide is an approved drug being developed for the treatment of FC in pediatric patients who meet modified Rome IV criteria for childhood FC. In Part 1 of this study, participants are placed in 3 groups, which occur consecutively. Each group receives a different dosage of linaclotide. In Part 2 of the study, participants will be randomly assigned to receive either linaclotide or placebo. There is a 1 in 2 chance that participants will be assigned to placebo. Up to 30 and at least 18 pediatric participants 6 months to less than 2 years of age with FC will be enrolled in the study at approximately 38 sites worldwide.\n\nParticipants will receive oral solution of linaclotide prepared from capsule by parent/guardian once daily for 4 weeks.\n\nThere may be higher treatment burden for participants in this trial compared to their standard of care (due to study procedures). Participants will attend regular visits during the study at a hospital or clinic. The effect of the treatment will be checked by medical assessments, blood tests, checking for side effects and completing questionnaires."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Functional Constipation"
+   ],
+   "keywords": [
+    "Linaclotide",
+    "pediatric functional constipation",
+    "Linzess"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE2"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "SEQUENTIAL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "QUADRUPLE",
+     "whoMasked": [
+      "PARTICIPANT",
+      "CARE_PROVIDER",
+      "INVESTIGATOR",
+      "OUTCOMES_ASSESSOR"
+     ]
+    }
+   },
+   "enrollmentInfo": {
+    "count": 19,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "Part 1, Linaclotide Dose A",
+     "type": "EXPERIMENTAL",
+     "description": "Linaclotide Dose A capsules, mixed with water and administered orally, once daily for 4 weeks",
+     "interventionNames": [
+      "Drug: Linaclotide"
+     ]
+    },
+    {
+     "label": "Part 1, Linaclotide Dose B",
+     "type": "EXPERIMENTAL",
+     "description": "Linaclotide Dose B capsules, mixed with water and administered orally, once daily for 4 weeks",
+     "interventionNames": [
+      "Drug: Linaclotide"
+     ]
+    },
+    {
+     "label": "Part 1, Linaclotide Dose C",
+     "type": "EXPERIMENTAL",
+     "description": "Linaclotide Dose C capsules, mixed with water and administered orally, once daily for 4 weeks",
+     "interventionNames": [
+      "Drug: Linaclotide"
+     ]
+    },
+    {
+     "label": "Part 2, Linaclotide",
+     "type": "EXPERIMENTAL",
+     "description": "Participants will receive Linaclotide capsules mixed with water and administered orally in Part 2 for 4 weeks.",
+     "interventionNames": [
+      "Drug: Linaclotide"
+     ]
+    },
+    {
+     "label": "Part 2, Placebo",
+     "type": "EXPERIMENTAL",
+     "description": "Participants will receive placebo capsules mixed with water and administered orally in Part 2 for 4 weeks.",
+     "interventionNames": [
+      "Drug: Placebo"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "Linaclotide",
+     "description": "Capsule; oral",
+     "armGroupLabels": [
+      "Part 1, Linaclotide Dose A",
+      "Part 1, Linaclotide Dose B",
+      "Part 1, Linaclotide Dose C",
+      "Part 2, Linaclotide"
+     ],
+     "otherNames": [
+      "Linzess"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Placebo",
+     "description": "Capsule; oral",
+     "armGroupLabels": [
+      "Part 2, Placebo"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Change From Baseline in Overall Spontaneous Bowel Movement (SBM) Frequency Rate (SBMs/Week) During the Study Intervention Period",
+     "description": "An SBM is defined as a BM that occurs in the absence of laxative, enema, or suppository use on the calendar day of the BM or the calendar day before the BM. The caregiver/parent/guardian/legally authorized representative (LAR) will complete the electronic diary (eDiary), providing data for the SBM frequency rate up to the last dose date equivalent to the 4-week SBM frequency rate.",
+     "timeFrame": "Baseline to Week 4"
+    },
+    {
+     "measure": "Change From Baseline in Stool Consistency (Bristol Stool Form Scale) During the Study Intervention Period",
+     "description": "The caregiver/parent/guardian/legally authorized representative (LAR) will rate and record in an eDiary the consistency of the stool for each BM using the Bristol Stool Form 7-point scale in which 1=Separate hard lumps, like nuts (hard to pass); 2=Sausage-shaped, but lumpy; 3=Like a sausage but with cracks on its surface; 4=Like a sausage or snake, smooth and soft; 5=Soft blobs with clear cut edges (easy to pass); 6=Fluffy pieces with ragged edges, a mushy stool; and 7=Watery, no solid pieces, entirely liquid.",
+     "timeFrame": "Baseline to Week 4"
+    },
+    {
+     "measure": "Change From Baseline in Straining During the Study Intervention Period",
+     "description": "Straining for each LAR/parent/guardian/caregiver-observed BM the child passes was collected daily in the eDiary device, using a 4-point scale (0 = No, not at all; 1 = Yes, a little; 2 = Yes, a lot; 3 = I don't know) based on two questions (did he/she grunt or make a face like he/she was straining). Lower value represents a better outcome and \"I don't know\" is considered as a missing response. The subject's average straining score for each caregiver-observed BM was derived based on the average of non-missing responses of the two straining questions. The participant's straining score in the 4-week Study Intervention Period was the average of the non-missing average straining scores from all caregiver-observed SBMs during the 4-week Study Intervention Period. If a subject had no caregiver-observed SBMs at baseline, then the baseline straining score reported by the caregiver was missing and, therefore, that subject was not included in the change from baseline straining analysis.",
+     "timeFrame": "Baseline to Week 4"
+    },
+    {
+     "measure": "Number of Participants With Adverse Events (AEs)",
+     "description": "An adverse event (AE) is defined as any untoward medical occurrence in a patient or clinical investigation participant administered a pharmaceutical product which does not necessarily have a causal relationship with this treatment. The investigator assesses the relationship of each event to the use of study.",
+     "timeFrame": "Up to Week 5"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n* Individuals must be 6 months to less than 1 year and 11 months old, at the time the legally authorized representative (LAR)/parent/guardian signs the informed consent in alignment with local requirements.\n* The LAR/parent/guardian who will be completing the electronic diary (eDiary) is able to read and understand the assessments in the eDiary device and must undergo training.\n* Participant meets Rome IV criteria for functional constipation (FC): for at least 1 month before Screening (Visit 1), the participant must meet 2 or more of the following:\n\n  * 2 or fewer defecations per week (with each defecation occurring in the absence of any laxative, suppository, or enema use during the preceding 24 hours)\n  * History of excessive stool retention\n  * History of painful or hard bowel movements (BMs)\n  * History of large-diameter stools\n  * Presence of a large fecal mass in the rectum\n* LAR/Parent/Guardian is willing to discontinue any laxatives used before the Preintervention Visit in favor of the protocol-permitted rescue medicine.\n\nExclusion Criteria:\n\n* Participant has conditions that could interfere with drug absorption, including, but not limited to, short bowel syndrome.\n* History of clinically significant medical conditions or any other reason that the investigator determines would interfere with the individual's participation in this study or would make the participant an unsuitable candidate to receive study drug.\n* Participant has history of:\n\n  * Celiac disease, or positive serological test for celiac disease or the condition is suspected but has not been ruled out by endoscopic biopsy\n  * Cystic fibrosis\n  * Hypothyroidism that is untreated or treated with thyroid hormone at a dose that has not been stable for at least 3 months prior to Screening (Visit 1)\n  * Down's syndrome or any other chromosomal disorder\n  * Active anal fissure (investigator has confirmed an active anal fissure and participant reports known anal fissure symptoms \\[i.e., streaks of blood on the stool or on diaper or toilet paper and pain/crying with bowel movement within 2 weeks prior to Screening\\]). (Note: Anal fissures that have resolved at least 2 weeks prior to screening would not be exclusionary). However, if in the investigator's opinion, an anal fissure(s) may be the primary cause of participant's Rome IV FC criteria, the subject would not be eligible to participate in the study.\n  * Anatomic malformations (e.g., imperforate anus, anal stenosis, anterior displaced anus)\n  * Intestinal nerve or muscle disorders (e.g., Hirschprung disease, visceral myopathies, visceral neuropathies)\n  * Neuropathic conditions (e.g., spinal cord abnormalities, neurofibromatosis, tethered cord, spinal cord trauma)\n  * Lead toxicity, hypercalcemia\n  * Inflammatory bowel disease\n  * Lactose intolerance that is associated with symptoms which could confound the assessments in this study\n  * History of cancer. (Note: Participants with a history of cancer are allowed provided that the malignancy has been in a complete remission before enrollment/randomization (Visit 3). A complete remission is defined as the disappearance of all signs of cancer in response to treatment)",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "6 Months",
+   "maximumAge": "23 Months",
+   "stdAges": [
+    "CHILD"
+   ]
+  },
+  "contactsLocationsModule": {
+   "overallOfficials": [
+    {
+     "name": "ABBVIE INC.",
+     "affiliation": "AbbVie",
+     "role": "STUDY_DIRECTOR"
+    }
+   ],
+   "locations": [
+    {
+     "facility": "Velocity Clinical Research - Phoenix /ID# 263871",
+     "city": "Phoenix",
+     "state": "Arizona",
+     "zip": "85006",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.44838,
+      "lon": -112.07404
+     }
+    },
+    {
+     "facility": "HealthStar Research of Hot Springs PLLC /ID# 251553",
+     "city": "Hot Springs",
+     "state": "Arkansas",
+     "zip": "71913",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.5037,
+      "lon": -93.05518
+     }
+    },
+    {
+     "facility": "Advanced Research Center /ID# 248763",
+     "city": "Anaheim",
+     "state": "California",
+     "zip": "92805",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.83529,
+      "lon": -117.9145
+     }
+    },
+    {
+     "facility": "Kindred Medical Institute - Corona /ID# 251535",
+     "city": "Corona",
+     "state": "California",
+     "zip": "92879-3104",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.87529,
+      "lon": -117.56644
+     }
+    },
+    {
+     "facility": "Velocity Clinical Research Washington DC /ID# 263872",
+     "city": "Washington D.C.",
+     "state": "District of Columbia",
+     "zip": "20016-4300",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.89511,
+      "lon": -77.03637
+     }
+    },
+    {
+     "facility": "Prohealth Research Center /ID# 248696",
+     "city": "Doral",
+     "state": "Florida",
+     "zip": "33166",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.81954,
+      "lon": -80.35533
+     }
+    },
+    {
+     "facility": "South Miami Medical & Research Group Inc. /ID# 248765",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33155",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Valencia Medical & Research Center /ID# 251533",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33165",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Velocity Clinical Research Macon /ID# 263959",
+     "city": "Macon",
+     "state": "Georgia",
+     "zip": "31210-6583",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.84069,
+      "lon": -83.6324
+     }
+    },
+    {
+     "facility": "Velocity Clinical Research - Lafayette /ID# 263873",
+     "city": "Lafayette",
+     "state": "Louisiana",
+     "zip": "70508",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.22409,
+      "lon": -92.01984
+     }
+    },
+    {
+     "facility": "Frederick County Pediatrics /ID# 251555",
+     "city": "New Market",
+     "state": "Maryland",
+     "zip": "21774-6154",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.3826,
+      "lon": -77.26943
+     }
+    },
+    {
+     "facility": "Michigan Center of Medical Research /ID# 253536",
+     "city": "Farmington Hills",
+     "state": "Michigan",
+     "zip": "48334",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.48531,
+      "lon": -83.37716
+     }
+    },
+    {
+     "facility": "Velocity Clinical Research- Hastings Nebraska /ID# 260932",
+     "city": "Hastings",
+     "state": "Nebraska",
+     "zip": "68901-2640",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.58612,
+      "lon": -98.38839
+     }
+    },
+    {
+     "facility": "Coastal Pediatric Research - West Ashley B /ID# 248693",
+     "city": "Charleston",
+     "state": "South Carolina",
+     "zip": "29414",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.77632,
+      "lon": -79.93275
+     }
+    },
+    {
+     "facility": "Coastal Pediatric Research - Summerville /ID# 253534",
+     "city": "Summerville",
+     "state": "South Carolina",
+     "zip": "29486",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.0185,
+      "lon": -80.17565
+     }
+    },
+    {
+     "facility": "Houston Clinical Research Associates /ID# 261571",
+     "city": "Houston",
+     "state": "Texas",
+     "zip": "77090-2633",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.76328,
+      "lon": -95.36327
+     }
+    },
+    {
+     "facility": "Prime Clinical Research - Mansfield - East Broad Street /ID# 262947",
+     "city": "Mansfield",
+     "state": "Texas",
+     "zip": "76063",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.56319,
+      "lon": -97.14168
+     }
+    },
+    {
+     "facility": "ClinPoint Trials /ID# 251534",
+     "city": "Waxahachie",
+     "state": "Texas",
+     "zip": "75165-1430",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.38653,
+      "lon": -96.84833
+     }
+    },
+    {
+     "facility": "UMHAT Sveti Georgi /ID# 250808",
+     "city": "Plovdiv",
+     "zip": "4002",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 42.15387,
+      "lon": 24.75001
+     }
+    },
+    {
+     "facility": "UMHAT Kanev /ID# 248931",
+     "city": "Rousse",
+     "zip": "7002",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 43.84872,
+      "lon": 25.9534
+     }
+    },
+    {
+     "facility": "Acibadem City Clinic Tokuda University Hospital EAD /ID# 251232",
+     "city": "Sofia",
+     "zip": "1407",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 42.69751,
+      "lon": 23.32415
+     }
+    },
+    {
+     "facility": "Specialized Hospital For Active Treatment Of Children Diseases Prof. Ivan Mitev /ID# 251229",
+     "city": "Sofia",
+     "zip": "1606",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 42.69751,
+      "lon": 23.32415
+     }
+    },
+    {
+     "facility": "Nova Clinic /ID# 249023",
+     "city": "Varna",
+     "zip": "9000",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 43.21912,
+      "lon": 27.91024
+     }
+    },
+    {
+     "facility": "Klinicki bolnicki centar Sestre milosrdnice /ID# 252798",
+     "city": "Zagreb",
+     "state": "City of Zagreb",
+     "zip": "10000",
+     "country": "Croatia",
+     "geoPoint": {
+      "lat": 45.81444,
+      "lon": 15.97798
+     }
+    },
+    {
+     "facility": "Klinicki bolnicki centar Zagreb /ID# 252796",
+     "city": "Zagreb",
+     "state": "City of Zagreb",
+     "zip": "10000",
+     "country": "Croatia",
+     "geoPoint": {
+      "lat": 45.81444,
+      "lon": 15.97798
+     }
+    },
+    {
+     "facility": "Klinika za dje\u010dje bolesti Zagreb /ID# 252792",
+     "city": "Zagreb",
+     "state": "City of Zagreb",
+     "zip": "10000",
+     "country": "Croatia",
+     "geoPoint": {
+      "lat": 45.81444,
+      "lon": 15.97798
+     }
+    },
+    {
+     "facility": "Klinicki bolnicki centar Osijek /ID# 252795",
+     "city": "Osijek",
+     "state": "County of Osijek-Baranja",
+     "zip": "31000",
+     "country": "Croatia",
+     "geoPoint": {
+      "lat": 45.55066,
+      "lon": 18.6942
+     }
+    },
+    {
+     "facility": "Universitaetsklinikum Muenster /ID# 251965",
+     "city": "M\u00fcnster",
+     "state": "North Rhine-Westphalia",
+     "zip": "48149",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.96236,
+      "lon": 7.62571
+     }
+    },
+    {
+     "facility": "Kinderarztpraxis Dr. Froehlich /ID# 252050",
+     "city": "Forchheim",
+     "zip": "91301",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 49.71754,
+      "lon": 11.05877
+     }
+    },
+    {
+     "facility": "HELIOS Klinikum Wuppertal /ID# 249022",
+     "city": "Wuppertal",
+     "zip": "42283",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.25627,
+      "lon": 7.14816
+     }
+    },
+    {
+     "facility": "Debreceni Egyetem-Klinikai Kozpont /ID# 250793",
+     "city": "Debrecen",
+     "state": "Hajd\u00fa-Bihar",
+     "zip": "4032",
+     "country": "Hungary",
+     "geoPoint": {
+      "lat": 47.53167,
+      "lon": 21.62444
+     }
+    },
+    {
+     "facility": "Institut za zdravstvenu zastitu majke i deteta Srbije Dr Vukan Cupic /ID# 252485",
+     "city": "Belgrade",
+     "state": "Beograd",
+     "zip": "11000",
+     "country": "Serbia",
+     "geoPoint": {
+      "lat": 44.80401,
+      "lon": 20.46513
+     }
+    },
+    {
+     "facility": "University Children's Hospital 'Tirsova' /ID# 252483",
+     "city": "Belgrade",
+     "state": "Beograd",
+     "zip": "11000",
+     "country": "Serbia",
+     "geoPoint": {
+      "lat": 44.80401,
+      "lon": 20.46513
+     }
+    },
+    {
+     "facility": "Institute for Child and Youth Health Care of Vojvodina /ID# 252482",
+     "city": "Novi Sad",
+     "zip": "21000",
+     "country": "Serbia",
+     "geoPoint": {
+      "lat": 45.25167,
+      "lon": 19.83694
+     }
+    },
+    {
+     "facility": "Disc_Barts Health NHS Trust - The Royal London Hospital /ID# 252298",
+     "city": "London",
+     "state": "Greater London",
+     "zip": "E1 2ES",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.50853,
+      "lon": -0.12574
+     }
+    },
+    {
+     "facility": "Great Ormond Street Children's Hospital /ID# 253333",
+     "city": "London",
+     "state": "Greater London",
+     "zip": "WC1N 3HZ",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.50853,
+      "lon": -0.12574
+     }
+    },
+    {
+     "facility": "Norfolk and Norwich University Hospitals NHS Foundation Trust /ID# 252299",
+     "city": "Norwich",
+     "state": "Norfolk",
+     "zip": "NR4 7UY",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 52.62783,
+      "lon": 1.29834
+     }
+    },
+    {
+     "facility": "Russells Hall Hospital /ID# 252660",
+     "city": "Dudley",
+     "zip": "DY1 2HQ",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 52.5,
+      "lon": -2.08333
+     }
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "YES",
+   "description": "AbbVie is committed to responsible clinical trial data sharing. This includes access to anonymized, individual and trial-level data (analysis data sets), as well as other information.",
+   "infoTypes": [
+    "STUDY_PROTOCOL",
+    "SAP",
+    "CSR"
+   ],
+   "timeFrame": "For details on when studies are available for sharing visit https://vivli.org/ourmember/abbvie/",
+   "accessCriteria": "To learn more about the process, or to submit a request, visit the following link https://www.abbvieclinicaltrials.com/hcp/data-sharing/",
+   "url": "https://vivli.org/ourmember/abbvie/"
+  }
+ },
+ "resultsSection": {
+  "participantFlowModule": {
+   "groups": [
+    {
+     "id": "FG000",
+     "title": "Open-Label Linaclotide 9 \u00b5g (Part 1)",
+     "description": "Linaclotide capsules, mixed with water (or apple juice or apple sauce) and administered orally, once daily for 4 weeks in Part 1.\n\nLinaclotide: Capsule; oral"
+    },
+    {
+     "id": "FG001",
+     "title": "Double-Blind Placebo (Part 2)",
+     "description": "Participants will receive placebo capsules mixed with water (or apple juice or apple sauce) and administered orally in Part 2 for 4 weeks.\n\nPlacebo: Capsule; oral"
+    },
+    {
+     "id": "FG002",
+     "title": "Double-Blind Linaclotide 9 \u00b5g (Part 2)",
+     "description": "Participants will receive Linaclotide capsules mixed with water (or apple juice or apple sauce) and administered orally in Part 2 for 4 weeks.\n\nLinaclotide: Capsule; oral"
+    }
+   ],
+   "periods": [
+    {
+     "title": "Overall Study",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "7"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "6"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "6"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "6"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "6"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "5"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "1"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Withdrawal by Subject",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "1"
+        }
+       ]
+      },
+      {
+       "type": "Other",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "baselineCharacteristicsModule": {
+   "populationDescription": "The ITT population was used for all efficacy and baseline analyses.",
+   "groups": [
+    {
+     "id": "BG000",
+     "title": "Open-Label Linaclotide 9 \u00b5g (Part 1)",
+     "description": "Linaclotide capsules, mixed with water (or apple juice or apple sauce) and administered orally, once daily for 4 weeks in Part 1.\n\nLinaclotide: Capsule; oral"
+    },
+    {
+     "id": "BG001",
+     "title": "Double-Blind Placebo (Part 2)",
+     "description": "Participants will receive placebo capsules mixed with water (or apple juice or apple sauce) and administered orally in Part 2 for 4 weeks.\n\nPlacebo: Capsule; oral"
+    },
+    {
+     "id": "BG002",
+     "title": "Double-Blind Linaclotide 9 \u00b5g (Part 2)",
+     "description": "Participants will receive Linaclotide capsules mixed with water (or apple juice or apple sauce) and administered orally in Part 2 for 4 weeks.\n\nLinaclotide: Capsule; oral"
+    },
+    {
+     "id": "BG003",
+     "title": "Total",
+     "description": "Total of all reporting groups"
+    }
+   ],
+   "denoms": [
+    {
+     "units": "Participants",
+     "counts": [
+      {
+       "groupId": "BG000",
+       "value": "7"
+      },
+      {
+       "groupId": "BG001",
+       "value": "6"
+      },
+      {
+       "groupId": "BG002",
+       "value": "6"
+      },
+      {
+       "groupId": "BG003",
+       "value": "19"
+      }
+     ]
+    }
+   ],
+   "measures": [
+    {
+     "title": "Age, Continuous",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "months",
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "17.1",
+           "spread": "5.49"
+          },
+          {
+           "groupId": "BG001",
+           "value": "15.8",
+           "spread": "5.34"
+          },
+          {
+           "groupId": "BG002",
+           "value": "18.5",
+           "spread": "4.97"
+          },
+          {
+           "groupId": "BG003",
+           "value": "17.1",
+           "spread": "5.27"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Age, Customized",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "title": "6 - <12 months",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "1"
+          },
+          {
+           "groupId": "BG002",
+           "value": "1"
+          },
+          {
+           "groupId": "BG003",
+           "value": "3"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "12 - 24 months",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "6"
+          },
+          {
+           "groupId": "BG001",
+           "value": "5"
+          },
+          {
+           "groupId": "BG002",
+           "value": "5"
+          },
+          {
+           "groupId": "BG003",
+           "value": "16"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Sex: Female, Male",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Female",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "5"
+          },
+          {
+           "groupId": "BG001",
+           "value": "2"
+          },
+          {
+           "groupId": "BG002",
+           "value": "1"
+          },
+          {
+           "groupId": "BG003",
+           "value": "8"
+          }
+         ]
+        },
+        {
+         "title": "Male",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "2"
+          },
+          {
+           "groupId": "BG001",
+           "value": "4"
+          },
+          {
+           "groupId": "BG002",
+           "value": "5"
+          },
+          {
+           "groupId": "BG003",
+           "value": "11"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ethnicity (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "4"
+          },
+          {
+           "groupId": "BG001",
+           "value": "5"
+          },
+          {
+           "groupId": "BG002",
+           "value": "2"
+          },
+          {
+           "groupId": "BG003",
+           "value": "11"
+          }
+         ]
+        },
+        {
+         "title": "Not Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "3"
+          },
+          {
+           "groupId": "BG001",
+           "value": "1"
+          },
+          {
+           "groupId": "BG002",
+           "value": "4"
+          },
+          {
+           "groupId": "BG003",
+           "value": "8"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Race (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "American Indian or Alaska Native",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Asian",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Native Hawaiian or Other Pacific Islander",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Black or African American",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "2"
+          },
+          {
+           "groupId": "BG002",
+           "value": "4"
+          },
+          {
+           "groupId": "BG003",
+           "value": "6"
+          }
+         ]
+        },
+        {
+         "title": "White",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "6"
+          },
+          {
+           "groupId": "BG001",
+           "value": "4"
+          },
+          {
+           "groupId": "BG002",
+           "value": "2"
+          },
+          {
+           "groupId": "BG003",
+           "value": "12"
+          }
+         ]
+        },
+        {
+         "title": "More than one race",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "1"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Change From Baseline in Overall Spontaneous Bowel Movement (SBM) Frequency Rate (SBMs/Week) During the Study Intervention Period",
+     "description": "An SBM is defined as a BM that occurs in the absence of laxative, enema, or suppository use on the calendar day of the BM or the calendar day before the BM. The caregiver/parent/guardian/legally authorized representative (LAR) will complete the electronic diary (eDiary), providing data for the SBM frequency rate up to the last dose date equivalent to the 4-week SBM frequency rate.",
+     "populationDescription": "The ITT population was used for all efficacy and baseline analyses.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "SBMs/Week",
+     "timeFrame": "Baseline to Week 4",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Open-Label Linaclotide 9 \u00b5g (Part 1)",
+       "description": "Linaclotide capsules, mixed with water (or apple juice or apple sauce) and administered orally, once daily for 4 weeks in Part 1.\n\nLinaclotide: Capsule; oral"
+      },
+      {
+       "id": "OG001",
+       "title": "Double-Blind Placebo (Part 2)",
+       "description": "Participants will receive placebo capsules mixed with water (or apple juice or apple sauce) and administered orally in Part 2 for 4 weeks.\n\nPlacebo: Capsule; oral"
+      },
+      {
+       "id": "OG002",
+       "title": "Double-Blind Linaclotide 9 \u00b5g (Part 2)",
+       "description": "Participants will receive Linaclotide capsules mixed with water (or apple juice or apple sauce) and administered orally in Part 2 for 4 weeks.\n\nLinaclotide: Capsule; oral"
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "7"
+        },
+        {
+         "groupId": "OG001",
+         "value": "6"
+        },
+        {
+         "groupId": "OG002",
+         "value": "6"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Observed by the LAR/Parent/Guardian/Caregiver",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "3.181",
+           "spread": "0.9563"
+          },
+          {
+           "groupId": "OG001",
+           "value": "2.503",
+           "spread": "1.3791"
+          },
+          {
+           "groupId": "OG002",
+           "value": "0.246",
+           "spread": "0.7035"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "All Reported by the LAR/Parent/Guardian/Caregiver",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "3.371",
+           "spread": "0.9858"
+          },
+          {
+           "groupId": "OG001",
+           "value": "2.577",
+           "spread": "1.4293"
+          },
+          {
+           "groupId": "OG002",
+           "value": "0.895",
+           "spread": "1.1475"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "PRIMARY",
+     "title": "Change From Baseline in Stool Consistency (Bristol Stool Form Scale) During the Study Intervention Period",
+     "description": "The caregiver/parent/guardian/legally authorized representative (LAR) will rate and record in an eDiary the consistency of the stool for each BM using the Bristol Stool Form 7-point scale in which 1=Separate hard lumps, like nuts (hard to pass); 2=Sausage-shaped, but lumpy; 3=Like a sausage but with cracks on its surface; 4=Like a sausage or snake, smooth and soft; 5=Soft blobs with clear cut edges (easy to pass); 6=Fluffy pieces with ragged edges, a mushy stool; and 7=Watery, no solid pieces, entirely liquid.",
+     "populationDescription": "The ITT population was used for all efficacy and baseline analyses.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "units on a scale",
+     "timeFrame": "Baseline to Week 4",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Open-Label Linaclotide 9 \u00b5g (Part 1)",
+       "description": "Linaclotide capsules, mixed with water (or apple juice or apple sauce) and administered orally, once daily for 4 weeks in Part 1.\n\nLinaclotide: Capsule; oral"
+      },
+      {
+       "id": "OG001",
+       "title": "Double-Blind Placebo (Part 2)",
+       "description": "Participants will receive placebo capsules mixed with water (or apple juice or apple sauce) and administered orally in Part 2 for 4 weeks.\n\nPlacebo: Capsule; oral"
+      },
+      {
+       "id": "OG002",
+       "title": "Double-Blind Linaclotide 9 \u00b5g (Part 2)",
+       "description": "Participants will receive Linaclotide capsules mixed with water (or apple juice or apple sauce) and administered orally in Part 2 for 4 weeks.\n\nLinaclotide: Capsule; oral"
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "7"
+        },
+        {
+         "groupId": "OG001",
+         "value": "6"
+        },
+        {
+         "groupId": "OG002",
+         "value": "6"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.845",
+           "spread": "2.1137"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.062",
+           "spread": "0.8043"
+          },
+          {
+           "groupId": "OG002",
+           "value": "1.201",
+           "spread": "1.0192"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "PRIMARY",
+     "title": "Change From Baseline in Straining During the Study Intervention Period",
+     "description": "Straining for each LAR/parent/guardian/caregiver-observed BM the child passes was collected daily in the eDiary device, using a 4-point scale (0 = No, not at all; 1 = Yes, a little; 2 = Yes, a lot; 3 = I don't know) based on two questions (did he/she grunt or make a face like he/she was straining). Lower value represents a better outcome and \"I don't know\" is considered as a missing response. The subject's average straining score for each caregiver-observed BM was derived based on the average of non-missing responses of the two straining questions. The participant's straining score in the 4-week Study Intervention Period was the average of the non-missing average straining scores from all caregiver-observed SBMs during the 4-week Study Intervention Period. If a subject had no caregiver-observed SBMs at baseline, then the baseline straining score reported by the caregiver was missing and, therefore, that subject was not included in the change from baseline straining analysis.",
+     "populationDescription": "The ITT population was used for all efficacy and baseline analyses.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "score on a scale",
+     "timeFrame": "Baseline to Week 4",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Open-Label Linaclotide 9 \u00b5g (Part 1)",
+       "description": "Linaclotide capsules, mixed with water (or apple juice or apple sauce) and administered orally, once daily for 4 weeks in Part 1.\n\nLinaclotide: Capsule; oral"
+      },
+      {
+       "id": "OG001",
+       "title": "Double-Blind Placebo (Part 2)",
+       "description": "Participants will receive placebo capsules mixed with water (or apple juice or apple sauce) and administered orally in Part 2 for 4 weeks.\n\nPlacebo: Capsule; oral"
+      },
+      {
+       "id": "OG002",
+       "title": "Double-Blind Linaclotide 9 \u00b5g (Part 2)",
+       "description": "Participants will receive Linaclotide capsules mixed with water (or apple juice or apple sauce) and administered orally in Part 2 for 4 weeks.\n\nLinaclotide: Capsule; oral"
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "7"
+        },
+        {
+         "groupId": "OG001",
+         "value": "6"
+        },
+        {
+         "groupId": "OG002",
+         "value": "6"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-1.087",
+           "spread": "0.6511"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-0.821",
+           "spread": "0.9659"
+          },
+          {
+           "groupId": "OG002",
+           "value": "-0.561",
+           "spread": "0.3779"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "PRIMARY",
+     "title": "Number of Participants With Adverse Events (AEs)",
+     "description": "An adverse event (AE) is defined as any untoward medical occurrence in a patient or clinical investigation participant administered a pharmaceutical product which does not necessarily have a causal relationship with this treatment. The investigator assesses the relationship of each event to the use of study.",
+     "populationDescription": "The SA analysis population was used for safety analyses.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "participants",
+     "timeFrame": "Up to Week 5",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Open-Label Linaclotide 9 \u00b5g (Part 1)",
+       "description": "Linaclotide capsules, mixed with water (or apple juice or apple sauce) and administered orally, once daily for 4 weeks in Part 1.\n\nLinaclotide: Capsule; oral"
+      },
+      {
+       "id": "OG001",
+       "title": "Double-Blind Placebo (Part 2)",
+       "description": "Participants will receive placebo capsules mixed with water (or apple juice or apple sauce) and administered orally in Part 2 for 4 weeks.\n\nPlacebo: Capsule; oral"
+      },
+      {
+       "id": "OG002",
+       "title": "Double-Blind Linaclotide 9 \u00b5g (Part 2)",
+       "description": "Participants will receive Linaclotide capsules mixed with water (or apple juice or apple sauce) and administered orally in Part 2 for 4 weeks.\n\nLinaclotide: Capsule; oral"
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "7"
+        },
+        {
+         "groupId": "OG001",
+         "value": "6"
+        },
+        {
+         "groupId": "OG002",
+         "value": "6"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "3"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1"
+          },
+          {
+           "groupId": "OG002",
+           "value": "3"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "adverseEventsModule": {
+   "frequencyThreshold": "2",
+   "timeFrame": "All-cause mortality and adverse event tables include events reported from the time of informed consent to the end of the study. The median time on follow-up was 72.5, 76.5, and 77 days for Double-Blind Placebo, Double-Blind Linaclotide 9 \u00b5g (Part 2), and Open-Label Linaclotide 9 \u00b5g (Part 1), respectively.",
+   "eventGroups": [
+    {
+     "id": "EG000",
+     "title": "Double-Blind Placebo (Part 2)",
+     "description": "Participants will receive placebo capsules mixed with water (or apple juice/apple sauce) and administered orally in Part 2 for 4 weeks.\n\nPlacebo: Capsule; oral",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 6,
+     "seriousNumAffected": 0,
+     "seriousNumAtRisk": 6,
+     "otherNumAffected": 1,
+     "otherNumAtRisk": 6
+    },
+    {
+     "id": "EG001",
+     "title": "Double-Blind Linaclotide 9 \u00b5g (Part 2)",
+     "description": "Participants will receive Linaclotide capsules mixed with water (or apple juice/apple sauce) and administered orally in Part 2 for 4 weeks.\n\nLinaclotide: Capsule; oral",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 6,
+     "seriousNumAffected": 0,
+     "seriousNumAtRisk": 6,
+     "otherNumAffected": 3,
+     "otherNumAtRisk": 6
+    },
+    {
+     "id": "EG002",
+     "title": "Open-Label Linaclotide 9 \u00b5g (Part 1)",
+     "description": "Linaclotide capsules, mixed with water (or apple juice/apple sauce) and administered orally, once daily for 4 weeks in Part 1.\n\nLinaclotide: Capsule; oral",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 7,
+     "seriousNumAffected": 0,
+     "seriousNumAtRisk": 7,
+     "otherNumAffected": 3,
+     "otherNumAtRisk": 7
+    }
+   ],
+   "otherEvents": [
+    {
+     "term": "DIARRHOEA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "CONJUNCTIVITIS VIRAL",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "INFLUENZA",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "OTITIS MEDIA ACUTE",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "VIRAL INFECTION",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "ALANINE AMINOTRANSFERASE INCREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "ASPARTATE AMINOTRANSFERASE INCREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "BLOOD ALKALINE PHOSPHATASE INCREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "COUGH",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "RASH",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "RASH ERYTHEMATOUS",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      }
+     ]
+    }
+   ]
+  },
+  "moreInfoModule": {
+   "certainAgreement": {
+    "piSponsorEmployee": false,
+    "restrictiveAgreement": false
+   },
+   "pointOfContact": {
+    "title": "ABBVIE CALL CENTER",
+    "organization": "AbbVie",
+    "email": "abbvieclinicaltrials@abbvie.com",
+    "phone": "844-663-3742"
+   }
+  }
+ },
+ "documentSection": {
+  "largeDocumentModule": {
+   "largeDocs": [
+    {
+     "typeAbbrev": "Prot",
+     "hasProtocol": true,
+     "hasSap": false,
+     "hasIcf": false,
+     "label": "Study Protocol",
+     "date": "2024-11-25",
+     "uploadDate": "2025-12-03T12:30",
+     "filename": "Prot_000.pdf",
+     "size": 4074148
+    },
+    {
+     "typeAbbrev": "SAP",
+     "hasProtocol": false,
+     "hasSap": true,
+     "hasIcf": false,
+     "label": "Statistical Analysis Plan",
+     "date": "2023-05-17",
+     "uploadDate": "2025-12-03T12:31",
+     "filename": "SAP_001.pdf",
+     "size": 462661
+    }
+   ]
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-02",
+   "submissionTracking": {
+    "firstMcpInfo": {
+     "postDateStruct": {
+      "date": "2025-12-18",
+      "type": "ACTUAL"
+     }
+    }
+   }
+  },
+  "interventionBrowseModule": {
+   "meshes": [
+    {
+     "id": "C523483",
+     "term": "linaclotide"
+    }
+   ]
+  }
+ },
+ "hasResults": true
+}

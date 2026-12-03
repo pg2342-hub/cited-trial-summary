@@ -1,0 +1,5480 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT05248867",
+   "orgStudyIdInfo": {
+    "id": "M21-500"
+   },
+   "secondaryIdInfos": [
+    {
+     "id": "2021-003667-10",
+     "type": "EUDRACT_NUMBER"
+    }
+   ],
+   "organization": {
+    "fullName": "AbbVie",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "A Study to Assess Adverse Events and Change in Disease Activity of Intramuscular AGN-151586 Injection in Adult Participants With Glabellar Lines",
+   "officialTitle": "A Phase 3, Multicenter Study to Evaluate the Safety and Efficacy of AGN-151586 for the Treatment of Glabellar Lines"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2024-04",
+   "overallStatus": "COMPLETED",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2022-03-16",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2023-03-17",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2023-03-17",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2022-02-14",
+   "studyFirstSubmitQcDate": "2022-02-14",
+   "studyFirstPostDateStruct": {
+    "date": "2022-02-21",
+    "type": "ACTUAL"
+   },
+   "resultsFirstSubmitDate": "2024-03-11",
+   "resultsFirstSubmitQcDate": "2024-04-29",
+   "resultsFirstPostDateStruct": {
+    "date": "2024-05-24",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2024-04-29",
+   "lastUpdatePostDateStruct": {
+    "date": "2024-05-24",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "AbbVie",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": false,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false,
+   "isUsExport": true
+  },
+  "descriptionModule": {
+   "briefSummary": "Facial lines that develop from repeated facial expression, such as glabellar lines (GL), are typically treated by selectively weakening specific muscles with small quantities of botulinum toxin. AGN-151586 is an investigational product being developed for the treatment of GL. The purpose of this study was to evaluate the safety and efficacy of AGN-151586 for the treatment of GL in participants with moderate to severe GL.\n\nThis was a 12-week study in which eligible subjects were enrolled into the study containing 2 treatment periods, double-blind period and open-label period. Participants were randomly assigned to receive AGN-151586 or placebo. There was 1 in a 4 chance that participants would receive placebo. Around 600 adult participants with moderate to severe GL were to be enrolled in the study in approximately 38 sites across the world.\n\nParticipants received either AGN-151586 or Placebo administered as 5 intramuscular injections to the glabellar complex on Day 1. Participants meeting retreatment criteria may have received an open-label treatment of AGN-151586 during the study.\n\nParticipants attended regular visits during the study at a study site. The effect of the treatment was checked by medical assessments, blood tests, telephone calls, questionnaires and checking for side effects."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Glabellar Lines"
+   ],
+   "keywords": [
+    "Glabellar Lines",
+    "AGN-151586"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE3"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "DOUBLE",
+     "whoMasked": [
+      "PARTICIPANT",
+      "INVESTIGATOR"
+     ]
+    }
+   },
+   "enrollmentInfo": {
+    "count": 638,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "Placebo",
+     "type": "PLACEBO_COMPARATOR",
+     "description": "Participants received 5 intramuscular injections of placebo in the glabellar complex on Day 1. Based on meeting the retreatment criteria, the participants may have also received 1 open-label treatment of AGN-151586 on Day 43.",
+     "interventionNames": [
+      "Drug: Placebo",
+      "Drug: AGN-151586"
+     ]
+    },
+    {
+     "label": "AGN-151586",
+     "type": "EXPERIMENTAL",
+     "description": "Participants received 5 intramuscular injections of AGN-151586 in the glabellar complex on Day 1. Based on meeting the retreatment criteria, participants may also have received 1 open-label treatment of AGN-151586 on Day 43.",
+     "interventionNames": [
+      "Drug: AGN-151586"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "Placebo",
+     "description": "Placebo solution for injection",
+     "armGroupLabels": [
+      "Placebo"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "AGN-151586",
+     "description": "AGN-151586 solution for injection",
+     "armGroupLabels": [
+      "AGN-151586",
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Percentage of Participants With a Grade 0 or 1 and a \u2265 2-grade Improvement From Baseline on the FWS According to Both Investigator and Subject Assessments of Glabellar Lines (GL) Severity at Maximum Frown at Day 7 [US FDA]",
+     "description": "\\[Primary endpoint for the United States FDA\\] Percentage of participants achieving a Grade 0 or 1 (none or mild) and a \u2265 2-grade improvement from Baseline on the Facial Wrinkle Scale (FWS) according to both investigator and participant assessments of glabellar lines (GL) severity at maximum frown at Day 7 are reported. Assessments were performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity. Percentages are rounded off to nearest single decimal.",
+     "timeFrame": "Baseline, Day 7 (Double-blind period)"
+    },
+    {
+     "measure": "Percentage of Participants With a \u2265 2-grade Improvement From Baseline on the FWS According to Participant Assessment of Glabellar Lines (GL) Severity at Maximum Frown at Day 7 [European Union Regulatory Agencies]",
+     "description": "\\[Primary endpoint for European Union regulatory agencies\\] Percentage of participants with a \u2265 2-grade improvement from Baseline on the Facial Wrinkle Scale (FWS) according to participant assessment of glabellar lines (GL) severity at maximum frown at Day 7 are reported. Assessments were performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity. Percentages are rounded off to nearest single decimal.",
+     "timeFrame": "Baseline, Day 7 (Double-blind period)"
+    },
+    {
+     "measure": "Percentage of Participants With a \u2265 2-grade Improvement From Baseline on the FWS According to Investigator Assessment of Glabellar Lines (GL) Severity at Maximum Frown at Day 7 [European Union Regulatory Agencies]",
+     "description": "\\[Primary endpoint for European Union regulatory agencies\\] Percentage of participants with a \u2265 2-grade improvement from Baseline on the Facial Wrinkle Scale (FWS) according to investigator assessment of glabellar lines (GL) severity at maximum frown at Day 7 are reported. Assessments were performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity. Percentages are rounded off to nearest single decimal.",
+     "timeFrame": "Baseline, Day 7 (Double-blind Period)"
+    },
+    {
+     "measure": "Number of Participants With Adverse Events",
+     "description": "An adverse event (AE) is defined as any untoward medical occurrence in a patient or clinical investigation participant administered a pharmaceutical product which does not necessarily have a causal relationship with this treatment. The investigator assesses the relationship of each event to the use of study drug. A serious adverse event (SAE) is an event that results in death, is life-threatening, requires or prolongs hospitalization, results in a congenital anomaly, persistent or significant disability/incapacity or is an important medical event that, based on medical judgment, may jeopardize the participant and may require medical or surgical intervention to prevent any of the outcomes listed above.",
+     "timeFrame": "From time of informed consent to end of study; median time on follow-up was 85 days for Double-blind Placebo, AGN-151586, Open-label Placebo/AGN-151586 and AGN-151586/AGN-151586 groups, 50 days for Placebo/None group, and 53 days for AGN-151586/None group"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Percentage of Participants With a Grade 0 or 1 and a \u2265 2-grade Improvement From Baseline on the FWS According to Both Investigator and Participant Assessments of Glabellar Lines (GL) Severity at Maximum Frown Over Time [US FDA]",
+     "description": "\\[Secondary endpoint for the United States FDA\\] Percentage of participants achieving a Grade 0 or 1 (none or mild) and a \u2265 2-grade improvement from Baseline on the Facial Wrinkle Scale (FWS) according to both investigator and participant assessments of glabellar lines (GL) severity at maximum frown over time are reported. Assessments were performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity. Percentages are rounded off to nearest single decimal.",
+     "timeFrame": "Baseline, Hours 8, 12, 24, 36, and 48, Days 7, 14, 21, 28, 35, and 43 (Double-blind Period)"
+    },
+    {
+     "measure": "Percentage of Participants With a Grade 0 or 1 and a \u2265 2-grade Improvement From Baseline on the FWS According to Investigator Assessment of Glabellar Lines (GL) Severity at Maximum Frown Over Time [US FDA]",
+     "description": "\\[Secondary endpoint for the United States FDA\\] Percentage of participants with a Grade 0 or 1 (none or mild) and at least a 2-grade improvement from Baseline on the Facial Wrinkle Scale (FWS) according to investigator assessment of glabellar lines (GL) severity at maximum frown over time are reported. Assessments were performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity. Percentages are rounded off to nearest single decimal.",
+     "timeFrame": "Baseline, Hours 8, 12, 24, 36, and 48, Days 7, 14, 21, 28, 35, and 43 (Double-blind Period)"
+    },
+    {
+     "measure": "Percentage of Participants With a Grade 0 or 1 and a \u2265 2-grade Improvement From Baseline on the FWS According to Participant Assessment of Glabellar Lines (GL) Severity at Maximum Frown Over Time [US FDA]",
+     "description": "\\[Secondary endpoint for the United States FDA\\] Percentage of participants with a Grade 0 or 1 (none or mild) and at least a 2-grade improvement from Baseline on the Facial Wrinkle Scale (FWS) according to participant assessment of glabellar lines (GL) severity at maximum frown over time are reported. Assessments were performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity. Percentages are rounded off to nearest single decimal.",
+     "timeFrame": "Baseline, Hours 8, 12, 24, 36, and 48, Days 7, 14, 21, 28, 35, and 43 (Double-blind Period)"
+    },
+    {
+     "measure": "Percentage of Participants With Achievement of Mostly Satisfied or Very Satisfied on the Facial Lines Satisfaction Questionnaire (FLSQ) Follow-up Version Item 5 (Overall Satisfaction) for GL at Day 7 [US FDA]",
+     "description": "\\[Secondary endpoint for the United States FDA\\] The FLSQ is a validated measure that assesses treatment expectations, treatment satisfaction, and psychosocial impact of GL from the participant perspective. Participants assessed their overall satisfaction with their glabellar lines using a 5-point verbal descriptor scale (VDS): very dissatisfied, mostly dissatisfied, neither dissatisfied nor satisfied, mostly satisfied, and very satisfied. The percentage of participants mostly satisfied or very satisfied is reported. Percentages are rounded off to nearest single decimal.",
+     "timeFrame": "Day 7 (Double-blind Period)"
+    },
+    {
+     "measure": "Percentage of Participants With Achievement of Mostly Satisfied or Very Satisfied on the Facial Lines Satisfaction Questionnaire (FLSQ) Follow-up Version Item 5 (Overall Satisfaction) for GL at Hour 24 [United States FDA]",
+     "description": "\\[Secondary endpoint for the United States FDA\\] The FLSQ is a validated measure that assesses treatment expectations, treatment satisfaction, and psychosocial impact of GL from the participant perspective. Participants assessed their overall satisfaction with their glabellar lines using a 5-point verbal descriptor scale (VDS): very dissatisfied, mostly dissatisfied, neither dissatisfied nor satisfied, mostly satisfied, and very satisfied. The percentage of participants mostly satisfied or very satisfied is reported. Percentages are rounded off to nearest single decimal.",
+     "timeFrame": "Hour 24 (Double-blind Period)"
+    },
+    {
+     "measure": "Percentage of Participants With Achievement of Mostly Satisfied or Very Satisfied on the Facial Lines Satisfaction Questionnaire (FLSQ) Follow-up Version Item 4 (Natural Look) for GL at Day 7 [US FDA]",
+     "description": "\\[Secondary endpoint for the United States FDA\\] The FLSQ is a validated measure that assesses treatment expectations, treatment satisfaction, and psychosocial impact of GL from the participant perspective. Participants assessed their satisfaction with natural look using a 5-point verbal descriptor scale (VDS): very dissatisfied, mostly dissatisfied, neither dissatisfied nor satisfied, mostly satisfied, and very satisfied. The percentage of participants mostly satisfied or very satisfied is reported. Percentages are rounded off to nearest single decimal.",
+     "timeFrame": "Day 7 (Double-blind Period)"
+    },
+    {
+     "measure": "Percentage of Participants With a \u2265 20-point Improvement From Baseline in FLO-11 Total Scores for GL at Day 7 [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] The Facial Lines Outcomes (FLO-11) Questionnaire is an 11-item validated measure that assesses appearance-related psychological impacts of glabellar lines (GL) from the participant's perspective. Items 1-10 are assessed on an 11-point numeric rating scale that ranges from 0 (Not at all) to 10 (Very much), with higher scores indicating negative impact. Item 11 is scored in the reverse direction. Percentages are rounded off to nearest single decimal.",
+     "timeFrame": "Baseline, Day 7 (Double-blind Period)"
+    },
+    {
+     "measure": "Percentage of Participants With a \u2265 2-grade Improvement From Baseline on the FWS According to Participant Assessment of GL Severity at Maximum Frown at Hour 24 [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] Percentage of participants with a \u2265 2-grade improvement from Baseline on the Facial Wrinkle Scale (FWS) according to participant assessment of glabellar lines (GL) severity at maximum frown at Hour 24 are reported. Assessments were performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity. Percentages are rounded off to nearest single decimal.",
+     "timeFrame": "Baseline, Hour 24 (Double-blind Period)"
+    },
+    {
+     "measure": "Percentage of Participants With a \u2265 2-grade Improvement From Baseline on the FWS According to Investigator Assessment of GL Severity at Maximum Frown at Hour 24 [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] Percentage of participants with a \u2265 2-grade improvement from Baseline on the Facial Wrinkle Scale (FWS) according to investigator assessment of glabellar lines (GL) severity at maximum frown at Hour 24 during the Double-Blind Period are reported. Assessments were performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity. Percentages are rounded off to nearest single decimal.",
+     "timeFrame": "Baseline, Hour 24 (Double-blind Period)"
+    },
+    {
+     "measure": "Percentage of Participants With a \u2265 1-grade Improvement From Baseline on FWS According to Participant Assessment of GL Severity at Maximum Frown at Hour 24 [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] Percentage of participants with a \u2265 1-grade improvement from Baseline on the Facial Wrinkle Scale (FWS) according to participant assessment of glabellar lines (GL) severity at maximum frown at Hour 24 are reported. Assessments were performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity. Percentages are rounded off to nearest single decimal.",
+     "timeFrame": "Baseline, Hour 24 (Double-blind Period)"
+    },
+    {
+     "measure": "Percentage of Participants With a \u2265 1-grade Improvement From Baseline on FWS According to Investigator Assessment of GL Severity at Maximum Frown at Hour 24 [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] Percentage of participants with a \u2265 1-grade improvement from Baseline on the Facial Wrinkle Scale (FWS) according to investigator assessment of glabellar lines (GL) severity at maximum frown at Hour 24 are reported. Assessments were performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity. Percentages are rounded off to nearest single decimal.",
+     "timeFrame": "Baseline, Hour 24 (Double-blind Period)"
+    },
+    {
+     "measure": "Percentage of Participants With Achievement of Mostly Satisfied or Very Satisfied on the Facial Lines Satisfaction Questionnaire (FLSQ) Follow-up Version Item 5 (Overall Satisfaction) for GL at Hour 24 [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] The FLSQ is a validated measure that assesses treatment expectations, treatment satisfaction, and psychosocial impact of GL from the participant perspective. Participants assessed their overall satisfaction with their glabellar lines using a 5-point verbal descriptor scale (VDS): very dissatisfied, mostly dissatisfied, neither dissatisfied nor satisfied, mostly satisfied, and very satisfied. The percentage of participants mostly satisfied or very satisfied is reported. Percentages are rounded off to nearest single decimal.",
+     "timeFrame": "Hour 24 (Double-blind Period)"
+    },
+    {
+     "measure": "Percentage of Participants With Achievement of Mostly Satisfied or Very Satisfied on the Facial Lines Satisfaction Questionnaire (FLSQ) Follow-up Version Item 4 (Natural Look) for GL at Day 7 [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] The FLSQ is a validated measure that assesses treatment expectations, treatment satisfaction, and psychosocial impact of GL from the participant perspective. Participants assessed their satisfaction with natural look using a 5-point verbal descriptor scale (VDS): very dissatisfied, mostly dissatisfied, neither dissatisfied nor satisfied, mostly satisfied, and very satisfied. The percentage of participants mostly satisfied or very satisfied is reported. Percentages are rounded off to nearest single decimal.",
+     "timeFrame": "Day 7 (Double-blind Period)"
+    },
+    {
+     "measure": "Time to the First \u2265 1-grade Improvement From Baseline on the FWS According to Participant Assessment of GL Severity at Maximum Frown [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] Time to the first \u2265 1-grade improvement from Baseline on the Facial Wrinkle Scale (FWS) according to participant assessment of glabellar lines (GL) severity at maximum frown is reported. Assessments were performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity. For those who did not improve at least 1 grade from Baseline, censoring occurred at the latest visit during the treatment period for which FWS data were available.",
+     "timeFrame": "From Baseline to Day 43 (Double-blind Period)"
+    },
+    {
+     "measure": "Time to the First \u22651-grade Improvement From Baseline on the FWS According to Investigator Assessment of GL Severity at Maximum Frown [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] Time to the first \u22651-grade improvement from Baseline on the Facial Wrinkle Scale (FWS) according to investigator assessment of glabellar lines (GL) severity at maximum frown is reported. Assessments were performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity. For those who did not improve at least 1 grade from Baseline, censoring occurred at the latest visit during the treatment period for which FWS data were available.",
+     "timeFrame": "From Baseline to Day 43 (Double-blind Period)"
+    },
+    {
+     "measure": "Percentage of Participants With \u22652-grade Improvement From Baseline on the FWS According to Participant Assessment of GL Severity at Maximum Frown Over Time [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] Percentage of participants with at least a 2-grade improvement from Baseline on the Facial Wrinkle Scale (FWS) according to participant assessment of glabellar lines (GL) severity at maximum frown over time are reported. Assessments were performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity. Percentages are rounded off to nearest single decimal.",
+     "timeFrame": "Baseline, Hours 8, 12, 24, 36, and 48, Days 7, 14, 21, 28, 35, and 43 (Double-blind period)"
+    },
+    {
+     "measure": "Percentage of Participants With \u22652-grade Improvement From Baseline on the FWS According to Investigator Assessment of GL Severity at Maximum Frown Over Time [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] Percentage of participants with at least a 2-grade improvement from Baseline on the Facial Wrinkle Scale (FWS) according to investigator assessment of glabellar lines (GL) severity at maximum frown over time are reported. Assessments were performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity. Percentages are rounded off to nearest single decimal.",
+     "timeFrame": "Baseline, Hours 8, 12, 24, 36, and 48, Days 7, 14, 21, 28, 35, and 43 (Double-blind period)"
+    },
+    {
+     "measure": "Time to Return to Baseline FWS According to Participant Assessment of FWS at Maximum Frown After Achieving Responder Definition on Day 7 [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] Time to return to Baseline (Baseline criterion of Moderate or Severe) on the Facial Wrinkle Scale (FWS) according to participant assessment of FWS at maximum frown after achieving responder definition on Day 7 is reported. Responder definition was a rating of None or Mild on the FWS. Assessments were performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity. For those who maintained their response, censoring occurred at the latest visit during the treatment period for which FWS was available.",
+     "timeFrame": "From Baseline to Day 43 (Double-blind Period)"
+    },
+    {
+     "measure": "Time to Return to Baseline FWS According to Investigator Assessment of FWS at Maximum Frown After Achieving Responder Definition on Day 7 [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] Time to return to Baseline (Baseline criterion of Moderate or Severe) on the Facial Wrinkle Scale (FWS) according to investigator assessment of FWS at maximum frown after achieving responder definition on Day 7 is reported. Responder definition was a rating of None or Mild on the FWS. Assessments were performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity. For those who maintained their response, censoring occurred at the latest visit during the treatment period for which FWS was available.",
+     "timeFrame": "From Baseline to Day 43 (Double-blind Period)"
+    },
+    {
+     "measure": "Percentage of Participants With Achievement of Mostly Satisfied or Very Satisfied on the Facial Lines Satisfaction Questionnaire (FLSQ) Follow-up Version Item 5 (Overall Satisfaction) for GL Over Time [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] The FLSQ is a validated measure that assesses treatment expectations, treatment satisfaction, and psychosocial impact of GL from the participant perspective. Participants assessed their overall satisfaction with their glabellar lines using a 5-point verbal descriptor scale (VDS): very dissatisfied, mostly dissatisfied, neither dissatisfied nor satisfied, mostly satisfied, and very satisfied. The percentage of participants mostly satisfied or very satisfied is reported. Percentages are rounded off to nearest single decimal.",
+     "timeFrame": "Baseline, Hours 8, 24, and 48, Days 7, 14, 21, 28, 35, and 43 (Double-blind Period)"
+    },
+    {
+     "measure": "Percentage of Participants With a \u2265 4-point Improvement From Baseline in FLO-11 Item 10 (Look Angry) for GL at Day 7 [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] The Facial Lines Outcomes (FLO-11) Questionnaire is an 11-item validated measure that assesses appearance-related psychological impacts of glabellar lines (GL) from the participant's perspective. Items 1-10 are assessed on an 11-point numeric rating scale that ranges from 0 (Not at all) to 10 (Very much), with higher scores indicating negative impact. Item 11 is scored in the reverse direction. Participants answered FLO-11 Item 10 (Look Angry). Percentages are rounded off to nearest single decimal.",
+     "timeFrame": "Baseline, Day 7 (Double-blind Period)"
+    },
+    {
+     "measure": "Percentage of Participants With a \u2265 4-point Improvement From Baseline in FLO-11 Item 5 (Look Less Attractive) for GL at Day 7 [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] The Facial Lines Outcomes (FLO-11) Questionnaire is an 11-item validated measure that assesses appearance-related psychological impacts of glabellar lines (GL) from the participant's perspective. Items 1-10 are assessed on an 11-point numeric rating scale that ranges from 0 (Not at all) to 10 (Very much), with higher scores indicating negative impact. Item 11 is scored in the reverse direction. Participants answered FLO-11 Item 5 (Look Less Attractive). Percentages are rounded off to nearest single decimal.",
+     "timeFrame": "Baseline, Day 7 (Double-blind Period)"
+    },
+    {
+     "measure": "Mean Global Assessment of Change in Glabellar Lines (GAC-GL) at Maximum Frown Over Time [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] The GAC-GL Questionnaire assesses the appearance of the participant's GL \"now\" in comparison with their perspective before treatment. Participants assessed the change in their glabellar lines at maximum frown using a 7-point verbal descriptor scale (VDS): very much improved, much improved, minimally improved, no change, minimally worse, much worse, and very much worse, ranging from 3 to -3. Positive changes indicate improvement, 0 no change, and negative changes indicate worsening.",
+     "timeFrame": "Hours 24 and 48, Days 7, 14, 21, 28, 35, and 43 (Double-blind Period)"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n* Participants must be able to accurately assess their facial lines without the use of eyeglasses (contact lens use is acceptable).\n* Participant must have moderate or severe Glabellar Lines at maximum frown as assessed by both the investigator and participant using the Facial Wrinkle Scale (FWS) at Screening and Baseline Day 1 visit.\n\nExclusion Criteria:\n\n* Uncontrolled systemic disease.\n* Presence or history of any medical condition that may place the participant at increased risk following exposure to AGN-151586 or interfere with the study evaluation, including:\n\n  * Diagnosed myasthenia gravis, Lambert-Eaton syndrome, amyotrophic lateral sclerosis, or any other significant disease that might interfere with neuromuscular function\n  * History of facial nerve palsy\n  * Infection or dermatological condition at the treatment injection sites\n  * Marked facial asymmetry, dermatochalasis, deep dermal scarring, excessively thick sebaceous skin, excessively photodamaged skin, or the inability to substantially lessen facial lines even by physically spreading them apart\n  * Any eyebrow or eyelid ptosis at screening or Baseline Day 1 visit as determined by the investigator\n* History of known immunization to any botulinum neurotoxin serotype.\n* Participants who have reported use of any botulinum neurotoxin of any serotype (including any investigational botulinum neurotoxin product) for aesthetic treatment within the last 6 months prior to Baseline (Day 1 of treatment) and for therapeutic treatment within the last 12 months prior to study drug administration.\n* Tattoos, jewelry, or clothing which obscure the glabellar area and cannot be removed.\n* Anticipated need for surgery or overnight hospitalization during the study.\n* History of surgical procedures on forehead and/or periorbital areas or affecting these areas including any lifting procedure (e.g., rhinoplasty, facial lift, suture lift, thread lift, brow lift, eyelid and/or eyebrow surgery).\n* History of periorbital, mid-facial, or upper-facial treatment with semi-permanent or permanent soft tissue fillers (e.g., poly-L-lactic acid, polyalkylimide, polymethylmethacrylate, polytetrafluoroethylene, and silicone), synthetic implantation and/or autologous fat transplantation.\n* Known active severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) infection.\n* Female participant who is pregnant or breastfeeding, and is considering becoming pregnant or donating eggs during the study or for approximately 30 days after the last dose of study drug or until the end of study, whichever is longer.\n* Participant who has been treated with any investigational drug within 30 days or 5 half-lives of the drug (whichever is longer) prior to the first dose of study drug or is currently enrolled in another clinical study or was previously enrolled in this study.\n* Anticipated need for treatment with botulinum neurotoxin of any serotype for any reason during the study (other than study drug).",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "18 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "overallOfficials": [
+    {
+     "name": "ALLERGAN INC.",
+     "affiliation": "Allergan",
+     "role": "STUDY_DIRECTOR"
+    }
+   ],
+   "locations": [
+    {
+     "facility": "Total Skin and Beauty Derm Ctr /ID# 232378",
+     "city": "Birmingham",
+     "state": "Alabama",
+     "zip": "35205",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.52066,
+      "lon": -86.80249
+     }
+    },
+    {
+     "facility": "Clinical Testing of Beverly Hills /ID# 233195",
+     "city": "Encino",
+     "state": "California",
+     "zip": "91436-2124",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.15917,
+      "lon": -118.50119
+     }
+    },
+    {
+     "facility": "Westside Aesthetics /ID# 232443",
+     "city": "Los Angeles",
+     "state": "California",
+     "zip": "90025-1708",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.05223,
+      "lon": -118.24368
+     }
+    },
+    {
+     "facility": "The Research Center at The Maas Clinic /ID# 241262",
+     "city": "San Francisco",
+     "state": "California",
+     "zip": "94115-1809",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.77493,
+      "lon": -122.41942
+     }
+    },
+    {
+     "facility": "Center for Dermatology and Dermatologic Surgery /ID# 232315",
+     "city": "Washington D.C.",
+     "state": "District of Columbia",
+     "zip": "20037-1445",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.89511,
+      "lon": -77.03637
+     }
+    },
+    {
+     "facility": "Steven Fagien MD Aesthetic Eyelid Plastic Surgery /ID# 232439",
+     "city": "Boca Raton",
+     "state": "Florida",
+     "zip": "33431-6465",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.35869,
+      "lon": -80.0831
+     }
+    },
+    {
+     "facility": "Dermatology Clinic & Cosmetic Center /ID# 244295",
+     "city": "Baton Rouge",
+     "state": "Louisiana",
+     "zip": "70808-4691",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.44332,
+      "lon": -91.18747
+     }
+    },
+    {
+     "facility": "Delricht Research /ID# 241253",
+     "city": "New Orleans",
+     "state": "Louisiana",
+     "zip": "70115",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.95465,
+      "lon": -90.07507
+     }
+    },
+    {
+     "facility": "Skincare Physicians /ID# 233938",
+     "city": "Chestnut Hill",
+     "state": "Massachusetts",
+     "zip": "02467",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.33065,
+      "lon": -71.16616
+     }
+    },
+    {
+     "facility": "BOYD Beauty Birmingham /ID# 232383",
+     "city": "Birmingham",
+     "state": "Michigan",
+     "zip": "48009-6301",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.5467,
+      "lon": -83.21132
+     }
+    },
+    {
+     "facility": "Skin Search of Rochester Inc. /ID# 232549",
+     "city": "Rochester",
+     "state": "New York",
+     "zip": "14623",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 43.15478,
+      "lon": -77.61556
+     }
+    },
+    {
+     "facility": "Aesthetic Solutions /ID# 232389",
+     "city": "Chapel Hill",
+     "state": "North Carolina",
+     "zip": "27517-9901",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.9132,
+      "lon": -79.05584
+     }
+    },
+    {
+     "facility": "Aventiv Research Dublin /ID# 233936",
+     "city": "Dublin",
+     "state": "Ohio",
+     "zip": "43016",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.09923,
+      "lon": -83.11408
+     }
+    },
+    {
+     "facility": "KGL Skin Study Center, LLC /ID# 233549",
+     "city": "Newtown Square",
+     "state": "Pennsylvania",
+     "zip": "19073-2228",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.98678,
+      "lon": -75.40103
+     }
+    },
+    {
+     "facility": "Nashville Center for Laser and Facial Surgery /ID# 242535",
+     "city": "Nashville",
+     "state": "Tennessee",
+     "zip": "37203-1513",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.16589,
+      "lon": -86.78444
+     }
+    },
+    {
+     "facility": "Westlake Dermatology & Cosmetic Surgery - Westlake /ID# 232410",
+     "city": "Austin",
+     "state": "Texas",
+     "zip": "78746-4720",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.26715,
+      "lon": -97.74306
+     }
+    },
+    {
+     "facility": "Dallas Plastic Surgery Institute /ID# 232328",
+     "city": "Dallas",
+     "state": "Texas",
+     "zip": "75231",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.78306,
+      "lon": -96.80667
+     }
+    },
+    {
+     "facility": "Austin Institute for Clinical Research at SBA Dermatology /ID# 232316",
+     "city": "Houston",
+     "state": "Texas",
+     "zip": "77056-4129",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.76328,
+      "lon": -95.36327
+     }
+    },
+    {
+     "facility": "Beacon Dermatology Inc /ID# 233227",
+     "city": "Calgary",
+     "state": "Alberta",
+     "zip": "T3E 0B2",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 51.05011,
+      "lon": -114.08529
+     }
+    },
+    {
+     "facility": "Alberta DermaSurgery Centre /ID# 241172",
+     "city": "Edmonton",
+     "state": "Alberta",
+     "zip": "T6G 1C3",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 53.55014,
+      "lon": -113.46871
+     }
+    },
+    {
+     "facility": "Dr. Wei Jing Loo Medicine Prof /ID# 241863",
+     "city": "London",
+     "state": "Ontario",
+     "zip": "N6H 5L5",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 42.98339,
+      "lon": -81.23304
+     }
+    },
+    {
+     "facility": "Erevna Innovations Inc. /ID# 239592",
+     "city": "Westmount",
+     "state": "Quebec",
+     "zip": "H3C 1Z3",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 45.48341,
+      "lon": -73.59918
+     }
+    },
+    {
+     "facility": "Studienzentrum Theatiner46 /ID# 241185",
+     "city": "Munich",
+     "state": "Bavaria",
+     "zip": "80333",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 48.13743,
+      "lon": 11.57549
+     }
+    },
+    {
+     "facility": "Rosenpark Research /ID# 232391",
+     "city": "Darmstadt",
+     "state": "Hesse",
+     "zip": "64283",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 49.87167,
+      "lon": 8.65027
+     }
+    },
+    {
+     "facility": "Privatpraxis Dr. Hilton & Partner /ID# 232392",
+     "city": "D\u00fcsseldorf",
+     "state": "North Rhine-Westphalia",
+     "zip": "40212",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.22319,
+      "lon": 6.77927
+     }
+    },
+    {
+     "facility": "Noahklinik GmbH /ID# 241184",
+     "city": "Kassel",
+     "zip": "34117",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.31667,
+      "lon": 9.5
+     }
+    },
+    {
+     "facility": "Hautok and Hautok-cosmetics /ID# 232393",
+     "city": "M\u00fcnchen",
+     "zip": "80333",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.60698,
+      "lon": 13.31243
+     }
+    },
+    {
+     "facility": "Privatpraxis fuer Dermatologie und Aesthetik /ID# 241544",
+     "city": "M\u00fcnchen",
+     "zip": "80539",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.60698,
+      "lon": 13.31243
+     }
+    },
+    {
+     "facility": "MediCorium Zentrum fuer Dermatologie und Aesthetik /ID# 241186",
+     "city": "Oberursel",
+     "zip": "61440",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 50.20731,
+      "lon": 8.57747
+     }
+    },
+    {
+     "facility": "Szegedi Tudomanyegyetem Szent-Gyorgyi Albert Klinikai Kozpont /ID# 244708",
+     "city": "Szeged",
+     "state": "Csongr\u00e1d megye",
+     "zip": "6725",
+     "country": "Hungary",
+     "geoPoint": {
+      "lat": 46.253,
+      "lon": 20.14824
+     }
+    },
+    {
+     "facility": "Derm-Surg Kft. /ID# 244709",
+     "city": "Kaposv\u00e1r",
+     "state": "Somogy County",
+     "zip": "7400",
+     "country": "Hungary",
+     "geoPoint": {
+      "lat": 46.36667,
+      "lon": 17.8
+     }
+    },
+    {
+     "facility": "Derma-B Egeszsegugyi es Szolgaltato Kft. /ID# 244706",
+     "city": "Debrecen",
+     "zip": "4031",
+     "country": "Hungary",
+     "geoPoint": {
+      "lat": 47.53167,
+      "lon": 21.62444
+     }
+    },
+    {
+     "facility": "Pecsi Tudomanyegyetem Klinikai Kozpont /ID# 244707",
+     "city": "P\u00e9cs",
+     "zip": "7624",
+     "country": "Hungary",
+     "geoPoint": {
+      "lat": 46.07617,
+      "lon": 18.22814
+     }
+    },
+    {
+     "facility": "Instytut Zdrowia Dr Boczarska-Jedynak Sp. Z O.O. Sp.K. /Id# 242990",
+     "city": "O\u015bwi\u0119cim",
+     "state": "Lesser Poland Voivodeship",
+     "zip": "32-600",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 50.03437,
+      "lon": 19.21037
+     }
+    },
+    {
+     "facility": "Clinical Research Group Sp. z o.o. /ID# 242988",
+     "city": "Warsaw",
+     "state": "Masovian Voivodeship",
+     "zip": "01-142",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 52.22977,
+      "lon": 21.01178
+     }
+    },
+    {
+     "facility": "High-Med Przychodnia Specjalistyczna /ID# 242973",
+     "city": "Warsaw",
+     "state": "Masovian Voivodeship",
+     "zip": "01-817",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 52.22977,
+      "lon": 21.01178
+     }
+    },
+    {
+     "facility": "Novo-Med Zielinski i Wspolnicy Spolka Jawna /ID# 242986",
+     "city": "Katowice",
+     "state": "Silesian Voivodeship",
+     "zip": "40-650",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 50.2597,
+      "lon": 19.02173
+     }
+    },
+    {
+     "facility": "Dermed Centrum Medyczne Sp. z o.o /ID# 242972",
+     "city": "Lodz",
+     "state": "\u0141\u00f3d\u017a Voivodeship",
+     "zip": "90-265",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 51.77058,
+      "lon": 19.47395
+     }
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "YES",
+   "description": "AbbVie is committed to responsible data sharing regarding the clinical trials we sponsor. This includes access to anonymized, individual and trial-level data (analysis data sets), as well as other information (e.g., protocols, analyses plans, clinical study reports), as long as the trials are not part of an ongoing or planned regulatory submission. This includes requests for clinical trial data for unlicensed products and indications.",
+   "infoTypes": [
+    "STUDY_PROTOCOL",
+    "SAP",
+    "CSR"
+   ],
+   "timeFrame": "For details on when studies are available for sharing visit https://vivli.org/ourmember/abbvie/",
+   "accessCriteria": "Access to this clinical trial data can be requested by any qualified researchers who engage in rigorous independent scientific research, and will be provided following review and approval of a research proposal and statistical analysis plan and execution of a data sharing statement. Data requests can be submitted at any time after approval in the US and/or EU and a primary manuscript is accepted for publication. For more information on the process, or to submit a request, visit the following link https://www.abbvieclinicaltrials.com/hcp/data-sharing/",
+   "url": "https://vivli.org/ourmember/abbvie/"
+  }
+ },
+ "resultsSection": {
+  "participantFlowModule": {
+   "preAssignmentDetails": "A total of 638 participants with moderate to severe glabellar lines (GL) at maximum frown were enrolled and randomized in a 3:1 ratio to receive either AGN-151586 or placebo in the Double-blind Period. For those meeting all the retreatment criteria on Day 43, a single open-label treatment with AGN-151586 was administered on the same day.",
+   "groups": [
+    {
+     "id": "FG000",
+     "title": "Placebo",
+     "description": "Participants received 5 intramuscular injections of placebo in the glabellar complex on Day 1. Based on meeting the retreatment criteria, the participants may have also received 1 open-label treatment of AGN-151586 on Day 43."
+    },
+    {
+     "id": "FG001",
+     "title": "AGN-151586",
+     "description": "Participants received 5 intramuscular injections of AGN-151586 in the glabellar complex on Day 1. Based on meeting the retreatment criteria, participants may also have received 1 open-label treatment of AGN-151586 on Day 43."
+    },
+    {
+     "id": "FG002",
+     "title": "Placebo/None",
+     "description": "Participants received placebo injections during the Double-blind Period but did not meet all the retreatment criteria on Day 43. Participants were followed weekly in the Open-label Period until the Facial Wrinkle Scale (FWS) grades assessed by both investigator and participant returned to moderate or severe (investigator and participant grades did not need to match) before being discontinued from the study after completing either the Early Exit or Study Exit Visit."
+    },
+    {
+     "id": "FG003",
+     "title": "Placebo/AGN-151586",
+     "description": "Participants received placebo injections during the Double-blind Period and met all the retreatment criteria on Day 43. A single open-label treatment with AGN-151586 was administered on Day 43. Participants were followed for approximately 6 weeks (through Day 84)."
+    },
+    {
+     "id": "FG004",
+     "title": "AGN-151586/None",
+     "description": "Participants received AGN-151586 during the Double-blind Period but did not meet all the retreatment criteria on Day 43. Participants were followed weekly in the Open-label Period until the Facial Wrinkle Scale (FWS) grades assessed by both investigator and participant returned to moderate or severe (investigator and participant grades did not need to match) before being discontinued from the study after completing either the Early Exit or Study Exit Visit."
+    },
+    {
+     "id": "FG005",
+     "title": "AGN-151586/AGN-151586",
+     "description": "Participants received AGN-151586 during the Double-blind Period and met all the retreatment criteria on Day 43. An additional open-label treatment with AGN-151586 was administered on Day 43. Participants were followed for approximately 6 weeks (through Day 84)."
+    }
+   ],
+   "periods": [
+    {
+     "title": "Double-blind Period",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "156"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "482"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "148"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "454"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "8"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "28"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "0"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Lost to Follow-up",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "3"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Withdrawal by Subject",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "5"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "14"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Withdrawal by Subject due to Adverse Event",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "3"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Other, not specified",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "3"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "8"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "0"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Open-label Period",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "3"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "145"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "17"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "437"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "143"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "426"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "3"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "2"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "17"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "11"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Withdrawal by Subject",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "3"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "7"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "9"
+        }
+       ]
+      },
+      {
+       "type": "Withdrawal by Subject due to Adverse Event",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Lost to Follow-up",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "5"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "2"
+        }
+       ]
+      },
+      {
+       "type": "COVID-19 Infection",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Other, not specified",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "4"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "0"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "baselineCharacteristicsModule": {
+   "populationDescription": "Intent to Treat Population: all randomized participants, analyzed according to the treatment groups to which they were randomized",
+   "groups": [
+    {
+     "id": "BG000",
+     "title": "Placebo",
+     "description": "Participants received 5 intramuscular injections of placebo in the glabellar complex on Day 1. Based on meeting the retreatment criteria, the participants may have also received 1 open-label treatment of AGN-151586 on Day 43."
+    },
+    {
+     "id": "BG001",
+     "title": "AGN-151586",
+     "description": "Participants received 5 intramuscular injections of AGN-151586 in the glabellar complex on Day 1. Based on meeting the retreatment criteria, participants may also have received 1 open-label treatment of AGN-151586 on Day 43."
+    },
+    {
+     "id": "BG002",
+     "title": "Total",
+     "description": "Total of all reporting groups"
+    }
+   ],
+   "denoms": [
+    {
+     "units": "Participants",
+     "counts": [
+      {
+       "groupId": "BG000",
+       "value": "156"
+      },
+      {
+       "groupId": "BG001",
+       "value": "482"
+      },
+      {
+       "groupId": "BG002",
+       "value": "638"
+      }
+     ]
+    }
+   ],
+   "measures": [
+    {
+     "title": "Age, Continuous",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "years",
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "47.6",
+           "spread": "12.48"
+          },
+          {
+           "groupId": "BG001",
+           "value": "47.1",
+           "spread": "12.75"
+          },
+          {
+           "groupId": "BG002",
+           "value": "47.2",
+           "spread": "12.68"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Sex: Female, Male",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "calculatePct": false,
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Female",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "137"
+          },
+          {
+           "groupId": "BG001",
+           "value": "429"
+          },
+          {
+           "groupId": "BG002",
+           "value": "566"
+          }
+         ]
+        },
+        {
+         "title": "Male",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "19"
+          },
+          {
+           "groupId": "BG001",
+           "value": "53"
+          },
+          {
+           "groupId": "BG002",
+           "value": "72"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ethnicity (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "calculatePct": false,
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "14"
+          },
+          {
+           "groupId": "BG001",
+           "value": "49"
+          },
+          {
+           "groupId": "BG002",
+           "value": "63"
+          }
+         ]
+        },
+        {
+         "title": "Not Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "142"
+          },
+          {
+           "groupId": "BG001",
+           "value": "433"
+          },
+          {
+           "groupId": "BG002",
+           "value": "575"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Race (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "calculatePct": false,
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "American Indian or Alaska Native",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "1"
+          }
+         ]
+        },
+        {
+         "title": "Asian",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "3"
+          },
+          {
+           "groupId": "BG001",
+           "value": "16"
+          },
+          {
+           "groupId": "BG002",
+           "value": "19"
+          }
+         ]
+        },
+        {
+         "title": "Native Hawaiian or Other Pacific Islander",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "2"
+          },
+          {
+           "groupId": "BG001",
+           "value": "2"
+          },
+          {
+           "groupId": "BG002",
+           "value": "4"
+          }
+         ]
+        },
+        {
+         "title": "Black or African American",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "5"
+          },
+          {
+           "groupId": "BG001",
+           "value": "21"
+          },
+          {
+           "groupId": "BG002",
+           "value": "26"
+          }
+         ]
+        },
+        {
+         "title": "White",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "142"
+          },
+          {
+           "groupId": "BG001",
+           "value": "432"
+          },
+          {
+           "groupId": "BG002",
+           "value": "574"
+          }
+         ]
+        },
+        {
+         "title": "More than one race",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "3"
+          },
+          {
+           "groupId": "BG001",
+           "value": "11"
+          },
+          {
+           "groupId": "BG002",
+           "value": "14"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Facial Wrinkle Scale (FWS) at Maximum Frown - Participant",
+     "description": "Participants' assessment of the severity of glabellar lines (GL) at maximum frown was performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "calculatePct": false,
+     "classes": [
+      {
+       "title": "0 = None",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "1 = Mild",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "3"
+          },
+          {
+           "groupId": "BG002",
+           "value": "4"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "2 = Moderate",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "41"
+          },
+          {
+           "groupId": "BG001",
+           "value": "149"
+          },
+          {
+           "groupId": "BG002",
+           "value": "190"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "3 = Severe",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "114"
+          },
+          {
+           "groupId": "BG001",
+           "value": "330"
+          },
+          {
+           "groupId": "BG002",
+           "value": "444"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Facial Wrinkle Scale (FWS) at Maximum Frown - Investigator",
+     "description": "Investigators' assessment of the severity of glabellar lines (GL) at maximum frown was performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "calculatePct": false,
+     "classes": [
+      {
+       "title": "0 = None",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "1 = Mild",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "2"
+          },
+          {
+           "groupId": "BG002",
+           "value": "3"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "2 = Moderate",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "41"
+          },
+          {
+           "groupId": "BG001",
+           "value": "149"
+          },
+          {
+           "groupId": "BG002",
+           "value": "190"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "3 = Severe",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "114"
+          },
+          {
+           "groupId": "BG001",
+           "value": "331"
+          },
+          {
+           "groupId": "BG002",
+           "value": "445"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Percentage of Participants With a Grade 0 or 1 and a \u2265 2-grade Improvement From Baseline on the FWS According to Both Investigator and Subject Assessments of Glabellar Lines (GL) Severity at Maximum Frown at Day 7 [US FDA]",
+     "description": "\\[Primary endpoint for the United States FDA\\] Percentage of participants achieving a Grade 0 or 1 (none or mild) and a \u2265 2-grade improvement from Baseline on the Facial Wrinkle Scale (FWS) according to both investigator and participant assessments of glabellar lines (GL) severity at maximum frown at Day 7 are reported. Assessments were performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity. Percentages are rounded off to nearest single decimal.",
+     "populationDescription": "Intent-to-Treat (ITT) Population: all randomized participants, analyzed according to the treatment groups to which they were randomized. Multiple imputation was used for missing data.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Baseline, Day 7 (Double-blind period)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants received 5 intramuscular injections of placebo in the glabellar complex on Day 1. Based on meeting the retreatment criteria, the participants may have also received 1 open-label treatment of AGN-151586 on Day 43."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151586",
+       "description": "Participants received 5 intramuscular injections of AGN-151586 in the glabellar complex on Day 1. Based on meeting the retreatment criteria, participants may also have received 1 open-label treatment of AGN-151586 on Day 43."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "156"
+        },
+        {
+         "groupId": "OG001",
+         "value": "482"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.6",
+           "lowerLimit": "0.0",
+           "upperLimit": "1.9"
+          },
+          {
+           "groupId": "OG001",
+           "value": "60.0",
+           "lowerLimit": "55.5",
+           "upperLimit": "64.4"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "AGN-151586 vs Placebo",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "pValueComment": "P-value was based on Cochran-Mantel-Haenszel (CMH) test stratified by investigator site, toxin use history (for aesthetic purposes), and baseline Facial Wrinkle Scale score at maximum frown after using multiple imputation for missing data.",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Rate Difference",
+       "paramValue": "59.3",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "54.7",
+       "ciUpperLimit": "63.9",
+       "estimateComment": "Difference: AGN-151586 - Placebo"
+      }
+     ]
+    },
+    {
+     "type": "PRIMARY",
+     "title": "Percentage of Participants With a \u2265 2-grade Improvement From Baseline on the FWS According to Participant Assessment of Glabellar Lines (GL) Severity at Maximum Frown at Day 7 [European Union Regulatory Agencies]",
+     "description": "\\[Primary endpoint for European Union regulatory agencies\\] Percentage of participants with a \u2265 2-grade improvement from Baseline on the Facial Wrinkle Scale (FWS) according to participant assessment of glabellar lines (GL) severity at maximum frown at Day 7 are reported. Assessments were performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity. Percentages are rounded off to nearest single decimal.",
+     "populationDescription": "Intent-to-Treat (ITT) Population: all randomized participants, analyzed according to the treatment groups to which they were randomized, with a Baseline Facial Lines Outcome (FLO-11) total score (transformed) of \u226450. Multiple imputation was used for missing data.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Baseline, Day 7 (Double-blind period)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants received 5 intramuscular injections of placebo in the glabellar complex on Day 1. Based on meeting the retreatment criteria, the participants may have also received 1 open-label treatment of AGN-151586 on Day 43."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151586",
+       "description": "Participants received 5 intramuscular injections of AGN-151586 in the glabellar complex on Day 1. Based on meeting the retreatment criteria, participants may also have received 1 open-label treatment of AGN-151586 on Day 43."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "130"
+        },
+        {
+         "groupId": "OG001",
+         "value": "368"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.8",
+           "lowerLimit": "0.0",
+           "upperLimit": "2.3"
+          },
+          {
+           "groupId": "OG001",
+           "value": "61.0",
+           "lowerLimit": "55.9",
+           "upperLimit": "66.0"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "AGN-151586 vs Placebo",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "pValueComment": "P-value was based on Cochran-Mantel-Haenszel (CMH) test stratified by investigator site, toxin use history (for aesthetic purposes), and baseline Facial Wrinkle Scale score at maximum frown after using multiple imputation for missing data.",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Rate Difference",
+       "paramValue": "60.2",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "54.9",
+       "ciUpperLimit": "65.4",
+       "estimateComment": "Difference: AGN-151586 - Placebo"
+      }
+     ]
+    },
+    {
+     "type": "PRIMARY",
+     "title": "Percentage of Participants With a \u2265 2-grade Improvement From Baseline on the FWS According to Investigator Assessment of Glabellar Lines (GL) Severity at Maximum Frown at Day 7 [European Union Regulatory Agencies]",
+     "description": "\\[Primary endpoint for European Union regulatory agencies\\] Percentage of participants with a \u2265 2-grade improvement from Baseline on the Facial Wrinkle Scale (FWS) according to investigator assessment of glabellar lines (GL) severity at maximum frown at Day 7 are reported. Assessments were performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity. Percentages are rounded off to nearest single decimal.",
+     "populationDescription": "Intent-to-Treat (ITT) Population: all randomized participants, analyzed according to the treatment groups to which they were randomized, with a Baseline Facial Lines Outcome (FLO-11) total score (transformed) of \u226450. Multiple imputation was used for missing data.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Baseline, Day 7 (Double-blind Period)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants received 5 intramuscular injections of placebo in the glabellar complex on Day 1. Based on meeting the retreatment criteria, the participants may have also received 1 open-label treatment of AGN-151586 on Day 43."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151586",
+       "description": "Participants received 5 intramuscular injections of AGN-151586 in the glabellar complex on Day 1. Based on meeting the retreatment criteria, participants may also have received 1 open-label treatment of AGN-151586 on Day 43."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "130"
+        },
+        {
+         "groupId": "OG001",
+         "value": "368"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.8",
+           "lowerLimit": "0.0",
+           "upperLimit": "2.3"
+          },
+          {
+           "groupId": "OG001",
+           "value": "72.1",
+           "lowerLimit": "67.5",
+           "upperLimit": "76.7"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "AGN-151586 vs Placebo",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "pValueComment": "P-value was based on Cochran-Mantel-Haenszel (CMH) test stratified by investigator site, toxin use history (for aesthetic purposes), and baseline Facial Wrinkle Scale score at maximum frown after using multiple imputation for missing data.",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Rate Difference",
+       "paramValue": "71.4",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "66.5",
+       "ciUpperLimit": "76.2",
+       "estimateComment": "Difference: AGN-151586 - Placebo"
+      }
+     ]
+    },
+    {
+     "type": "PRIMARY",
+     "title": "Number of Participants With Adverse Events",
+     "description": "An adverse event (AE) is defined as any untoward medical occurrence in a patient or clinical investigation participant administered a pharmaceutical product which does not necessarily have a causal relationship with this treatment. The investigator assesses the relationship of each event to the use of study drug. A serious adverse event (SAE) is an event that results in death, is life-threatening, requires or prolongs hospitalization, results in a congenital anomaly, persistent or significant disability/incapacity or is an important medical event that, based on medical judgment, may jeopardize the participant and may require medical or surgical intervention to prevent any of the outcomes listed above.",
+     "populationDescription": "Safety population: all participants who were treated with at least 1 dose of study drug. All safety analyses were performed with participants analyzed by their actual treatment received in the DB period/OL period.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "participants",
+     "timeFrame": "From time of informed consent to end of study; median time on follow-up was 85 days for Double-blind Placebo, AGN-151586, Open-label Placebo/AGN-151586 and AGN-151586/AGN-151586 groups, 50 days for Placebo/None group, and 53 days for AGN-151586/None group",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants received 5 intramuscular injections of placebo in the glabellar complex on Day 1. Based on meeting the retreatment criteria, the participants may have also received 1 open-label treatment of AGN-151586 on Day 43."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151586",
+       "description": "Participants received 5 intramuscular injections of AGN-151586 in the glabellar complex on Day 1. Based on meeting the retreatment criteria, participants may also have received 1 open-label treatment of AGN-151586 on Day 43."
+      },
+      {
+       "id": "OG002",
+       "title": "Placebo/None",
+       "description": "Participants received placebo injections during the Double-blind Period but did not meet all the retreatment criteria on Day 43. Participants were followed weekly in the Open-label Period until the Facial Wrinkle Scale (FWS) grades assessed by both investigator and participant returned to moderate or severe (investigator and participant grades did not need to match) before being discontinued from the study after completing either the Early Exit or Study Exit Visit."
+      },
+      {
+       "id": "OG003",
+       "title": "Placebo/AGN-151586",
+       "description": "Participants received placebo injections during the Double-blind Period and met all the retreatment criteria on Day 43. A single open-label treatment with AGN-151586 was administered on Day 43. Participants were followed for approximately 6 weeks (through Day 84)."
+      },
+      {
+       "id": "OG004",
+       "title": "AGN-151586/None",
+       "description": "Participants received AGN-151586 during the Double-blind Period but did not meet all the retreatment criteria on Day 43. Participants were followed weekly in the Open-label Period until the Facial Wrinkle Scale (FWS) grades assessed by both investigator and participant returned to moderate or severe (investigator and\\] participant grades did not need to match) before being discontinued from the study after completing either the Early Exit or Study Exit Visit."
+      },
+      {
+       "id": "OG005",
+       "title": "AGN-151586/AGN-151586",
+       "description": "Participants received AGN-151586 during the Double-blind Period and met all the retreatment criteria on Day 43. A single open-label treatment with AGN-151586 was administered on Day 43. Participants were followed for approximately 6 weeks (through Day 84)."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "156"
+        },
+        {
+         "groupId": "OG001",
+         "value": "482"
+        },
+        {
+         "groupId": "OG002",
+         "value": "3"
+        },
+        {
+         "groupId": "OG003",
+         "value": "145"
+        },
+        {
+         "groupId": "OG004",
+         "value": "17"
+        },
+        {
+         "groupId": "OG005",
+         "value": "437"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Any TEAE",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "44"
+          },
+          {
+           "groupId": "OG001",
+           "value": "118"
+          },
+          {
+           "groupId": "OG002",
+           "value": "0"
+          },
+          {
+           "groupId": "OG003",
+           "value": "32"
+          },
+          {
+           "groupId": "OG004",
+           "value": "0"
+          },
+          {
+           "groupId": "OG005",
+           "value": "90"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "TESAE",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "3"
+          },
+          {
+           "groupId": "OG002",
+           "value": "0"
+          },
+          {
+           "groupId": "OG003",
+           "value": "0"
+          },
+          {
+           "groupId": "OG004",
+           "value": "0"
+          },
+          {
+           "groupId": "OG005",
+           "value": "1"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With a Grade 0 or 1 and a \u2265 2-grade Improvement From Baseline on the FWS According to Both Investigator and Participant Assessments of Glabellar Lines (GL) Severity at Maximum Frown Over Time [US FDA]",
+     "description": "\\[Secondary endpoint for the United States FDA\\] Percentage of participants achieving a Grade 0 or 1 (none or mild) and a \u2265 2-grade improvement from Baseline on the Facial Wrinkle Scale (FWS) according to both investigator and participant assessments of glabellar lines (GL) severity at maximum frown over time are reported. Assessments were performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity. Percentages are rounded off to nearest single decimal.",
+     "populationDescription": "Intent-to-Treat (ITT) Population: all randomized participants, analyzed according to the treatment groups to which they were randomized. Multiple imputation was used for missing data.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Baseline, Hours 8, 12, 24, 36, and 48, Days 7, 14, 21, 28, 35, and 43 (Double-blind Period)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants received 5 intramuscular injections of placebo in the glabellar complex on Day 1. Based on meeting the retreatment criteria, the participants may have also received 1 open-label treatment of AGN-151586 on Day 43."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151586",
+       "description": "Participants received 5 intramuscular injections of AGN-151586 in the glabellar complex on Day 1. Based on meeting the retreatment criteria, participants may also have received 1 open-label treatment of AGN-151586 on Day 43."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "156"
+        },
+        {
+         "groupId": "OG001",
+         "value": "482"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Hour 8",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.0",
+           "lowerLimit": "0.0",
+           "upperLimit": "0.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "7.1",
+           "lowerLimit": "4.8",
+           "upperLimit": "9.3"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Hour 12",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.6",
+           "lowerLimit": "0.0",
+           "upperLimit": "1.9"
+          },
+          {
+           "groupId": "OG001",
+           "value": "15.9",
+           "lowerLimit": "12.6",
+           "upperLimit": "19.2"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Hour 24",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.6",
+           "lowerLimit": "0.0",
+           "upperLimit": "1.9"
+          },
+          {
+           "groupId": "OG001",
+           "value": "30.4",
+           "lowerLimit": "26.3",
+           "upperLimit": "34.6"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Hour 36",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.6",
+           "lowerLimit": "0.0",
+           "upperLimit": "1.9"
+          },
+          {
+           "groupId": "OG001",
+           "value": "43.2",
+           "lowerLimit": "38.7",
+           "upperLimit": "47.6"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Hour 48",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.6",
+           "lowerLimit": "0.0",
+           "upperLimit": "1.9"
+          },
+          {
+           "groupId": "OG001",
+           "value": "50.1",
+           "lowerLimit": "45.6",
+           "upperLimit": "54.6"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 7",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.6",
+           "lowerLimit": "0.0",
+           "upperLimit": "1.9"
+          },
+          {
+           "groupId": "OG001",
+           "value": "60.0",
+           "lowerLimit": "55.5",
+           "upperLimit": "64.4"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 14",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.0",
+           "lowerLimit": "0.0",
+           "upperLimit": "0.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "25.3",
+           "lowerLimit": "21.4",
+           "upperLimit": "29.2"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 21",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.0",
+           "lowerLimit": "0.0",
+           "upperLimit": "0.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "2.7",
+           "lowerLimit": "1.3",
+           "upperLimit": "4.2"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 28",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.0",
+           "lowerLimit": "0.0",
+           "upperLimit": "0.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.2",
+           "lowerLimit": "0.0",
+           "upperLimit": "0.6"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 35",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.0",
+           "lowerLimit": "0.0",
+           "upperLimit": "0.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.4",
+           "lowerLimit": "0.0",
+           "upperLimit": "1.0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 43",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.0",
+           "lowerLimit": "0.0",
+           "upperLimit": "0.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.0",
+           "lowerLimit": "0.0",
+           "upperLimit": "0.0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With a Grade 0 or 1 and a \u2265 2-grade Improvement From Baseline on the FWS According to Investigator Assessment of Glabellar Lines (GL) Severity at Maximum Frown Over Time [US FDA]",
+     "description": "\\[Secondary endpoint for the United States FDA\\] Percentage of participants with a Grade 0 or 1 (none or mild) and at least a 2-grade improvement from Baseline on the Facial Wrinkle Scale (FWS) according to investigator assessment of glabellar lines (GL) severity at maximum frown over time are reported. Assessments were performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity. Percentages are rounded off to nearest single decimal.",
+     "populationDescription": "Intent-to-Treat (ITT) Population: all randomized participants, analyzed according to the treatment groups to which they were randomized. Multiple imputation was used for missing data.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Baseline, Hours 8, 12, 24, 36, and 48, Days 7, 14, 21, 28, 35, and 43 (Double-blind Period)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants received 5 intramuscular injections of placebo in the glabellar complex on Day 1. Based on meeting the retreatment criteria, the participants may have also received 1 open-label treatment of AGN-151586 on Day 43."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151586",
+       "description": "Participants received 5 intramuscular injections of AGN-151586 in the glabellar complex on Day 1. Based on meeting the retreatment criteria, participants may also have received 1 open-label treatment of AGN-151586 on Day 43."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "156"
+        },
+        {
+         "groupId": "OG001",
+         "value": "482"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Hour 8",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "1.3",
+           "lowerLimit": "0.0",
+           "upperLimit": "3.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "11.0",
+           "lowerLimit": "8.2",
+           "upperLimit": "13.8"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Hour 12",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.7",
+           "lowerLimit": "0.0",
+           "upperLimit": "2.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "20.2",
+           "lowerLimit": "16.6",
+           "upperLimit": "23.8"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Hour 24",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.6",
+           "lowerLimit": "0.0",
+           "upperLimit": "1.9"
+          },
+          {
+           "groupId": "OG001",
+           "value": "37.4",
+           "lowerLimit": "33.1",
+           "upperLimit": "41.8"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Hour 36",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.7",
+           "lowerLimit": "0.0",
+           "upperLimit": "2.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "53.1",
+           "lowerLimit": "48.6",
+           "upperLimit": "57.6"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Hour 48",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.6",
+           "lowerLimit": "0.0",
+           "upperLimit": "1.9"
+          },
+          {
+           "groupId": "OG001",
+           "value": "62.2",
+           "lowerLimit": "57.9",
+           "upperLimit": "66.6"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 7",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.6",
+           "lowerLimit": "0.0",
+           "upperLimit": "1.9"
+          },
+          {
+           "groupId": "OG001",
+           "value": "72.6",
+           "lowerLimit": "68.6",
+           "upperLimit": "76.6"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 14",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.0",
+           "lowerLimit": "0.0",
+           "upperLimit": "0.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "32.3",
+           "lowerLimit": "28.1",
+           "upperLimit": "36.6"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 21",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.0",
+           "lowerLimit": "0.0",
+           "upperLimit": "0.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "5.2",
+           "lowerLimit": "3.2",
+           "upperLimit": "7.3"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 28",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.0",
+           "lowerLimit": "0.0",
+           "upperLimit": "0.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.3",
+           "lowerLimit": "0.3",
+           "upperLimit": "2.2"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 35",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.0",
+           "lowerLimit": "0.0",
+           "upperLimit": "0.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.4",
+           "lowerLimit": "0.0",
+           "upperLimit": "1.0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 43",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.0",
+           "lowerLimit": "0.0",
+           "upperLimit": "0.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.0",
+           "lowerLimit": "0.0",
+           "upperLimit": "0.0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With a Grade 0 or 1 and a \u2265 2-grade Improvement From Baseline on the FWS According to Participant Assessment of Glabellar Lines (GL) Severity at Maximum Frown Over Time [US FDA]",
+     "description": "\\[Secondary endpoint for the United States FDA\\] Percentage of participants with a Grade 0 or 1 (none or mild) and at least a 2-grade improvement from Baseline on the Facial Wrinkle Scale (FWS) according to participant assessment of glabellar lines (GL) severity at maximum frown over time are reported. Assessments were performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity. Percentages are rounded off to nearest single decimal.",
+     "populationDescription": "Intent-to-Treat (ITT) Population: all randomized participants, analyzed according to the treatment groups to which they were randomized. Multiple imputation was used for missing data.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Baseline, Hours 8, 12, 24, 36, and 48, Days 7, 14, 21, 28, 35, and 43 (Double-blind Period)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants received 5 intramuscular injections of placebo in the glabellar complex on Day 1. Based on meeting the retreatment criteria, the participants may have also received 1 open-label treatment of AGN-151586 on Day 43."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151586",
+       "description": "Participants received 5 intramuscular injections of AGN-151586 in the glabellar complex on Day 1. Based on meeting the retreatment criteria, participants may also have received 1 open-label treatment of AGN-151586 on Day 43."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "156"
+        },
+        {
+         "groupId": "OG001",
+         "value": "482"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Hour 8",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.0",
+           "lowerLimit": "0.0",
+           "upperLimit": "0.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "8.1",
+           "lowerLimit": "5.7",
+           "upperLimit": "10.5"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Hour 12",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.7",
+           "lowerLimit": "0.0",
+           "upperLimit": "2.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "18.5",
+           "lowerLimit": "15.0",
+           "upperLimit": "22.0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Hour 24",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.6",
+           "lowerLimit": "0.0",
+           "upperLimit": "1.9"
+          },
+          {
+           "groupId": "OG001",
+           "value": "32.1",
+           "lowerLimit": "27.9",
+           "upperLimit": "36.3"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Hour 36",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.6",
+           "lowerLimit": "0.0",
+           "upperLimit": "1.9"
+          },
+          {
+           "groupId": "OG001",
+           "value": "44.4",
+           "lowerLimit": "40.0",
+           "upperLimit": "48.9"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Hour 48",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "1.9",
+           "lowerLimit": "0.0",
+           "upperLimit": "4.1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "51.8",
+           "lowerLimit": "47.3",
+           "upperLimit": "56.3"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 7",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.6",
+           "lowerLimit": "0.0",
+           "upperLimit": "1.9"
+          },
+          {
+           "groupId": "OG001",
+           "value": "63.3",
+           "lowerLimit": "58.9",
+           "upperLimit": "67.6"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 14",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.0",
+           "lowerLimit": "0.0",
+           "upperLimit": "0.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "29.8",
+           "lowerLimit": "25.6",
+           "upperLimit": "34.0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 21",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.0",
+           "lowerLimit": "0.0",
+           "upperLimit": "0.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "4.2",
+           "lowerLimit": "2.4",
+           "upperLimit": "6.1"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 28",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.0",
+           "lowerLimit": "0.0",
+           "upperLimit": "0.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.9",
+           "lowerLimit": "0.7",
+           "upperLimit": "3.1"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 35",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "1.3",
+           "lowerLimit": "0.0",
+           "upperLimit": "3.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.2",
+           "lowerLimit": "0.3",
+           "upperLimit": "2.2"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 43",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.0",
+           "lowerLimit": "0.0",
+           "upperLimit": "0.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.8",
+           "lowerLimit": "0.0",
+           "upperLimit": "1.7"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With Achievement of Mostly Satisfied or Very Satisfied on the Facial Lines Satisfaction Questionnaire (FLSQ) Follow-up Version Item 5 (Overall Satisfaction) for GL at Day 7 [US FDA]",
+     "description": "\\[Secondary endpoint for the United States FDA\\] The FLSQ is a validated measure that assesses treatment expectations, treatment satisfaction, and psychosocial impact of GL from the participant perspective. Participants assessed their overall satisfaction with their glabellar lines using a 5-point verbal descriptor scale (VDS): very dissatisfied, mostly dissatisfied, neither dissatisfied nor satisfied, mostly satisfied, and very satisfied. The percentage of participants mostly satisfied or very satisfied is reported. Percentages are rounded off to nearest single decimal.",
+     "populationDescription": "Intent-to-Treat (ITT) Population: all randomized participants, analyzed according to the treatment groups to which they were randomized. Multiple imputation was used for missing data.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Day 7 (Double-blind Period)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants received 5 intramuscular injections of placebo in the glabellar complex on Day 1. Based on meeting the retreatment criteria, the participants may have also received 1 open-label treatment of AGN-151586 on Day 43."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151586",
+       "description": "Participants received 5 intramuscular injections of AGN-151586 in the glabellar complex on Day 1. Based on meeting the retreatment criteria, participants may also have received 1 open-label treatment of AGN-151586 on Day 43."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "156"
+        },
+        {
+         "groupId": "OG001",
+         "value": "482"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "5.1",
+           "lowerLimit": "1.7",
+           "upperLimit": "8.6"
+          },
+          {
+           "groupId": "OG001",
+           "value": "77.6",
+           "lowerLimit": "73.9",
+           "upperLimit": "81.4"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "AGN-151586 vs Placebo",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "pValueComment": "P-value was based on Cochran-Mantel-Haenszel (CMH) test stratified by investigator site, toxin use history (for aesthetic purposes), and baseline Facial Wrinkle Scale score at maximum frown after using multiple imputation for missing data.",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Rate Difference",
+       "paramValue": "72.5",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "67.4",
+       "ciUpperLimit": "77.6",
+       "estimateComment": "Difference: AGN-151586 - Placebo"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With Achievement of Mostly Satisfied or Very Satisfied on the Facial Lines Satisfaction Questionnaire (FLSQ) Follow-up Version Item 5 (Overall Satisfaction) for GL at Hour 24 [United States FDA]",
+     "description": "\\[Secondary endpoint for the United States FDA\\] The FLSQ is a validated measure that assesses treatment expectations, treatment satisfaction, and psychosocial impact of GL from the participant perspective. Participants assessed their overall satisfaction with their glabellar lines using a 5-point verbal descriptor scale (VDS): very dissatisfied, mostly dissatisfied, neither dissatisfied nor satisfied, mostly satisfied, and very satisfied. The percentage of participants mostly satisfied or very satisfied is reported. Percentages are rounded off to nearest single decimal.",
+     "populationDescription": "Intent-to-Treat (ITT) Population: all randomized participants, analyzed according to the treatment groups to which they were randomized. Multiple imputation was used for missing data.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Hour 24 (Double-blind Period)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants received 5 intramuscular injections of placebo in the glabellar complex on Day 1. Based on meeting the retreatment criteria, the participants may have also received 1 open-label treatment of AGN-151586 on Day 43."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151586",
+       "description": "Participants received 5 intramuscular injections of AGN-151586 in the glabellar complex on Day 1. Based on meeting the retreatment criteria, participants may also have received 1 open-label treatment of AGN-151586 on Day 43."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "156"
+        },
+        {
+         "groupId": "OG001",
+         "value": "482"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "17.3",
+           "lowerLimit": "11.4",
+           "upperLimit": "23.2"
+          },
+          {
+           "groupId": "OG001",
+           "value": "59.2",
+           "lowerLimit": "54.8",
+           "upperLimit": "63.6"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "AGN-151586 vs Placebo",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "pValueComment": "P-value was based on Cochran-Mantel-Haenszel (CMH) test stratified by investigator site, toxin use history (for aesthetic purposes), and baseline Facial Wrinkle Scale score at maximum frown after using multiple imputation for missing data.",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Rate Difference",
+       "paramValue": "41.9",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "34.5",
+       "ciUpperLimit": "49.3",
+       "estimateComment": "Difference: AGN-151586 - Placebo"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With Achievement of Mostly Satisfied or Very Satisfied on the Facial Lines Satisfaction Questionnaire (FLSQ) Follow-up Version Item 4 (Natural Look) for GL at Day 7 [US FDA]",
+     "description": "\\[Secondary endpoint for the United States FDA\\] The FLSQ is a validated measure that assesses treatment expectations, treatment satisfaction, and psychosocial impact of GL from the participant perspective. Participants assessed their satisfaction with natural look using a 5-point verbal descriptor scale (VDS): very dissatisfied, mostly dissatisfied, neither dissatisfied nor satisfied, mostly satisfied, and very satisfied. The percentage of participants mostly satisfied or very satisfied is reported. Percentages are rounded off to nearest single decimal.",
+     "populationDescription": "Intent-to-Treat (ITT) Population: all randomized participants, analyzed according to the treatment groups to which they were randomized. Multiple imputation was used for missing data.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Day 7 (Double-blind Period)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants received 5 intramuscular injections of placebo in the glabellar complex on Day 1. Based on meeting the retreatment criteria, the participants may have also received 1 open-label treatment of AGN-151586 on Day 43."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151586",
+       "description": "Participants received 5 intramuscular injections of AGN-151586 in the glabellar complex on Day 1. Based on meeting the retreatment criteria, participants may also have received 1 open-label treatment of AGN-151586 on Day 43."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "156"
+        },
+        {
+         "groupId": "OG001",
+         "value": "482"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "9.0",
+           "lowerLimit": "4.5",
+           "upperLimit": "13.5"
+          },
+          {
+           "groupId": "OG001",
+           "value": "78.5",
+           "lowerLimit": "74.8",
+           "upperLimit": "82.2"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "AGN-151586 vs Placebo",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "pValueComment": "P-value was based on Cochran-Mantel-Haenszel (CMH) test stratified by investigator site, toxin use history (for aesthetic purposes), and baseline Facial Wrinkle Scale score at maximum frown after using multiple imputation for missing data.",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Rate Difference",
+       "paramValue": "69.5",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "63.7",
+       "ciUpperLimit": "75.3",
+       "estimateComment": "Difference: AGN-151586 - Placebo"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With a \u2265 20-point Improvement From Baseline in FLO-11 Total Scores for GL at Day 7 [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] The Facial Lines Outcomes (FLO-11) Questionnaire is an 11-item validated measure that assesses appearance-related psychological impacts of glabellar lines (GL) from the participant's perspective. Items 1-10 are assessed on an 11-point numeric rating scale that ranges from 0 (Not at all) to 10 (Very much), with higher scores indicating negative impact. Item 11 is scored in the reverse direction. Percentages are rounded off to nearest single decimal.",
+     "populationDescription": "Intent-to-Treat (ITT) Population: all randomized participants, analyzed according to the treatment groups to which they were randomized, with a Baseline Facial Lines Outcome (FLO-11) total score (transformed) of \u226450 were included. Multiple imputation was used for missing data.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Baseline, Day 7 (Double-blind Period)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants received 5 intramuscular injections of placebo in the glabellar complex on Day 1. Based on meeting the retreatment criteria, the participants may have also received 1 open-label treatment of AGN-151586 on Day 43."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151586",
+       "description": "Participants received 5 intramuscular injections of AGN-151586 in the glabellar complex on Day 1. Based on meeting the retreatment criteria, participants may also have received 1 open-label treatment of AGN-151586 on Day 43."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "130"
+        },
+        {
+         "groupId": "OG001",
+         "value": "368"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "8.5",
+           "lowerLimit": "3.7",
+           "upperLimit": "13.2"
+          },
+          {
+           "groupId": "OG001",
+           "value": "66.6",
+           "lowerLimit": "61.8",
+           "upperLimit": "71.5"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "AGN-151586 vs Placebo",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "pValueComment": "P-value was based on Cochran-Mantel-Haenszel (CMH) test stratified by investigator site, toxin use history (for aesthetic purposes), and baseline Facial Wrinkle Scale score at maximum frown after using multiple imputation for missing data.",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Rate Difference",
+       "paramValue": "58.2",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "51.3",
+       "ciUpperLimit": "65.0",
+       "estimateComment": "Difference: AGN-151586 - Placebo"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With a \u2265 2-grade Improvement From Baseline on the FWS According to Participant Assessment of GL Severity at Maximum Frown at Hour 24 [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] Percentage of participants with a \u2265 2-grade improvement from Baseline on the Facial Wrinkle Scale (FWS) according to participant assessment of glabellar lines (GL) severity at maximum frown at Hour 24 are reported. Assessments were performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity. Percentages are rounded off to nearest single decimal.",
+     "populationDescription": "Intent-to-Treat (ITT) Population: all randomized participants, analyzed according to the treatment groups to which they were randomized, with a Baseline Facial Lines Outcome (FLO-11) total score (transformed) of \u226450. Multiple imputation was used for missing data.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Baseline, Hour 24 (Double-blind Period)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants received 5 intramuscular injections of placebo in the glabellar complex on Day 1. Based on meeting the retreatment criteria, the participants may have also received 1 open-label treatment of AGN-151586 on Day 43."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151586",
+       "description": "Participants received 5 intramuscular injections of AGN-151586 in the glabellar complex on Day 1. Based on meeting the retreatment criteria, participants may also have received 1 open-label treatment of AGN-151586 on Day 43."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "130"
+        },
+        {
+         "groupId": "OG001",
+         "value": "368"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.8",
+           "lowerLimit": "0.0",
+           "upperLimit": "2.3"
+          },
+          {
+           "groupId": "OG001",
+           "value": "30.9",
+           "lowerLimit": "26.2",
+           "upperLimit": "35.7"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "AGN-151586 vs Placebo",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "pValueComment": "P-value was based on Cochran-Mantel-Haenszel (CMH) test stratified by investigator site, toxin use history (for aesthetic purposes), and baseline Facial Wrinkle Scale score at maximum frown after using multiple imputation for missing data.",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Rate Difference",
+       "paramValue": "30.1",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "25.2",
+       "ciUpperLimit": "35.1",
+       "estimateComment": "Difference: AGN-151586 - Placebo"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With a \u2265 2-grade Improvement From Baseline on the FWS According to Investigator Assessment of GL Severity at Maximum Frown at Hour 24 [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] Percentage of participants with a \u2265 2-grade improvement from Baseline on the Facial Wrinkle Scale (FWS) according to investigator assessment of glabellar lines (GL) severity at maximum frown at Hour 24 during the Double-Blind Period are reported. Assessments were performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity. Percentages are rounded off to nearest single decimal.",
+     "populationDescription": "Intent-to-Treat (ITT) Population: all randomized participants, analyzed according to the treatment groups to which they were randomized, with a Baseline Facial Lines Outcome (FLO-11) total score (transformed) of \u226450. Multiple imputation was used for missing data.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Baseline, Hour 24 (Double-blind Period)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants received 5 intramuscular injections of placebo in the glabellar complex on Day 1. Based on meeting the retreatment criteria, the participants may have also received 1 open-label treatment of AGN-151586 on Day 43."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151586",
+       "description": "Participants received 5 intramuscular injections of AGN-151586 in the glabellar complex on Day 1. Based on meeting the retreatment criteria, participants may also have received 1 open-label treatment of AGN-151586 on Day 43."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "130"
+        },
+        {
+         "groupId": "OG001",
+         "value": "368"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.8",
+           "lowerLimit": "0.0",
+           "upperLimit": "2.3"
+          },
+          {
+           "groupId": "OG001",
+           "value": "36.5",
+           "lowerLimit": "31.5",
+           "upperLimit": "41.4"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "AGN-151586 vs Placebo",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "pValueComment": "P-value was based on Cochran-Mantel-Haenszel (CMH) test stratified by investigator site, toxin use history (for aesthetic purposes), and baseline Facial Wrinkle Scale score at maximum frown after using multiple imputation for missing data.",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Rate Difference",
+       "paramValue": "35.7",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "30.5",
+       "ciUpperLimit": "40.9",
+       "estimateComment": "Difference: AGN-151586 - Placebo"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With a \u2265 1-grade Improvement From Baseline on FWS According to Participant Assessment of GL Severity at Maximum Frown at Hour 24 [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] Percentage of participants with a \u2265 1-grade improvement from Baseline on the Facial Wrinkle Scale (FWS) according to participant assessment of glabellar lines (GL) severity at maximum frown at Hour 24 are reported. Assessments were performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity. Percentages are rounded off to nearest single decimal.",
+     "populationDescription": "Intent-to-Treat (ITT) Population: all randomized participants, analyzed according to the treatment groups to which they were randomized, with a Baseline Facial Lines Outcome (FLO-11) total score (transformed) of \u226450. Multiple imputation was used for missing data.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Baseline, Hour 24 (Double-blind Period)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants received 5 intramuscular injections of placebo in the glabellar complex on Day 1. Based on meeting the retreatment criteria, the participants may have also received 1 open-label treatment of AGN-151586 on Day 43."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151586",
+       "description": "Participants received 5 intramuscular injections of AGN-151586 in the glabellar complex on Day 1. Based on meeting the retreatment criteria, participants may also have received 1 open-label treatment of AGN-151586 on Day 43."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "130"
+        },
+        {
+         "groupId": "OG001",
+         "value": "368"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "11.5",
+           "lowerLimit": "6.0",
+           "upperLimit": "17.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "64.1",
+           "lowerLimit": "59.2",
+           "upperLimit": "69.1"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "AGN-151586 vs Placebo",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "pValueComment": "P-value was based on Cochran-Mantel-Haenszel (CMH) test stratified by investigator site, toxin use history (for aesthetic purposes), and baseline Facial Wrinkle Scale score at maximum frown after using multiple imputation for missing data.",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Rate Difference",
+       "paramValue": "52.6",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "45.2",
+       "ciUpperLimit": "60.0",
+       "estimateComment": "Difference: AGN-151586 - Placebo"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With a \u2265 1-grade Improvement From Baseline on FWS According to Investigator Assessment of GL Severity at Maximum Frown at Hour 24 [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] Percentage of participants with a \u2265 1-grade improvement from Baseline on the Facial Wrinkle Scale (FWS) according to investigator assessment of glabellar lines (GL) severity at maximum frown at Hour 24 are reported. Assessments were performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity. Percentages are rounded off to nearest single decimal.",
+     "populationDescription": "Intent-to-Treat (ITT) Population: all randomized participants, analyzed according to the treatment groups to which they were randomized, with a Baseline Facial Lines Outcome (FLO-11) total score (transformed) of \u226450. Multiple imputation was used for missing data.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Baseline, Hour 24 (Double-blind Period)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants received 5 intramuscular injections of placebo in the glabellar complex on Day 1. Based on meeting the retreatment criteria, the participants may have also received 1 open-label treatment of AGN-151586 on Day 43."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151586",
+       "description": "Participants received 5 intramuscular injections of AGN-151586 in the glabellar complex on Day 1. Based on meeting the retreatment criteria, participants may also have received 1 open-label treatment of AGN-151586 on Day 43."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "130"
+        },
+        {
+         "groupId": "OG001",
+         "value": "368"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "13.8",
+           "lowerLimit": "7.9",
+           "upperLimit": "19.8"
+          },
+          {
+           "groupId": "OG001",
+           "value": "72.5",
+           "lowerLimit": "67.9",
+           "upperLimit": "77.1"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "AGN-151586 vs Placebo",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "pValueComment": "P-value was based on Cochran-Mantel-Haenszel (CMH) test stratified by investigator site, toxin use history (for aesthetic purposes), and baseline Facial Wrinkle Scale score at maximum frown after using multiple imputation for missing data.",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Rate Difference",
+       "paramValue": "58.6",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "51.1",
+       "ciUpperLimit": "66.1",
+       "estimateComment": "Difference: AGN-151586 - Placebo"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With Achievement of Mostly Satisfied or Very Satisfied on the Facial Lines Satisfaction Questionnaire (FLSQ) Follow-up Version Item 5 (Overall Satisfaction) for GL at Hour 24 [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] The FLSQ is a validated measure that assesses treatment expectations, treatment satisfaction, and psychosocial impact of GL from the participant perspective. Participants assessed their overall satisfaction with their glabellar lines using a 5-point verbal descriptor scale (VDS): very dissatisfied, mostly dissatisfied, neither dissatisfied nor satisfied, mostly satisfied, and very satisfied. The percentage of participants mostly satisfied or very satisfied is reported. Percentages are rounded off to nearest single decimal.",
+     "populationDescription": "Intent-to-Treat (ITT) Population: all randomized participants, analyzed according to the treatment groups to which they were randomized, with a Baseline Facial Lines Outcome (FLO-11) total score (transformed) of \u226450. Multiple imputation was used for missing data.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Hour 24 (Double-blind Period)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants received 5 intramuscular injections of placebo in the glabellar complex on Day 1. Based on meeting the retreatment criteria, the participants may have also received 1 open-label treatment of AGN-151586 on Day 43."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151586",
+       "description": "Participants received 5 intramuscular injections of AGN-151586 in the glabellar complex on Day 1. Based on meeting the retreatment criteria, participants may also have received 1 open-label treatment of AGN-151586 on Day 43."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "130"
+        },
+        {
+         "groupId": "OG001",
+         "value": "368"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "16.2",
+           "lowerLimit": "9.8",
+           "upperLimit": "22.5"
+          },
+          {
+           "groupId": "OG001",
+           "value": "58.7",
+           "lowerLimit": "53.6",
+           "upperLimit": "63.7"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "AGN-151586 vs Placebo",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "pValueComment": "P-value was based on Cochran-Mantel-Haenszel (CMH) test stratified by investigator site, toxin use history (for aesthetic purposes), and baseline Facial Wrinkle Scale score at maximum frown after using multiple imputation for missing data.",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Rate Difference",
+       "paramValue": "42.5",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "34.4",
+       "ciUpperLimit": "50.6",
+       "estimateComment": "Difference: AGN-151586 - Placebo"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With Achievement of Mostly Satisfied or Very Satisfied on the Facial Lines Satisfaction Questionnaire (FLSQ) Follow-up Version Item 4 (Natural Look) for GL at Day 7 [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] The FLSQ is a validated measure that assesses treatment expectations, treatment satisfaction, and psychosocial impact of GL from the participant perspective. Participants assessed their satisfaction with natural look using a 5-point verbal descriptor scale (VDS): very dissatisfied, mostly dissatisfied, neither dissatisfied nor satisfied, mostly satisfied, and very satisfied. The percentage of participants mostly satisfied or very satisfied is reported. Percentages are rounded off to nearest single decimal.",
+     "populationDescription": "Intent-to-Treat (ITT) Population: all randomized participants, analyzed according to the treatment groups to which they were randomized, with a Baseline Facial Lines Outcome (FLO-11) total score (transformed) of \u226450. Multiple imputation was used for missing data.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Day 7 (Double-blind Period)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants received 5 intramuscular injections of placebo in the glabellar complex on Day 1. Based on meeting the retreatment criteria, the participants may have also received 1 open-label treatment of AGN-151586 on Day 43."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151586",
+       "description": "Participants received 5 intramuscular injections of AGN-151586 in the glabellar complex on Day 1. Based on meeting the retreatment criteria, participants may also have received 1 open-label treatment of AGN-151586 on Day 43."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "130"
+        },
+        {
+         "groupId": "OG001",
+         "value": "368"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "7.7",
+           "lowerLimit": "3.1",
+           "upperLimit": "12.3"
+          },
+          {
+           "groupId": "OG001",
+           "value": "77.7",
+           "lowerLimit": "73.3",
+           "upperLimit": "82.0"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "AGN-151586 vs Placebo",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "pValueComment": "P-value was based on Cochran-Mantel-Haenszel (CMH) test stratified by investigator site, toxin use history (for aesthetic purposes), and baseline Facial Wrinkle Scale score at maximum frown after using multiple imputation for missing data.",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Rate Difference",
+       "paramValue": "70.0",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "63.7",
+       "ciUpperLimit": "76.3",
+       "estimateComment": "Difference: AGN-151586 - Placebo"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Time to the First \u2265 1-grade Improvement From Baseline on the FWS According to Participant Assessment of GL Severity at Maximum Frown [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] Time to the first \u2265 1-grade improvement from Baseline on the Facial Wrinkle Scale (FWS) according to participant assessment of glabellar lines (GL) severity at maximum frown is reported. Assessments were performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity. For those who did not improve at least 1 grade from Baseline, censoring occurred at the latest visit during the treatment period for which FWS data were available.",
+     "populationDescription": "Intent-to-Treat (ITT) Population: all randomized participants, analyzed according to the treatment groups to which they were randomized, with a Baseline Facial Lines Outcome (FLO-11) total score (transformed) of \u226450.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEDIAN",
+     "dispersionType": "Full Range",
+     "unitOfMeasure": "days",
+     "timeFrame": "From Baseline to Day 43 (Double-blind Period)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants received 5 intramuscular injections of placebo in the glabellar complex on Day 1. Based on meeting the retreatment criteria, the participants may have also received 1 open-label treatment of AGN-151586 on Day 43."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151586",
+       "description": "Participants received 5 intramuscular injections of AGN-151586 in the glabellar complex on Day 1. Based on meeting the retreatment criteria, participants may also have received 1 open-label treatment of AGN-151586 on Day 43."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "130"
+        },
+        {
+         "groupId": "OG001",
+         "value": "368"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "41.9",
+           "lowerLimit": "0",
+           "upperLimit": "69"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.0",
+           "lowerLimit": "0",
+           "upperLimit": "45"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Time to the First \u22651-grade Improvement From Baseline on the FWS According to Investigator Assessment of GL Severity at Maximum Frown [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] Time to the first \u22651-grade improvement from Baseline on the Facial Wrinkle Scale (FWS) according to investigator assessment of glabellar lines (GL) severity at maximum frown is reported. Assessments were performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity. For those who did not improve at least 1 grade from Baseline, censoring occurred at the latest visit during the treatment period for which FWS data were available.",
+     "populationDescription": "Intent-to-Treat (ITT) Population: all randomized participants, analyzed according to the treatment groups to which they were randomized, with a Baseline Facial Lines Outcome (FLO-11) total score (transformed) of \u226450.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEDIAN",
+     "dispersionType": "Full Range",
+     "unitOfMeasure": "days",
+     "timeFrame": "From Baseline to Day 43 (Double-blind Period)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants received 5 intramuscular injections of placebo in the glabellar complex on Day 1. Based on meeting the retreatment criteria, the participants may have also received 1 open-label treatment of AGN-151586 on Day 43."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151586",
+       "description": "Participants received 5 intramuscular injections of AGN-151586 in the glabellar complex on Day 1. Based on meeting the retreatment criteria, participants may also have received 1 open-label treatment of AGN-151586 on Day 43."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "130"
+        },
+        {
+         "groupId": "OG001",
+         "value": "368"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "41.0",
+           "lowerLimit": "0",
+           "upperLimit": "69"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.7",
+           "lowerLimit": "0",
+           "upperLimit": "45"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With \u22652-grade Improvement From Baseline on the FWS According to Participant Assessment of GL Severity at Maximum Frown Over Time [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] Percentage of participants with at least a 2-grade improvement from Baseline on the Facial Wrinkle Scale (FWS) according to participant assessment of glabellar lines (GL) severity at maximum frown over time are reported. Assessments were performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity. Percentages are rounded off to nearest single decimal.",
+     "populationDescription": "Intent-to-Treat (ITT) Population: all randomized participants, analyzed according to the treatment groups to which they were randomized, with a Baseline Facial Lines Outcome (FLO-11) total score (transformed) of \u226450. Multiple imputation was used for missing data.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Baseline, Hours 8, 12, 24, 36, and 48, Days 7, 14, 21, 28, 35, and 43 (Double-blind period)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants received 5 intramuscular injections of placebo in the glabellar complex on Day 1. Based on meeting the retreatment criteria, the participants may have also received 1 open-label treatment of AGN-151586 on Day 43."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151586",
+       "description": "Participants received 5 intramuscular injections of AGN-151586 in the glabellar complex on Day 1. Based on meeting the retreatment criteria, participants may also have received 1 open-label treatment of AGN-151586 on Day 43."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "130"
+        },
+        {
+         "groupId": "OG001",
+         "value": "368"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Hour 8",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.0",
+           "lowerLimit": "0.0",
+           "upperLimit": "0.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "7.6",
+           "lowerLimit": "4.9",
+           "upperLimit": "10.3"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Hour 12",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.8",
+           "lowerLimit": "0.0",
+           "upperLimit": "2.3"
+          },
+          {
+           "groupId": "OG001",
+           "value": "17.7",
+           "lowerLimit": "13.8",
+           "upperLimit": "21.7"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Hour 24",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.8",
+           "lowerLimit": "0.0",
+           "upperLimit": "2.3"
+          },
+          {
+           "groupId": "OG001",
+           "value": "30.9",
+           "lowerLimit": "26.2",
+           "upperLimit": "35.7"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Hour 36",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.8",
+           "lowerLimit": "0.0",
+           "upperLimit": "2.3"
+          },
+          {
+           "groupId": "OG001",
+           "value": "44.0",
+           "lowerLimit": "38.9",
+           "upperLimit": "49.1"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Hour 48",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "2.3",
+           "lowerLimit": "0.0",
+           "upperLimit": "4.9"
+          },
+          {
+           "groupId": "OG001",
+           "value": "50.1",
+           "lowerLimit": "45.0",
+           "upperLimit": "55.3"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 7",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.8",
+           "lowerLimit": "0.0",
+           "upperLimit": "2.3"
+          },
+          {
+           "groupId": "OG001",
+           "value": "61.0",
+           "lowerLimit": "55.9",
+           "upperLimit": "66.0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 14",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.0",
+           "lowerLimit": "0.0",
+           "upperLimit": "0.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "30.5",
+           "lowerLimit": "25.6",
+           "upperLimit": "35.3"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 21",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.0",
+           "lowerLimit": "0.0",
+           "upperLimit": "0.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "4.6",
+           "lowerLimit": "2.4",
+           "upperLimit": "6.9"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 28",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.0",
+           "lowerLimit": "0.0",
+           "upperLimit": "0.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.9",
+           "lowerLimit": "0.5",
+           "upperLimit": "3.3"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 35",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "1.5",
+           "lowerLimit": "0.0",
+           "upperLimit": "3.7"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.4",
+           "lowerLimit": "0.2",
+           "upperLimit": "2.5"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 43",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.0",
+           "lowerLimit": "0.0",
+           "upperLimit": "0.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.8",
+           "lowerLimit": "0.0",
+           "upperLimit": "1.8"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With \u22652-grade Improvement From Baseline on the FWS According to Investigator Assessment of GL Severity at Maximum Frown Over Time [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] Percentage of participants with at least a 2-grade improvement from Baseline on the Facial Wrinkle Scale (FWS) according to investigator assessment of glabellar lines (GL) severity at maximum frown over time are reported. Assessments were performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity. Percentages are rounded off to nearest single decimal.",
+     "populationDescription": "Intent-to-Treat (ITT) Population: all randomized participants, analyzed according to the treatment groups to which they were randomized, with a Baseline Facial Lines Outcome (FLO-11) total score (transformed) of \u226450. Multiple imputation was used for missing data.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Baseline, Hours 8, 12, 24, 36, and 48, Days 7, 14, 21, 28, 35, and 43 (Double-blind period)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants received 5 intramuscular injections of placebo in the glabellar complex on Day 1. Based on meeting the retreatment criteria, the participants may have also received 1 open-label treatment of AGN-151586 on Day 43."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151586",
+       "description": "Participants received 5 intramuscular injections of AGN-151586 in the glabellar complex on Day 1. Based on meeting the retreatment criteria, participants may also have received 1 open-label treatment of AGN-151586 on Day 43."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "130"
+        },
+        {
+         "groupId": "OG001",
+         "value": "368"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Hour 8",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "1.5",
+           "lowerLimit": "0.0",
+           "upperLimit": "3.7"
+          },
+          {
+           "groupId": "OG001",
+           "value": "10.9",
+           "lowerLimit": "7.7",
+           "upperLimit": "14.1"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Hour 12",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.8",
+           "lowerLimit": "0.0",
+           "upperLimit": "2.3"
+          },
+          {
+           "groupId": "OG001",
+           "value": "18.6",
+           "lowerLimit": "14.5",
+           "upperLimit": "22.6"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Hour 24",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.8",
+           "lowerLimit": "0.0",
+           "upperLimit": "2.3"
+          },
+          {
+           "groupId": "OG001",
+           "value": "36.5",
+           "lowerLimit": "31.5",
+           "upperLimit": "41.4"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Hour 36",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.8",
+           "lowerLimit": "0.0",
+           "upperLimit": "2.3"
+          },
+          {
+           "groupId": "OG001",
+           "value": "53.3",
+           "lowerLimit": "48.1",
+           "upperLimit": "58.4"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Hour 48",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.8",
+           "lowerLimit": "0.0",
+           "upperLimit": "2.3"
+          },
+          {
+           "groupId": "OG001",
+           "value": "61.7",
+           "lowerLimit": "56.6",
+           "upperLimit": "66.7"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 7",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.8",
+           "lowerLimit": "0.0",
+           "upperLimit": "2.3"
+          },
+          {
+           "groupId": "OG001",
+           "value": "72.1",
+           "lowerLimit": "67.5",
+           "upperLimit": "76.7"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 14",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.0",
+           "lowerLimit": "0.0",
+           "upperLimit": "0.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "32.8",
+           "lowerLimit": "27.9",
+           "upperLimit": "37.7"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 21",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.0",
+           "lowerLimit": "0.0",
+           "upperLimit": "0.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "5.4",
+           "lowerLimit": "3.0",
+           "upperLimit": "7.7"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 28",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.0",
+           "lowerLimit": "0.0",
+           "upperLimit": "0.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.1",
+           "lowerLimit": "0.0",
+           "upperLimit": "2.2"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 35",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.0",
+           "lowerLimit": "0.0",
+           "upperLimit": "0.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.3",
+           "lowerLimit": "0.0",
+           "upperLimit": "0.8"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 43",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.0",
+           "lowerLimit": "0.0",
+           "upperLimit": "0.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.0",
+           "lowerLimit": "0.0",
+           "upperLimit": "0.0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Time to Return to Baseline FWS According to Participant Assessment of FWS at Maximum Frown After Achieving Responder Definition on Day 7 [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] Time to return to Baseline (Baseline criterion of Moderate or Severe) on the Facial Wrinkle Scale (FWS) according to participant assessment of FWS at maximum frown after achieving responder definition on Day 7 is reported. Responder definition was a rating of None or Mild on the FWS. Assessments were performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity. For those who maintained their response, censoring occurred at the latest visit during the treatment period for which FWS was available.",
+     "populationDescription": "Intent-to-Treat (ITT) Population: all randomized participants, analyzed according to the treatment groups to which they were randomized with a Baseline Facial Lines Outcome (FLO-11) total score (transformed) of \u226450. Participants who did not meet the responder definition on Day 7 were excluded from the analysis; analysis was limited to those that responded.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEDIAN",
+     "dispersionType": "Full Range",
+     "unitOfMeasure": "days",
+     "timeFrame": "From Baseline to Day 43 (Double-blind Period)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants received 5 intramuscular injections of placebo in the glabellar complex on Day 1. Based on meeting the retreatment criteria, the participants may have also received 1 open-label treatment of AGN-151586 on Day 43."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151586",
+       "description": "Participants received 5 intramuscular injections of AGN-151586 in the glabellar complex on Day 1. Based on meeting the retreatment criteria, participants may also have received 1 open-label treatment of AGN-151586 on Day 43."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "3"
+        },
+        {
+         "groupId": "OG001",
+         "value": "251"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "28.0",
+           "lowerLimit": "15",
+           "upperLimit": "43"
+          },
+          {
+           "groupId": "OG001",
+           "value": "21.0",
+           "lowerLimit": "8",
+           "upperLimit": "50"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Time to Return to Baseline FWS According to Investigator Assessment of FWS at Maximum Frown After Achieving Responder Definition on Day 7 [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] Time to return to Baseline (Baseline criterion of Moderate or Severe) on the Facial Wrinkle Scale (FWS) according to investigator assessment of FWS at maximum frown after achieving responder definition on Day 7 is reported. Responder definition was a rating of None or Mild on the FWS. Assessments were performed using the 4-grade Facial Wrinkle Scale (FWS), where 0=none, 1=mild, 2=moderate, and 3=severe. Higher scores indicate more severity. For those who maintained their response, censoring occurred at the latest visit during the treatment period for which FWS was available.",
+     "populationDescription": "Intent-to-Treat (ITT) Population: all randomized participants, analyzed according to the treatment groups to which they were randomized with a Baseline Facial Lines Outcome (FLO-11) total score (transformed) of \u226450. Participants who did not meet the responder definition on Day 7 were excluded from the analysis; analysis was limited to those that responded.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEDIAN",
+     "dispersionType": "Full Range",
+     "unitOfMeasure": "days",
+     "timeFrame": "From Baseline to Day 43 (Double-blind Period)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants received 5 intramuscular injections of placebo in the glabellar complex on Day 1. Based on meeting the retreatment criteria, the participants may have also received 1 open-label treatment of AGN-151586 on Day 43."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151586",
+       "description": "Participants received 5 intramuscular injections of AGN-151586 in the glabellar complex on Day 1. Based on meeting the retreatment criteria, participants may also have received 1 open-label treatment of AGN-151586 on Day 43."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "2"
+        },
+        {
+         "groupId": "OG001",
+         "value": "280"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "15.0",
+           "lowerLimit": "15",
+           "upperLimit": "15"
+          },
+          {
+           "groupId": "OG001",
+           "value": "21.0",
+           "lowerLimit": "8",
+           "upperLimit": "50"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With Achievement of Mostly Satisfied or Very Satisfied on the Facial Lines Satisfaction Questionnaire (FLSQ) Follow-up Version Item 5 (Overall Satisfaction) for GL Over Time [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] The FLSQ is a validated measure that assesses treatment expectations, treatment satisfaction, and psychosocial impact of GL from the participant perspective. Participants assessed their overall satisfaction with their glabellar lines using a 5-point verbal descriptor scale (VDS): very dissatisfied, mostly dissatisfied, neither dissatisfied nor satisfied, mostly satisfied, and very satisfied. The percentage of participants mostly satisfied or very satisfied is reported. Percentages are rounded off to nearest single decimal.",
+     "populationDescription": "Intent-to-Treat (ITT) Population: all randomized participants, analyzed according to the treatment groups to which they were randomized, with a Baseline Facial Lines Outcome (FLO-11) total score (transformed) of \u226450. Multiple imputation was used for missing data.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Baseline, Hours 8, 24, and 48, Days 7, 14, 21, 28, 35, and 43 (Double-blind Period)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants received 5 intramuscular injections of placebo in the glabellar complex on Day 1. Based on meeting the retreatment criteria, the participants may have also received 1 open-label treatment of AGN-151586 on Day 43."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151586",
+       "description": "Participants received 5 intramuscular injections of AGN-151586 in the glabellar complex on Day 1. Based on meeting the retreatment criteria, participants may also have received 1 open-label treatment of AGN-151586 on Day 43."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "130"
+        },
+        {
+         "groupId": "OG001",
+         "value": "368"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Hour 8",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "14.3",
+           "lowerLimit": "8.2",
+           "upperLimit": "20.4"
+          },
+          {
+           "groupId": "OG001",
+           "value": "33.1",
+           "lowerLimit": "28.3",
+           "upperLimit": "38.0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Hour 24",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "16.2",
+           "lowerLimit": "9.8",
+           "upperLimit": "22.5"
+          },
+          {
+           "groupId": "OG001",
+           "value": "58.7",
+           "lowerLimit": "53.6",
+           "upperLimit": "63.7"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Hour 48",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "8.5",
+           "lowerLimit": "3.7",
+           "upperLimit": "13.2"
+          },
+          {
+           "groupId": "OG001",
+           "value": "71.4",
+           "lowerLimit": "66.7",
+           "upperLimit": "76.0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 7",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "4.6",
+           "lowerLimit": "1.0",
+           "upperLimit": "8.3"
+          },
+          {
+           "groupId": "OG001",
+           "value": "76.9",
+           "lowerLimit": "72.5",
+           "upperLimit": "81.2"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 14",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "5.8",
+           "lowerLimit": "1.7",
+           "upperLimit": "10.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "69.9",
+           "lowerLimit": "65.1",
+           "upperLimit": "74.7"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 21",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "2.5",
+           "lowerLimit": "0.0",
+           "upperLimit": "5.2"
+          },
+          {
+           "groupId": "OG001",
+           "value": "61.4",
+           "lowerLimit": "56.3",
+           "upperLimit": "66.5"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 28",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "4.7",
+           "lowerLimit": "0.9",
+           "upperLimit": "8.4"
+          },
+          {
+           "groupId": "OG001",
+           "value": "56.1",
+           "lowerLimit": "50.9",
+           "upperLimit": "61.2"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 35",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "3.8",
+           "lowerLimit": "0.5",
+           "upperLimit": "7.2"
+          },
+          {
+           "groupId": "OG001",
+           "value": "58.3",
+           "lowerLimit": "53.2",
+           "upperLimit": "63.4"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 43",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "4.8",
+           "lowerLimit": "1.1",
+           "upperLimit": "8.6"
+          },
+          {
+           "groupId": "OG001",
+           "value": "58.1",
+           "lowerLimit": "52.9",
+           "upperLimit": "63.4"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With a \u2265 4-point Improvement From Baseline in FLO-11 Item 10 (Look Angry) for GL at Day 7 [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] The Facial Lines Outcomes (FLO-11) Questionnaire is an 11-item validated measure that assesses appearance-related psychological impacts of glabellar lines (GL) from the participant's perspective. Items 1-10 are assessed on an 11-point numeric rating scale that ranges from 0 (Not at all) to 10 (Very much), with higher scores indicating negative impact. Item 11 is scored in the reverse direction. Participants answered FLO-11 Item 10 (Look Angry). Percentages are rounded off to nearest single decimal.",
+     "populationDescription": "Intent-to-Treat (ITT) Population: all randomized participants, analyzed according to the treatment groups to which they were randomized, and a Baseline Facial Lines Outcome (FLO-11) total score (transformed) of \u226450. Participants with a score that could improve at least 4 points from Baseline were included. Multiple imputation was used for missing data.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Baseline, Day 7 (Double-blind Period)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants received 5 intramuscular injections of placebo in the glabellar complex on Day 1. Based on meeting the retreatment criteria, the participants may have also received 1 open-label treatment of AGN-151586 on Day 43."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151586",
+       "description": "Participants received 5 intramuscular injections of AGN-151586 in the glabellar complex on Day 1. Based on meeting the retreatment criteria, participants may also have received 1 open-label treatment of AGN-151586 on Day 43."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "124"
+        },
+        {
+         "groupId": "OG001",
+         "value": "353"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "5.6",
+           "lowerLimit": "1.6",
+           "upperLimit": "9.7"
+          },
+          {
+           "groupId": "OG001",
+           "value": "54.5",
+           "lowerLimit": "49.2",
+           "upperLimit": "59.7"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "AGN-151586 vs Placebo",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "pValueComment": "P-value was based on Cochran-Mantel-Haenszel (CMH) test stratified by investigator site, toxin use history (for aesthetic purposes), and baseline Facial Wrinkle Scale score at maximum frown after using multiple imputation for missing data.",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Rate Difference",
+       "paramValue": "48.8",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "42.2",
+       "ciUpperLimit": "55.4",
+       "estimateComment": "Difference: AGN-151586 - Placebo"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With a \u2265 4-point Improvement From Baseline in FLO-11 Item 5 (Look Less Attractive) for GL at Day 7 [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] The Facial Lines Outcomes (FLO-11) Questionnaire is an 11-item validated measure that assesses appearance-related psychological impacts of glabellar lines (GL) from the participant's perspective. Items 1-10 are assessed on an 11-point numeric rating scale that ranges from 0 (Not at all) to 10 (Very much), with higher scores indicating negative impact. Item 11 is scored in the reverse direction. Participants answered FLO-11 Item 5 (Look Less Attractive). Percentages are rounded off to nearest single decimal.",
+     "populationDescription": "Intent-to-Treat (ITT) Population: all randomized participants, analyzed according to the treatment groups to which they were randomized, and a Baseline Facial Lines Outcome (FLO-11) total score (transformed) of \u226450. Participants with a score that could improve at least 4 points from Baseline were included. Multiple imputation was used for missing data.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Baseline, Day 7 (Double-blind Period)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants received 5 intramuscular injections of placebo in the glabellar complex on Day 1. Based on meeting the retreatment criteria, the participants may have also received 1 open-label treatment of AGN-151586 on Day 43."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151586",
+       "description": "Participants received 5 intramuscular injections of AGN-151586 in the glabellar complex on Day 1. Based on meeting the retreatment criteria, participants may also have received 1 open-label treatment of AGN-151586 on Day 43."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "128"
+        },
+        {
+         "groupId": "OG001",
+         "value": "362"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "3.9",
+           "lowerLimit": "0.5",
+           "upperLimit": "7.3"
+          },
+          {
+           "groupId": "OG001",
+           "value": "48.1",
+           "lowerLimit": "42.9",
+           "upperLimit": "53.3"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "AGN-151586 vs Placebo",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "pValueComment": "P-value was based on Cochran-Mantel-Haenszel (CMH) test stratified by investigator site, toxin use history (for aesthetic purposes), and baseline Facial Wrinkle Scale score at maximum frown after using multiple imputation for missing data.",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Rate Difference",
+       "paramValue": "44.2",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "38.0",
+       "ciUpperLimit": "50.4",
+       "estimateComment": "Difference: AGN-151586 - Placebo"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Mean Global Assessment of Change in Glabellar Lines (GAC-GL) at Maximum Frown Over Time [European Union Regulatory Agencies]",
+     "description": "\\[Secondary endpoint for European Union regulatory agencies\\] The GAC-GL Questionnaire assesses the appearance of the participant's GL \"now\" in comparison with their perspective before treatment. Participants assessed the change in their glabellar lines at maximum frown using a 7-point verbal descriptor scale (VDS): very much improved, much improved, minimally improved, no change, minimally worse, much worse, and very much worse, ranging from 3 to -3. Positive changes indicate improvement, 0 no change, and negative changes indicate worsening.",
+     "populationDescription": "Intent-to-Treat (ITT) Population: all randomized participants, analyzed according to the treatment groups to which they were randomized, with a Baseline Facial Lines Outcome (FLO-11) total score (transformed) of \u226450. Multiple imputation was used for missing data.",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "Standard Error",
+     "unitOfMeasure": "units on a scale",
+     "timeFrame": "Hours 24 and 48, Days 7, 14, 21, 28, 35, and 43 (Double-blind Period)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants received 5 intramuscular injections of placebo in the glabellar complex on Day 1. Based on meeting the retreatment criteria, the participants may have also received 1 open-label treatment of AGN-151586 on Day 43."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151586",
+       "description": "Participants received 5 intramuscular injections of AGN-151586 in the glabellar complex on Day 1. Based on meeting the retreatment criteria, participants may also have received 1 open-label treatment of AGN-151586 on Day 43."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "130"
+        },
+        {
+         "groupId": "OG001",
+         "value": "368"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Hour 24",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.2",
+           "spread": "0.10"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.4",
+           "spread": "0.07"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Hour 48",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.1",
+           "spread": "0.09"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.9",
+           "spread": "0.06"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 7",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.1",
+           "spread": "0.08"
+          },
+          {
+           "groupId": "OG001",
+           "value": "2.2",
+           "spread": "0.06"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 14",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.1",
+           "spread": "0.10"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.5",
+           "spread": "0.07"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 21",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.1",
+           "spread": "0.10"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.5",
+           "spread": "0.07"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 28",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.1",
+           "spread": "0.10"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.2",
+           "spread": "0.07"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 35",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.1",
+           "spread": "0.10"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.0",
+           "spread": "0.07"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Day 43",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.1",
+           "spread": "0.09"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.0",
+           "spread": "0.06"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "adverseEventsModule": {
+   "frequencyThreshold": "5",
+   "timeFrame": "All-cause mortality and adverse event tables include events reported from the time of informed consent to the end of the study. The median time on follow-up was 85 days for the Double-blind Placebo and AGN-151586 groups as well as the Open-label Placebo/AGN-151586 and AGN-151586/AGN-151586 groups, 50 days for the Placebo/None group, and 53 days for the AGN-151586/None group.",
+   "eventGroups": [
+    {
+     "id": "EG000",
+     "title": "Placebo",
+     "description": "Participants received 5 intramuscular injections of placebo in the glabellar complex on Day 1. Based on meeting the retreatment criteria, the participants may have also received 1 open-label treatment of AGN-151586 on Day 43.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 156,
+     "seriousNumAffected": 1,
+     "seriousNumAtRisk": 156,
+     "otherNumAffected": 9,
+     "otherNumAtRisk": 156
+    },
+    {
+     "id": "EG001",
+     "title": "AGN-151586",
+     "description": "Participants received 5 intramuscular injections of AGN-151586 in the glabellar complex on Day 1. Based on meeting the retreatment criteria, participants may also have received 1 open-label treatment of AGN-151586 on Day 43.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 482,
+     "seriousNumAffected": 3,
+     "seriousNumAtRisk": 482,
+     "otherNumAffected": 31,
+     "otherNumAtRisk": 482
+    },
+    {
+     "id": "EG002",
+     "title": "Placebo/None",
+     "description": "Participants received placebo injections during the Double-blind Period but did not meet all the retreatment criteria on Day 43. Participants were followed weekly in the Open-label Period until the Facial Wrinkle Scale (FWS) grades assessed by both investigator and participant returned to moderate or severe (investigator and participant grades did not need to match) before being discontinued from the study after completing either the Early Exit or Study Exit Visit.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 3,
+     "seriousNumAffected": 0,
+     "seriousNumAtRisk": 3,
+     "otherNumAffected": 0,
+     "otherNumAtRisk": 3
+    },
+    {
+     "id": "EG003",
+     "title": "Placebo/AGN-151586",
+     "description": "Participants received placebo injections during the Double-blind Period and met all the retreatment criteria on Day 43. A single open-label treatment with AGN-151586 was administered on Day 43. Participants were followed for approximately 6 weeks (through Day 84).",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 145,
+     "seriousNumAffected": 0,
+     "seriousNumAtRisk": 145,
+     "otherNumAffected": 8,
+     "otherNumAtRisk": 145
+    },
+    {
+     "id": "EG004",
+     "title": "AGN-151586/None",
+     "description": "Participants received AGN-151586 during the Double-blind Period but did not meet all the retreatment criteria on Day 43. Participants were followed weekly in the Open-label Period until the Facial Wrinkle Scale (FWS) grades assessed by both investigator and participant returned to moderate or severe (investigator and participant grades did not need to match) before being discontinued from the study after completing either the Early Exit or Study Exit Visit.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 17,
+     "seriousNumAffected": 0,
+     "seriousNumAtRisk": 17,
+     "otherNumAffected": 0,
+     "otherNumAtRisk": 17
+    },
+    {
+     "id": "EG005",
+     "title": "AGN-151586/AGN-151586",
+     "description": "Participants received AGN-151586 during the Double-blind Period and met all the retreatment criteria on Day 43. An additional open-label treatment with AGN-151586 was administered on Day 43. Participants were followed for approximately 6 weeks (through Day 84).",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 437,
+     "seriousNumAffected": 1,
+     "seriousNumAtRisk": 437,
+     "otherNumAffected": 14,
+     "otherNumAtRisk": 437
+    }
+   ],
+   "seriousEvents": [
+    {
+     "term": "APPENDICITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 156
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 482
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 3
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 145
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 17
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 437
+      }
+     ]
+    },
+    {
+     "term": "PNEUMONIA",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 156
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 482
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 3
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 145
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 17
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 437
+      }
+     ]
+    },
+    {
+     "term": "PYELONEPHRITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 156
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 482
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 3
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 145
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 17
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 437
+      }
+     ]
+    },
+    {
+     "term": "HYPOCALCAEMIA",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 156
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 482
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 3
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 145
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 17
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 437
+      }
+     ]
+    },
+    {
+     "term": "INVASIVE DUCTAL BREAST CARCINOMA",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 156
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 482
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 3
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 145
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 17
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 437
+      }
+     ]
+    }
+   ],
+   "otherEvents": [
+    {
+     "term": "HEADACHE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 10,
+       "numAffected": 9,
+       "numAtRisk": 156
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 35,
+       "numAffected": 31,
+       "numAtRisk": 482
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 3
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 8,
+       "numAffected": 8,
+       "numAtRisk": 145
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 17
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 16,
+       "numAffected": 14,
+       "numAtRisk": 437
+      }
+     ]
+    }
+   ]
+  },
+  "moreInfoModule": {
+   "certainAgreement": {
+    "piSponsorEmployee": false,
+    "restrictionType": "OTHER",
+    "restrictiveAgreement": true,
+    "otherDetails": "AbbVie requests that any investigator or institution that plans on presenting/publishing results disclosure, provide written notification of their request 60 days prior to their presentation/publication. AbbVie requests that no presentation/publication will be instituted until 12 months after a study is completed, or after the first presentation/publication whichever occurs first. A delay may be proposed of a presentation/publication if AbbVie needs to secure patent or proprietary protection."
+   },
+   "pointOfContact": {
+    "title": "Global Medical Services",
+    "organization": "AbbVie",
+    "email": "abbvieclinicaltrials@abbvie.com",
+    "phone": "800-633-9110"
+   }
+  }
+ },
+ "documentSection": {
+  "largeDocumentModule": {
+   "largeDocs": [
+    {
+     "typeAbbrev": "Prot",
+     "hasProtocol": true,
+     "hasSap": false,
+     "hasIcf": false,
+     "label": "Study Protocol",
+     "date": "2022-08-01",
+     "uploadDate": "2024-03-11T18:00",
+     "filename": "Prot_000.pdf",
+     "size": 1685199
+    },
+    {
+     "typeAbbrev": "SAP",
+     "hasProtocol": false,
+     "hasSap": true,
+     "hasIcf": false,
+     "label": "Statistical Analysis Plan",
+     "date": "2023-04-08",
+     "uploadDate": "2024-03-11T18:03",
+     "filename": "SAP_001.pdf",
+     "size": 1325271
+    }
+   ]
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-02",
+   "removedCountries": [
+    "Russia",
+    "United Kingdom"
+   ],
+   "submissionTracking": {
+    "firstMcpInfo": {
+     "postDateStruct": {
+      "date": "2024-04-09",
+      "type": "ACTUAL"
+     }
+    }
+   }
+  }
+ },
+ "hasResults": true
+}

@@ -1,0 +1,3464 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT05861427",
+   "orgStudyIdInfo": {
+    "id": "M22-056"
+   },
+   "organization": {
+    "fullName": "AbbVie",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "Study of Oral Atogepant Tablets to Assess Change in Disease Activity in Adult Japanese Participants With Episodic Migraine",
+   "officialTitle": "A Phase 2/3, Multicenter, Randomized, Double-Blind, Placebo Controlled, Parallel-Group Study With An Active Treatment Extension to Evaluate the Efficacy, Safety, and Tolerability of Oral Atogepant for the Prevention of Migraine in Japanese Subjects With Episodic Migraine",
+   "acronym": "JPN PIVOTAL"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2026-05",
+   "overallStatus": "COMPLETED",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2023-07-12",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2025-03-01",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2025-03-01",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2023-05-08",
+   "studyFirstSubmitQcDate": "2023-05-08",
+   "studyFirstPostDateStruct": {
+    "date": "2023-05-16",
+    "type": "ACTUAL"
+   },
+   "resultsFirstSubmitDate": "2026-02-04",
+   "resultsFirstSubmitQcDate": "2026-05-15",
+   "resultsFirstPostDateStruct": {
+    "date": "2026-06-11",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2026-05-15",
+   "lastUpdatePostDateStruct": {
+    "date": "2026-06-11",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "AbbVie",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": true,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false,
+   "isUsExport": true
+  },
+  "descriptionModule": {
+   "briefSummary": "A migraine is a moderate to severe headache on one side of the head. A migraine attack is a headache that may be accompanied by throbbing, nausea, vomiting, sensitivity to light and sound, or other symptoms. This study will assess how safe and effective three different doses of atogepant is compared to placebo in adult Japanese participants. Change in migraine symptoms will be assessed.\n\nAtogepant (Qulipta) is an approved drug to treat adults with episodic migraine in the United States. Participants are randomly assigned to one of the 4 treatment groups called Arms to receive atogepant or matching placebo. There is 1 in a 4 chance for the participant to receive placebo. This is double-blinded study which means neither study doctor not the participant will know if the participant received atogepant or placebo. Approximately 520 adult participants with episodic migraine will be enrolled in approximately 50 sites across Japan.\n\nParticipants will receive oral atogepant or matching placebo tablets once daily for 12 weeks. At 12 weeks participants assigned to atogepant dose A, dose B or dose C will continue to receive same treatment for 12 additional weeks and participants assigned to placebo will be re-randomized to receive atogepant dose A, dose B or dose C for 12 additional weeks. All participants will be followed for 30 days following last dose of study drug.\n\nThere may be higher treatment burden for participants in this trial compared to their standard of care. Participants will attend regular visits during the study at a hospital or clinic. The safety and tolerability of the treatment will be checked by medical assessments, blood tests, checking for adverse events and completing questionnaires."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Migraine"
+   ],
+   "keywords": [
+    "Migraine",
+    "Episodic Migraine",
+    "Atogepant"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE3"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "QUADRUPLE",
+     "whoMasked": [
+      "PARTICIPANT",
+      "CARE_PROVIDER",
+      "INVESTIGATOR",
+      "OUTCOMES_ASSESSOR"
+     ]
+    }
+   },
+   "enrollmentInfo": {
+    "count": 524,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "Atogepant Dose A",
+     "type": "EXPERIMENTAL",
+     "description": "Participants will receive atogepant dose A once daily (QD) for 24 weeks.",
+     "interventionNames": [
+      "Drug: Atogepant"
+     ]
+    },
+    {
+     "label": "Atogepant Dose B",
+     "type": "EXPERIMENTAL",
+     "description": "Participants will receive atogepant dose B QD for 24 weeks.",
+     "interventionNames": [
+      "Drug: Atogepant"
+     ]
+    },
+    {
+     "label": "Atogepant Dose C",
+     "type": "EXPERIMENTAL",
+     "description": "Participants will receive atogepant dose C QD for 24 weeks.",
+     "interventionNames": [
+      "Drug: Atogepant"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "EXPERIMENTAL",
+     "description": "Participants will receive placebo QD for 12 weeks. Participants will be re-randomized at week 12 to receive atogepant dose A, dose B or dose C QD for 12 weeks.",
+     "interventionNames": [
+      "Drug: Atogepant",
+      "Drug: Placebo for Atogepant"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "Atogepant",
+     "description": "Oral Tablet",
+     "armGroupLabels": [
+      "Atogepant Dose A",
+      "Atogepant Dose B",
+      "Atogepant Dose C",
+      "Placebo"
+     ],
+     "otherNames": [
+      "Qulipta"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Placebo for Atogepant",
+     "description": "Oral Tablet",
+     "armGroupLabels": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Change From Baseline in Mean Monthly Migraine Days",
+     "description": "Participants recorded daily duration of migraine in an eDiary. A migraine day was any calendar day on which the participant experienced a migraine headache qualified by duration or acute symptomatic medication use. The monthly (4-week) migraine days was defined as the total number of reported migraine days in eDiary divided by total number of days with eDiary records during each 4-week period and multiplied by 28. Each 4-week period was averaged. Baseline was defined as the number of migraine days during the last 28 days of the Baseline phase, from Day -28 to -1. Negative change from Baseline indicates improvement. A Mixed-effects Model for Repeated Measure (MMRM) was used for analysis.",
+     "timeFrame": "Up to Week 12"
+    },
+    {
+     "measure": "Number of Participants Experiencing With Adverse Events (AEs)",
+     "description": "An adverse event (AE) is defined as any untoward medical occurrence in a patient or clinical investigation participant administered a pharmaceutical product which does not necessarily have a causal relationship with this treatment.",
+     "timeFrame": "Up to Week 12"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Change From Baseline in Mean Monthly Headache Days",
+     "description": "Participants recorded daily total duration of a headache in an eDiary. A headache day is any calendar day on which the participant experienced a headache qualified by duration or acute symptomatic medication use. The monthly (4-week) headache days were defined as the total number of reported headache days in the eDiary divided by the total number of days with eDiary records during each 4-week period and multiplied by 28. Each 4-week period was averaged. Baseline was defined as the number of migraine days during the last 28 days of the Baseline phase, from Day -28 to -1. Negative change from Baseline indicates improvement. MMRM was used for analysis.",
+     "timeFrame": "Up to Week 12"
+    },
+    {
+     "measure": "Change From Baseline in Mean Monthly Acute Medication Use Days",
+     "description": "Participants recorded allowed medication(s) to treat an acute migraine in the daily eDiary. The monthly (4-week) acute medication use days was defined as the total number of reported acute medication use days in the eDiary divided by the total number of days with eDiary records during each 4-week period and multiplied by 28. Each 4-week period was averaged. Baseline was defined as the number of acute medication use days during the last 28 days of the Baseline phase, from Day -28 to -1. A negative change from Baseline indicates improvement. MMRM was used for the analysis.",
+     "timeFrame": "Up to Week 12"
+    },
+    {
+     "measure": "Percentage of Participants Achieving At Least 50% Reduction in the 3-month Average of Monthly Migraine Days",
+     "description": "Participants recorded daily duration of migraine in an eDiary. A migraine day was any calendar day on which the participant experienced a migraine headache qualified by duration or acute symptomatic medication use. The monthly (4-week) migraine days is equal to total number of reported migraine days in eDiary divided by total number of days with eDiary records in each 4-week period multiplied by 28. Each 4-week period was averaged.",
+     "timeFrame": "Up to Week 12"
+    },
+    {
+     "measure": "Change From Baseline in Migraine Specific Quality of Life Questionnaire, Version 2.1 (MSQ v2.1) Role Function-Restrictive Domain Score",
+     "description": "MSQ v2.1 is a 14-item questionnaire designed to measure health-related quality-of-life impairments attributed to migraine in the past 4 weeks. It is divided into three domains: role function-restrictive (questions 1-7, score range 7 to 42) assesses how migraines limit one's daily social and work-related activities; role function-preventive (questions 8-11, score ranges 4 to 24) assesses how migraines prevent these activities; and the emotional function (questions 12-14, score ranges 3 to 18) domain assesses the emotions associated with migraines. Participants respond to items using a 6-point scale where 1=none of the time and 6=all of the time. Raw dimension scores are computed as a sum of item responses and rescaled to a 0 to 100 scale, where higher scores from Baseline indicate better quality of life. MMRM was used for the analysis.",
+     "timeFrame": "Up to Week 12"
+    },
+    {
+     "measure": "Change From Baseline in Mean Monthly Performance of Daily Activities Domain Score of the Activity Impairment in Migraine - Diary (AIM-D)",
+     "description": "The AIM-D is an 11-item daily diary measure that assesses the impact of migraine and is comprised of two domains that evaluate performance of daily activities (7 items) and physical impairment (4 items). Participants are asked to rate the level of difficulty experienced in the past 24 hours with performance of daily activities and physical impairment using a 6 point rating scale ranging from \"Not difficult at all\" to \"I could not do it at all.\" Scores range from 0-100 scale, with higher scores indicating greater impact of migraine.",
+     "timeFrame": "Up to Week 12"
+    },
+    {
+     "measure": "Change From Baseline in Mean Monthly Physical Impairment Domain Score of the AIM-D",
+     "description": "The AIM-D is an 11-item daily diary measure that assesses the impact of migraine and is comprised of two domains that evaluate performance of daily activities (7 items) and physical impairment (4 items). Participants are asked to rate the level of difficulty experienced in the past 24 hours with performance of daily activities and physical impairment using a 6 point rating scale ranging from \"Not difficult at all\" to \"I could not do it at all.\" Scores range from 0-100 scale, with higher scores indicating greater impact of migraine.",
+     "timeFrame": "Up to Week 12"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n* At least a 1-year history of migraine (with or without aura).\n* Less than 50 years of age at the time of migraine onset.\n* History of 4 to 14 migraine days per month in the 3 months prior to screening.\n* 4 to 14 migraine days in the baseline period and completed at least 20 out of 28 days at the baseline period per the eDiary.\n\nExclusion Criteria:\n\n* Difficulty with distinguishing migraine headaches from tension-type or other headaches.\n* Clinically significant hematologic, endocrine, pulmonary, renal, hepatic, gastrointestinal, or neurologic disease.",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "18 Years",
+   "maximumAge": "80 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "overallOfficials": [
+    {
+     "name": "ABBVIE INC.",
+     "affiliation": "AbbVie",
+     "role": "STUDY_DIRECTOR"
+    }
+   ],
+   "locations": [
+    {
+     "facility": "Tokyo Dental College Ichikawa General Hospital /ID# 247436",
+     "city": "Ichikawa-shi",
+     "state": "Chiba",
+     "zip": "272-0824",
+     "country": "Japan"
+    },
+    {
+     "facility": "Takanoko Hospital /ID# 245658",
+     "city": "Matsuyama",
+     "state": "Ehime",
+     "zip": "790-0925",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 33.83916,
+      "lon": 132.76574
+     }
+    },
+    {
+     "facility": "Fukuiken Saiseikai Hospital /ID# 245662",
+     "city": "Fukui-shi",
+     "state": "Fukui",
+     "zip": "918-8503",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 36.06443,
+      "lon": 136.22257
+     }
+    },
+    {
+     "facility": "Jinnouchi Neurosurgical Clinic /ID# 245510",
+     "city": "Kasuga-shi",
+     "state": "Fukuoka",
+     "zip": "816-0802",
+     "country": "Japan"
+    },
+    {
+     "facility": "Ikeda Neurosurgical Clinic /ID# 245881",
+     "city": "Kasuga-shi",
+     "state": "Fukuoka",
+     "zip": "816-0824",
+     "country": "Japan"
+    },
+    {
+     "facility": "SUBARU Health Insurance Society Ota Memorial Hospital /ID# 247948",
+     "city": "Ota-shi",
+     "state": "Gunma",
+     "zip": "373-8585",
+     "country": "Japan"
+    },
+    {
+     "facility": "Hiroshima City Hiroshima Citizens Hospital /ID# 246683",
+     "city": "Hiroshima",
+     "state": "Hiroshima",
+     "zip": "730-8518",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 34.4,
+      "lon": 132.45
+     }
+    },
+    {
+     "facility": "Higashi Sapporo Neurology And Neurosurgery Clinic /ID# 245667",
+     "city": "Sapporo",
+     "state": "Hokkaido",
+     "zip": "003-0003",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 43.06667,
+      "lon": 141.35
+     }
+    },
+    {
+     "facility": "Nakamura Memorial Hospital /ID# 247379",
+     "city": "Sapporo",
+     "state": "Hokkaido",
+     "zip": "060-8570",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 43.06667,
+      "lon": 141.35
+     }
+    },
+    {
+     "facility": "Konan Medical Center /ID# 245557",
+     "city": "Kobe",
+     "state": "Hy\u014dgo",
+     "zip": "658-0064",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 34.6913,
+      "lon": 135.183
+     }
+    },
+    {
+     "facility": "Nishinomiya Municipal Central Hospital /ID# 246571",
+     "city": "Nishinomiya-shi",
+     "state": "Hy\u014dgo",
+     "zip": "663-8014",
+     "country": "Japan"
+    },
+    {
+     "facility": "Yamaguchi Clinic /ID# 246370",
+     "city": "Nishinomiya-shi",
+     "state": "Hy\u014dgo",
+     "zip": "663-8204",
+     "country": "Japan"
+    },
+    {
+     "facility": "Mito Kyodo General Hospital /ID# 245487",
+     "city": "Mito",
+     "state": "Ibaraki",
+     "zip": "310-0015",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 36.35,
+      "lon": 140.45
+     }
+    },
+    {
+     "facility": "Tsukuba Neurosurgery/Headache Clinic /ID# 254665",
+     "city": "Tsukuba",
+     "state": "Ibaraki",
+     "zip": "305-0822",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 36.08333,
+      "lon": 140.11667
+     }
+    },
+    {
+     "facility": "Kijima Neurosurgery Clinic /ID# 245758",
+     "city": "Kahoku-gun",
+     "state": "Ishikawa-ken",
+     "zip": "929-0342",
+     "country": "Japan"
+    },
+    {
+     "facility": "Kanazawa Neurosurgical Hospital /ID# 254210",
+     "city": "Nonoichi-shi",
+     "state": "Ishikawa-ken",
+     "zip": "921-8841",
+     "country": "Japan"
+    },
+    {
+     "facility": "Kokubu Clinic /ID# 245810",
+     "city": "Takamatsu",
+     "state": "Kagawa-ken",
+     "zip": "769-0103",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 34.33333,
+      "lon": 134.05
+     }
+    },
+    {
+     "facility": "Tokai University Hospital /ID# 245971",
+     "city": "Isehara",
+     "state": "Kanagawa",
+     "zip": "259-1193",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.39932,
+      "lon": 139.31019
+     }
+    },
+    {
+     "facility": "Fujitsu Clinic /ID# 245811",
+     "city": "Kawasaki-shi",
+     "state": "Kanagawa",
+     "zip": "211-8588",
+     "country": "Japan"
+    },
+    {
+     "facility": "Atago Hospital /ID# 245818",
+     "city": "Kochi",
+     "state": "Kochi",
+     "zip": "780-0051",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 33.55,
+      "lon": 133.53333
+     }
+    },
+    {
+     "facility": "Umenotsuji Clinic /ID# 246103",
+     "city": "Kochi",
+     "state": "Kochi",
+     "zip": "780-8011",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 33.55,
+      "lon": 133.53333
+     }
+    },
+    {
+     "facility": "Saiseikai Kumamoto Hospital /Id# 253546",
+     "city": "Kumamoto",
+     "state": "Kumamoto",
+     "zip": "861-4101",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 32.80589,
+      "lon": 130.69181
+     }
+    },
+    {
+     "facility": "Narikawa Neurological Clinic /ID# 254023",
+     "city": "Sendai",
+     "state": "Miyagi",
+     "zip": "981-3126",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 38.26667,
+      "lon": 140.86667
+     }
+    },
+    {
+     "facility": "Sendai Headache and Neurology Clinic Medical Corporation /ID# 245664",
+     "city": "Sendai",
+     "state": "Miyagi",
+     "zip": "982-0014",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 38.26667,
+      "lon": 140.86667
+     }
+    },
+    {
+     "facility": "Ooba Clinic for Neurosurgery & Headache /ID# 246201",
+     "city": "\u014cita",
+     "state": "Oita Prefecture",
+     "zip": "8700831",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 33.23333,
+      "lon": 131.6
+     }
+    },
+    {
+     "facility": "Makabe Clinic /ID# 246621",
+     "city": "Okayama",
+     "state": "Okayama-ken",
+     "zip": "700-0964",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 34.65,
+      "lon": 133.93333
+     }
+    },
+    {
+     "facility": "Okayama City General Medical Center /ID# 246007",
+     "city": "Okayama",
+     "state": "Okayama-ken",
+     "zip": "700-8557",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 34.65,
+      "lon": 133.93333
+     }
+    },
+    {
+     "facility": "Gokeikai Osaka Kaisei Hospital /ID# 246623",
+     "city": "Osaka",
+     "state": "Osaka",
+     "zip": "532-0003",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 34.69379,
+      "lon": 135.50107
+     }
+    },
+    {
+     "facility": "Chibune General Hospital /ID# 245973",
+     "city": "Osaka",
+     "state": "Osaka",
+     "zip": "555-0034",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 34.69379,
+      "lon": 135.50107
+     }
+    },
+    {
+     "facility": "Tominaga Clinic /ID# 245812",
+     "city": "Osaka",
+     "state": "Osaka",
+     "zip": "5560015",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 34.69379,
+      "lon": 135.50107
+     }
+    },
+    {
+     "facility": "Takase Internal Medicine Clinic /ID# 245532",
+     "city": "Toyonaka-shi",
+     "state": "Osaka",
+     "zip": "560-0012",
+     "country": "Japan"
+    },
+    {
+     "facility": "Saitama Medical University Hospital /ID# 245663",
+     "city": "Iruma-gun",
+     "state": "Saitama",
+     "zip": "350-0495",
+     "country": "Japan"
+    },
+    {
+     "facility": "Saino Clinic /ID# 245921",
+     "city": "Tokorozawa-shi",
+     "state": "Saitama",
+     "zip": "359-1141",
+     "country": "Japan"
+    },
+    {
+     "facility": "Japanese Red Cross Shizuoka Hospital /ID# 246204",
+     "city": "Shizuoka",
+     "state": "Shizuoka",
+     "zip": "420-0853",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 34.98333,
+      "lon": 138.38333
+     }
+    },
+    {
+     "facility": "Dokkyo Medical University Hospital /ID# 246472",
+     "city": "Mibu",
+     "state": "Tochigi",
+     "zip": "321-0293",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 36.41667,
+      "lon": 139.8
+     }
+    },
+    {
+     "facility": "Tokai University Hachioji Hospital /ID# 248326",
+     "city": "Hachioji-shi",
+     "state": "Tokyo",
+     "zip": "192-0032",
+     "country": "Japan"
+    },
+    {
+     "facility": "Kitasato University Kitasato Institute Hospital /ID# 246470",
+     "city": "Minato-ku",
+     "state": "Tokyo",
+     "zip": "108-8642",
+     "country": "Japan"
+    },
+    {
+     "facility": "Usuda Clinic Of Internal Medicine /ID# 246166",
+     "city": "Setagaya-ku",
+     "state": "Tokyo",
+     "zip": "156-0043",
+     "country": "Japan"
+    },
+    {
+     "facility": "Tokyo Headache Clinic /ID# 245486",
+     "city": "Shibuya-ku",
+     "state": "Tokyo",
+     "zip": "151-0051",
+     "country": "Japan"
+    },
+    {
+     "facility": "Keio University Hospital /ID# 245660",
+     "city": "Shinjuku-ku",
+     "state": "Tokyo",
+     "zip": "160-8582",
+     "country": "Japan"
+    },
+    {
+     "facility": "Suzuki Kei Yasuragi Clinic /ID# 253493",
+     "city": "Tachikawa-shi",
+     "state": "Tokyo",
+     "zip": "190-0001",
+     "country": "Japan"
+    },
+    {
+     "facility": "Sakura neuro Clinic /ID# 248320",
+     "city": "Toyama",
+     "state": "Toyama",
+     "zip": "930-0803",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 36.7,
+      "lon": 137.21667
+     }
+    },
+    {
+     "facility": "Tendo Brain Clinic /ID# 246205",
+     "city": "Tendo-shi",
+     "state": "Yamagata",
+     "zip": "994-0083",
+     "country": "Japan"
+    },
+    {
+     "facility": "Nagaseki Headache Clinic /ID# 245485",
+     "city": "Kai",
+     "state": "Yamanashi",
+     "zip": "400-0124",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.68463,
+      "lon": 138.50979
+     }
+    },
+    {
+     "facility": "DOI Internal Medicine-Neurology Clinic /ID# 245661",
+     "city": "Hiroshima",
+     "zip": "730-0031",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 34.4,
+      "lon": 132.45
+     }
+    },
+    {
+     "facility": "Tanaka Neurosurgery & Headache Clinic /ID# 245488",
+     "city": "Kagoshima",
+     "zip": "890-0052",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 31.56667,
+      "lon": 130.55
+     }
+    },
+    {
+     "facility": "Tatsuoka Neurology Clinic /ID# 245328",
+     "city": "Kyoto",
+     "zip": "600-8811",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.02107,
+      "lon": 135.75385
+     }
+    },
+    {
+     "facility": "Shinagawa Strings Clinic /ID# 245665",
+     "city": "Tokyo",
+     "zip": "108-0075",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.6895,
+      "lon": 139.69171
+     }
+    }
+   ]
+  },
+  "referencesModule": {
+   "references": [
+    {
+     "pmid": "41002192",
+     "type": "DERIVED",
+     "citation": "Matsumori Y, Yamada H, Nagaseki Y, Shimizu K, Nagy K, Matsuzawa R, Otani T, He MY, Guo H, Ahmadyar G, Takeshima T. Atogepant for the preventive treatment of episodic migraine in Japanese participants: A phase 2/3, randomized, double-blind, placebo-controlled trial with an active treatment extension (RELEASE). Cephalalgia. 2025 Sep;45(9):3331024251374569. doi: 10.1177/03331024251374569. Epub 2025 Sep 26."
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "YES",
+   "description": "AbbVie is committed to responsible clinical trial data sharing. This includes access to anonymized, individual and trial-level data (analysis data sets), as well as other information.",
+   "infoTypes": [
+    "STUDY_PROTOCOL",
+    "SAP"
+   ],
+   "timeFrame": "For details on when studies are available for sharing visit https://vivli.org/ourmember/abbvie/",
+   "accessCriteria": "To learn more about the process, or to submit a request, visit the following link https://www.abbvieclinicaltrials.com/hcp/data-sharing/",
+   "url": "https://vivli.org/ourmember/abbvie/"
+  }
+ },
+ "resultsSection": {
+  "participantFlowModule": {
+   "groups": [
+    {
+     "id": "FG000",
+     "title": "Placebo",
+     "description": "Participants who were randomized to placebo QD for Weeks 1-12."
+    },
+    {
+     "id": "FG001",
+     "title": "Placebo/Atogepant 10 mg",
+     "description": "Participants who were randomized to placebo QD for 12 weeks, then re-randomized to receive atogepant 10 mg QD for Weeks 12-24."
+    },
+    {
+     "id": "FG002",
+     "title": "Placebo/Atogepant 30 mg",
+     "description": "Participants who were randomized to placebo QD for 12 weeks, then re-randomized to receive atogepant 30 mg QD for Weeks 12-24."
+    },
+    {
+     "id": "FG003",
+     "title": "Placebo/Atogepant 60 mg",
+     "description": "Participants who were randomized to placebo QD for 12 weeks, then re-randomized to receive atogepant 60 mg QD for Weeks 12-24."
+    },
+    {
+     "id": "FG004",
+     "title": "Atogepant 10 mg",
+     "description": "Participants who were randomized to atogepant 10 mg once daily (QD) for Weeks 1-24."
+    },
+    {
+     "id": "FG005",
+     "title": "Atogepant 30 mg",
+     "description": "Participants who were randomized to atogepant 30 mg once daily (QD) for Weeks 1-24."
+    },
+    {
+     "id": "FG006",
+     "title": "Atogepant 60 mg",
+     "description": "Participants who were randomized to atogepant 60 mg once daily (QD) for Weeks 1-24."
+    }
+   ],
+   "periods": [
+    {
+     "title": "Double-Blind Treatment (Wks 1-12)",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "comment": "Total randomized subjects (ITT Population)",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "134"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "127"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "131"
+        },
+        {
+         "groupId": "FG006",
+         "numSubjects": "132"
+        }
+       ]
+      },
+      {
+       "type": "Never Received Any Study Treatment",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG006",
+         "numSubjects": "1"
+        }
+       ]
+      },
+      {
+       "type": "Received Randomized Study Treatment",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "133"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "126"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "131"
+        },
+        {
+         "groupId": "FG006",
+         "numSubjects": "131"
+        }
+       ]
+      },
+      {
+       "type": "Received Study Treatment Other Than Randomized",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG006",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "131"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "124"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "126"
+        },
+        {
+         "groupId": "FG006",
+         "numSubjects": "130"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "3"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "3"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "5"
+        },
+        {
+         "groupId": "FG006",
+         "numSubjects": "2"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Lost to Follow-up",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG006",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Withdrawal by Subject",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "2"
+        },
+        {
+         "groupId": "FG006",
+         "numSubjects": "1"
+        }
+       ]
+      },
+      {
+       "type": "Not disclosed",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "2"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "3"
+        },
+        {
+         "groupId": "FG006",
+         "numSubjects": "1"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Active Treatment Extension (Wks 12-24)",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "comment": "Participants who received placebo QD for Weeks 1-12 (Double-Blind Treatment Period) were re-randomized to receive atogepant 10 mg, 30 mg or 60 mg QD for Weeks 12-24 (Active Treatment Extension Period).",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "46"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "43"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "42"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "124"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "126"
+        },
+        {
+         "groupId": "FG006",
+         "numSubjects": "130"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "45"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "43"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "41"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "121"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "125"
+        },
+        {
+         "groupId": "FG006",
+         "numSubjects": "126"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "3"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG006",
+         "numSubjects": "4"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Lost to Follow-up",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG006",
+         "numSubjects": "1"
+        }
+       ]
+      },
+      {
+       "type": "Withdrawal by Subject",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "2"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG006",
+         "numSubjects": "2"
+        }
+       ]
+      },
+      {
+       "type": "Not Disclosed",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG006",
+         "numSubjects": "1"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "baselineCharacteristicsModule": {
+   "populationDescription": "Safety Population 1; One participant was randomized but never received any study treatment.",
+   "groups": [
+    {
+     "id": "BG000",
+     "title": "Placebo",
+     "description": "Participants who received placebo QD for 12 weeks. Participants were re-randomized at Week 12 to receive atogepant 10 mg, 30 mg or 60 mg QD for 12 weeks."
+    },
+    {
+     "id": "BG001",
+     "title": "Atogepant 10 mg",
+     "description": "Participants who received atogepant 10 mg once daily (QD) for 24 weeks."
+    },
+    {
+     "id": "BG002",
+     "title": "Atogepant 30 mg",
+     "description": "Participants who received atogepant 30 mg once daily (QD) for 24 weeks."
+    },
+    {
+     "id": "BG003",
+     "title": "Atogepant 60 mg",
+     "description": "Participants who received atogepant 60 mg once daily (QD) for 24 weeks."
+    },
+    {
+     "id": "BG004",
+     "title": "Total",
+     "description": "Total of all reporting groups"
+    }
+   ],
+   "denoms": [
+    {
+     "units": "Participants",
+     "counts": [
+      {
+       "groupId": "BG000",
+       "value": "134"
+      },
+      {
+       "groupId": "BG001",
+       "value": "126"
+      },
+      {
+       "groupId": "BG002",
+       "value": "131"
+      },
+      {
+       "groupId": "BG003",
+       "value": "132"
+      },
+      {
+       "groupId": "BG004",
+       "value": "523"
+      }
+     ]
+    }
+   ],
+   "measures": [
+    {
+     "title": "Age, Continuous",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "years",
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "44.8",
+           "spread": "10.54"
+          },
+          {
+           "groupId": "BG001",
+           "value": "41.3",
+           "spread": "11.71"
+          },
+          {
+           "groupId": "BG002",
+           "value": "43.2",
+           "spread": "11.40"
+          },
+          {
+           "groupId": "BG003",
+           "value": "42.5",
+           "spread": "10.25"
+          },
+          {
+           "groupId": "BG004",
+           "value": "43.0",
+           "spread": "11.02"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Sex: Female, Male",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Female",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "117"
+          },
+          {
+           "groupId": "BG001",
+           "value": "106"
+          },
+          {
+           "groupId": "BG002",
+           "value": "104"
+          },
+          {
+           "groupId": "BG003",
+           "value": "110"
+          },
+          {
+           "groupId": "BG004",
+           "value": "437"
+          }
+         ]
+        },
+        {
+         "title": "Male",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "17"
+          },
+          {
+           "groupId": "BG001",
+           "value": "20"
+          },
+          {
+           "groupId": "BG002",
+           "value": "27"
+          },
+          {
+           "groupId": "BG003",
+           "value": "22"
+          },
+          {
+           "groupId": "BG004",
+           "value": "86"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ethnicity (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          },
+          {
+           "groupId": "BG004",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Not Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "134"
+          },
+          {
+           "groupId": "BG001",
+           "value": "126"
+          },
+          {
+           "groupId": "BG002",
+           "value": "131"
+          },
+          {
+           "groupId": "BG003",
+           "value": "132"
+          },
+          {
+           "groupId": "BG004",
+           "value": "523"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          },
+          {
+           "groupId": "BG004",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Race (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "American Indian or Alaska Native",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          },
+          {
+           "groupId": "BG004",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Asian",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "134"
+          },
+          {
+           "groupId": "BG001",
+           "value": "126"
+          },
+          {
+           "groupId": "BG002",
+           "value": "131"
+          },
+          {
+           "groupId": "BG003",
+           "value": "132"
+          },
+          {
+           "groupId": "BG004",
+           "value": "523"
+          }
+         ]
+        },
+        {
+         "title": "Native Hawaiian or Other Pacific Islander",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          },
+          {
+           "groupId": "BG004",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Black or African American",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          },
+          {
+           "groupId": "BG004",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "White",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          },
+          {
+           "groupId": "BG004",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "More than one race",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          },
+          {
+           "groupId": "BG004",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          },
+          {
+           "groupId": "BG004",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Change From Baseline in Mean Monthly Migraine Days",
+     "description": "Participants recorded daily duration of migraine in an eDiary. A migraine day was any calendar day on which the participant experienced a migraine headache qualified by duration or acute symptomatic medication use. The monthly (4-week) migraine days was defined as the total number of reported migraine days in eDiary divided by total number of days with eDiary records during each 4-week period and multiplied by 28. Each 4-week period was averaged. Baseline was defined as the number of migraine days during the last 28 days of the Baseline phase, from Day -28 to -1. Negative change from Baseline indicates improvement. A Mixed-effects Model for Repeated Measure (MMRM) was used for analysis.",
+     "populationDescription": "Modified Intent-to-Treat Population (mITT)",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "migraine days per month",
+     "timeFrame": "Up to Week 12",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants who were randomized to placebo QD for 12 weeks. Participants were re-randomized at Week 12 to receive atogepant 10 mg, 30 mg or 60 mg QD for 12 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Atogepant 10 mg",
+       "description": "Participants who were randomized to atogepant 10 mg once daily (QD) for 24 weeks."
+      },
+      {
+       "id": "OG002",
+       "title": "Atogepant 30 mg",
+       "description": "Participants who were randomized to atogepant 30 mg once daily (QD) for 24 weeks."
+      },
+      {
+       "id": "OG003",
+       "title": "Atogepant 60 mg",
+       "description": "Participants who were randomized to atogepant 60 mg once daily (QD) for 24 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "133"
+        },
+        {
+         "groupId": "OG001",
+         "value": "127"
+        },
+        {
+         "groupId": "OG002",
+         "value": "130"
+        },
+        {
+         "groupId": "OG003",
+         "value": "131"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-1.24",
+           "lowerLimit": "-1.72",
+           "upperLimit": "-0.75"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-2.80",
+           "lowerLimit": "-3.30",
+           "upperLimit": "-2.30"
+          },
+          {
+           "groupId": "OG002",
+           "value": "-3.14",
+           "lowerLimit": "-3.63",
+           "upperLimit": "-2.64"
+          },
+          {
+           "groupId": "OG003",
+           "value": "-3.34",
+           "lowerLimit": "-3.83",
+           "upperLimit": "-2.85"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "statisticalMethod": "Mixed-effects Model for Repeated Measure",
+       "paramType": "LS Mean",
+       "paramValue": "-1.57",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-2.24",
+       "ciUpperLimit": "-0.89"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG002"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "statisticalMethod": "Mixed-effects Model for Repeated Measure",
+       "paramType": "LS Mean",
+       "paramValue": "-1.90",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-2.57",
+       "ciUpperLimit": "-1.22"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG003"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "statisticalMethod": "Mixed-effects Model for Repeated Measure",
+       "paramType": "LS Mean",
+       "paramValue": "-2.10",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-2.78",
+       "ciUpperLimit": "-1.43"
+      }
+     ]
+    },
+    {
+     "type": "PRIMARY",
+     "title": "Number of Participants Experiencing With Adverse Events (AEs)",
+     "description": "An adverse event (AE) is defined as any untoward medical occurrence in a patient or clinical investigation participant administered a pharmaceutical product which does not necessarily have a causal relationship with this treatment.",
+     "populationDescription": "Safety Population 1 (Double-Blind Treatment Period)",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "Up to Week 12",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants who received placebo QD for 12 weeks. Participants were re-randomized at Week 12 to receive atogepant 10 mg, 30 mg or 60 mg QD for 12 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Atogepant 10 mg",
+       "description": "Participants who received atogepant 10 mg once daily (QD) for 24 weeks."
+      },
+      {
+       "id": "OG002",
+       "title": "Atogepant 30 mg",
+       "description": "Participants who received atogepant 30 mg once daily (QD) for 24 weeks."
+      },
+      {
+       "id": "OG003",
+       "title": "Atogepant 60 mg",
+       "description": "Participants who received atogepant 60 mg once daily (QD) for 24 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "134"
+        },
+        {
+         "groupId": "OG001",
+         "value": "126"
+        },
+        {
+         "groupId": "OG002",
+         "value": "131"
+        },
+        {
+         "groupId": "OG003",
+         "value": "132"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "62"
+          },
+          {
+           "groupId": "OG001",
+           "value": "57"
+          },
+          {
+           "groupId": "OG002",
+           "value": "51"
+          },
+          {
+           "groupId": "OG003",
+           "value": "57"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline in Mean Monthly Headache Days",
+     "description": "Participants recorded daily total duration of a headache in an eDiary. A headache day is any calendar day on which the participant experienced a headache qualified by duration or acute symptomatic medication use. The monthly (4-week) headache days were defined as the total number of reported headache days in the eDiary divided by the total number of days with eDiary records during each 4-week period and multiplied by 28. Each 4-week period was averaged. Baseline was defined as the number of migraine days during the last 28 days of the Baseline phase, from Day -28 to -1. Negative change from Baseline indicates improvement. MMRM was used for analysis.",
+     "populationDescription": "mITT Population",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "Standard Error",
+     "unitOfMeasure": "headache days per month",
+     "timeFrame": "Up to Week 12",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants who were randomized to placebo QD for 12 weeks. Participants were re-randomized at Week 12 to receive atogepant 10 mg, 30 mg or 60 mg QD for 12 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Atogepant 10 mg",
+       "description": "Participants who were randomized to atogepant 10 mg once daily (QD) for 24 weeks."
+      },
+      {
+       "id": "OG002",
+       "title": "Atogepant 30 mg",
+       "description": "Participants who were randomized to atogepant 30 mg once daily (QD) for 24 weeks."
+      },
+      {
+       "id": "OG003",
+       "title": "Atogepant 60 mg",
+       "description": "Participants who were randomized to atogepant 60 mg once daily (QD) for 24 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "133"
+        },
+        {
+         "groupId": "OG001",
+         "value": "127"
+        },
+        {
+         "groupId": "OG002",
+         "value": "130"
+        },
+        {
+         "groupId": "OG003",
+         "value": "131"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-1.01",
+           "spread": "0.269"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-3.17",
+           "spread": "0.277"
+          },
+          {
+           "groupId": "OG002",
+           "value": "-3.31",
+           "spread": "0.274"
+          },
+          {
+           "groupId": "OG003",
+           "value": "-3.50",
+           "spread": "0.275"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "statisticalMethod": "Mixed-effects Model for Repeated Measure",
+       "paramType": "LS Mean",
+       "paramValue": "-2.16",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-2.90",
+       "ciUpperLimit": "-1.42",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.377"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG002"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "statisticalMethod": "Mixed-effects Model for Repeated Measure",
+       "paramType": "LS Mean",
+       "paramValue": "-2.30",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-3.04",
+       "ciUpperLimit": "-1.57",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.375"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG003"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "statisticalMethod": "Mixed-effects Model for Repeated Measure",
+       "paramType": "LS Mean",
+       "paramValue": "-2.49",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-3.22",
+       "ciUpperLimit": "-1.75",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.374"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline in Mean Monthly Acute Medication Use Days",
+     "description": "Participants recorded allowed medication(s) to treat an acute migraine in the daily eDiary. The monthly (4-week) acute medication use days was defined as the total number of reported acute medication use days in the eDiary divided by the total number of days with eDiary records during each 4-week period and multiplied by 28. Each 4-week period was averaged. Baseline was defined as the number of acute medication use days during the last 28 days of the Baseline phase, from Day -28 to -1. A negative change from Baseline indicates improvement. MMRM was used for the analysis.",
+     "populationDescription": "mITT Population",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "Standard Error",
+     "unitOfMeasure": "acute medication use days per month",
+     "timeFrame": "Up to Week 12",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants who were randomized to placebo QD for 12 weeks. Participants were re-randomized at Week 12 to receive atogepant 10 mg, 30 mg or 60 mg QD for 12 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Atogepant 10 mg",
+       "description": "Participants who were randomized to atogepant 10 mg once daily (QD) for 24 weeks."
+      },
+      {
+       "id": "OG002",
+       "title": "Atogepant 30 mg",
+       "description": "Participants who were randomized to atogepant 30 mg once daily (QD) for 24 weeks."
+      },
+      {
+       "id": "OG003",
+       "title": "Atogepant 60 mg",
+       "description": "Participants who were randomized to atogepant 60 mg once daily (QD) for 24 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "133"
+        },
+        {
+         "groupId": "OG001",
+         "value": "127"
+        },
+        {
+         "groupId": "OG002",
+         "value": "130"
+        },
+        {
+         "groupId": "OG003",
+         "value": "131"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-0.22",
+           "spread": "0.246"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-2.34",
+           "spread": "0.254"
+          },
+          {
+           "groupId": "OG002",
+           "value": "-2.55",
+           "spread": "0.250"
+          },
+          {
+           "groupId": "OG003",
+           "value": "-2.69",
+           "spread": "0.250"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "statisticalMethod": "Mixed-effects Model for Repeated Measure",
+       "paramType": "LS Mean",
+       "paramValue": "-2.12",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-2.80",
+       "ciUpperLimit": "-1.44",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.345"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG002"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "statisticalMethod": "Mixed-effects Model for Repeated Measure",
+       "paramType": "LS Mean",
+       "paramValue": "-2.33",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-3.01",
+       "ciUpperLimit": "-1.66",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.342"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG003"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "statisticalMethod": "Mixed-effects Model for Repeated Measure",
+       "paramType": "LS Mean",
+       "paramValue": "-2.48",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-3.15",
+       "ciUpperLimit": "-1.81",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.342"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants Achieving At Least 50% Reduction in the 3-month Average of Monthly Migraine Days",
+     "description": "Participants recorded daily duration of migraine in an eDiary. A migraine day was any calendar day on which the participant experienced a migraine headache qualified by duration or acute symptomatic medication use. The monthly (4-week) migraine days is equal to total number of reported migraine days in eDiary divided by total number of days with eDiary records in each 4-week period multiplied by 28. Each 4-week period was averaged.",
+     "populationDescription": "mITT Population",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Up to Week 12",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants who were randomized to placebo QD for 12 weeks. Participants were re-randomized at Week 12 to receive atogepant 10 mg, 30 mg or 60 mg QD for 12 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Atogepant 10 mg",
+       "description": "Participants who were randomized to atogepant 10 mg once daily (QD) for 24 weeks."
+      },
+      {
+       "id": "OG002",
+       "title": "Atogepant 30 mg",
+       "description": "Participants who were randomized to atogepant 30 mg once daily (QD) for 24 weeks."
+      },
+      {
+       "id": "OG003",
+       "title": "Atogepant 60 mg",
+       "description": "Participants who were randomized to atogepant 60 mg once daily (QD) for 24 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "133"
+        },
+        {
+         "groupId": "OG001",
+         "value": "127"
+        },
+        {
+         "groupId": "OG002",
+         "value": "130"
+        },
+        {
+         "groupId": "OG003",
+         "value": "131"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "15.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "40.9"
+          },
+          {
+           "groupId": "OG002",
+           "value": "42.3"
+          },
+          {
+           "groupId": "OG003",
+           "value": "50.4"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "statisticalMethod": "Regression, Logistic",
+       "paramType": "Odds Ratio (OR)",
+       "paramValue": "4.0",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "2.19",
+       "ciUpperLimit": "7.20"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG002"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "statisticalMethod": "Regression, Logistic",
+       "paramType": "Odds Ratio (OR)",
+       "paramValue": "4.2",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "2.33",
+       "ciUpperLimit": "7.60"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG003"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "statisticalMethod": "Regression, Logistic",
+       "paramType": "Odds Ratio (OR)",
+       "paramValue": "5.9",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "3.27",
+       "ciUpperLimit": "10.61"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline in Migraine Specific Quality of Life Questionnaire, Version 2.1 (MSQ v2.1) Role Function-Restrictive Domain Score",
+     "description": "MSQ v2.1 is a 14-item questionnaire designed to measure health-related quality-of-life impairments attributed to migraine in the past 4 weeks. It is divided into three domains: role function-restrictive (questions 1-7, score range 7 to 42) assesses how migraines limit one's daily social and work-related activities; role function-preventive (questions 8-11, score ranges 4 to 24) assesses how migraines prevent these activities; and the emotional function (questions 12-14, score ranges 3 to 18) domain assesses the emotions associated with migraines. Participants respond to items using a 6-point scale where 1=none of the time and 6=all of the time. Raw dimension scores are computed as a sum of item responses and rescaled to a 0 to 100 scale, where higher scores from Baseline indicate better quality of life. MMRM was used for the analysis.",
+     "populationDescription": "mITT Population",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "Standard Error",
+     "unitOfMeasure": "score on a scale",
+     "timeFrame": "Up to Week 12",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants who were randomized to placebo QD for 12 weeks. Participants were re-randomized at Week 12 to receive atogepant 10 mg, 30 mg or 60 mg QD for 12 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Atogepant 10 mg",
+       "description": "Participants who were randomized to atogepant 10 mg once daily (QD) for 24 weeks."
+      },
+      {
+       "id": "OG002",
+       "title": "Atogepant 30 mg",
+       "description": "Participants who were randomized to atogepant 30 mg once daily (QD) for 24 weeks."
+      },
+      {
+       "id": "OG003",
+       "title": "Atogepant 60 mg",
+       "description": "Participants who were randomized to atogepant 60 mg once daily (QD) for 24 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "132"
+        },
+        {
+         "groupId": "OG001",
+         "value": "124"
+        },
+        {
+         "groupId": "OG002",
+         "value": "128"
+        },
+        {
+         "groupId": "OG003",
+         "value": "130"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "8.33",
+           "spread": "1.229"
+          },
+          {
+           "groupId": "OG001",
+           "value": "15.39",
+           "spread": "1.265"
+          },
+          {
+           "groupId": "OG002",
+           "value": "17.19",
+           "spread": "1.250"
+          },
+          {
+           "groupId": "OG003",
+           "value": "17.55",
+           "spread": "1.245"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.0001",
+       "statisticalMethod": "Mixed-effects Model for Repeated Measure",
+       "paramType": "LS Mean",
+       "paramValue": "7.06",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "3.65",
+       "ciUpperLimit": "10.47",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "1.735"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG002"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "statisticalMethod": "Mixed-effects Model for Repeated Measure",
+       "paramType": "LS Mean",
+       "paramValue": "8.86",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "5.47",
+       "ciUpperLimit": "12.25",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "1.725"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG003"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "statisticalMethod": "Mixed-effects Model for Repeated Measure",
+       "paramType": "LS Mean",
+       "paramValue": "9.23",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "5.86",
+       "ciUpperLimit": "12.60",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "1.715"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline in Mean Monthly Performance of Daily Activities Domain Score of the Activity Impairment in Migraine - Diary (AIM-D)",
+     "description": "The AIM-D is an 11-item daily diary measure that assesses the impact of migraine and is comprised of two domains that evaluate performance of daily activities (7 items) and physical impairment (4 items). Participants are asked to rate the level of difficulty experienced in the past 24 hours with performance of daily activities and physical impairment using a 6 point rating scale ranging from \"Not difficult at all\" to \"I could not do it at all.\" Scores range from 0-100 scale, with higher scores indicating greater impact of migraine.",
+     "populationDescription": "mITT Population",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "Standard Error",
+     "unitOfMeasure": "score on a scale",
+     "timeFrame": "Up to Week 12",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants who were randomized to placebo QD for 12 weeks. Participants were re-randomized at Week 12 to receive atogepant 10 mg, 30 mg or 60 mg QD for 12 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Atogepant 10 mg",
+       "description": "Participants who were randomized to atogepant 10 mg once daily (QD) for 24 weeks."
+      },
+      {
+       "id": "OG002",
+       "title": "Atogepant 30 mg",
+       "description": "Participants who were randomized to atogepant 30 mg once daily (QD) for 24 weeks."
+      },
+      {
+       "id": "OG003",
+       "title": "Atogepant 60 mg",
+       "description": "Participants who were randomized to atogepant 60 mg once daily (QD) for 24 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "133"
+        },
+        {
+         "groupId": "OG001",
+         "value": "126"
+        },
+        {
+         "groupId": "OG002",
+         "value": "130"
+        },
+        {
+         "groupId": "OG003",
+         "value": "129"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-2.35",
+           "spread": "0.357"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-4.73",
+           "spread": "0.369"
+          },
+          {
+           "groupId": "OG002",
+           "value": "-5.31",
+           "spread": "0.364"
+          },
+          {
+           "groupId": "OG003",
+           "value": "-4.90",
+           "spread": "0.367"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "statisticalMethod": "Mixed-effects Model for Repeated Measure",
+       "paramType": "LS Mean",
+       "paramValue": "-2.39",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-3.37",
+       "ciUpperLimit": "-1.40",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.502"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG002"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "statisticalMethod": "Mixed-effects Model for Repeated Measure",
+       "paramType": "LS Mean",
+       "paramValue": "-2.96",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-3.94",
+       "ciUpperLimit": "-1.98",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.498"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG003"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "statisticalMethod": "Mixed-effects Model for Repeated Measure",
+       "paramType": "LS Mean",
+       "paramValue": "-2.55",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-3.53",
+       "ciUpperLimit": "-1.57",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.497"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline in Mean Monthly Physical Impairment Domain Score of the AIM-D",
+     "description": "The AIM-D is an 11-item daily diary measure that assesses the impact of migraine and is comprised of two domains that evaluate performance of daily activities (7 items) and physical impairment (4 items). Participants are asked to rate the level of difficulty experienced in the past 24 hours with performance of daily activities and physical impairment using a 6 point rating scale ranging from \"Not difficult at all\" to \"I could not do it at all.\" Scores range from 0-100 scale, with higher scores indicating greater impact of migraine.",
+     "populationDescription": "mITT Population",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "Standard Error",
+     "unitOfMeasure": "score on a scale",
+     "timeFrame": "Up to Week 12",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants who were randomized to placebo QD for 12 weeks. Participants were re-randomized at Week 12 to receive atogepant 10 mg, 30 mg or 60 mg QD for 12 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Atogepant 10 mg",
+       "description": "Participants who were randomized to atogepant 10 mg once daily (QD) for 24 weeks."
+      },
+      {
+       "id": "OG002",
+       "title": "Atogepant 30 mg",
+       "description": "Participants who were randomized to atogepant 30 mg once daily (QD) for 24 weeks."
+      },
+      {
+       "id": "OG003",
+       "title": "Atogepant 60 mg",
+       "description": "Participants who were randomized to atogepant 60 mg once daily (QD) for 24 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "133"
+        },
+        {
+         "groupId": "OG001",
+         "value": "126"
+        },
+        {
+         "groupId": "OG002",
+         "value": "130"
+        },
+        {
+         "groupId": "OG003",
+         "value": "129"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-2.12",
+           "spread": "0.351"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-4.32",
+           "spread": "0.363"
+          },
+          {
+           "groupId": "OG002",
+           "value": "-4.89",
+           "spread": "0.357"
+          },
+          {
+           "groupId": "OG003",
+           "value": "-4.49",
+           "spread": "0.360"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "statisticalMethod": "Mixed-effects Model for Repeated Measure",
+       "paramType": "LS Mean",
+       "paramValue": "-2.20",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-3.17",
+       "ciUpperLimit": "-1.23",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.493"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG002"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "statisticalMethod": "Mixed-effects Model for Repeated Measure",
+       "paramType": "LS Mean",
+       "paramValue": "-2.77",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-3.73",
+       "ciUpperLimit": "-1.81",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.489"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG003"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "statisticalMethod": "Mixed-effects Model for Repeated Measure",
+       "paramType": "LS Mean",
+       "paramValue": "-2.37",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-3.33",
+       "ciUpperLimit": "-1.41",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.489"
+      }
+     ]
+    }
+   ]
+  },
+  "adverseEventsModule": {
+   "frequencyThreshold": "0",
+   "timeFrame": "All-cause mortality & AE tables include events reported from time of informed consent to end of study. Median time on follow-up was 200, 200.5, 200, 200, 200, 201 & 200 days for Pbo, Pbo/10mg, Pbo/30mg, Pbo/60mg, Atogepant 10mg, 30mg & 60mg, respectively. One subject randomized to 60mg never recd study treatment (included in ITT 60mg but not in SP1); one subject randomized to 10mg took 60mg; one subject randomized to placebo then re-randomized to 60mg at Wk 12 recd 30mg from Wk 12-24.",
+   "description": "All-cause mortality table is based on the ITT population. The ITT subjects were included in the analysis according to the treatment group to which they were randomized. The SAEs and Other tables are based on Safety Population 1 (includes all subjects who received at least 1 dose of study drug during the double-blind treatment period), and subjects were included in the analysis according to the actual treatment received (rather than as randomized).",
+   "eventGroups": [
+    {
+     "id": "EG000",
+     "title": "Placebo",
+     "description": "Participants who were randomized to placebo QD for Weeks 1-12.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 134,
+     "seriousNumAffected": 1,
+     "seriousNumAtRisk": 134,
+     "otherNumAffected": 38,
+     "otherNumAtRisk": 134
+    },
+    {
+     "id": "EG001",
+     "title": "Placebo/Atogepant 10 mg",
+     "description": "Participants who were randomized to placebo QD for 12 weeks, then re-randomized to receive atogepant 10 mg QD for Weeks 12-24.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 46,
+     "seriousNumAffected": 1,
+     "seriousNumAtRisk": 46,
+     "otherNumAffected": 18,
+     "otherNumAtRisk": 46
+    },
+    {
+     "id": "EG002",
+     "title": "Placebo/Atogepant 30 mg",
+     "description": "Participants who were randomized to placebo QD for 12 weeks, then re-randomized to receive atogepant 30 mg QD for Weeks 12-24.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 43,
+     "seriousNumAffected": 0,
+     "seriousNumAtRisk": 44,
+     "otherNumAffected": 15,
+     "otherNumAtRisk": 44
+    },
+    {
+     "id": "EG003",
+     "title": "Placebo/Atogepant 60 mg",
+     "description": "Participants who were randomized to placebo QD for 12 weeks, then re-randomized to receive atogepant 60 mg QD for Weeks 12-24.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 42,
+     "seriousNumAffected": 0,
+     "seriousNumAtRisk": 41,
+     "otherNumAffected": 12,
+     "otherNumAtRisk": 41
+    },
+    {
+     "id": "EG004",
+     "title": "Atogepant 10 mg",
+     "description": "Participants who were randomized to atogepant 10 mg once daily (QD) for Weeks 1-24.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 127,
+     "seriousNumAffected": 2,
+     "seriousNumAtRisk": 126,
+     "otherNumAffected": 39,
+     "otherNumAtRisk": 126
+    },
+    {
+     "id": "EG005",
+     "title": "Atogepant 30 mg",
+     "description": "Participants who were randomized to atogepant 30 mg once daily (QD) for Weeks 1-24.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 131,
+     "seriousNumAffected": 1,
+     "seriousNumAtRisk": 131,
+     "otherNumAffected": 40,
+     "otherNumAtRisk": 131
+    },
+    {
+     "id": "EG006",
+     "title": "Atogepant 60 mg",
+     "description": "Participants who were randomized to atogepant 60 mg once daily (QD) for Weeks 1-24.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 132,
+     "seriousNumAffected": 0,
+     "seriousNumAtRisk": 132,
+     "otherNumAffected": 40,
+     "otherNumAtRisk": 132
+    }
+   ],
+   "seriousEvents": [
+    {
+     "term": "ANAEMIA",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 134
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 44
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 41
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 131
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 132
+      }
+     ]
+    },
+    {
+     "term": "PRINZMETAL ANGINA",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 134
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 44
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 41
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 131
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 132
+      }
+     ]
+    },
+    {
+     "term": "HAEMORRHOIDS",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 134
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 44
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 41
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 131
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 132
+      }
+     ]
+    },
+    {
+     "term": "OROPHARYNGEAL CANCER",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 134
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 44
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 41
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 131
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 132
+      }
+     ]
+    }
+   ],
+   "otherEvents": [
+    {
+     "term": "ABDOMINAL PAIN UPPER",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 134
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 44
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 41
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 4,
+       "numAffected": 3,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 131
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 132
+      }
+     ]
+    },
+    {
+     "term": "CONSTIPATION",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 12,
+       "numAffected": 12,
+       "numAtRisk": 134
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 7,
+       "numAffected": 7,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 44
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 41
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 13,
+       "numAffected": 13,
+       "numAtRisk": 131
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 15,
+       "numAffected": 15,
+       "numAtRisk": 132
+      }
+     ]
+    },
+    {
+     "term": "GASTRITIS",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 134
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 44
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 41
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 131
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 132
+      }
+     ]
+    },
+    {
+     "term": "PYREXIA",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 134
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 44
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 41
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 131
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 132
+      }
+     ]
+    },
+    {
+     "term": "COVID-19",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 134
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 44
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 41
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 9,
+       "numAffected": 9,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 131
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 7,
+       "numAffected": 7,
+       "numAtRisk": 132
+      }
+     ]
+    },
+    {
+     "term": "NASOPHARYNGITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 29,
+       "numAffected": 27,
+       "numAtRisk": 134
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 7,
+       "numAffected": 7,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 13,
+       "numAffected": 11,
+       "numAtRisk": 44
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 9,
+       "numAffected": 9,
+       "numAtRisk": 41
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 22,
+       "numAffected": 21,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 30,
+       "numAffected": 23,
+       "numAtRisk": 131
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 30,
+       "numAffected": 19,
+       "numAtRisk": 132
+      }
+     ]
+    },
+    {
+     "term": "VAGINAL HAEMORRHAGE",
+     "organSystem": "Reproductive system and breast disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 134
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 44
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 41
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 131
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 132
+      }
+     ]
+    }
+   ]
+  },
+  "moreInfoModule": {
+   "certainAgreement": {
+    "piSponsorEmployee": false,
+    "restrictiveAgreement": false
+   },
+   "pointOfContact": {
+    "title": "ABBVIE CALL CENTER",
+    "organization": "AbbVie",
+    "email": "abbvieclinicaltrials@abbvie.com",
+    "phone": "844-663-3742"
+   }
+  }
+ },
+ "documentSection": {
+  "largeDocumentModule": {
+   "largeDocs": [
+    {
+     "typeAbbrev": "Prot",
+     "hasProtocol": true,
+     "hasSap": false,
+     "hasIcf": false,
+     "label": "Study Protocol",
+     "date": "2024-07-18",
+     "uploadDate": "2026-02-04T11:04",
+     "filename": "Prot_000.pdf",
+     "size": 2914141
+    },
+    {
+     "typeAbbrev": "SAP",
+     "hasProtocol": false,
+     "hasSap": true,
+     "hasIcf": false,
+     "label": "Statistical Analysis Plan",
+     "date": "2024-10-22",
+     "uploadDate": "2026-02-04T11:05",
+     "filename": "SAP_001.pdf",
+     "size": 601040
+    }
+   ]
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-02",
+   "submissionTracking": {
+    "firstMcpInfo": {
+     "postDateStruct": {
+      "date": "2026-02-23",
+      "type": "ACTUAL"
+     }
+    }
+   }
+  },
+  "conditionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D008881",
+     "term": "Migraine Disorders"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D051270",
+     "term": "Headache Disorders, Primary"
+    },
+    {
+     "id": "D020773",
+     "term": "Headache Disorders"
+    },
+    {
+     "id": "D001927",
+     "term": "Brain Diseases"
+    },
+    {
+     "id": "D002493",
+     "term": "Central Nervous System Diseases"
+    },
+    {
+     "id": "D009422",
+     "term": "Nervous System Diseases"
+    }
+   ]
+  },
+  "interventionBrowseModule": {
+   "meshes": [
+    {
+     "id": "C000718987",
+     "term": "atogepant"
+    }
+   ]
+  }
+ },
+ "hasResults": true
+}

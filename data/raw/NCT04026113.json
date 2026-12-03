@@ -1,0 +1,3199 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT04026113",
+   "orgStudyIdInfo": {
+    "id": "LIN-MD-64"
+   },
+   "secondaryIdInfos": [
+    {
+     "id": "2019-001500-38",
+     "type": "EUDRACT_NUMBER"
+    }
+   ],
+   "organization": {
+    "fullName": "AbbVie",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "Linaclotide Safety and Efficacy in Pediatric Participants, 6 to 17 Years of Age, With Irritable Bowel Syndrome With Constipation (IBS-C) or Functional Constipation (FC)",
+   "officialTitle": "A Phase 3, Multicenter, Randomized, Double-blind, Parallel-group, Safety and Efficacy Study of Linaclotide in Pediatric Participants, Ages 6 to 17 Years, With Irritable Bowel Syndrome With Constipation (IBS-C) and of Linaclotide Versus Placebo in Pediatric Participants With Functional Constipation (FC)"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2024-10",
+   "overallStatus": "COMPLETED",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2019-10-01",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2024-05-20",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2024-05-29",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2019-07-17",
+   "studyFirstSubmitQcDate": "2019-07-17",
+   "studyFirstPostDateStruct": {
+    "date": "2019-07-19",
+    "type": "ACTUAL"
+   },
+   "resultsFirstSubmitDate": "2024-10-31",
+   "resultsFirstSubmitQcDate": "2024-10-31",
+   "resultsFirstPostDateStruct": {
+    "date": "2024-11-26",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2024-10-31",
+   "lastUpdatePostDateStruct": {
+    "date": "2024-11-26",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "AbbVie",
+    "class": "INDUSTRY"
+   },
+   "collaborators": [
+    {
+     "name": "Ironwood Pharmaceuticals, Inc.",
+     "class": "INDUSTRY"
+    }
+   ]
+  },
+  "oversightModule": {
+   "oversightHasDmc": true,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false,
+   "isUsExport": true
+  },
+  "descriptionModule": {
+   "briefSummary": "The objective of LIN-MD-64 is to evaluate the safety and efficacy of 12 weeks of linaclotide therapy (72 \u03bcg daily) in comparison with placebo in pediatric participants, 6 to 17 years of age, who fulfill modified Rome III Criteria for child/adolescent FC. The objective of LIN-MD-64 is to evaluate the safety and efficacy of 12 weeks of linaclotide therapy (145 \u03bcg or 290 \u03bcg daily) in pediatric participants 7 to 17 years of age, who fulfill the Rome III criteria for child/adolescent IBS and modified Rome III criteria for child/adolescent FC."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Functional Constipation",
+    "Irritable Bowel Syndrome With Constipation"
+   ],
+   "keywords": [
+    "Functional constipation in children",
+    "Irritable Bowel Syndrome with Constipation",
+    "LINZESS"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE3"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "QUADRUPLE",
+     "whoMasked": [
+      "PARTICIPANT",
+      "CARE_PROVIDER",
+      "INVESTIGATOR",
+      "OUTCOMES_ASSESSOR"
+     ]
+    }
+   },
+   "enrollmentInfo": {
+    "count": 438,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "FC Participants: Placebo",
+     "type": "EXPERIMENTAL",
+     "description": "Placebo single dose, once daily at approximately the same time each day, 30 minutes before any meal.",
+     "interventionNames": [
+      "Drug: Placebo"
+     ]
+    },
+    {
+     "label": "FC Participants: Linaclotide 72 \u03bcg",
+     "type": "EXPERIMENTAL",
+     "description": "Linaclotide 72 \u03bcg single dose, once daily at approximately the same time each day, 30 minutes before any meal.",
+     "interventionNames": [
+      "Drug: Linaclotide"
+     ]
+    },
+    {
+     "label": "IBS-C Participants: Linaclotide 145 \u03bcg",
+     "type": "EXPERIMENTAL",
+     "description": "Linaclotide 145 \u03bcg single dose, once daily at approximately the same time each day, 30 minutes before any meal.",
+     "interventionNames": [
+      "Drug: Linaclotide"
+     ]
+    },
+    {
+     "label": "IBS-C Participants: Linaclotide 290 \u03bcg",
+     "type": "EXPERIMENTAL",
+     "description": "Linaclotide 290 \u03bcg single dose, once daily at approximately the same time each day, 30 minutes before any meal",
+     "interventionNames": [
+      "Drug: Linaclotide"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "Linaclotide",
+     "description": "Oral capsule (For participants who do not wish to take the dose as a capsule, a sprinkled dose may be prepared)",
+     "armGroupLabels": [
+      "FC Participants: Linaclotide 72 \u03bcg",
+      "IBS-C Participants: Linaclotide 145 \u03bcg",
+      "IBS-C Participants: Linaclotide 290 \u03bcg"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Placebo",
+     "description": "Matching placebo",
+     "armGroupLabels": [
+      "FC Participants: Placebo"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Functional Constipation (FC) Participants: Change From Baseline in 12-week SBM (Spontaneous Bowel Movement) Frequency Rate (SBMs/Week) During the Study Intervention Period",
+     "description": "An SBM is defined as a BM that occurs in the absence of laxative, enema, or suppository use on the calendar day of the bowel movement (BM) or the calendar day before the BM. Assessments of BM characteristics that determine occurrences of SBM (ie, BM frequency and rescue medication use) were measured by using the eDiary completed twice daily (morning and evening) on the eDiary (Electronic Diary) device.",
+     "timeFrame": "Baseline, up to 12 weeks"
+    },
+    {
+     "measure": "Irritable Bowel Syndrome With Constipation (IBS-C) Participants: 6/12 Weeks APS (Abdominal Pain and SBM) + 2 Responder Rate",
+     "description": "6/12 weeks APS + 2 responder=participant who meets the weekly APS + 2 responder criteria \u22656 of the 12 weeks of the intervention period. Weekly APS +2 responder=participant who has an increase of \u22652 in the SBM weekly rate from baseline, AND a decrease of \u226530% in mean abdominal pain score from baseline, during that study intervention week. Assessments of abdominal pain and BM characteristics that determine occurrences of SBMs were measured by using an eDiary completed twice daily (AM and PM). Assessments of abdominal pain were measured using a 5-point scale where 0=none and 4=a lot. A participant's abdominal pain score=mean of the non-missing abdominal pain scores during the specified period. Responder rate=percentage of participants who were 6/12 weeks APS + 2 responders. A participant had to have \u22654 completed diary days in the analysis week to be considered a responder for that week and was otherwise considered a non-responder for that week.",
+     "timeFrame": "12 Weeks"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Functional Constipation (FC) Participants: Change From Baseline in 12-week Stool Consistency During the Study Intervention Period",
+     "description": "Stool consistency was measured twice daily, once in the morning and once in the evening eDiary, using the 7-point ordinal pediatric Bristol Stool Form Scale (p-BSFS): Type 1: Looks like small hard lumps or balls, like pebbles; Type 2: Looks like fat sausage shape but lumpy and hard; Type 3: Looks like a sausage but with cracks on it; Type 4: Looks like a sausage or snake, smooth and soft; Type 5: Looks like chicken nuggets, soft smooth blobs; Type 6: Looks like oatmeal, fluffy mushy pieces; Type 7: Looks like a milkshake, watery. A participant's p-BSFS score for the study intervention period was the average of the non-missing p-BSFS scores from the SBMs reported by the participant during the 12-week study intervention period.",
+     "timeFrame": "Baseline, up to 12 weeks"
+    },
+    {
+     "measure": "Irritable Bowel Syndrome With Constipation (IBS-C) Participants: Change From Baseline in 12-week SBM Frequency Rate (SBMs/Week) During the Study Intervention Period",
+     "description": "An SBM is defined as a BM that occurs in the absence of laxative, enema, or suppository use on the calendar day of the BM or the calendar day before the BM. Assessments of BM characteristics that determine occurrences of SBM (ie, BM frequency and rescue medication use) were measured by using the eDiary completed twice daily (morning and evening) on the eDiary (Electronic Diary) device. A participant's SBMs/week for the study intervention period was the average of the non-missing SBMs/week reported by the participant during the 12-week study intervention period.",
+     "timeFrame": "Baseline, up to 12 Weeks"
+    },
+    {
+     "measure": "Irritable Bowel Syndrome With Constipation (IBS-C) Participants: Change From Baseline in 12-week Abdominal Pain During the Study Intervention Period",
+     "description": "Assessments of abdominal pain were measured twice daily, once in the morning and once in the evening eDiary, using a 5-point scale where a score of 0 indicates no abdominal pain scores and a score of 4 indicates a lot of abdominal pain. Assessments of abdominal pain were measured using a 5-point scale where '0' indicates no abdominal pain and '4' indicates a lot of abdominal pain. The participant's abdominal pain score was derived as the mean of the non-missing morning and evening abdominal pain scores during the specified period.",
+     "timeFrame": "Baseline, up to 12 weeks"
+    },
+    {
+     "measure": "Irritable Bowel Syndrome With Constipation (IBS-C) Participants: Change From Baseline in 12-week Stool Consistency During the Study Intervention Period",
+     "description": "Stool consistency was measured twice daily, once in the morning and once in the evening eDiary, using the 7-point ordinal p-BSFS (pediatric Bristol Stool Form Scale: Type 1: Looks like small hard lumps or balls, like pebbles Type 2: Looks like fat sausage shape but lumpy and hard Type 3: Looks like a sausage but with cracks on it Type 4: Looks like a sausage or snake, smooth and soft Type 5: Looks like chicken nuggets, soft smooth blobs Type 6: Looks like oatmeal, fluffy mushy pieces Type 7: Looks like a milkshake, watery. A participant's p-BSFS score for the study intervention period was the average of the non-missing p-BSFS scores from the SBMs reported by the participant during the 12-week study intervention period.",
+     "timeFrame": "Baseline, up to 12 weeks"
+    },
+    {
+     "measure": "Irritable Bowel Syndrome With Constipation (IBS-C) Participants: 6/12 Weeks SBM + 2 Responder Rate",
+     "description": "A 6/12 weeks SBM + 2 responder is a participant that meets the weekly SBM + 2 responder criteria for at least 6 out of the 12 weeks of the intervention period. A weekly SBM +2 responder is a participant who has an increase of at least 2 in the SBM weekly rate from baseline, Assessments of BM characteristics that determine occurrences of SBMs (ie, BM frequency and rescue medication use) were measured by using an eDiary completed twice daily (morning and evening). Responder rate is presented as the percentage of participants who were 6/12 weeks SBM + 2 responders.",
+     "timeFrame": "12 weeks"
+    },
+    {
+     "measure": "Irritable Bowel Syndrome With Constipation (IBS-C) Participants: 6/12 Weeks Abdominal Pain Responder",
+     "description": "A 6/12 weeks abdominal pain responder is a participant that meets the weekly abdominal pain responder criteria for at least 6 out of the 12 weeks of the intervention period. A weekly abdominal pain responder is a participant who has a decrease of at least 30% in the mean abdominal pain score from baseline, during that study intervention week. Assessments of abdominal pain were measured by using an eDiary completed twice daily (morning and evening) and were measured using a 5-point scale where '0' indicates no abdominal pain and '4' indicates a lot of abdominal pain. The participant's abdominal pain score was derived as the mean of the non-missing abdominal pain scores during the specified period. Responder rate is presented as the percentage of participants who were 6/12 weeks abdominal pain responders.",
+     "timeFrame": "12 Weeks"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n* Male and female participants must be ages 6 to 17 years (FC participants) or ages 7 to 17 years (IBS-C participants) (inclusive) at the time the participant provides assent for the study and parent/guardian/legally authorized representative (LAR) has provided signed consent;\n* Participant weighs \u226518 kg at the time the participant provides assent and the parent/guardian/LAR has provided signed consent;\n* Participants who meet the modified Rome III criteria for Child/Adolescent FC. For at least 2 months before the Screening Visit, the participant has had 2 or fewer defecations (with each defecation occurring in the absence of any laxative, suppository, or enema use during the preceding 24 hours) in the toilet per week.\n\nIn addition, participant meets one or more of the following criteria at least once per week for at least 2 months before the screening visit:\n\na. History of retentive posturing or excessive volitional stool retention; b. History of painful or hard BMs; c. History of large diameter stools that may obstruct the toilet; d. Presence of a large fecal mass in the rectum; e. At least 1 episode of fecal incontinence per week\n\n* For IBS-C participants only: Participant meets Rome III criteria for child/adolescent IBS: At least once per week for at least 2 months before the Screening Visit, the participant experienced abdominal discomfort (an uncomfortable sensation not described as pain) or pain associated with 2 or more of the following at least 25% of the time:\n\n  1. Improvement with defecation;\n  2. Onset associated with a change in frequency of stool;\n  3. Onset associated with a change in form (appearance) of stool;\n* For IBS-C participants only: Participant has an average daytime abdominal pain score of \u2265 1 (at least \"a tiny bit\") during the 14 days before Visit 3;\n* Participant is willing to discontinue any laxatives used before the Preintervention Visit in favor of the protocol- permitted rescue medicine;\n* Participant has an average of fewer than 3 SBMs per week during the 14 days before the randomization day and up to the randomization (including the morning eDiary assessments reported before administration of first dose of double-blind study intervention on the randomization day). An SBM is defined as a BM that occurs in the absence of laxative, enema, or suppository use on the calendar day of the BM or the calendar day before the BM;\n* Participant or parent/guardian/LAR or caregiver is compliant with eDiary requirements by completing both the morning and evening assessments for 10 out of the 14 days immediately preceding the Randomization Visit;\n* Female participants of childbearing potential must have a negative serum pregnancy test at the Screening Visit and a negative urine pregnancy test at the Randomization Visit prior to dosing;\n* Female participants who have had their first menstrual period and are sexually active must agree to use a reliable form of contraception;\n* Participant must provide written or verbal informed assent and the parent/guardian/LAR and caregiver must provide written informed consent before the initiation of any study-specific procedures;\n* Participant is able to read and/or understand the assessments in the eDiary device. If the participant is 6 to 11 years of age (FC participants) or 7 to 11 years of age (IBS-C participants) and does not meet this criterion, the interviewer-administered version of the eDiary must be used and the parent/guardian/LAR or caregiver who will be administering the interviewer-administered version of the eDiary must undergo training;\n* Participant must have acquired toilet training skills.\n\nExclusion Criteria:\n\n* For FC participants only: Participant meets Rome III criteria for Child/Adolescent IBS: At least once per week for at least 2 months before the Screening Visit, the participant has experienced abdominal discomfort (an uncomfortable sensation not described as pain) or pain associated with 2 or more of the following at least 25% of the time:\n\n  1. Improvement with defecation\n  2. Onset associated with a change in frequency of stool\n  3. Onset associated with a change in form (appearance) of stool;\n* Participant reports having more than 1 loose, mushy stool (eDiary-recorded stool consistency of 6 on the Pediatric Bristol Stool Form Scale \\[p-BSFS\\]) or any watery stool (eDiary-recorded stool consistency of 7 on the p-BSFS) with any SBM that occurred in the absence of laxative use on the calendar day of the BM or the calendar day before the BM during the 14 days before the randomization day and up to the randomization (including the morning eDiary assessments reported before administration of first dose of double-blind study intervention on the randomization day);\n* Participant has a history of non-retentive fecal incontinence;\n* Participant has (a) fecal impaction at Visit 2 after failing outpatient clean-out during the Screening Period or (b) fecal impaction at Visit 3;\n* Participant has required manual disimpaction any time prior to randomization;\n* Participant currently has both unexplained and clinically significant alarm symptoms (lower GI bleeding \\[rectal bleeding or heme-positive stool\\], iron-deficiency anemia, or any unexplained anemia, or weight loss) and systemic signs of infection or colitis, or any neoplastic process;\n* Participant has clinically significant findings on a physical examination, vital sign assessment, electrocardiogram (ECG), or clinical laboratory test as determined by the investigator based on consideration of whether the finding could represent a safety concern or a condition that would be exclusionary, could prevent the participant from performing any protocol assessments, or could confound study assessments;\n* Participant has a history of drug or alcohol abuse;\n* Participant has any of the following conditions:\n\n  1. Celiac disease, or positive serological test for celiac disease and the condition has not been ruled out by endoscopic biopsy;\n  2. Cystic fibrosis;\n  3. Hypothyroidism that is untreated or treated with thyroid hormone at a dose that has not been stable for at least 3 months prior to the Screening Visit;\n  4. Down's syndrome or any other chromosomal disorder;\n  5. Active anal fissure (Note: History of anal fissure is not an exclusion);\n  6. Anatomic malformations (eg, imperforate anus, anal stenosis, anterior displaced anus);\n  7. Intestinal nerve or muscle disorders (eg, Hirschprung disease, visceral myopathies, visceral neuropathies);\n  8. Neuropathic conditions (eg, spinal cord abnormalities, neurofibromatosis, tethered cord, spinal cord trauma);\n  9. Lead toxicity, hypercalcemia;\n  10. Neurodevelopmental disabilities (early-onset, chronic disorders that share the essential feature of a predominant disturbance in the acquisition of cognitive, motor, language, or social skills, which has a significant and continuing impact on the developmental progress of an individual) producing a cognitive delay that precludes comprehension and completion of the daily eDiary (Electronic handheld device) or other study-related questionnaires (Note: Participants are excluded if the person who will be completing the daily eDiary or other study-related questionnaires meets this criterion);\n  11. Inflammatory bowel disease;\n  12. Childhood functional abdominal pain syndrome;\n  13. Childhood functional abdominal pain;\n  14. Poorly treated or poorly controlled psychiatric disorders that might influence his or her ability to participate in the study;\n  15. Lactose intolerance that is associated with abdominal pain or discomfort and could confound the assessments in this study;\n  16. History of cancer other than treated basal cell carcinoma of the skin; (Note: Participants with a history of cancer are allowed provided that the malignancy has been in a complete remission for at least 5 years before the Randomization Visit. A complete remission is defined as the disappearance of all signs of cancer in response to treatment);\n  17. History of diabetic neuropathy.\n* Participant has an acute or chronic condition that, in the investigator's opinion, would limit the participants' ability to complete or participate in this clinical study;\n* Participant has a known or suspected mechanical bowel obstruction or pseudoobstruction;\n* Participant has a known allergy or sensitivity to the study intervention or its components or other medications in the same drug class.\n* Participant has had surgery that meets any of the following criteria:\n\n  1. Bariatric surgery for treatment of obesity, or surgery to remove a segment of the GI tract at any time before the Screening Visit;\n  2. Surgery of the abdomen, pelvis, or retroperitoneal structures during the 6 months before the Screening Visit;\n  3. An appendectomy or cholecystectomy during the 60 days before the Screening Visit;\n  4. Other major surgery during the 30 days before the Screening Visit;\n* Participant used a protocol-specified prohibited medicine before the start of the Preintervention Period or failed to meet the stable-dose requirements of certain medications;\n* Participant used rescue medication on the calendar day before the Randomization Visit and on the day of the Randomization Visit until randomized;\n* Participant received a study intervention during the 30 days before the Screening Visit or is planning to receive a study intervention (other than that administered during this study);\n* Participant has been randomized into any clinical study in which linaclotide was a study intervention.\n* The participant has a condition or is in a situation; which, in the investigator's opinion, may put the participant at significant risk, may confound the study results ,or may interfere significantly with the participant's participation in the study;\n* Participants who have positive urine drug screen results for cocaine, barbiturates, opiates, or cannabinoids will be excluded from study participation;\n* Female participants who are currently pregnant or nursing, or plan to become pregnant or nurse during the clinical study;\n* Participant's parent/guardian/LAR or caregiver has been directly or indirectly involved in the conduct and administration of this study as an investigator, study coordinator, or other study staff member. In addition, any participant, parent/guardian/LAR or caregiver who has a first-degree family member, significant other, or relative residing with him/her directly or indirectly who is involved in this study.",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "6 Years",
+   "maximumAge": "17 Years",
+   "stdAges": [
+    "CHILD"
+   ]
+  },
+  "contactsLocationsModule": {
+   "overallOfficials": [
+    {
+     "name": "ABBVIE INC.",
+     "affiliation": "AbbVie",
+     "role": "STUDY_DIRECTOR"
+    }
+   ],
+   "locations": [
+    {
+     "facility": "Central Research Associates /ID# 233124",
+     "city": "Birmingham",
+     "state": "Alabama",
+     "zip": "35205",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.52066,
+      "lon": -86.80249
+     }
+    },
+    {
+     "facility": "G & L Research, LLC /ID# 233139",
+     "city": "Foley",
+     "state": "Alabama",
+     "zip": "36535",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.40659,
+      "lon": -87.6836
+     }
+    },
+    {
+     "facility": "The Center for Clinical Trials Inc. /ID# 232755",
+     "city": "Saraland",
+     "state": "Alabama",
+     "zip": "36571",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.82074,
+      "lon": -88.07056
+     }
+    },
+    {
+     "facility": "HealthStar Research of Hot Springs PLLC /ID# 232757",
+     "city": "Hot Springs",
+     "state": "Arkansas",
+     "zip": "71913",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.5037,
+      "lon": -93.05518
+     }
+    },
+    {
+     "facility": "Preferred Research Partners /ID# 233023",
+     "city": "Little Rock",
+     "state": "Arkansas",
+     "zip": "72211",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.74648,
+      "lon": -92.28959
+     }
+    },
+    {
+     "facility": "Applied Research Center of Arkansas /ID# 233135",
+     "city": "Little Rock",
+     "state": "Arkansas",
+     "zip": "72212-4187",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.74648,
+      "lon": -92.28959
+     }
+    },
+    {
+     "facility": "Advanced Research Center /ID# 233121",
+     "city": "Anaheim",
+     "state": "California",
+     "zip": "92805",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.83529,
+      "lon": -117.9145
+     }
+    },
+    {
+     "facility": "Alliance Research Institute /ID# 232754",
+     "city": "Bell Gardens",
+     "state": "California",
+     "zip": "90201",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.96529,
+      "lon": -118.15146
+     }
+    },
+    {
+     "facility": "Alliance Research Institute Llc /Id# 232637",
+     "city": "Canoga Park",
+     "state": "California",
+     "zip": "91304",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.20112,
+      "lon": -118.59814
+     }
+    },
+    {
+     "facility": "Kindred Medical Institute, LLC /ID# 233042",
+     "city": "Corona",
+     "state": "California",
+     "zip": "92879",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.87529,
+      "lon": -117.56644
+     }
+    },
+    {
+     "facility": "Center for Clinical Trials LLC /ID# 232781",
+     "city": "Paramount",
+     "state": "California",
+     "zip": "90723",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.88946,
+      "lon": -118.15979
+     }
+    },
+    {
+     "facility": "Medical Ctr for Clin Research /ID# 233004",
+     "city": "San Diego",
+     "state": "California",
+     "zip": "92108",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.71571,
+      "lon": -117.16472
+     }
+    },
+    {
+     "facility": "Paragon Rx Clinical Inc /ID# 232752",
+     "city": "Santa Ana",
+     "state": "California",
+     "zip": "92703",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.74557,
+      "lon": -117.86783
+     }
+    },
+    {
+     "facility": "Lynn Institute of Denver /ID# 233137",
+     "city": "Aurora",
+     "state": "Colorado",
+     "zip": "80012",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.72943,
+      "lon": -104.83192
+     }
+    },
+    {
+     "facility": "Children's National Medical Center /ID# 232655",
+     "city": "Washington D.C.",
+     "state": "District of Columbia",
+     "zip": "20010-2916",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.89511,
+      "lon": -77.03637
+     }
+    },
+    {
+     "facility": "Prohealth Research Center /ID# 232805",
+     "city": "Doral",
+     "state": "Florida",
+     "zip": "33166",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.81954,
+      "lon": -80.35533
+     }
+    },
+    {
+     "facility": "Dolphin Medical Research /ID# 232815",
+     "city": "Doral",
+     "state": "Florida",
+     "zip": "33172",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.81954,
+      "lon": -80.35533
+     }
+    },
+    {
+     "facility": "Amedica Research Institute Inc /ID# 232809",
+     "city": "Hialeah",
+     "state": "Florida",
+     "zip": "33013",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.8576,
+      "lon": -80.27811
+     }
+    },
+    {
+     "facility": "Nemours Children's Health System /ID# 233127",
+     "city": "Jacksonville",
+     "state": "Florida",
+     "zip": "32207",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.33218,
+      "lon": -81.65565
+     }
+    },
+    {
+     "facility": "Elite Clinical Research /ID# 232801",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33144",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "My Preferred Research LLC /ID# 233119",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33155",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "South Miami Medical & Research Group Inc. /ID# 232803",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33155",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Valencia Medical & Research Center /ID# 232813",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33165",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Advanced Research for Health Improvement /ID# 233161",
+     "city": "Naples",
+     "state": "Florida",
+     "zip": "34102-5430",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.14234,
+      "lon": -81.79596
+     }
+    },
+    {
+     "facility": "Pediatric & Adult Research Center /ID# 232819",
+     "city": "Orlando",
+     "state": "Florida",
+     "zip": "32825",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.53834,
+      "lon": -81.37924
+     }
+    },
+    {
+     "facility": "Nemours Children's Hospital /ID# 232919",
+     "city": "Orlando",
+     "state": "Florida",
+     "zip": "32827-7884",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.53834,
+      "lon": -81.37924
+     }
+    },
+    {
+     "facility": "Oviedo Medical Research /ID# 232830",
+     "city": "Oviedo",
+     "state": "Florida",
+     "zip": "32765",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.67,
+      "lon": -81.20812
+     }
+    },
+    {
+     "facility": "Treken Primary Care /ID# 232796",
+     "city": "Atlanta",
+     "state": "Georgia",
+     "zip": "30315",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.749,
+      "lon": -84.38798
+     }
+    },
+    {
+     "facility": "Children's Healthcare of Atlanta - Ferry Rd /ID# 233015",
+     "city": "Atlanta",
+     "state": "Georgia",
+     "zip": "30342-1605",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.749,
+      "lon": -84.38798
+     }
+    },
+    {
+     "facility": "Children's Ctr Digestive, US /ID# 233070",
+     "city": "Atlanta",
+     "state": "Georgia",
+     "zip": "30342",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.749,
+      "lon": -84.38798
+     }
+    },
+    {
+     "facility": "River Birch Research Alliance /ID# 233122",
+     "city": "Blue Ridge",
+     "state": "Georgia",
+     "zip": "30513",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.86397,
+      "lon": -84.32409
+     }
+    },
+    {
+     "facility": "Clinical Research Institute /ID# 232833",
+     "city": "Stockbridge",
+     "state": "Georgia",
+     "zip": "30281",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.54428,
+      "lon": -84.23381
+     }
+    },
+    {
+     "facility": "Sleep Care Research Institute d/b/a Clinical Research Institute /ID# 232940",
+     "city": "Stockbridge",
+     "state": "Georgia",
+     "zip": "30281",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.54428,
+      "lon": -84.23381
+     }
+    },
+    {
+     "facility": "Clinical Trials Specialist Inc /ID# 232802",
+     "city": "Stone Mountain",
+     "state": "Georgia",
+     "zip": "30083",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.80816,
+      "lon": -84.1702
+     }
+    },
+    {
+     "facility": "Rophe Adult and Pediatric Medicine/SKYCRNG /ID# 232800",
+     "city": "Union City",
+     "state": "Georgia",
+     "zip": "30291",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.58706,
+      "lon": -84.54243
+     }
+    },
+    {
+     "facility": "Univ Kansas Med Ctr /ID# 232645",
+     "city": "Kansas City",
+     "state": "Kansas",
+     "zip": "66160",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.11417,
+      "lon": -94.62746
+     }
+    },
+    {
+     "facility": "Alliance for Multispecialty Research LLC /ID# 232681",
+     "city": "Newton",
+     "state": "Kansas",
+     "zip": "67114",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.04668,
+      "lon": -97.34504
+     }
+    },
+    {
+     "facility": "Michael W. Simon, MD, PSC /ID# 232966",
+     "city": "Lexington",
+     "state": "Kentucky",
+     "zip": "40517",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.98869,
+      "lon": -84.47772
+     }
+    },
+    {
+     "facility": "Meridian Research - Baton Rouge /ID# 232954",
+     "city": "Baton Rouge",
+     "state": "Louisiana",
+     "zip": "70806-7631",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.44332,
+      "lon": -91.18747
+     }
+    },
+    {
+     "facility": "Virgo Carter Pediatrics /ID# 232693",
+     "city": "Silver Spring",
+     "state": "Maryland",
+     "zip": "20910",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.99067,
+      "lon": -77.02609
+     }
+    },
+    {
+     "facility": "MNGI Digestive Health, P. A. /ID# 232920",
+     "city": "Minneapolis",
+     "state": "Minnesota",
+     "zip": "55413-2195",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 44.97997,
+      "lon": -93.26384
+     }
+    },
+    {
+     "facility": "GI associates and Endoscopy Ce /ID# 233123",
+     "city": "Flowood",
+     "state": "Mississippi",
+     "zip": "39232",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.30959,
+      "lon": -90.13898
+     }
+    },
+    {
+     "facility": "David M. Headley, MD, P.A. /ID# 233153",
+     "city": "Port Gibson",
+     "state": "Mississippi",
+     "zip": "39150-2024",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 31.96099,
+      "lon": -90.98399
+     }
+    },
+    {
+     "facility": "Private Practice - Dr. Craig Spiegel /ID# 232707",
+     "city": "Bridgeton",
+     "state": "Missouri",
+     "zip": "63044",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.767,
+      "lon": -90.41151
+     }
+    },
+    {
+     "facility": "Medclinical Research Partners LLC/ Foundation Pediatrics /ID# 232783",
+     "city": "East Orange",
+     "state": "New Jersey",
+     "zip": "07018",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.76732,
+      "lon": -74.20487
+     }
+    },
+    {
+     "facility": "University of New Mexico /ID# 233011",
+     "city": "Albuquerque",
+     "state": "New Mexico",
+     "zip": "87102-4517",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.08449,
+      "lon": -106.65114
+     }
+    },
+    {
+     "facility": "Columbia Univ Medical Center /ID# 233094",
+     "city": "New York",
+     "state": "New York",
+     "zip": "10032-3725",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.71427,
+      "lon": -74.00597
+     }
+    },
+    {
+     "facility": "The Children's Hospital at Montefiore /ID# 232638",
+     "city": "The Bronx",
+     "state": "New York",
+     "zip": "10467",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.84985,
+      "lon": -73.86641
+     }
+    },
+    {
+     "facility": "Advantage Clinical Trials /ID# 233117",
+     "city": "The Bronx",
+     "state": "New York",
+     "zip": "10468",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.84985,
+      "lon": -73.86641
+     }
+    },
+    {
+     "facility": "East Carolina University - Brody School of Medicine /ID# 233062",
+     "city": "Greenville",
+     "state": "North Carolina",
+     "zip": "27834",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.61266,
+      "lon": -77.36635
+     }
+    },
+    {
+     "facility": "PMG Research of Piedmont Healthcare-Statesville /ID# 233162",
+     "city": "Statesville",
+     "state": "North Carolina",
+     "zip": "28625",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.78264,
+      "lon": -80.8873
+     }
+    },
+    {
+     "facility": "Univ Oklahoma HSC /ID# 233067",
+     "city": "Oklahoma City",
+     "state": "Oklahoma",
+     "zip": "73104",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.46756,
+      "lon": -97.51643
+     }
+    },
+    {
+     "facility": "IPS Research Company /ID# 233081",
+     "city": "Oklahoma City",
+     "state": "Oklahoma",
+     "zip": "73106",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.46756,
+      "lon": -97.51643
+     }
+    },
+    {
+     "facility": "Frontier Clinical Research, LLC - Scottdale /ID# 233129",
+     "city": "Scottdale",
+     "state": "Pennsylvania",
+     "zip": "15683",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.10035,
+      "lon": -79.58698
+     }
+    },
+    {
+     "facility": "Frontier Clinical Research /ID# 233116",
+     "city": "Smithfield",
+     "state": "Pennsylvania",
+     "zip": "15478",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.80313,
+      "lon": -79.80783
+     }
+    },
+    {
+     "facility": "Rhode Island Hospital /ID# 233112",
+     "city": "Providence",
+     "state": "Rhode Island",
+     "zip": "02903",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.82399,
+      "lon": -71.41283
+     }
+    },
+    {
+     "facility": "Coastal Pediatric Research - West Ashley B /ID# 232816",
+     "city": "Charleston",
+     "state": "South Carolina",
+     "zip": "29414",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.77632,
+      "lon": -79.93275
+     }
+    },
+    {
+     "facility": "Coastal Pediatric Research - Summerville /ID# 232814",
+     "city": "Summerville",
+     "state": "South Carolina",
+     "zip": "29486",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.0185,
+      "lon": -80.17565
+     }
+    },
+    {
+     "facility": "The Jackson Clinic, PA /ID# 232998",
+     "city": "Jackson",
+     "state": "Tennessee",
+     "zip": "38305",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.61452,
+      "lon": -88.81395
+     }
+    },
+    {
+     "facility": "Accellacare of Knoxville /ID# 232663",
+     "city": "Jefferson City",
+     "state": "Tennessee",
+     "zip": "37760",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.12231,
+      "lon": -83.4924
+     }
+    },
+    {
+     "facility": "Monroe-Carell Jr. Children's Hospital at Vanderbilt /ID# 232659",
+     "city": "Nashville",
+     "state": "Tennessee",
+     "zip": "37232",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.16589,
+      "lon": -86.78444
+     }
+    },
+    {
+     "facility": "Oak Cliff Research Company LLC /ID# 232729",
+     "city": "Dallas",
+     "state": "Texas",
+     "zip": "75243",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.78306,
+      "lon": -96.80667
+     }
+    },
+    {
+     "facility": "Cook Children's Med. Center /ID# 233066",
+     "city": "Fort Worth",
+     "state": "Texas",
+     "zip": "76104",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.72541,
+      "lon": -97.32085
+     }
+    },
+    {
+     "facility": "Valley Institute of Research /ID# 232674",
+     "city": "Harlingen",
+     "state": "Texas",
+     "zip": "78550",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.19063,
+      "lon": -97.6961
+     }
+    },
+    {
+     "facility": "Vilo Research Group Inc /ID# 233155",
+     "city": "Houston",
+     "state": "Texas",
+     "zip": "77017-2337",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.76328,
+      "lon": -95.36327
+     }
+    },
+    {
+     "facility": "Cullen Research /ID# 232726",
+     "city": "Houston",
+     "state": "Texas",
+     "zip": "77051",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.76328,
+      "lon": -95.36327
+     }
+    },
+    {
+     "facility": "Synergy Group US LLC /ID# 232669",
+     "city": "Houston",
+     "state": "Texas",
+     "zip": "77061",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.76328,
+      "lon": -95.36327
+     }
+    },
+    {
+     "facility": "Pioneer Research Solutions - Houston /ID# 233006",
+     "city": "Houston",
+     "state": "Texas",
+     "zip": "77099-4307",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.76328,
+      "lon": -95.36327
+     }
+    },
+    {
+     "facility": "Synergy Group US LLC /ID# 232670",
+     "city": "Missouri City",
+     "state": "Texas",
+     "zip": "77459",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.61857,
+      "lon": -95.53772
+     }
+    },
+    {
+     "facility": "AIM Trials /ID# 232934",
+     "city": "Plano",
+     "state": "Texas",
+     "zip": "75093",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.01984,
+      "lon": -96.69889
+     }
+    },
+    {
+     "facility": "Sun Research Institute /ID# 233005",
+     "city": "San Antonio",
+     "state": "Texas",
+     "zip": "78215",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.42412,
+      "lon": -98.49363
+     }
+    },
+    {
+     "facility": "ClinPoint Trials /ID# 232978",
+     "city": "Waxahachie",
+     "state": "Texas",
+     "zip": "75165-1430",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.38653,
+      "lon": -96.84833
+     }
+    },
+    {
+     "facility": "Chrysalis Clinical Research /ID# 232690",
+     "city": "St. George",
+     "state": "Utah",
+     "zip": "84790",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.10415,
+      "lon": -113.58412
+     }
+    },
+    {
+     "facility": "Office of Maria Ona /ID# 232700",
+     "city": "Franklin",
+     "state": "Virginia",
+     "zip": "23851",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.67765,
+      "lon": -76.92246
+     }
+    },
+    {
+     "facility": "Health Research of Hampton Roads, Inc. (HRHR) /ID# 233056",
+     "city": "Newport News",
+     "state": "Virginia",
+     "zip": "23606",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.98038,
+      "lon": -76.42975
+     }
+    },
+    {
+     "facility": "Clinical Research Partners, LLC /ID# 233026",
+     "city": "Richmond",
+     "state": "Virginia",
+     "zip": "23220-4459",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.55376,
+      "lon": -77.46026
+     }
+    },
+    {
+     "facility": "Carilion Medical Center /ID# 232999",
+     "city": "Roanoke",
+     "state": "Virginia",
+     "zip": "24014",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.27097,
+      "lon": -79.94143
+     }
+    },
+    {
+     "facility": "Duplicate_Multicare Institute for Research and Innovation /ID# 233010",
+     "city": "Tacoma",
+     "state": "Washington",
+     "zip": "98405",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 47.25288,
+      "lon": -122.44429
+     }
+    },
+    {
+     "facility": "Marshall University Medical Center /ID# 232952",
+     "city": "Huntington",
+     "state": "West Virginia",
+     "zip": "25701-3656",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.41925,
+      "lon": -82.44515
+     }
+    },
+    {
+     "facility": "Duplicate_UZ Brussel /ID# 232875",
+     "city": "Brussels",
+     "zip": "1090",
+     "country": "Belgium",
+     "geoPoint": {
+      "lat": 50.85045,
+      "lon": 4.34878
+     }
+    },
+    {
+     "facility": "University Hospital Plovdiv /ID# 232775",
+     "city": "Tsentar",
+     "state": "Plovdiv",
+     "zip": "4001",
+     "country": "Bulgaria"
+    },
+    {
+     "facility": "UMHAT Kanev /ID# 233102",
+     "city": "Ruse",
+     "state": "Smolyan",
+     "zip": "7002",
+     "country": "Bulgaria"
+    },
+    {
+     "facility": "Medical center 1 Sevlievo /ID# 232915",
+     "city": "Sevlievo",
+     "state": "Smolyan",
+     "zip": "5400",
+     "country": "Bulgaria"
+    },
+    {
+     "facility": "MHATSv.Ivan Rilski /ID# 232831",
+     "city": "Kozloduy",
+     "zip": "3320",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 43.77691,
+      "lon": 23.73001
+     }
+    },
+    {
+     "facility": "University of Alberta Hospital /ID# 233147",
+     "city": "Edmonton",
+     "state": "Alberta",
+     "zip": "T6G 2B7",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 53.55014,
+      "lon": -113.46871
+     }
+    },
+    {
+     "facility": "London Health Sciences Center- University Hospital /ID# 233068",
+     "city": "London",
+     "state": "Ontario",
+     "zip": "N6A 5W9",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 42.98339,
+      "lon": -81.23304
+     }
+    },
+    {
+     "facility": "Duplicate_SKDS Research Inc. /ID# 233000",
+     "city": "Newmarket",
+     "state": "Ontario",
+     "zip": "L3Y 5G8",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 44.05011,
+      "lon": -79.46631
+     }
+    },
+    {
+     "facility": "Bluewater Clinical Research Group Inc /ID# 232772",
+     "city": "Sarnia",
+     "state": "Ontario",
+     "zip": "N7T 4X3",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 42.97866,
+      "lon": -82.40407
+     }
+    },
+    {
+     "facility": "Stouffville Medical Centre /ID# 232774",
+     "city": "Stouffville",
+     "state": "Ontario",
+     "zip": "L4A 1H2",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 43.96682,
+      "lon": -79.2496
+     }
+    },
+    {
+     "facility": "Merelahe Family Doctors Centre /ID# 232881",
+     "city": "Tallinn",
+     "state": "Raplamaa",
+     "zip": "10617",
+     "country": "Estonia"
+    },
+    {
+     "facility": "Kliiniliste Uuringute Keskus /ID# 232883",
+     "city": "Tartu",
+     "state": "Raplamaa",
+     "zip": "50410",
+     "country": "Estonia"
+    },
+    {
+     "facility": "Al Mare Perearstikeskus /ID# 232879",
+     "city": "Harjumaa",
+     "zip": "10617",
+     "country": "Estonia"
+    },
+    {
+     "facility": "Duplicate_Klinikum Kassel /ID# 233029",
+     "city": "Kassel",
+     "state": "Hesse",
+     "zip": "34125",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.31667,
+      "lon": 9.5
+     }
+    },
+    {
+     "facility": "Schneider Children's Medical Center /ID# 233064",
+     "city": "Petah Tikva",
+     "state": "Central District",
+     "zip": "4920235",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 32.0888,
+      "lon": 34.88666
+     }
+    },
+    {
+     "facility": "Duplicate_Rambam Health Care Campus Ruth Rappaport Children's Hospital /ID# 232892",
+     "city": "Haifa",
+     "state": "H_efa",
+     "zip": "31096",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 32.81303,
+      "lon": 34.99928
+     }
+    },
+    {
+     "facility": "Shaare Zedek Medical Center /ID# 233092",
+     "city": "Jerusalem",
+     "state": "Jerusalem",
+     "zip": "91031",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 31.76904,
+      "lon": 35.21633
+     }
+    },
+    {
+     "facility": "Hadassah Hebrew University Hospital - Ein Kerem /ID# 232865",
+     "city": "Jerusalem",
+     "state": "Jerusalem",
+     "zip": "91120",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 31.76904,
+      "lon": 35.21633
+     }
+    },
+    {
+     "facility": "The Baruch Padeh Medical Center Poriya /ID# 232889",
+     "city": "Tiberias",
+     "state": "Northern District",
+     "zip": "15208",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 32.79396,
+      "lon": 35.53152
+     }
+    },
+    {
+     "facility": "The Edith Wolfson Medical Center /ID# 233134",
+     "city": "Ashkelon",
+     "state": "Southern District",
+     "zip": "5822000",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 31.66926,
+      "lon": 34.57149
+     }
+    },
+    {
+     "facility": "The Chaim Sheba Medical Center /ID# 232986",
+     "city": "Ramat Gan",
+     "state": "Tel Aviv",
+     "zip": "5265601",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 32.08227,
+      "lon": 34.81065
+     }
+    },
+    {
+     "facility": "Sant?Andrea University Hospital /ID# 232825",
+     "city": "Rome",
+     "zip": "00189",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 41.89193,
+      "lon": 12.51133
+     }
+    },
+    {
+     "facility": "Duplicate_Academisch Medisch Centrum /ID# 232895",
+     "city": "Amsterdam",
+     "state": "North Holland",
+     "zip": "1105 AZ",
+     "country": "Netherlands",
+     "geoPoint": {
+      "lat": 52.37403,
+      "lon": 4.88969
+     }
+    },
+    {
+     "facility": "Maasstad Ziekenhuis /ID# 233003",
+     "city": "Rotterdam",
+     "state": "South Holland",
+     "zip": "3079 DZ",
+     "country": "Netherlands",
+     "geoPoint": {
+      "lat": 51.9225,
+      "lon": 4.47917
+     }
+    },
+    {
+     "facility": "Isala /ID# 233031",
+     "city": "Zwolle",
+     "state": "South Holland",
+     "zip": "8025 AB",
+     "country": "Netherlands"
+    },
+    {
+     "facility": "Szpital Uniwersytecki Nr 1 im. dr Antoniego Jurasza /ID# 232898",
+     "city": "Bydgoszcz",
+     "state": "Kuyavian-Pomeranian Voivodeship",
+     "zip": "85-094",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 53.1235,
+      "lon": 18.00762
+     }
+    },
+    {
+     "facility": "Klinika Pediatrii Gastroenterologii Alergologii i Zywienia Dzieci GUM /ID# 232900",
+     "city": "Gdansk",
+     "state": "Kuyavian-Pomeranian Voivodeship",
+     "zip": "80-803",
+     "country": "Poland"
+    },
+    {
+     "facility": "Poradnia Gastroenterologiczna /ID# 232899",
+     "city": "Olsztyn",
+     "state": "Kuyavian-Pomeranian Voivodeship",
+     "zip": "10-561",
+     "country": "Poland"
+    },
+    {
+     "facility": "Korczowski Bartosz Gabinet Lekarski /ID# 232821",
+     "city": "Rzeszow",
+     "state": "Kuyavian-Pomeranian Voivodeship",
+     "zip": "35-302",
+     "country": "Poland"
+    },
+    {
+     "facility": "San Juan Bautista School of Medicine /ID# 232913",
+     "city": "Caguas",
+     "zip": "726",
+     "country": "Puerto Rico",
+     "geoPoint": {
+      "lat": 18.23412,
+      "lon": -66.0485
+     }
+    },
+    {
+     "facility": "Instituto Hispalense Pediatria /ID# 232793",
+     "city": "Seville",
+     "zip": "41014",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 37.38283,
+      "lon": -5.97317
+     }
+    },
+    {
+     "facility": "Kharkiv Regional Childrens Clinical Hospital Gastroent. Centre Kharkiv Natl. Me /ID# 232867",
+     "city": "Kharkiv",
+     "state": "Cherkasy Oblast",
+     "zip": "61093",
+     "country": "Ukraine"
+    },
+    {
+     "facility": "Municipal Nonprofit Enterprise Lviv City Children's Clinical Hospital /ID# 232851",
+     "city": "Lviv",
+     "state": "Cherkasy Oblast",
+     "zip": "79059",
+     "country": "Ukraine"
+    },
+    {
+     "facility": "Vinnytsya National Medical University Departement of Pediatrics No.1 /ID# 232890",
+     "city": "Vinnytsia",
+     "state": "Cherkasy Oblast",
+     "zip": "21029",
+     "country": "Ukraine"
+    },
+    {
+     "facility": "Communal Nonprofit Enterprise City Childrens Clinical Hospital 6 of Dnipro C /ID# 232863",
+     "city": "Dnipro",
+     "zip": "49064",
+     "country": "Ukraine",
+     "geoPoint": {
+      "lat": 48.46664,
+      "lon": 35.04066
+     }
+    },
+    {
+     "facility": "William Harvey Hospital /ID# 232806",
+     "city": "Ashford",
+     "state": "Kent",
+     "zip": "TN24 0LZ",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.14648,
+      "lon": 0.87376
+     }
+    }
+   ]
+  },
+  "referencesModule": {
+   "references": [
+    {
+     "pmid": "41913506",
+     "type": "DERIVED",
+     "citation": "Person H, Hyams JS, Sanghavi RM, Shakhnovich V, Kosch K, Li M, D'Achino D, Khlevner J, Chumpitazi BP, Saps M. A post hoc analysis of linaclotide in pediatric patients with functional constipation and neurodevelopmental disorders. J Pediatr Gastroenterol Nutr. 2026 Jul;83(1):21-28. doi: 10.1002/jpn3.70424. Epub 2026 Mar 30."
+    },
+    {
+     "pmid": "38211604",
+     "type": "DERIVED",
+     "citation": "Di Lorenzo C, Khlevner J, Rodriguez-Araujo G, Xie W, Huh SY, Ando M, Hyams JS, Nurko S, Benninga MA, Simon M, Hewson ME, Saps M. Efficacy and safety of linaclotide in treating functional constipation in paediatric patients: a randomised, double-blind, placebo-controlled, multicentre, phase 3 trial. Lancet Gastroenterol Hepatol. 2024 Mar;9(3):238-250. doi: 10.1016/S2468-1253(23)00398-9. Epub 2024 Jan 8."
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "YES",
+   "description": "AbbVie is committed to responsible data sharing regarding the clinical trials we sponsor. This includes access to anonymized, individual and trial-level data (analysis data sets), as well as other information (e.g., protocols, analyses plans, clinical study reports), as long as the trials are not part of an ongoing or planned regulatory submission. This includes requests for clinical trial data for unlicensed products and indications.",
+   "infoTypes": [
+    "STUDY_PROTOCOL",
+    "SAP",
+    "CSR"
+   ],
+   "timeFrame": "For details on when studies are available for sharing visit https://vivli.org/ourmember/abbvie/",
+   "accessCriteria": "Access to this clinical trial data can be requested by any qualified researchers who engage in rigorous independent scientific research, and will be provided following review and approval of a research proposal and statistical analysis plan and execution of a data sharing statement. Data requests can be submitted at any time after approval in the US and/or EU and a primary manuscript is accepted for publication. For more information on the process, or to submit a request, visit the following link https://www.abbvieclinicaltrials.com/hcp/data-sharing/",
+   "url": "https://vivli.org/ourmember/abbvie/"
+  }
+ },
+ "resultsSection": {
+  "participantFlowModule": {
+   "preAssignmentDetails": "Participants were randomized in a 1:1 ratio for 12 weeks during the double-blind (DB) study intervention period:\n\n* FC participants received either linaclotide 72 \u03bcg or placebo\n* IBS-C participants received either linaclotide 145 \u03bcg or 290 \u03bcg\n\nParticipants were considered to have completed the study after the DB and Post-Intervention periods. However, the Post-Intervention period was not required for those who enrolled into an open-label, long-term safety study after completing the DB period.",
+   "recruitmentDetails": "The study was conducted at 64 sites, in 7 countries.",
+   "groups": [
+    {
+     "id": "FG000",
+     "title": "FC Participants: Placebo",
+     "description": "Placebo single dose, once daily at approximately the same time each day, 30 minutes before any meal."
+    },
+    {
+     "id": "FG001",
+     "title": "FC Participants: Linaclotide 72 \u03bcg",
+     "description": "Linaclotide 72 \u03bcg single dose, once daily at approximately the same time each day, 30 minutes before any meal."
+    },
+    {
+     "id": "FG002",
+     "title": "IBS-C Participants: Linaclotide 145 \u03bcg",
+     "description": "Linaclotide 145 \u03bcg single dose, once daily at approximately the same time each day, 30 minutes before any meal."
+    },
+    {
+     "id": "FG003",
+     "title": "IBS-C Participants: Linaclotide 290 \u03bcg",
+     "description": "Linaclotide 290 \u03bcg single dose, once daily at approximately the same time each day, 30 minutes before any meal."
+    }
+   ],
+   "periods": [
+    {
+     "title": "Double-Blind Treatment Period (12 Weeks)",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "comment": "Randomized",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "164"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "166"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "55"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "53"
+        }
+       ]
+      },
+      {
+       "type": "Randomized and Treated",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "164"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "164"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "55"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "53"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "145"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "148"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "52"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "46"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "19"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "18"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "3"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "7"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Lack of Efficacy",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "2"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "1"
+        }
+       ]
+      },
+      {
+       "type": "Withdrawal by Subject",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "7"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "5"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "5"
+        }
+       ]
+      },
+      {
+       "type": "Lost to Follow-up",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "4"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Physician Decision",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Other, not specified",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "4"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "3"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "1"
+        }
+       ]
+      },
+      {
+       "type": "Adverse Event",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "2"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "2"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Non-compliance with study drug",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "4"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Protocol Violation",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Post-Intervention Period (1 Week)",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "66"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "75"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "20"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "20"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "65"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "75"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "19"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "20"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Other, not specified",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "baselineCharacteristicsModule": {
+   "populationDescription": "Randomized participants",
+   "groups": [
+    {
+     "id": "BG000",
+     "title": "FC Participants: Placebo",
+     "description": "Placebo single dose, once daily at approximately the same time each day, 30 minutes before any meal."
+    },
+    {
+     "id": "BG001",
+     "title": "FC Participants: Linaclotide 72 \u03bcg",
+     "description": "Linaclotide 72 \u03bcg single dose, once daily at approximately the same time each day, 30 minutes before any meal."
+    },
+    {
+     "id": "BG002",
+     "title": "IBS-C Participants: Linaclotide 145 \u03bcg",
+     "description": "Linaclotide 145 \u03bcg single dose, once daily at approximately the same time each day, 30 minutes before any meal."
+    },
+    {
+     "id": "BG003",
+     "title": "IBS-C Participants: Linaclotide 290 \u03bcg",
+     "description": "Linaclotide 290 \u03bcg single dose, once daily at approximately the same time each day, 30 minutes before any meal."
+    },
+    {
+     "id": "BG004",
+     "title": "Total",
+     "description": "Total of all reporting groups"
+    }
+   ],
+   "denoms": [
+    {
+     "units": "Participants",
+     "counts": [
+      {
+       "groupId": "BG000",
+       "value": "164"
+      },
+      {
+       "groupId": "BG001",
+       "value": "166"
+      },
+      {
+       "groupId": "BG002",
+       "value": "55"
+      },
+      {
+       "groupId": "BG003",
+       "value": "53"
+      },
+      {
+       "groupId": "BG004",
+       "value": "438"
+      }
+     ]
+    }
+   ],
+   "measures": [
+    {
+     "title": "Age, Customized",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "calculatePct": false,
+     "classes": [
+      {
+       "title": "6-11 years",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "91"
+          },
+          {
+           "groupId": "BG001",
+           "value": "92"
+          },
+          {
+           "groupId": "BG002",
+           "value": "22"
+          },
+          {
+           "groupId": "BG003",
+           "value": "21"
+          },
+          {
+           "groupId": "BG004",
+           "value": "226"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "12-17 years",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "73"
+          },
+          {
+           "groupId": "BG001",
+           "value": "74"
+          },
+          {
+           "groupId": "BG002",
+           "value": "33"
+          },
+          {
+           "groupId": "BG003",
+           "value": "32"
+          },
+          {
+           "groupId": "BG004",
+           "value": "212"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Sex: Female, Male",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Female",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "86"
+          },
+          {
+           "groupId": "BG001",
+           "value": "96"
+          },
+          {
+           "groupId": "BG002",
+           "value": "31"
+          },
+          {
+           "groupId": "BG003",
+           "value": "34"
+          },
+          {
+           "groupId": "BG004",
+           "value": "247"
+          }
+         ]
+        },
+        {
+         "title": "Male",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "78"
+          },
+          {
+           "groupId": "BG001",
+           "value": "70"
+          },
+          {
+           "groupId": "BG002",
+           "value": "24"
+          },
+          {
+           "groupId": "BG003",
+           "value": "19"
+          },
+          {
+           "groupId": "BG004",
+           "value": "191"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ethnicity (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "77"
+          },
+          {
+           "groupId": "BG001",
+           "value": "72"
+          },
+          {
+           "groupId": "BG002",
+           "value": "19"
+          },
+          {
+           "groupId": "BG003",
+           "value": "17"
+          },
+          {
+           "groupId": "BG004",
+           "value": "185"
+          }
+         ]
+        },
+        {
+         "title": "Not Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "87"
+          },
+          {
+           "groupId": "BG001",
+           "value": "94"
+          },
+          {
+           "groupId": "BG002",
+           "value": "36"
+          },
+          {
+           "groupId": "BG003",
+           "value": "36"
+          },
+          {
+           "groupId": "BG004",
+           "value": "253"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          },
+          {
+           "groupId": "BG004",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Race (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "American Indian or Alaska Native",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          },
+          {
+           "groupId": "BG004",
+           "value": "1"
+          }
+         ]
+        },
+        {
+         "title": "Asian",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "2"
+          },
+          {
+           "groupId": "BG001",
+           "value": "3"
+          },
+          {
+           "groupId": "BG002",
+           "value": "2"
+          },
+          {
+           "groupId": "BG003",
+           "value": "1"
+          },
+          {
+           "groupId": "BG004",
+           "value": "8"
+          }
+         ]
+        },
+        {
+         "title": "Native Hawaiian or Other Pacific Islander",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "3"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          },
+          {
+           "groupId": "BG004",
+           "value": "4"
+          }
+         ]
+        },
+        {
+         "title": "Black or African American",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "45"
+          },
+          {
+           "groupId": "BG001",
+           "value": "42"
+          },
+          {
+           "groupId": "BG002",
+           "value": "13"
+          },
+          {
+           "groupId": "BG003",
+           "value": "14"
+          },
+          {
+           "groupId": "BG004",
+           "value": "114"
+          }
+         ]
+        },
+        {
+         "title": "White",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "114"
+          },
+          {
+           "groupId": "BG001",
+           "value": "116"
+          },
+          {
+           "groupId": "BG002",
+           "value": "40"
+          },
+          {
+           "groupId": "BG003",
+           "value": "35"
+          },
+          {
+           "groupId": "BG004",
+           "value": "305"
+          }
+         ]
+        },
+        {
+         "title": "More than one race",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "2"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "1"
+          },
+          {
+           "groupId": "BG004",
+           "value": "4"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "2"
+          },
+          {
+           "groupId": "BG004",
+           "value": "2"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Functional Constipation (FC) Participants: Change From Baseline in 12-week SBM (Spontaneous Bowel Movement) Frequency Rate (SBMs/Week) During the Study Intervention Period",
+     "description": "An SBM is defined as a BM that occurs in the absence of laxative, enema, or suppository use on the calendar day of the bowel movement (BM) or the calendar day before the BM. Assessments of BM characteristics that determine occurrences of SBM (ie, BM frequency and rescue medication use) were measured by using the eDiary completed twice daily (morning and evening) on the eDiary (Electronic Diary) device.",
+     "populationDescription": "Modified Intent-to-Treat Population: all randomized participants who received at least 1 dose of double-blind study intervention. Participants with analysis values at both baseline and postbaseline during the specified time period.",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "Standard Error",
+     "unitOfMeasure": "SBMs",
+     "timeFrame": "Baseline, up to 12 weeks",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "FC Participants: Placebo",
+       "description": "Placebo single dose, once daily at approximately the same time each day, 30 minutes before any meal."
+      },
+      {
+       "id": "OG001",
+       "title": "FC Participants: Linaclotide 72 \u03bcg",
+       "description": "Linaclotide 72 \u03bcg single dose, once daily at approximately the same time each day, 30 minutes before any meal."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "164"
+        },
+        {
+         "groupId": "OG001",
+         "value": "164"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "1.050",
+           "spread": "0.187"
+          },
+          {
+           "groupId": "OG001",
+           "value": "2.220",
+           "spread": "0.187"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "< 0.0001",
+       "pValueComment": "ANCOVA model estimates/t-tests comparing specified treatment groups, controlling for age group and baseline value.",
+       "statisticalMethod": "ANCOVA",
+       "paramType": "Difference",
+       "paramValue": "1.170",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.651",
+       "ciUpperLimit": "1.689",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.264"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.4323",
+       "pValueComment": "Treatment-by-Age Group Interaction P-value: Interaction P-value base on ANCOVA model with treatment, age group, treatment-by-age group interaction as factors and baseline value as a covariate.",
+       "statisticalMethod": "ANCOVA"
+      }
+     ]
+    },
+    {
+     "type": "PRIMARY",
+     "title": "Irritable Bowel Syndrome With Constipation (IBS-C) Participants: 6/12 Weeks APS (Abdominal Pain and SBM) + 2 Responder Rate",
+     "description": "6/12 weeks APS + 2 responder=participant who meets the weekly APS + 2 responder criteria \u22656 of the 12 weeks of the intervention period. Weekly APS +2 responder=participant who has an increase of \u22652 in the SBM weekly rate from baseline, AND a decrease of \u226530% in mean abdominal pain score from baseline, during that study intervention week. Assessments of abdominal pain and BM characteristics that determine occurrences of SBMs were measured by using an eDiary completed twice daily (AM and PM). Assessments of abdominal pain were measured using a 5-point scale where 0=none and 4=a lot. A participant's abdominal pain score=mean of the non-missing abdominal pain scores during the specified period. Responder rate=percentage of participants who were 6/12 weeks APS + 2 responders. A participant had to have \u22654 completed diary days in the analysis week to be considered a responder for that week and was otherwise considered a non-responder for that week.",
+     "populationDescription": "Modified Intent-to-Treat Population: all randomized participants who received at least 1 dose of double-blind study intervention. Participants with analysis values at both baseline and postbaseline during the specified time period.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "12 Weeks",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "IBS-C Participants: Linaclotide 145 \u03bcg",
+       "description": "Linaclotide 145 \u03bcg single dose, once daily at approximately the same time each day, 30 minutes before any meal."
+      },
+      {
+       "id": "OG001",
+       "title": "IBS-C Participants: Linaclotide 290 \u03bcg",
+       "description": "Linaclotide 290 \u03bcg single dose, once daily at approximately the same time each day, 30 minutes before any meal."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "53"
+        },
+        {
+         "groupId": "OG001",
+         "value": "47"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "22.6"
+          },
+          {
+           "groupId": "OG001",
+           "value": "23.4"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Functional Constipation (FC) Participants: Change From Baseline in 12-week Stool Consistency During the Study Intervention Period",
+     "description": "Stool consistency was measured twice daily, once in the morning and once in the evening eDiary, using the 7-point ordinal pediatric Bristol Stool Form Scale (p-BSFS): Type 1: Looks like small hard lumps or balls, like pebbles; Type 2: Looks like fat sausage shape but lumpy and hard; Type 3: Looks like a sausage but with cracks on it; Type 4: Looks like a sausage or snake, smooth and soft; Type 5: Looks like chicken nuggets, soft smooth blobs; Type 6: Looks like oatmeal, fluffy mushy pieces; Type 7: Looks like a milkshake, watery. A participant's p-BSFS score for the study intervention period was the average of the non-missing p-BSFS scores from the SBMs reported by the participant during the 12-week study intervention period.",
+     "populationDescription": "Modified Intent-to-Treat Population: all randomized participants who received at least 1 dose of double-blind study intervention. Participants with analysis values at both baseline and postbaseline during the specified time period.",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "Standard Error",
+     "unitOfMeasure": "units on a scale",
+     "timeFrame": "Baseline, up to 12 weeks",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "FC Participants: Placebo",
+       "description": "Placebo single dose, once daily at approximately the same time each day, 30 minutes before any meal."
+      },
+      {
+       "id": "OG001",
+       "title": "FC Participants: Linaclotide 72 \u03bcg",
+       "description": "Linaclotide 72 \u03bcg single dose, once daily at approximately the same time each day, 30 minutes before any meal."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "132"
+        },
+        {
+         "groupId": "OG001",
+         "value": "135"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.685",
+           "spread": "0.078"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.108",
+           "spread": "0.077"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.0001",
+       "pValueComment": "ANCOVA model estimates/t-tests comparing specified treatment groups, controlling for age group and baseline value.",
+       "statisticalMethod": "ANCOVA",
+       "paramType": "Difference",
+       "paramValue": "0.423",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.208",
+       "ciUpperLimit": "0.638",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.109"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.4381",
+       "pValueComment": "Treatment-by-Age Group Interaction P-value: Interaction P-value base on ANCOVA model with treatment, age group, treatment-by-age group interaction as factors and baseline value as a covariate.",
+       "statisticalMethod": "ANCOVA"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Irritable Bowel Syndrome With Constipation (IBS-C) Participants: Change From Baseline in 12-week SBM Frequency Rate (SBMs/Week) During the Study Intervention Period",
+     "description": "An SBM is defined as a BM that occurs in the absence of laxative, enema, or suppository use on the calendar day of the BM or the calendar day before the BM. Assessments of BM characteristics that determine occurrences of SBM (ie, BM frequency and rescue medication use) were measured by using the eDiary completed twice daily (morning and evening) on the eDiary (Electronic Diary) device. A participant's SBMs/week for the study intervention period was the average of the non-missing SBMs/week reported by the participant during the 12-week study intervention period.",
+     "populationDescription": "Modified Intent-to-Treat Population: all randomized participants who received at least 1 dose of double-blind study intervention. Participants with analysis values at both baseline and postbaseline during the specified time period.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "SBMs/week",
+     "timeFrame": "Baseline, up to 12 Weeks",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "IBS-C Participants: Linaclotide 145 \u03bcg",
+       "description": "Linaclotide 145 \u03bcg single dose, once daily at approximately the same time each day, 30 minutes before any meal."
+      },
+      {
+       "id": "OG001",
+       "title": "IBS-C Participants: Linaclotide 290 \u03bcg",
+       "description": "Linaclotide 290 \u03bcg single dose, once daily at approximately the same time each day, 30 minutes before any meal."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "53"
+        },
+        {
+         "groupId": "OG001",
+         "value": "47"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "2.347",
+           "spread": "3.3335"
+          },
+          {
+           "groupId": "OG001",
+           "value": "2.747",
+           "spread": "2.8861"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Irritable Bowel Syndrome With Constipation (IBS-C) Participants: Change From Baseline in 12-week Abdominal Pain During the Study Intervention Period",
+     "description": "Assessments of abdominal pain were measured twice daily, once in the morning and once in the evening eDiary, using a 5-point scale where a score of 0 indicates no abdominal pain scores and a score of 4 indicates a lot of abdominal pain. Assessments of abdominal pain were measured using a 5-point scale where '0' indicates no abdominal pain and '4' indicates a lot of abdominal pain. The participant's abdominal pain score was derived as the mean of the non-missing morning and evening abdominal pain scores during the specified period.",
+     "populationDescription": "Modified Intent-to-Treat Population: all randomized participants who received at least 1 dose of double-blind study intervention. Participants with analysis values at both baseline and postbaseline during the specified time period.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "units on a scale",
+     "timeFrame": "Baseline, up to 12 weeks",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "IBS-C Participants: Linaclotide 145 \u03bcg",
+       "description": "Linaclotide 145 \u03bcg single dose, once daily at approximately the same time each day, 30 minutes before any meal."
+      },
+      {
+       "id": "OG001",
+       "title": "IBS-C Participants: Linaclotide 290 \u03bcg",
+       "description": "Linaclotide 290 \u03bcg single dose, once daily at approximately the same time each day, 30 minutes before any meal."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "53"
+        },
+        {
+         "groupId": "OG001",
+         "value": "47"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-0.837",
+           "spread": "0.9313"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-0.837",
+           "spread": "0.8809"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Irritable Bowel Syndrome With Constipation (IBS-C) Participants: Change From Baseline in 12-week Stool Consistency During the Study Intervention Period",
+     "description": "Stool consistency was measured twice daily, once in the morning and once in the evening eDiary, using the 7-point ordinal p-BSFS (pediatric Bristol Stool Form Scale: Type 1: Looks like small hard lumps or balls, like pebbles Type 2: Looks like fat sausage shape but lumpy and hard Type 3: Looks like a sausage but with cracks on it Type 4: Looks like a sausage or snake, smooth and soft Type 5: Looks like chicken nuggets, soft smooth blobs Type 6: Looks like oatmeal, fluffy mushy pieces Type 7: Looks like a milkshake, watery. A participant's p-BSFS score for the study intervention period was the average of the non-missing p-BSFS scores from the SBMs reported by the participant during the 12-week study intervention period.",
+     "populationDescription": "Modified Intent-to-Treat Population: all randomized participants who received at least 1 dose of double-blind study intervention. Participants with analysis values at both baseline and postbaseline during the specified time period.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "units on a scale",
+     "timeFrame": "Baseline, up to 12 weeks",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "IBS-C Participants: Linaclotide 145 \u03bcg",
+       "description": "Linaclotide 145 \u03bcg single dose, once daily at approximately the same time each day, 30 minutes before any meal."
+      },
+      {
+       "id": "OG001",
+       "title": "IBS-C Participants: Linaclotide 290 \u03bcg",
+       "description": "Linaclotide 290 \u03bcg single dose, once daily at approximately the same time each day, 30 minutes before any meal."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "47"
+        },
+        {
+         "groupId": "OG001",
+         "value": "39"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.979",
+           "spread": "1.2900"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.358",
+           "spread": "1.1288"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Irritable Bowel Syndrome With Constipation (IBS-C) Participants: 6/12 Weeks SBM + 2 Responder Rate",
+     "description": "A 6/12 weeks SBM + 2 responder is a participant that meets the weekly SBM + 2 responder criteria for at least 6 out of the 12 weeks of the intervention period. A weekly SBM +2 responder is a participant who has an increase of at least 2 in the SBM weekly rate from baseline, Assessments of BM characteristics that determine occurrences of SBMs (ie, BM frequency and rescue medication use) were measured by using an eDiary completed twice daily (morning and evening). Responder rate is presented as the percentage of participants who were 6/12 weeks SBM + 2 responders.",
+     "populationDescription": "Modified Intent-to-Treat Population: all randomized participants who received at least 1 dose of double-blind study intervention. Participants with analysis values at both baseline and postbaseline during the specified time period.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "12 weeks",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "IBS-C Participants: Linaclotide 145 \u03bcg",
+       "description": "Linaclotide 145 \u03bcg single dose, once daily at approximately the same time each day, 30 minutes before any meal."
+      },
+      {
+       "id": "OG001",
+       "title": "IBS-C Participants: Linaclotide 290 \u03bcg",
+       "description": "Linaclotide 290 \u03bcg single dose, once daily at approximately the same time each day, 30 minutes before any meal."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "53"
+        },
+        {
+         "groupId": "OG001",
+         "value": "47"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "30.2"
+          },
+          {
+           "groupId": "OG001",
+           "value": "29.8"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Irritable Bowel Syndrome With Constipation (IBS-C) Participants: 6/12 Weeks Abdominal Pain Responder",
+     "description": "A 6/12 weeks abdominal pain responder is a participant that meets the weekly abdominal pain responder criteria for at least 6 out of the 12 weeks of the intervention period. A weekly abdominal pain responder is a participant who has a decrease of at least 30% in the mean abdominal pain score from baseline, during that study intervention week. Assessments of abdominal pain were measured by using an eDiary completed twice daily (morning and evening) and were measured using a 5-point scale where '0' indicates no abdominal pain and '4' indicates a lot of abdominal pain. The participant's abdominal pain score was derived as the mean of the non-missing abdominal pain scores during the specified period. Responder rate is presented as the percentage of participants who were 6/12 weeks abdominal pain responders.",
+     "populationDescription": "Modified Intent-to-Treat Population: all randomized participants who received at least 1 dose of double-blind study intervention. Participants with analysis values at both baseline and postbaseline during the specified time period.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "12 Weeks",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "IBS-C Participants: Linaclotide 145 \u03bcg",
+       "description": "Linaclotide 145 \u03bcg single dose, once daily at approximately the same time each day, 30 minutes before any meal."
+      },
+      {
+       "id": "OG001",
+       "title": "IBS-C Participants: Linaclotide 290 \u03bcg",
+       "description": "Linaclotide 290 \u03bcg single dose, once daily at approximately the same time each day, 30 minutes before any meal."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "53"
+        },
+        {
+         "groupId": "OG001",
+         "value": "47"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "49.1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "42.6"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "adverseEventsModule": {
+   "frequencyThreshold": "2",
+   "timeFrame": "Up to 13 weeks",
+   "description": "All randomized participants",
+   "eventGroups": [
+    {
+     "id": "EG000",
+     "title": "FC Participants: Linaclotide 72 \u03bcg",
+     "description": "Linaclotide 72 \u03bcg single dose, once daily at approximately the same time each day, 30 minutes before any meal.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 166,
+     "seriousNumAffected": 2,
+     "seriousNumAtRisk": 166,
+     "otherNumAffected": 11,
+     "otherNumAtRisk": 166
+    },
+    {
+     "id": "EG001",
+     "title": "FC Participants: Placebo",
+     "description": "Placebo single dose, once daily at approximately the same time each day, 30 minutes before any meal.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 164,
+     "seriousNumAffected": 2,
+     "seriousNumAtRisk": 164,
+     "otherNumAffected": 10,
+     "otherNumAtRisk": 164
+    },
+    {
+     "id": "EG002",
+     "title": "IBS-C Participants: Linaclotide 145 \u03bcg",
+     "description": "Linaclotide 145 \u03bcg single dose, once daily at approximately the same time each day, 30 minutes before any meal.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 55,
+     "seriousNumAffected": 0,
+     "seriousNumAtRisk": 55,
+     "otherNumAffected": 7,
+     "otherNumAtRisk": 55
+    },
+    {
+     "id": "EG003",
+     "title": "IBS-C Participants: Linaclotide 290 \u03bcg",
+     "description": "Linaclotide 290 \u03bcg single dose, once daily at approximately the same time each day, 30 minutes before any meal.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 53,
+     "seriousNumAffected": 0,
+     "seriousNumAtRisk": 53,
+     "otherNumAffected": 4,
+     "otherNumAtRisk": 53
+    }
+   ],
+   "seriousEvents": [
+    {
+     "term": "DIARRHOEA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA version 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 166
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 164
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 53
+      }
+     ]
+    },
+    {
+     "term": "FAECALOMA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA version 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 166
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 164
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 53
+      }
+     ]
+    },
+    {
+     "term": "SUICIDAL IDEATION",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA version 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 166
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 164
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 53
+      }
+     ]
+    },
+    {
+     "term": "SUICIDE ATTEMPT",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA version 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 166
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 164
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 53
+      }
+     ]
+    }
+   ],
+   "otherEvents": [
+    {
+     "term": "ABDOMINAL PAIN",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA version 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 166
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 164
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 53
+      }
+     ]
+    },
+    {
+     "term": "CONSTIPATION",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA version 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 166
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 164
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 53
+      }
+     ]
+    },
+    {
+     "term": "DIARRHOEA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA version 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 166
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 164
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 53
+      }
+     ]
+    },
+    {
+     "term": "COVID-19",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA version 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 166
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 164
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 53
+      }
+     ]
+    }
+   ]
+  },
+  "moreInfoModule": {
+   "certainAgreement": {
+    "piSponsorEmployee": false,
+    "restrictiveAgreement": false
+   },
+   "pointOfContact": {
+    "title": "Global Medical Services",
+    "organization": "AbbVie",
+    "email": "abbvieclinicaltrials@abbvie.com",
+    "phone": "800-633-9110"
+   }
+  }
+ },
+ "documentSection": {
+  "largeDocumentModule": {
+   "largeDocs": [
+    {
+     "typeAbbrev": "Prot",
+     "hasProtocol": true,
+     "hasSap": false,
+     "hasIcf": false,
+     "label": "Study Protocol",
+     "date": "2020-06-05",
+     "uploadDate": "2024-10-31T11:36",
+     "filename": "Prot_000.pdf",
+     "size": 19026137
+    },
+    {
+     "typeAbbrev": "SAP",
+     "hasProtocol": false,
+     "hasSap": true,
+     "hasIcf": false,
+     "label": "Statistical Analysis Plan",
+     "date": "2024-02-20",
+     "uploadDate": "2024-10-31T11:37",
+     "filename": "SAP_001.pdf",
+     "size": 2056647
+    }
+   ]
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-02",
+   "removedCountries": [
+    "Hungary",
+    "Serbia"
+   ]
+  },
+  "interventionBrowseModule": {
+   "meshes": [
+    {
+     "id": "C523483",
+     "term": "linaclotide"
+    }
+   ]
+  }
+ },
+ "hasResults": true
+}

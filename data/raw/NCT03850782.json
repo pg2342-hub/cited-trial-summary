@@ -1,0 +1,5276 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT03850782",
+   "orgStudyIdInfo": {
+    "id": "1698-301-007"
+   },
+   "secondaryIdInfos": [
+    {
+     "id": "2018-002574-52",
+     "type": "EUDRACT_NUMBER"
+    },
+    {
+     "id": "2022-502380-37-00",
+     "type": "OTHER",
+     "domain": "EU CT"
+    }
+   ],
+   "organization": {
+    "fullName": "AbbVie",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "Evaluation of the Duration of Effect of Bimatoprost SR in Participants With Open-Angle Glaucoma or Ocular Hypertension",
+   "officialTitle": "A Phase 3b Study to Evaluate the Duration of Effect of Bimatoprost SR in Participants With Open-Angle Glaucoma or Ocular Hypertension",
+   "acronym": "TRITON"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2026-10",
+   "overallStatus": "COMPLETED",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": true,
+    "nctId": "NCT05338606",
+    "statusForNctId": "NO_LONGER_AVAILABLE"
+   },
+   "startDateStruct": {
+    "date": "2019-02-28",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2025-08-08",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2025-08-08",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2019-02-11",
+   "studyFirstSubmitQcDate": "2019-02-20",
+   "studyFirstPostDateStruct": {
+    "date": "2019-02-22",
+    "type": "ACTUAL"
+   },
+   "resultsFirstSubmitDate": "2026-07-30",
+   "resultsFirstSubmitQcDate": "2026-10-19",
+   "resultsFirstPostDateStruct": {
+    "date": "2026-11-13",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2026-10-19",
+   "lastUpdatePostDateStruct": {
+    "date": "2026-11-13",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "AbbVie",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": false,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false,
+   "isUsExport": false
+  },
+  "descriptionModule": {
+   "briefSummary": "This study evaluates the duration of intraocular pressure (IOP)-lowering effect and safety of as needed administrations of Bimatoprost sustained release (SR) in participants with open-angle glaucoma (OAG) or ocular hypertension (OHT) who are not adequately managed with topical IOP-lowering medication for reasons other than medication efficacy."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Open-Angle Glaucoma",
+    "Ocular Hypertension"
+   ],
+   "keywords": [
+    "Open-Angle Glaucoma (OAG)",
+    "Ocular Hypertension (OHT)",
+    "Bimatoprost"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE3"
+   ],
+   "designInfo": {
+    "allocation": "NON_RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "NONE"
+    }
+   },
+   "enrollmentInfo": {
+    "count": 515,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "Bimatoprost SR - Dose A",
+     "type": "EXPERIMENTAL",
+     "description": "Study Eye: Participants will receive 1 - 3 Cycles of Bimatoprost SR administrations of Dose A\n\nFellow Eye: The eye that does not receive Bimatoprost SR treatment will receive standard of care or one administration of Bimatoprost SR.",
+     "interventionNames": [
+      "Drug: Bimatoprost (SR)"
+     ]
+    },
+    {
+     "label": "Bimatoprost SR - Dose B",
+     "type": "EXPERIMENTAL",
+     "description": "Study Eye: Participants received 1 - 3 Cycles of Bimatoprost SR administrations of Dose B\n\nFellow Eye: The eye that does not receive Bimatoprost SR treatment will receive standard of care or one administration of Bimatoprost SR.",
+     "interventionNames": [
+      "Drug: Bimatoprost (SR)"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "Bimatoprost (SR)",
+     "description": "Study Eye: Cycles 1 - 3 administrations through the PRN treatment period.\n\nFellow Eye: Standard of care or Bimatoprost SR.",
+     "armGroupLabels": [
+      "Bimatoprost SR - Dose A",
+      "Bimatoprost SR - Dose B"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Time to Retreatment or Rescue Administered for Intraocular Pressure (IOP)",
+     "description": "The duration of effect for Bimatoprost SR was evaluated by assessing the time to second administration of Bimatoprost SR or first rescue treatment (i.e., initiation of intermittent \\[use of rescue IOP-lowering medication until the subject became eligible for and received an additional Bimatoprost SR administration\\] or permanent rescue treatment), whichever occurred first, after the first administration in the study eye (SE).",
+     "timeFrame": "Up to 48 months"
+    },
+    {
+     "measure": "Probability of Not Receiving Second Administration or Rescue",
+     "description": "The Kaplan-Meier method was used to estimate the cumulative survival probabilities (i.e., probability of not receiving the re-administration or rescue treatment) at time intervals across the duration of the study.",
+     "timeFrame": "Up to 48 months"
+    },
+    {
+     "measure": "Number of Patients Experiencing a Treatment Emergent Adverse Event (TEAE)",
+     "description": "The number of patients who experienced one or more TEAE during the 48 month treatment period.",
+     "timeFrame": "Baseline up to 48 months"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n\\- Diagnosis of either open angle glaucoma (OAG) (i.e., primary OAG, pseudoexfoliation glaucoma, pigmentary glaucoma) or ocular hypertension requiring intraocular pressure-lowering treatment.\n\nExclusion Criteria:\n\n* Concurrent or anticipated enrollment in another investigational drug or device study or participation in such a study within 2 months prior to enrolling in this study.\n* Previous administration with Bimatoprost SR in the study eye.",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "18 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "overallOfficials": [
+    {
+     "name": "ABBVIE INC.",
+     "affiliation": "AbbVie",
+     "role": "STUDY_DIRECTOR"
+    }
+   ],
+   "locations": [
+    {
+     "facility": "Horizon Eye Specialists & Lasik Centers /ID# 235240",
+     "city": "Sun City",
+     "state": "Arizona",
+     "zip": "85351",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.59754,
+      "lon": -112.27182
+     }
+    },
+    {
+     "facility": "Atlantis Eye Care /ID# 235530",
+     "city": "Huntington Beach",
+     "state": "California",
+     "zip": "92647",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.6603,
+      "lon": -117.99923
+     }
+    },
+    {
+     "facility": "Lakeside Vision Center /ID# 234970",
+     "city": "Irvine",
+     "state": "California",
+     "zip": "92604",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.66946,
+      "lon": -117.82311
+     }
+    },
+    {
+     "facility": "Global Research Foundation /ID# 237350",
+     "city": "Los Angeles",
+     "state": "California",
+     "zip": "90041-1718",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.05223,
+      "lon": -118.24368
+     }
+    },
+    {
+     "facility": "The Eye Research Foundation /ID# 234521",
+     "city": "Newport Beach",
+     "state": "California",
+     "zip": "92663-3637",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.61891,
+      "lon": -117.92895
+     }
+    },
+    {
+     "facility": "Byers Eye Institute Stanford /ID# 235544",
+     "city": "Palo Alto",
+     "state": "California",
+     "zip": "94303",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.44188,
+      "lon": -122.14302
+     }
+    },
+    {
+     "facility": "Foothill Eye Institute /ID# 235640",
+     "city": "Pasadena",
+     "state": "California",
+     "zip": "91107",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.14778,
+      "lon": -118.14452
+     }
+    },
+    {
+     "facility": "Connecticut Eye Consultants P.C. /ID# 234981",
+     "city": "Danbury",
+     "state": "Connecticut",
+     "zip": "06810",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.39482,
+      "lon": -73.45401
+     }
+    },
+    {
+     "facility": "Advanced Research, LLC /ID# 236045",
+     "city": "Deerfield Beach",
+     "state": "Florida",
+     "zip": "33064-1342",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.31841,
+      "lon": -80.09977
+     }
+    },
+    {
+     "facility": "Segal Drug Trials, Inc /ID# 235784",
+     "city": "Delray Beach",
+     "state": "Florida",
+     "zip": "33484",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.46146,
+      "lon": -80.07282
+     }
+    },
+    {
+     "facility": "International Research Center /ID# 238050",
+     "city": "Tampa",
+     "state": "Florida",
+     "zip": "33603",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 27.94752,
+      "lon": -82.45843
+     }
+    },
+    {
+     "facility": "Thomas Eye Group PC /ID# 235737",
+     "city": "Sandy Springs",
+     "state": "Georgia",
+     "zip": "30328",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.92427,
+      "lon": -84.37854
+     }
+    },
+    {
+     "facility": "Indiana University - Glick Eye Institute /ID# 235886",
+     "city": "Indianapolis",
+     "state": "Indiana",
+     "zip": "46202",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.76838,
+      "lon": -86.15804
+     }
+    },
+    {
+     "facility": "Retina Partners Midwest, PC /ID# 237876",
+     "city": "Indianapolis",
+     "state": "Indiana",
+     "zip": "46290",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.76838,
+      "lon": -86.15804
+     }
+    },
+    {
+     "facility": "Tulane University School of Medicine /ID# 237632",
+     "city": "New Orleans",
+     "state": "Louisiana",
+     "zip": "70112",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.95465,
+      "lon": -90.07507
+     }
+    },
+    {
+     "facility": "Ophthalmic Consultants of Boston /ID# 236534",
+     "city": "Boston",
+     "state": "Massachusetts",
+     "zip": "02129",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.35843,
+      "lon": -71.05977
+     }
+    },
+    {
+     "facility": "Clinical Eye Research of Boston LLC /ID# 234966",
+     "city": "Winchester",
+     "state": "Massachusetts",
+     "zip": "01890",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.45232,
+      "lon": -71.137
+     }
+    },
+    {
+     "facility": "University of Michigan, Kellogg Eye Center /ID# 236496",
+     "city": "Ann Arbor",
+     "state": "Michigan",
+     "zip": "48105",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.27756,
+      "lon": -83.74088
+     }
+    },
+    {
+     "facility": "Fraser Eye Center /ID# 235790",
+     "city": "Fraser",
+     "state": "Michigan",
+     "zip": "48026",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.5392,
+      "lon": -82.94937
+     }
+    },
+    {
+     "facility": "Silverstein Eye Centers /ID# 237881",
+     "city": "Kansas City",
+     "state": "Missouri",
+     "zip": "64034",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.09973,
+      "lon": -94.57857
+     }
+    },
+    {
+     "facility": "Moyes Eye Centers /ID# 234989",
+     "city": "Kansas City",
+     "state": "Missouri",
+     "zip": "64154",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.09973,
+      "lon": -94.57857
+     }
+    },
+    {
+     "facility": "Alterman Modi & Wolter /ID# 235248",
+     "city": "Poughkeepsie",
+     "state": "New York",
+     "zip": "12603-2455",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.70037,
+      "lon": -73.92097
+     }
+    },
+    {
+     "facility": "The Ohio State University /ID# 236790",
+     "city": "Columbus",
+     "state": "Ohio",
+     "zip": "43210-1257",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.96118,
+      "lon": -82.99879
+     }
+    },
+    {
+     "facility": "AMA Eyes Research Institute /ID# 235542",
+     "city": "Marysville",
+     "state": "Ohio",
+     "zip": "43040",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.23645,
+      "lon": -83.36714
+     }
+    },
+    {
+     "facility": "Dean McGee Eye Institute /ID# 236823",
+     "city": "Oklahoma City",
+     "state": "Oklahoma",
+     "zip": "73104",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.46756,
+      "lon": -97.51643
+     }
+    },
+    {
+     "facility": "Oklahoma Eye Surgeons /ID# 235849",
+     "city": "Oklahoma City",
+     "state": "Oklahoma",
+     "zip": "73112",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.46756,
+      "lon": -97.51643
+     }
+    },
+    {
+     "facility": "Drs Fine Hoffman & Sims LLC /ID# 235918",
+     "city": "Eugene",
+     "state": "Oregon",
+     "zip": "97401",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 44.05207,
+      "lon": -123.08675
+     }
+    },
+    {
+     "facility": "Ophthalmic Partners, PC /ID# 235741",
+     "city": "Bala-Cynwyd",
+     "state": "Pennsylvania",
+     "zip": "19004",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.00761,
+      "lon": -75.23407
+     }
+    },
+    {
+     "facility": "Scott and Christie and Associates /ID# 234593",
+     "city": "Cranberry Township",
+     "state": "Pennsylvania",
+     "zip": "16066",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.68496,
+      "lon": -80.10714
+     }
+    },
+    {
+     "facility": "Black Hills Regional Eye Institute /ID# 235075",
+     "city": "Rapid City",
+     "state": "South Dakota",
+     "zip": "57701",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 44.08054,
+      "lon": -103.23101
+     }
+    },
+    {
+     "facility": "Vance Thompson Vision /ID# 235072",
+     "city": "Sioux Falls",
+     "state": "South Dakota",
+     "zip": "57108",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 43.54369,
+      "lon": -96.72796
+     }
+    },
+    {
+     "facility": "Eye Specialty Group /ID# 235721",
+     "city": "Memphis",
+     "state": "Tennessee",
+     "zip": "38120",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.14953,
+      "lon": -90.04898
+     }
+    },
+    {
+     "facility": "Vanderbilt University Medical Center /ID# 237177",
+     "city": "Nashville",
+     "state": "Tennessee",
+     "zip": "37232-0011",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.16589,
+      "lon": -86.78444
+     }
+    },
+    {
+     "facility": "Advancing Vision Research /ID# 236681",
+     "city": "Smyrna",
+     "state": "Tennessee",
+     "zip": "37167",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.98284,
+      "lon": -86.5186
+     }
+    },
+    {
+     "facility": "ATX Clinical Trials Inc. dba Keystone Research /ID# 235868",
+     "city": "Austin",
+     "state": "Texas",
+     "zip": "78731",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.26715,
+      "lon": -97.74306
+     }
+    },
+    {
+     "facility": "Medical Center Ophthalmology Associates - Keystone Research /ID# 235787",
+     "city": "San Antonio",
+     "state": "Texas",
+     "zip": "78240",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.42412,
+      "lon": -98.49363
+     }
+    },
+    {
+     "facility": "Southern Utah Medical Research /ID# 235602",
+     "city": "St. George",
+     "state": "Utah",
+     "zip": "84790",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.10415,
+      "lon": -113.58412
+     }
+    },
+    {
+     "facility": "Piedmont Eye Center /ID# 234534",
+     "city": "Lynchburg",
+     "state": "Virginia",
+     "zip": "24502",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.41375,
+      "lon": -79.14225
+     }
+    },
+    {
+     "facility": "Consultorio Oftalmologico Dr. Fabian Lerner /ID# 235855",
+     "city": "CABA",
+     "state": "Buenos Aires",
+     "zip": "1122",
+     "country": "Argentina"
+    },
+    {
+     "facility": "Hospital Universitario Austral /ID# 237727",
+     "city": "Pilar",
+     "state": "Buenos Aires",
+     "zip": "1629",
+     "country": "Argentina",
+     "geoPoint": {
+      "lat": -34.45867,
+      "lon": -58.91398
+     }
+    },
+    {
+     "facility": "Centro oftalmologico Dr Charles /ID# 235881",
+     "city": "Ciudad de Buenos Aires",
+     "state": "Buenos Aires F.D.",
+     "zip": "1116",
+     "country": "Argentina"
+    },
+    {
+     "facility": "Oftalmolog\u00eda Global /ID# 239187",
+     "city": "Rosario",
+     "state": "Santa Fe Province",
+     "zip": "2000",
+     "country": "Argentina",
+     "geoPoint": {
+      "lat": -32.94682,
+      "lon": -60.63932
+     }
+    },
+    {
+     "facility": "Hospital Italiano /ID# 235851",
+     "city": "Buenos Aires",
+     "zip": "1181",
+     "country": "Argentina",
+     "geoPoint": {
+      "lat": -34.61315,
+      "lon": -58.37723
+     }
+    },
+    {
+     "facility": "Centro Privado de Ojos /ID# 241283",
+     "city": "Ciudad Autonoma Buenos Aires",
+     "zip": "1033",
+     "country": "Argentina"
+    },
+    {
+     "facility": "Oftar Mendoza /ID# 240535",
+     "city": "Mendoza",
+     "zip": "1019",
+     "country": "Argentina",
+     "geoPoint": {
+      "lat": -32.88946,
+      "lon": -68.84582
+     }
+    },
+    {
+     "facility": "Eye Surgery Associates /ID# 235873",
+     "city": "East Melbourne",
+     "state": "Victoria",
+     "zip": "3002",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -37.81667,
+      "lon": 144.9879
+     }
+    },
+    {
+     "facility": "Multiprofile Hospital for Active Treatment \"Lozenetz\" /ID# 244053",
+     "city": "Sofiya",
+     "state": "Sofia",
+     "zip": "1407",
+     "country": "Bulgaria"
+    },
+    {
+     "facility": "Diagnostic Consultative Center Aleksandrovska /ID# 238105",
+     "city": "Sofiya",
+     "state": "Sofia",
+     "zip": "1431",
+     "country": "Bulgaria"
+    },
+    {
+     "facility": "Medical Center Oxycom Burgas /ID# 235580",
+     "city": "Burgas",
+     "zip": "8008",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 42.50651,
+      "lon": 27.46886
+     }
+    },
+    {
+     "facility": "UMHAT Sveti Georgi /ID# 237027",
+     "city": "Plovdiv",
+     "zip": "4002",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 42.15387,
+      "lon": 24.75001
+     }
+    },
+    {
+     "facility": "MHAT Hadzhi Dimitar /ID# 238248",
+     "city": "Sliven",
+     "zip": "8800",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 42.68607,
+      "lon": 26.32558
+     }
+    },
+    {
+     "facility": "MHAT Dr. Bratan Shukerov /ID# 235498",
+     "city": "Smolyan",
+     "zip": "4700",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 41.57439,
+      "lon": 24.71204
+     }
+    },
+    {
+     "facility": "Medical center for eye healt Focus Ltd /ID# 235575",
+     "city": "Sofia",
+     "zip": "1303",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 42.69751,
+      "lon": 23.32415
+     }
+    },
+    {
+     "facility": "Pentagram Eye Hospital /ID# 235813",
+     "city": "Sofia",
+     "zip": "1309",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 42.69751,
+      "lon": 23.32415
+     }
+    },
+    {
+     "facility": "Specialized Hospital for Active Treatment in Ocular Diseases \"Zrenie\" /ID# 235500",
+     "city": "Sofia",
+     "zip": "1408",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 42.69751,
+      "lon": 23.32415
+     }
+    },
+    {
+     "facility": "St. Sofia Hospital /ID# 235525",
+     "city": "Sofia",
+     "zip": "1618",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 42.69751,
+      "lon": 23.32415
+     }
+    },
+    {
+     "facility": "Medical Center -Verea /ID# 235494",
+     "city": "Stara Zagora",
+     "zip": "6000",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 42.43205,
+      "lon": 25.64262
+     }
+    },
+    {
+     "facility": "Medical center Orfey /ID# 237344",
+     "city": "Stara Zagora",
+     "zip": "6000",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 42.43205,
+      "lon": 25.64262
+     }
+    },
+    {
+     "facility": "MHAT Trakia /ID# 238137",
+     "city": "Stara Zagora",
+     "zip": "6004",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 42.43205,
+      "lon": 25.64262
+     }
+    },
+    {
+     "facility": "Specialized Ophthalmological Hospital for Active Treatment - Varna /ID# 235962",
+     "city": "Varna",
+     "zip": "9002",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 43.21912,
+      "lon": 27.91024
+     }
+    },
+    {
+     "facility": "Vseobecna Fakultni Nemocnice v Praze /ID# 234422",
+     "city": "Prague",
+     "state": "Praha 17",
+     "zip": "128 00",
+     "country": "Czechia",
+     "geoPoint": {
+      "lat": 50.08804,
+      "lon": 14.42076
+     }
+    },
+    {
+     "facility": "Ocni klinika Pardubice /ID# 235944",
+     "city": "Pardubice",
+     "zip": "530 02",
+     "country": "Czechia",
+     "geoPoint": {
+      "lat": 50.04075,
+      "lon": 15.77659
+     }
+    },
+    {
+     "facility": "Fakultni nemocnice Kralovske Vinohrady /ID# 234323",
+     "city": "Prague",
+     "zip": "100 34",
+     "country": "Czechia",
+     "geoPoint": {
+      "lat": 50.08804,
+      "lon": 14.42076
+     }
+    },
+    {
+     "facility": "Rigshospitalet Glostrup /ID# 235743",
+     "city": "Glostrup Municipality",
+     "state": "Capital Region",
+     "zip": "2600",
+     "country": "Denmark",
+     "geoPoint": {
+      "lat": 55.6666,
+      "lon": 12.40377
+     }
+    },
+    {
+     "facility": "Universitatsklinikum Freiburg /ID# 238048",
+     "city": "Freiburg im Breisgau",
+     "state": "Baden-Wurttemberg",
+     "zip": "79106",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 47.9959,
+      "lon": 7.85222
+     }
+    },
+    {
+     "facility": "Universitaetsmedizin Goettingen /ID# 237377",
+     "city": "G\u00f6ttingen",
+     "state": "Lower Saxony",
+     "zip": "37075",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.53443,
+      "lon": 9.93228
+     }
+    },
+    {
+     "facility": "Universitaetsmedizin Rostock /ID# 237263",
+     "city": "Rostock",
+     "state": "Mecklenburg-Vorpommern",
+     "zip": "18057",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 54.0887,
+      "lon": 12.14049
+     }
+    },
+    {
+     "facility": "Universitaetsklinikum Schleswig-Holstein Campus Kiel /ID# 237069",
+     "city": "Kiel",
+     "state": "Schleswig-Holstein",
+     "zip": "24105",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 54.32133,
+      "lon": 10.13489
+     }
+    },
+    {
+     "facility": "Klinikum Dresden Friedrichstadt /ID# 235308",
+     "city": "Dresden",
+     "zip": "01067",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.05089,
+      "lon": 13.73832
+     }
+    },
+    {
+     "facility": "Asklepios Kinik Nord - Heidberg Augenklinik /ID# 235955",
+     "city": "Hamburg",
+     "zip": "22417",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 53.55073,
+      "lon": 9.99302
+     }
+    },
+    {
+     "facility": "St. Franziskus-Hospital /ID# 237714",
+     "city": "M\u00fcnster",
+     "zip": "48145",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.96236,
+      "lon": 7.62571
+     }
+    },
+    {
+     "facility": "Dietrich-Bonhoeffer-Klinikum /ID# 235262",
+     "city": "Neubrandenburg",
+     "zip": "17036",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 53.55735,
+      "lon": 13.26105
+     }
+    },
+    {
+     "facility": "Duplicate_Augenzentrum Dr Hamacher /ID# 235537",
+     "city": "Starnberg",
+     "zip": "82319",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 48.00193,
+      "lon": 11.34416
+     }
+    },
+    {
+     "facility": "Gyongyosi Bugat Pal Korhaz /ID# 238144",
+     "city": "Gy\u00f6ngy\u00f6s",
+     "state": "Heves County",
+     "zip": "3200",
+     "country": "Hungary",
+     "geoPoint": {
+      "lat": 47.78257,
+      "lon": 19.928
+     }
+    },
+    {
+     "facility": "Vas Varmegyei Markusovszky Egyetemi Oktatokorhaz /ID# 237383",
+     "city": "Szombathely",
+     "state": "Vas County",
+     "zip": "9700",
+     "country": "Hungary",
+     "geoPoint": {
+      "lat": 47.23088,
+      "lon": 16.62155
+     }
+    },
+    {
+     "facility": "Budapest Retina Intezet /ID# 235950",
+     "city": "Budapest",
+     "zip": "1133",
+     "country": "Hungary",
+     "geoPoint": {
+      "lat": 47.49835,
+      "lon": 19.04045
+     }
+    },
+    {
+     "facility": "Jahn Ferenc Del-pesti Korhaz es Rendelointezet /ID# 237111",
+     "city": "Budapest",
+     "zip": "1204",
+     "country": "Hungary",
+     "geoPoint": {
+      "lat": 47.49835,
+      "lon": 19.04045
+     }
+    },
+    {
+     "facility": "Royal Victoria Eye and Ear Hospital /ID# 235546",
+     "city": "Dublin",
+     "zip": "2",
+     "country": "Ireland",
+     "geoPoint": {
+      "lat": 53.33306,
+      "lon": -6.24889
+     }
+    },
+    {
+     "facility": "Institute of Eye Surgery /ID# 235547",
+     "city": "Waterford",
+     "zip": "X91 DH9W",
+     "country": "Ireland",
+     "geoPoint": {
+      "lat": 52.25833,
+      "lon": -7.11194
+     }
+    },
+    {
+     "facility": "University of Catanzaro /ID# 238066",
+     "city": "Catanzaro",
+     "state": "Calabria",
+     "zip": "88100",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 38.88247,
+      "lon": 16.60086
+     }
+    },
+    {
+     "facility": "Sapienza University of Rome - Polo Pontino /ID# 237451",
+     "city": "Terracina",
+     "state": "Latina",
+     "zip": "04019",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 41.29174,
+      "lon": 13.24359
+     }
+    },
+    {
+     "facility": "Duplicate_Eye Clinic University of Catania /ID# 235573",
+     "city": "Catania",
+     "zip": "95123",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 37.49223,
+      "lon": 15.07041
+     }
+    },
+    {
+     "facility": "Duplicate_Ospedale Ss. Annunziata /ID# 236587",
+     "city": "Chieti",
+     "zip": "66100",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 42.34827,
+      "lon": 14.16494
+     }
+    },
+    {
+     "facility": "Fondazione IRCCS Policlinico San Matteo /ID# 236909",
+     "city": "Pavia",
+     "zip": "27100",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 45.19205,
+      "lon": 9.15917
+     }
+    },
+    {
+     "facility": "University of Perugia /ID# 235811",
+     "city": "Perugia",
+     "zip": "06156",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 43.1122,
+      "lon": 12.38878
+     }
+    },
+    {
+     "facility": "Fondazione Bietti - Ospedale Britannico /ID# 235495",
+     "city": "Rome",
+     "zip": "00184",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 41.89193,
+      "lon": 12.51133
+     }
+    },
+    {
+     "facility": "Southern Eye Specialists /ID# 236080",
+     "city": "Christchurch",
+     "state": "Canterbury",
+     "zip": "8013",
+     "country": "New Zealand",
+     "geoPoint": {
+      "lat": -43.53333,
+      "lon": 172.63333
+     }
+    },
+    {
+     "facility": "Capital Eye Specialists /ID# 236112",
+     "city": "Wellington",
+     "zip": "6011",
+     "country": "New Zealand",
+     "geoPoint": {
+      "lat": -41.28664,
+      "lon": 174.77557
+     }
+    },
+    {
+     "facility": "Wojskowy Instytut Medyczny /ID# 237031",
+     "city": "Warsaw",
+     "state": "Masovian Voivodeship",
+     "zip": "04-349",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 52.22977,
+      "lon": 21.01178
+     }
+    },
+    {
+     "facility": "Optimum Profesorskie Centrum Okulistyki SP.z.o.o. /ID# 237076",
+     "city": "Gdansk",
+     "state": "Pomeranian Voivodeship",
+     "zip": "80-809",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 54.35227,
+      "lon": 18.64912
+     }
+    },
+    {
+     "facility": "Centrum Diagnostyki i Mikrochirurgii Oka - LENS sp. z o.o /ID# 235928",
+     "city": "Olsztyn",
+     "state": "Warmian-Masurian Voivodeship",
+     "zip": "10-424",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 53.78376,
+      "lon": 20.49272
+     }
+    },
+    {
+     "facility": "Gabinet Okulistyczny Edward Wylegala /ID# 235946",
+     "city": "Katowice",
+     "zip": "40-594",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 50.2597,
+      "lon": 19.02173
+     }
+    },
+    {
+     "facility": "Medical Center Julianow /ID# 235961",
+     "city": "Lodz",
+     "state": "\u0141\u00f3d\u017a Voivodeship",
+     "zip": "91-485",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 51.77058,
+      "lon": 19.47395
+     }
+    },
+    {
+     "facility": "S. Fyodorov Eye Microsurgery Federal State Institution /ID# 235984",
+     "city": "Novosibirsk",
+     "state": "Novosibirsk Oblast",
+     "zip": "630071",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 55.02259,
+      "lon": 82.93175
+     }
+    },
+    {
+     "facility": "Pretoria Eye Institute - Private Practice /ID# 235658",
+     "city": "Pretoria",
+     "state": "Gauteng",
+     "zip": "0083",
+     "country": "South Africa",
+     "geoPoint": {
+      "lat": -25.74486,
+      "lon": 28.18783
+     }
+    },
+    {
+     "facility": "Somerset Eye Specialist Medical & Surgical Centre /ID# 235540",
+     "city": "Somerset West",
+     "state": "Western Cape",
+     "zip": "7130",
+     "country": "South Africa",
+     "geoPoint": {
+      "lat": -34.08401,
+      "lon": 18.82113
+     }
+    },
+    {
+     "facility": "Norrlands University hospital /ID# 237553",
+     "city": "Ume\u00e5",
+     "state": "V\u00e4sterbotten County",
+     "zip": "581 85",
+     "country": "Sweden",
+     "geoPoint": {
+      "lat": 63.82842,
+      "lon": 20.25972
+     }
+    },
+    {
+     "facility": "Addenbrookes Hospital /ID# 238255",
+     "city": "Cambridge",
+     "state": "Cambridgeshire",
+     "zip": "CB2 2QQ",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 52.2,
+      "lon": 0.11667
+     }
+    },
+    {
+     "facility": "Mid Essex Hospitals NHS Trust /ID# 237776",
+     "city": "Chelmsford",
+     "state": "Essex",
+     "zip": "CM1 7ET",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.73575,
+      "lon": 0.46958
+     }
+    },
+    {
+     "facility": "The Princess Alexandra NHS Trust /ID# 234433",
+     "city": "Harlow",
+     "state": "Essex",
+     "zip": "CM20 1QX",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.77655,
+      "lon": 0.11158
+     }
+    },
+    {
+     "facility": "Kings College Hospital NHS Foundation Trust /ID# 237275",
+     "city": "London",
+     "state": "Greater London",
+     "zip": "SE5 9RS",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.50853,
+      "lon": -0.12574
+     }
+    },
+    {
+     "facility": "York Hospital /ID# 237683",
+     "city": "York",
+     "state": "North Yorkshire",
+     "zip": "YO31 8HE",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 53.95763,
+      "lon": -1.08271
+     }
+    },
+    {
+     "facility": "Oxford University Hospitals NHS Foundation Trust /ID# 237282",
+     "city": "Oxford",
+     "state": "Oxfordshire",
+     "zip": "OX3 9DU",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.75222,
+      "lon": -1.25596
+     }
+    },
+    {
+     "facility": "East Suffolk and North Essex NHS Foundation Trust /ID# 234657",
+     "city": "Colchester",
+     "zip": "CO4 5JL",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.88921,
+      "lon": 0.90421
+     }
+    },
+    {
+     "facility": "Mid-Cheshire Hospitals NHS Trust /ID# 235418",
+     "city": "Crewe",
+     "zip": "CW1 4QJ",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 53.09787,
+      "lon": -2.44161
+     }
+    },
+    {
+     "facility": "Liverpool University Hospitals NHS Foundation Trust /ID# 237095",
+     "city": "Liverpool",
+     "zip": "L7 8XP",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 53.41058,
+      "lon": -2.97794
+     }
+    },
+    {
+     "facility": "Liverpool University Hospitals NHS Foundation Trust /ID# 237321",
+     "city": "Liverpool",
+     "zip": "L7 8XP",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 53.41058,
+      "lon": -2.97794
+     }
+    },
+    {
+     "facility": "Central Middlesex Hospital /ID# 236216",
+     "city": "London",
+     "zip": "NW10 7NS",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.50853,
+      "lon": -0.12574
+     }
+    }
+   ]
+  },
+  "referencesModule": {
+   "references": [
+    {
+     "pmid": "39985740",
+     "type": "DERIVED",
+     "citation": "Silverstein SM, Oddone F, Kolko M, Brinkmann CK, Christie WC, Bicket AK, Gous PNJ, Luebke J, Maram J, Nguyen A, Craven ER, Pu Y, Jiao J, Bejanian M, Robinson MR; TRITON Study Group. Safety and Longevity of Intraocular Pressure Control After Bimatoprost Implant Administration: Interim Analysis of a Phase 3b Clinical Trial (TRITON). Drugs. 2025 Apr;85(4):557-570. doi: 10.1007/s40265-025-02154-4. Epub 2025 Feb 22."
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "YES",
+   "description": "AbbVie is committed to responsible clinical trial data sharing. This includes access to anonymized, individual and trial-level data (analysis data sets), as well as other information.",
+   "infoTypes": [
+    "STUDY_PROTOCOL",
+    "SAP",
+    "CSR"
+   ],
+   "timeFrame": "For details on when studies are available for sharing visit https://vivli.org/ourmember/abbvie/",
+   "accessCriteria": "To learn more about the process, or to submit a request, visit the following link https://www.abbvieclinicaltrials.com/hcp/data-sharing/",
+   "url": "https://vivli.org/ourmember/abbvie/"
+  }
+ },
+ "resultsSection": {
+  "participantFlowModule": {
+   "groups": [
+    {
+     "id": "FG000",
+     "title": "10 ug Bimatoprost SR",
+     "description": "Study Eye: Participants will receive 1 - 3 Cycles of Bimatoprost SR administrations of 10 ug\n\nFellow Eye: The eye that does not receive Bimatoprost SR treatment will receive standard of care or one administration of Bimatoprost SR."
+    },
+    {
+     "id": "FG001",
+     "title": "15 ug Bimatoprost SR",
+     "description": "Study Eye: Participants received 1 - 3 Cycles of Bimatoprost SR administrations of 15 ug\n\nFellow Eye: The eye that does not receive Bimatoprost SR treatment will receive standard of care or one administration of Bimatoprost SR."
+    }
+   ],
+   "periods": [
+    {
+     "title": "Overall Study",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "comment": "Number of subjects randomized or enrolled.",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "446"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "62"
+        }
+       ]
+      },
+      {
+       "type": "Number of Subjects Treated",
+       "comment": "Subjects counted as treated if either eye received study treatment.",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "441"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "62"
+        }
+       ]
+      },
+      {
+       "type": "Number of Subjects Enrolled But Not Treated",
+       "comment": "Subjects who were enrolled and discontinued without receiving study treatment and subjects who were enrolled prior to or on the data cutoff date but who did not receive study treatment by the cutoff date.",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "5"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "363"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "50"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "83"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "12"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Adverse Event",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "16"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "4"
+        }
+       ]
+      },
+      {
+       "type": "Lack of Efficacy",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "2"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Withdrawal by Subject",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "32"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "6"
+        }
+       ]
+      },
+      {
+       "type": "Lost to Follow-up",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "15"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Death",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Progressive Disease",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Protocol Violation",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Not disclosed",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "14"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "2"
+        }
+       ]
+      },
+      {
+       "type": "Subjects with missing study completion status (completed study required last visit of Month 48)",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "baselineCharacteristicsModule": {
+   "populationDescription": "Full Analysis Set",
+   "groups": [
+    {
+     "id": "BG000",
+     "title": "10 ug Bimatoprost SR",
+     "description": "Study Eye: Participants will receive 1 - 3 Cycles of Bimatoprost SR administrations of 10 ug\n\nFellow Eye: The eye that does not receive Bimatoprost SR treatment will receive standard of care or one administration of Bimatoprost SR."
+    },
+    {
+     "id": "BG001",
+     "title": "15 ug Bimatoprost SR",
+     "description": "Study Eye: Participants received 1 - 3 Cycles of Bimatoprost SR administrations of 15 ug\n\nFellow Eye: The eye that does not receive Bimatoprost SR treatment will receive standard of care or one administration of Bimatoprost SR."
+    },
+    {
+     "id": "BG002",
+     "title": "Total",
+     "description": "Total of all reporting groups"
+    }
+   ],
+   "denoms": [
+    {
+     "units": "Participants",
+     "counts": [
+      {
+       "groupId": "BG000",
+       "value": "441"
+      },
+      {
+       "groupId": "BG001",
+       "value": "62"
+      },
+      {
+       "groupId": "BG002",
+       "value": "503"
+      }
+     ]
+    }
+   ],
+   "measures": [
+    {
+     "title": "Age, Continuous",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "years",
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "62.5",
+           "spread": "10.89"
+          },
+          {
+           "groupId": "BG001",
+           "value": "67.5",
+           "spread": "11.01"
+          },
+          {
+           "groupId": "BG002",
+           "value": "65",
+           "spread": "10.95"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Age, Customized",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "participants",
+     "classes": [
+      {
+       "title": "< 45 years",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "22"
+          },
+          {
+           "groupId": "BG001",
+           "value": "3"
+          },
+          {
+           "groupId": "BG002",
+           "value": "25"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "45 - 65 years",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "235"
+          },
+          {
+           "groupId": "BG001",
+           "value": "24"
+          },
+          {
+           "groupId": "BG002",
+           "value": "259"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "> 65 years",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "184"
+          },
+          {
+           "groupId": "BG001",
+           "value": "35"
+          },
+          {
+           "groupId": "BG002",
+           "value": "219"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Sex: Female, Male",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Female",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "239"
+          },
+          {
+           "groupId": "BG001",
+           "value": "31"
+          },
+          {
+           "groupId": "BG002",
+           "value": "270"
+          }
+         ]
+        },
+        {
+         "title": "Male",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "202"
+          },
+          {
+           "groupId": "BG001",
+           "value": "31"
+          },
+          {
+           "groupId": "BG002",
+           "value": "233"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ethnicity (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "50"
+          },
+          {
+           "groupId": "BG001",
+           "value": "5"
+          },
+          {
+           "groupId": "BG002",
+           "value": "55"
+          }
+         ]
+        },
+        {
+         "title": "Not Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "391"
+          },
+          {
+           "groupId": "BG001",
+           "value": "57"
+          },
+          {
+           "groupId": "BG002",
+           "value": "448"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Race (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "American Indian or Alaska Native",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "3"
+          },
+          {
+           "groupId": "BG001",
+           "value": "1"
+          },
+          {
+           "groupId": "BG002",
+           "value": "4"
+          }
+         ]
+        },
+        {
+         "title": "Asian",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "3"
+          },
+          {
+           "groupId": "BG001",
+           "value": "3"
+          },
+          {
+           "groupId": "BG002",
+           "value": "6"
+          }
+         ]
+        },
+        {
+         "title": "Native Hawaiian or Other Pacific Islander",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "1"
+          }
+         ]
+        },
+        {
+         "title": "Black or African American",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "66"
+          },
+          {
+           "groupId": "BG001",
+           "value": "5"
+          },
+          {
+           "groupId": "BG002",
+           "value": "71"
+          }
+         ]
+        },
+        {
+         "title": "White",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "360"
+          },
+          {
+           "groupId": "BG001",
+           "value": "53"
+          },
+          {
+           "groupId": "BG002",
+           "value": "413"
+          }
+         ]
+        },
+        {
+         "title": "More than one race",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "8"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "8"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Time to Retreatment or Rescue Administered for Intraocular Pressure (IOP)",
+     "description": "The duration of effect for Bimatoprost SR was evaluated by assessing the time to second administration of Bimatoprost SR or first rescue treatment (i.e., initiation of intermittent \\[use of rescue IOP-lowering medication until the subject became eligible for and received an additional Bimatoprost SR administration\\] or permanent rescue treatment), whichever occurred first, after the first administration in the study eye (SE).",
+     "populationDescription": "Full Analysis Set",
+     "reportingStatus": "POSTED",
+     "paramType": "MEDIAN",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "days",
+     "timeFrame": "Up to 48 months",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "10 ug Bimatoprost SR",
+       "description": "Study Eye: Participants will receive 1 - 3 Cycles of Bimatoprost SR administrations of 10 ug\n\nFellow Eye: The eye that does not receive Bimatoprost SR treatment will receive standard of care or one administration of Bimatoprost SR."
+      },
+      {
+       "id": "OG001",
+       "title": "15 ug Bimatoprost SR",
+       "description": "Study Eye: Participants received 1 - 3 Cycles of Bimatoprost SR administrations of 15 ug\n\nFellow Eye: The eye that does not receive Bimatoprost SR treatment will receive standard of care or one administration of Bimatoprost SR."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "441"
+        },
+        {
+         "groupId": "OG001",
+         "value": "62"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "421",
+           "lowerLimit": "374",
+           "upperLimit": "488"
+          },
+          {
+           "groupId": "OG001",
+           "value": "365",
+           "lowerLimit": "200",
+           "upperLimit": "476"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "PRIMARY",
+     "title": "Probability of Not Receiving Second Administration or Rescue",
+     "description": "The Kaplan-Meier method was used to estimate the cumulative survival probabilities (i.e., probability of not receiving the re-administration or rescue treatment) at time intervals across the duration of the study.",
+     "populationDescription": "Full Analysis Set",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "cumulative probability",
+     "timeFrame": "Up to 48 months",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "10 ug Bimatoprost SR",
+       "description": "Study Eye: Participants will receive 1 - 3 Cycles of Bimatoprost SR administrations of 10 ug\n\nFellow Eye: The eye that does not receive Bimatoprost SR treatment will receive standard of care or one administration of Bimatoprost SR."
+      },
+      {
+       "id": "OG001",
+       "title": "15 ug Bimatoprost SR",
+       "description": "Study Eye: Participants received 1 - 3 Cycles of Bimatoprost SR administrations of 15 ug\n\nFellow Eye: The eye that does not receive Bimatoprost SR treatment will receive standard of care or one administration of Bimatoprost SR."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "441"
+        },
+        {
+         "groupId": "OG001",
+         "value": "62"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "180 Days",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.752",
+           "lowerLimit": "0.709",
+           "upperLimit": "0.790"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.707",
+           "lowerLimit": "0.575",
+           "upperLimit": "0.804"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "360 Days",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.589",
+           "lowerLimit": "0.541",
+           "upperLimit": "0.634"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.522",
+           "lowerLimit": "0.390",
+           "upperLimit": "0.639"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "540 Days",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.409",
+           "lowerLimit": "0.361",
+           "upperLimit": "0.456"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.357",
+           "lowerLimit": "0.236",
+           "upperLimit": "0.480"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "720 Days",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.313",
+           "lowerLimit": "0.268",
+           "upperLimit": "0.359"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.301",
+           "lowerLimit": "0.188",
+           "upperLimit": "0.422"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "900 Days",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.268",
+           "lowerLimit": "0.225",
+           "upperLimit": "0.313"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.301",
+           "lowerLimit": "0.188",
+           "upperLimit": "0.422"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "1080 Days",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.254",
+           "lowerLimit": "0.212",
+           "upperLimit": "0.299"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.251",
+           "lowerLimit": "0.143",
+           "upperLimit": "0.374"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "1260 Days",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.226",
+           "lowerLimit": "0.183",
+           "upperLimit": "0.272"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.251",
+           "lowerLimit": "0.143",
+           "upperLimit": "0.374"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "1440 Days",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.226",
+           "lowerLimit": "0.183",
+           "upperLimit": "0.272"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.251",
+           "lowerLimit": "0.143",
+           "upperLimit": "0.374"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "PRIMARY",
+     "title": "Number of Patients Experiencing a Treatment Emergent Adverse Event (TEAE)",
+     "description": "The number of patients who experienced one or more TEAE during the 48 month treatment period.",
+     "populationDescription": "Safety Analysis Set",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "Baseline up to 48 months",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "10 ug Bimatoprost SR",
+       "description": "Study Eye: Participants will receive 1 - 3 Cycles of Bimatoprost SR administrations of 10 ug\n\nFellow Eye: The eye that does not receive Bimatoprost SR treatment will receive standard of care or one administration of Bimatoprost SR."
+      },
+      {
+       "id": "OG001",
+       "title": "15 ug Bimatoprost SR",
+       "description": "Study Eye: Participants received 1 - 3 Cycles of Bimatoprost SR administrations of 15 ug\n\nFellow Eye: The eye that does not receive Bimatoprost SR treatment will receive standard of care or one administration of Bimatoprost SR."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "441"
+        },
+        {
+         "groupId": "OG001",
+         "value": "62"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "356"
+          },
+          {
+           "groupId": "OG001",
+           "value": "54"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "adverseEventsModule": {
+   "frequencyThreshold": "5",
+   "timeFrame": "All-cause mortality and adverse event tables include events reported from time informed consent was signed to the end of study. The median time on follow-up was 1119.5 days for the 10 ug Bimatoprost SR group and 1242 days for the 15 ug Bimatoprost SR group.",
+   "description": "Ocular adverse events (AEs) reported for Eye Disorders were collected for each eye (study eye \\[SE\\] or fellow eye \\[FE\\]) separately. The AE footnotes are used to report the number of AEs that occurred in the study eye and in the fellow eye for Other Adverse Events. AEs are combined and reported by dose groups of 10 ug Bimatoprost SR \\& 15 ug Bimatoprost SR only per the Statistical Analysis Plan (SAP).",
+   "eventGroups": [
+    {
+     "id": "EG000",
+     "title": "10 ug Bimatoprost SR",
+     "description": "Study Eye: Participants will receive 1 - 3 Cycles of Bimatoprost SR administrations of 10 ug\n\nFellow Eye: The eye that does not receive Bimatoprost SR treatment will receive standard of care or one administration of Bimatoprost SR.",
+     "deathsNumAffected": 7,
+     "deathsNumAtRisk": 446,
+     "seriousNumAffected": 80,
+     "seriousNumAtRisk": 446,
+     "otherNumAffected": 278,
+     "otherNumAtRisk": 446
+    },
+    {
+     "id": "EG001",
+     "title": "15 ug Bimatoprost SR",
+     "description": "Study Eye: Participants received 1 - 3 Cycles of Bimatoprost SR administrations of 15 ug\n\nFellow Eye: The eye that does not receive Bimatoprost SR treatment will receive standard of care or one administration of Bimatoprost SR.",
+     "deathsNumAffected": 2,
+     "deathsNumAtRisk": 62,
+     "seriousNumAffected": 12,
+     "seriousNumAtRisk": 62,
+     "otherNumAffected": 40,
+     "otherNumAtRisk": 62
+    }
+   ],
+   "seriousEvents": [
+    {
+     "term": "ANAEMIA",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "ACUTE MYOCARDIAL INFARCTION",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "ANGINA PECTORIS",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 8,
+       "numAffected": 5,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "ANGINA UNSTABLE",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "ATRIAL FIBRILLATION",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 3,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "CARDIAC ARREST",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "CARDIAC FAILURE",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "CHRONIC LEFT VENTRICULAR FAILURE",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "CORONARY ARTERY DISEASE",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "MYOCARDIAL INFARCTION",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 4,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "MYOCARDIAL ISCHAEMIA",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "PAROXYSMAL ARRHYTHMIA",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "SINUS NODE DYSFUNCTION",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "THYROID MASS",
+     "organSystem": "Endocrine disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "CATARACT",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "CONJUNCTIVAL HAEMORRHAGE",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "CORNEAL ENDOTHELIAL CELL LOSS",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 3,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "CORNEAL OEDEMA",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 3,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "CORNEAL TOUCH",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "GLAUCOMA",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "KERATOPATHY",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "RETINAL DETACHMENT",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "RETINAL TEAR",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "ABDOMINAL PAIN",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "DUODENAL ULCER HAEMORRHAGE",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "GASTROINTESTINAL ANGIODYSPLASIA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "HIATUS HERNIA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "ILEUS",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "INGUINAL HERNIA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "INTESTINAL MASS",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "INTESTINAL OBSTRUCTION",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "INTESTINAL PERFORATION",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "NAUSEA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "RECTAL PERFORATION",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "VOMITING",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "ASTHENIA",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "DEATH",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "PAIN",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "SUDDEN DEATH",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "BILIARY OBSTRUCTION",
+     "organSystem": "Hepatobiliary disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "CHOLECYSTITIS ACUTE",
+     "organSystem": "Hepatobiliary disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "APPENDICITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "ATYPICAL PNEUMONIA",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "COVID-19",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "COVID-19 PNEUMONIA",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "CELLULITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "DIVERTICULITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "DIVERTICULITIS INTESTINAL PERFORATED",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "ENDOCARDITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "PNEUMONIA",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "POSTOPERATIVE WOUND INFECTION",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "STAPHYLOCOCCAL SEPSIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "UROSEPSIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "CLAVICLE FRACTURE",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "FALL",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 6,
+       "numAffected": 5,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "FOOT FRACTURE",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "HAND FRACTURE",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "HIP FRACTURE",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "HUMERUS FRACTURE",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "LUMBAR VERTEBRAL FRACTURE",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "POST PROCEDURAL COMPLICATION",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "RIB FRACTURE",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "ROAD TRAFFIC ACCIDENT",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "SKIN LACERATION",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "STERNAL FRACTURE",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "TRAUMATIC HAEMOTHORAX",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "VASCULAR PSEUDOANEURYSM",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "INTRAOCULAR PRESSURE INCREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "HYPOGLYCAEMIA",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "LUMBAR SPINAL STENOSIS",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "OSTEOARTHRITIS",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "SPINAL STENOSIS",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "SPINAL SYNOVIAL CYST",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "ADENOCARCINOMA OF COLON",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "COLON CANCER",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "COLON CANCER RECURRENT",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "GLIOBLASTOMA",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "INTRADUCTAL PROLIFERATIVE BREAST LESION",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "LUNG ADENOCARCINOMA STAGE I",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "LUNG NEOPLASM MALIGNANT",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "MALIGNANT MELANOMA",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "MALIGNANT NEOPLASM OF SEMINAL VESICLE",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "METASTASES TO GALLBLADDER",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "METASTASES TO LIVER",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "METASTASES TO LYMPH NODES",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "METASTASES TO MUSCLE",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "NASOPHARYNGEAL CANCER METASTATIC",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "NEUROENDOCRINE CARCINOMA",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "OVARIAN CANCER STAGE IV",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "PANCREATIC CARCINOMA",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "PROSTATE CANCER",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "PROSTATE CANCER RECURRENT",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "RECTAL ADENOCARCINOMA",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "TONSIL CANCER",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "BRAIN INJURY",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "CEREBRAL INFARCTION",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "CEREBROVASCULAR ACCIDENT",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "DEMYELINATING POLYNEUROPATHY",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "ISCHAEMIC STROKE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "MIGRAINE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "SYNCOPE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "TRANSIENT ISCHAEMIC ATTACK",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "DEVICE DISLOCATION",
+     "organSystem": "Product Issues",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "DEPRESSION",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "ACUTE KIDNEY INJURY",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "CHRONIC KIDNEY DISEASE",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "HAEMATURIA",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "RENAL MASS",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "BENIGN PROSTATIC HYPERPLASIA",
+     "organSystem": "Reproductive system and breast disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "BREAST MASS",
+     "organSystem": "Reproductive system and breast disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "BRONCHITIS CHRONIC",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "PULMONARY EMBOLISM",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "RESPIRATORY FAILURE",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "AORTIC DISSECTION",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "ARTERIOVENOUS FISTULA",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "BLOOD PRESSURE FLUCTUATION",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "DEEP VEIN THROMBOSIS",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "EMBOLISM",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "GIANT CELL ARTERITIS",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "HAEMATOMA",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "HYPERTENSION",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "HYPERTENSIVE EMERGENCY",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "INTERNAL HAEMORRHAGE",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      }
+     ]
+    }
+   ],
+   "otherEvents": [
+    {
+     "term": "CATARACT",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "notes": "21 AEs occurred in SE: (10 ug=19 \\& 15 ug=2); 17 AEs occurred in FE (10 ug=15 \\& 15 ug=2). Note: For FE only, 10 subjects in 10 ug \\& 1 subject in 15 ug includes data for events occurring prior to or never treated with Bimatoprost SR.",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 34,
+       "numAffected": 24,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 2,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "CONJUNCTIVAL HYPERAEMIA",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "notes": "134 AEs occurred in SE: (10 ug=115 \\& 15 ug=19); 60 AEs occurred in FE (10 ug=51 \\& 15 ug=9). Note: For FE only, 25 subjects in 10 ug \\& 5 subjects in 15 ug includes data for events occurring prior to or never treated with Bimatoprost SR.",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 166,
+       "numAffected": 89,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 28,
+       "numAffected": 12,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "CORNEAL ENDOTHELIAL CELL LOSS",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "notes": "75 AEs occurred in SE: (10 ug=64 \\& 15 ug=11); 23 AEs occurred in FE (10 ug=20 \\& 15 ug=3). Note: For FE only, 7 subjects in 10 ug \\& 3 subjects in 15 ug includes data for events occurring prior to or never treated with Bimatoprost SR.",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 84,
+       "numAffected": 66,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 14,
+       "numAffected": 12,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "CORNEAL OEDEMA",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "notes": "19 AEs occurred in SE: (10 ug=15 \\& 15 ug=4); 2 AEs occurred in FE (10 ug=1 \\& 15 ug=1). Note: For FE only, no subjects include data for events occurring prior to or never treated with Bimatoprost SR.",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 16,
+       "numAffected": 13,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 4,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "DRY EYE",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "notes": "57 AEs occurred in SE: (10 ug=50 \\& 15 ug=7); 44 AEs occurred in FE (10 ug=38 \\& 15 ug=6). Note: For FE only, 19 subjects in 10 ug \\& 4 subjects in 15 ug includes data for events occurring prior to or never treated with Bimatoprost SR.",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 88,
+       "numAffected": 41,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 13,
+       "numAffected": 8,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "EYE PAIN",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "notes": "24 AEs occurred in SE: (10 ug=19 \\& 15 ug=5); 4 AEs occurred in FE (10 ug=4 \\& 15 ug=0). Note: For FE only, 1 subject in 10 ug \\& no subject in 15 ug includes data for events occurring prior to or never treated with Bimatoprost SR.",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 23,
+       "numAffected": 19,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "VISION BLURRED",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "notes": "10 AEs occurred in SE: (10 ug=7 \\& 15 ug=3); 7 AEs occurred in FE (10 ug=4 \\& 15 ug=3). Note: For FE only, 2 subjects in 10 ug \\& 2 subjects in 15 ug includes data for events occurring prior to or never treated with Bimatoprost SR.",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 11,
+       "numAffected": 6,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 6,
+       "numAffected": 4,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "VISUAL ACUITY REDUCED",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "notes": "21 AEs occurred in SE: (10 ug=19 \\& 15 ug=2); 8 AEs occurred in FE (10 ug=8 \\& 15 ug=0). Note: For FE only, 2 subjects in 10 ug \\& no subject in 15 ug includes data for events occurring prior to or never treated with Bimatoprost SR.",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 27,
+       "numAffected": 23,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "VISUAL FIELD DEFECT",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "notes": "27 AEs occurred in SE: (10 ug=19 \\& 15 ug=8); 23 AEs occurred in FE (10 ug=20 \\& 15 ug=3). Note: For FE only, 7 subjects in 10 ug \\& 2 subjects in 15 ug includes data for events occurring prior to or never treated with Bimatoprost SR.",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 39,
+       "numAffected": 26,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 11,
+       "numAffected": 6,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "VITREOUS DETACHMENT",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "notes": "11 AEs occurred in SE: (10 ug=10 \\& 15 ug=1); 11 AEs occurred in FE (10 ug=8 \\& 15 ug=3). Note: For FE only, 4 subjects in 10 ug \\& 3 subjects in 15 ug includes data for events occurring prior to or never treated with Bimatoprost SR.",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 18,
+       "numAffected": 12,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "VITREOUS FLOATERS",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "notes": "4 AEs occurred in SE: (10 ug=1 \\& 15 ug=3); 3 AEs occurred in FE (10 ug=1 \\& 15 ug=2). Note: For FE only, no subject in 10 ug \\& 2 subjects in 15 ug includes data for events occurring prior to or never treated with Bimatoprost SR.",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 4,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "COVID-19",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 47,
+       "numAffected": 41,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "CONJUNCTIVITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 40,
+       "numAffected": 20,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 12,
+       "numAffected": 5,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "INFLUENZA",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 42,
+       "numAffected": 24,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "UPPER RESPIRATORY TRACT INFECTION",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 4,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "INTRAOCULAR PRESSURE INCREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 175,
+       "numAffected": 88,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 11,
+       "numAffected": 9,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "ARTHRALGIA",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 7,
+       "numAffected": 6,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "HEADACHE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 27,
+       "numAffected": 23,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 62
+      }
+     ]
+    },
+    {
+     "term": "HYPERTENSION",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 28.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 49,
+       "numAffected": 45,
+       "numAtRisk": 446
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 8,
+       "numAffected": 7,
+       "numAtRisk": 62
+      }
+     ]
+    }
+   ]
+  },
+  "moreInfoModule": {
+   "certainAgreement": {
+    "piSponsorEmployee": false,
+    "restrictiveAgreement": false
+   },
+   "pointOfContact": {
+    "title": "Global Medical Services",
+    "organization": "AbbVie",
+    "email": "abbvieclinicaltrials@abbvie.com",
+    "phone": "800-633-9110"
+   }
+  }
+ },
+ "documentSection": {
+  "largeDocumentModule": {
+   "largeDocs": [
+    {
+     "typeAbbrev": "Prot",
+     "hasProtocol": true,
+     "hasSap": false,
+     "hasIcf": false,
+     "label": "Study Protocol",
+     "date": "2024-01-01",
+     "uploadDate": "2026-07-30T11:59",
+     "filename": "Prot_000.pdf",
+     "size": 4651161
+    },
+    {
+     "typeAbbrev": "SAP",
+     "hasProtocol": false,
+     "hasSap": true,
+     "hasIcf": false,
+     "label": "Statistical Analysis Plan",
+     "date": "2021-07-14",
+     "uploadDate": "2026-07-30T12:01",
+     "filename": "SAP_001.pdf",
+     "size": 519835
+    }
+   ]
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-02",
+   "removedCountries": [
+    "France"
+   ],
+   "submissionTracking": {
+    "firstMcpInfo": {
+     "postDateStruct": {
+      "date": "2026-08-21",
+      "type": "ACTUAL"
+     }
+    }
+   }
+  },
+  "conditionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D005902",
+     "term": "Glaucoma, Open-Angle"
+    },
+    {
+     "id": "D009798",
+     "term": "Ocular Hypertension"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D005901",
+     "term": "Glaucoma"
+    },
+    {
+     "id": "D005128",
+     "term": "Eye Diseases"
+    }
+   ]
+  },
+  "interventionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D000069580",
+     "term": "Bimatoprost"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D000577",
+     "term": "Amides"
+    },
+    {
+     "id": "D009930",
+     "term": "Organic Chemicals"
+    },
+    {
+     "id": "D003008",
+     "term": "Cloprostenol"
+    },
+    {
+     "id": "D011461",
+     "term": "Prostaglandins F, Synthetic"
+    },
+    {
+     "id": "D011465",
+     "term": "Prostaglandins, Synthetic"
+    },
+    {
+     "id": "D011453",
+     "term": "Prostaglandins"
+    },
+    {
+     "id": "D015777",
+     "term": "Eicosanoids"
+    },
+    {
+     "id": "D005231",
+     "term": "Fatty Acids, Unsaturated"
+    },
+    {
+     "id": "D005227",
+     "term": "Fatty Acids"
+    },
+    {
+     "id": "D008055",
+     "term": "Lipids"
+    },
+    {
+     "id": "D012898",
+     "term": "Autacoids"
+    },
+    {
+     "id": "D018836",
+     "term": "Inflammation Mediators"
+    },
+    {
+     "id": "D001685",
+     "term": "Biological Factors"
+    }
+   ]
+  }
+ },
+ "hasResults": true
+}

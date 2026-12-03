@@ -1,0 +1,6869 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT03779841",
+   "orgStudyIdInfo": {
+    "id": "1925-201-008"
+   },
+   "secondaryIdInfos": [
+    {
+     "id": "2017-004399-68",
+     "type": "EUDRACT_NUMBER"
+    }
+   ],
+   "organization": {
+    "fullName": "AbbVie",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "Botulinum Toxin Type A (AGN-151607) for the Prevention of Post-operative Atrial Fibrillation in Adult Participants Undergoing Open-chest Cardiac Surgery (NOVA)",
+   "officialTitle": "A Phase 2, Multi-Center, Randomized, Double-Blind, Placebo-Controlled, Dose-Ranging Study to Evaluate the Efficacy and Safety of Botulinum Toxin Type A (AGN-151607) Injections Into the Epicardial Fat Pads to Prevent Post-Operative Atrial Fibrillation in Patients Undergoing Open-Chest Cardiac Surgery"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2024-04",
+   "overallStatus": "COMPLETED",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2019-03-01",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2022-03-24",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2023-03-06",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2018-12-17",
+   "studyFirstSubmitQcDate": "2018-12-17",
+   "studyFirstPostDateStruct": {
+    "date": "2018-12-19",
+    "type": "ACTUAL"
+   },
+   "resultsFirstSubmitDate": "2024-03-04",
+   "resultsFirstSubmitQcDate": "2024-04-17",
+   "resultsFirstPostDateStruct": {
+    "date": "2024-05-14",
+    "type": "ACTUAL"
+   },
+   "dispFirstSubmitDate": "2023-02-27",
+   "dispFirstPostDateStruct": {
+    "date": "2024-05-14",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2024-04-17",
+   "lastUpdatePostDateStruct": {
+    "date": "2024-05-14",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "AbbVie",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": true,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false,
+   "isUsExport": false
+  },
+  "descriptionModule": {
+   "briefSummary": "This was a multi-center, randomized, double-blind, placebo-controlled, parallel group, dose-ranging study to evaluate the efficacy and safety of botulinum toxin type A (AGN-151607) injections into the epicardial fat pads, foci of ganglionic plexi, to prevent Post-Operative Atrial Fibrillation (POAF) in patients undergoing open-chest cardiac surgery."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Post-Operative Atrial Fibrillation"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE2"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "DOUBLE",
+     "whoMasked": [
+      "PARTICIPANT",
+      "INVESTIGATOR"
+     ]
+    }
+   },
+   "enrollmentInfo": {
+    "count": 323,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "AGN-151607 (250 U)",
+     "type": "EXPERIMENTAL",
+     "description": "Injections of 50 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment.",
+     "interventionNames": [
+      "Drug: AGN-151607"
+     ]
+    },
+    {
+     "label": "AGN-151607 (125 U)",
+     "type": "EXPERIMENTAL",
+     "description": "Injections of 25 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment.",
+     "interventionNames": [
+      "Drug: AGN-151607"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "PLACEBO_COMPARATOR",
+     "description": "Injections of placebo were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment.",
+     "interventionNames": [
+      "Drug: Placebo"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "AGN-151607",
+     "description": "Injections were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment.",
+     "armGroupLabels": [
+      "AGN-151607 (125 U)",
+      "AGN-151607 (250 U)"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Placebo",
+     "description": "Injections of placebo were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment.",
+     "armGroupLabels": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Percentage of Participants With at Least 1 Continuous AF (Atrial Fibrillation or Atrial Flutter) Episode \u2265 30 Seconds During the First 30 Days Post-surgery",
+     "description": "At least one episode of continuous AF (atrial fibrillation or atrial flutter) sustained \u2265 30 seconds documented by monitoring ECG measurements using ECG patches (ePatch) placed on the participant's chest.",
+     "timeFrame": "First 30 days following the initial intensive care unit (ICU) admission date after open-chest cardiac surgery."
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Percentage of Time Spent in Atrial Fibrillation or Atrial Flutter (AF Burden) During the First 30 Days Post-surgery",
+     "description": "The proportion of time an individual is in AF (atrial fibrillation or atrial flutter) during a monitoring period (expressed as a percentage) calculated as (the total time spent in AF during the first 30 days post-surgery divided by the total time of analyzable data obtained from the ECG patch during the first 30 days post-surgery) multiplied by 100. The calculation excludes continuous AF episodes \\< 30 seconds in duration.",
+     "timeFrame": "First 30 days following the initial ICU admission date after open-chest cardiac surgery."
+    },
+    {
+     "measure": "Percentage of Participants With at Least 1 Event of Symptomatic AF (Atrial Fibrillation or Atrial Flutter) During the First 30 Days Post-surgery",
+     "description": "At least 1 event of symptomatic AF (atrial fibrillation or atrial flutter) (symptoms occurring within 2 hours of an AF episode). For symptomatic AF, symptoms that occur in the interval that starts two hours prior to the onset of the AF episode and ends two hours after the conclusion of the AF episode will meet the definition of \"within 2 hours of an AF episode\".\n\nAF episode \u2265 30 seconds.",
+     "timeFrame": "First 30 days following the initial ICU admission date after open-chest cardiac surgery."
+    },
+    {
+     "measure": "Time to First Occurrence of AF (Atrial Fibrillation or Atrial Flutter) During the First 30 Days Post-surgery",
+     "description": "Amount of time (days) to first AF (atrial fibrillation or atrial flutter) occurrence defined by first episode of AF lasting for \u2265 30 seconds.",
+     "timeFrame": "First 30 days following the initial ICU admission date after open-chest cardiac surgery."
+    },
+    {
+     "measure": "Percentage of Participants With at Least 1 Continuous AF (Atrial Fibrillation or Atrial Flutter) Episode \u2265 2 Minutes During the First 30 Days Post-surgery",
+     "description": "At least one episode of continuous AF (atrial fibrillation or atrial flutter) sustained \u2265 2 minutes documented by monitoring ECG measurements using ECG patches (ePatch) placed on the participant's chest.",
+     "timeFrame": "First 30 days following the initial ICU admission date after open-chest cardiac surgery."
+    },
+    {
+     "measure": "Percentage of Participants With at Least 1 Continuous AF (Atrial Fibrillation or Atrial Flutter) Episode \u2265 5 Minutes During the First 30 Days Post-surgery",
+     "description": "At least one episode of continuous AF (atrial fibrillation or atrial flutter) sustained \u2265 5 minutes documented by monitoring ECG measurements using ECG patches (ePatch) placed on the participant's chest.",
+     "timeFrame": "First 30 days following the initial ICU admission date after open-chest cardiac surgery."
+    },
+    {
+     "measure": "Percentage of Participants With at Least 1 Continuous AF (Atrial Fibrillation or Atrial Flutter) Episode \u2265 6 Minutes During the First 30 Days Post-surgery",
+     "description": "At least one episode of continuous AF (atrial fibrillation or atrial flutter) sustained \u2265 6 minutes documented by monitoring ECG measurements using ECG patches (ePatch) placed on the participant's chest.",
+     "timeFrame": "First 30 days following the initial ICU admission date after open-chest cardiac surgery."
+    },
+    {
+     "measure": "Percentage of Participants With at Least 1 Continuous AF (Atrial Fibrillation or Atrial Flutter) Episode \u2265 30 Minutes During the First 30 Days Post-surgery",
+     "description": "At least one episode of continuous AF (atrial fibrillation or atrial flutter) sustained \u2265 30 minutes documented by monitoring ECG measurements using ECG patches (ePatch) placed on the participant's chest.",
+     "timeFrame": "First 30 days following the initial ICU admission date after open-chest cardiac surgery."
+    },
+    {
+     "measure": "Percentage of Participants With at Least 1 Continuous AF (Atrial Fibrillation or Atrial Flutter) Episode \u2265 1 Hour During the First 30 Days Post-surgery",
+     "description": "At least one episode of continuous AF (atrial fibrillation or atrial flutter) sustained \u2265 1 hour documented by monitoring ECG measurements using ECG patches (ePatch) placed on the participant's chest.",
+     "timeFrame": "First 30 days following the initial ICU admission date after open-chest cardiac surgery."
+    },
+    {
+     "measure": "Percentage of Participants With at Least 1 Continuous AF (Atrial Fibrillation or Atrial Flutter) Episode \u2265 4 Hours During the First 30 Days Post-surgery",
+     "description": "At least one episode of continuous AF (atrial fibrillation or atrial flutter) sustained \u2265 4 hours documented by monitoring ECG measurements using ECG patches (ePatch) placed on the participant's chest.",
+     "timeFrame": "First 30 days following the initial ICU admission date after open-chest cardiac surgery."
+    },
+    {
+     "measure": "Percentage of Participants With at Least 1 Continuous AF (Atrial Fibrillation or Atrial Flutter) Episode \u2265 6 Hours During the First 30 Days Post-surgery",
+     "description": "At least one episode of continuous AF (atrial fibrillation or atrial flutter) sustained \u2265 6 hours documented by monitoring ECG measurements using ECG patches (ePatch) placed on the participant's chest.",
+     "timeFrame": "First 30 days following the initial ICU admission date after open-chest cardiac surgery."
+    },
+    {
+     "measure": "Percentage of Participants With at Least 1 Continuous AF (Atrial Fibrillation or Atrial Flutter) Episode \u2265 12 Hours During the First 30 Days Post-surgery",
+     "description": "At least one episode of continuous AF (atrial fibrillation or atrial flutter) sustained \u2265 12 hours documented by monitoring ECG measurements using ECG patches (ePatch) placed on the participant's chest.",
+     "timeFrame": "First 30 days following the initial ICU admission date after open-chest cardiac surgery."
+    },
+    {
+     "measure": "Percentage of Participants With at Least 1 Continuous AF (Atrial Fibrillation or Atrial Flutter) Episode \u2265 24 Hours During the First 30 Days Post-surgery",
+     "description": "At least one episode of continuous AF (atrial fibrillation or atrial flutter) sustained \u2265 24 hours documented by monitoring ECG measurements using ECG patches (ePatch) placed on the participant's chest.",
+     "timeFrame": "First 30 days following the initial ICU admission date after open-chest cardiac surgery."
+    },
+    {
+     "measure": "Percentage of Participants With at Least 1 Continuous Atrial Fibrillation (Excluding Atrial Flutter) Episode \u2265 30 Seconds During the First 30 Days Post-surgery",
+     "description": "At least one episode of continuous atrial fibrillation (excluding atrial flutter) sustained \u2265 30 seconds documented by monitoring ECG measurements using ECG patches (ePatch) placed on the participant's chest.",
+     "timeFrame": "First 30 days following the initial ICU admission date after open-chest cardiac surgery."
+    },
+    {
+     "measure": "Percentage of Participants With at Least 1 Continuous Atrial Flutter Episode \u2265 30 Seconds During the First 30 Days Post-surgery",
+     "description": "At least one episode of continuous atrial flutter sustained \u2265 30 seconds documented by monitoring ECG measurements using ECG patches (ePatch) placed on the participant's chest.",
+     "timeFrame": "First 30 days following the initial ICU admission date after open-chest cardiac surgery."
+    },
+    {
+     "measure": "Percentage of Participants With at Least 1 Continuous Atrial Tachycardia Episode (Defined as the Duration of the Longest Supraventricular Tachycardia [SVT] Run) \u2265 30 Seconds During the First 30 Days Post-surgery",
+     "description": "At least one episode of continuous atrial tachycardia sustained \u2265 30 seconds documented by monitoring ECG measurements using ECG patches (ePatch) placed on the participant's chest.",
+     "timeFrame": "First 30 days following the initial ICU admission date after open-chest cardiac surgery."
+    },
+    {
+     "measure": "Percentage of Participants With at Least 1 Continuous Episode of Either Atrial Fibrillation or Atrial Flutter or Atrial Tachycardia \u2265 30 Seconds During the First 30 Days Post-surgery",
+     "description": "At least one episode of continuous atrial fibrillation or atrial flutter or atrial tachycardia sustained \u2265 30 seconds documented by monitoring ECG measurements using ECG patches (ePatch) placed on the participant's chest.",
+     "timeFrame": "First 30 days following the initial ICU admission date after open-chest cardiac surgery."
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\nInclusion Criteria:\n\n* Capable of giving signed informed consent, which includes compliance with the requirements and restrictions listed in the informed consent form.\n* Written informed consent from the participant has been obtained prior to any study-related procedures\n* Written documentation has been obtained in accordance with the relevant country and local privacy requirements, where applicable (eg. Written Authorization for Use and Release of Health and Research Study Information \\[US sites\\] and written Data Protection consent (European Union sites).\n* Participants who are scheduled to undergo open-chest cardiac surgery. Includes: coronary artery bypass graft (CABG) and/or valve repair/replacement. Inclusionary valve repair/replacement procedures for the primary reason for surgery include: Aortic valve repair/replacement, Mitral valve repair/replacement, Combination of aortic and tricuspid valve repair/replacement, Combination of mitral and tricuspid valve repair/replacement CABG/valve combination procedures (when valvular procedure is one of the 4 sub-bulleted procedures immediately above), Left Atrial Appendage (LAA) procedures are allowed if CABG and/or valve repair or replacement is the qualifying surgical procedure, but is not a qualifying surgical procedure on its own.\n* A male participant must agree to use contraception until Day 60 and refrain from donating sperm during this period.\n* A female participant is eligible to participate if she is not pregnant (has a negative urine pregnancy result prior to randomization) not breastfeeding, and at least 1 of the following conditions applies: Not a woman of childbearing potential (WOCBP). A WOCBP who agrees to follow the contraceptive guidance until after Day 60.\n* In sinus rhythm for the last 48 hours prior to randomization based on standard-of care assessments and study ECGs (note: continuous ECG monitoring for 48 hours is not required; prior history of paroxysmal AF is acceptable)\n* Willing to wear an electrocardiogram (ECG) patch for a full 30 days post-surgery and for 7 days after each study visit\n* Able, as assessed by the investigator, and willing to follow study instructions and likely to complete required study visit.\n\nExclusion Criteria:\n\n* Any uncontrolled clinically significant medical condition other than the one under study that, in the investigator's opinion, would put the participant at an unacceptable risk with exposure to botulinum toxin type A.\n* Exclusionary valve repair/replacement procedures include: Combination of aortic and mitral valve repair/replacement, Isolated tricuspid valve repair/replacement.\n* Any medical condition that may put the participant at increased risk with exposure to botulinum toxin type A, including diagnosed muscular dystrophy (eg, Duchenne's muscular dystrophy), myasthenia gravis, Eaton-Lambert syndrome, amyotrophic lateral sclerosis, mitochondrial disease, or any other significant disease which might interfere with neuromuscular function.\n* Participants with presence or history of any of the following within 3 months prior to the Day 1 visit that may indicate a vulnerable respiratory state per the investigator's clinical judgment: aspiration pneumonia, lower respiratory tract infections, uncontrolled asthma, severe chronic obstructive pulmonary disease, or otherwise compromised respiratory function.\n* Permanent/persistent atrial fibrillation (AF)\n* Has a known allergy or sensitivity to any botulinum toxin type A preparation. - Has a known allergy or sensitivity to medical adhesive (eg, ECG patch adhesive; hydrogel-based adhesive).\n* Severe (\\> 55 mm left atrial diameter) left atrial enlargement\n* Left ventricular ejection fraction (LVEF) \\< 25%\n* Presence or history of symptomatic atrioventricular block \\> 1st degree within the last 30 days (note: presence of a pacemaker is not exclusionary per se) - Class I or III antiarrhythmic drugs unless proper washout was documented\n* Botulinum toxin type A (of any serotype) use within 6 months of randomization\n* Has been immunized for any botulinum toxin type A serotype as determined by participant medical history\n* Preoperative need for inotropes/vasopressors or intra-aortic balloon pump\n* Prior open-chest, sternotomy cardiac surgery - History of ablation for AF\n* Planned ablation procedure for AF at the time of surgery\n* Emergency surgery\n* Current enrollment in an investigational drug or device study or participation in such a study within 30 days of entry into this study\n* Participants have diagnostic assessments which in the opinion of the investigator prevent participation in the study\n* Impaired prognosis defined as EuroSCORE II \\> 7% perioperative mortality at screening is exclusionary.\n* Females who are pregnant, nursing, or planning a pregnancy during the study\n* The participant has a condition or is in a situation which, in the investigator's opinion, may put the participant at significant risk, may confound the study results, or may interfere significantly with the participant's participation in the study.",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "55 Years",
+   "maximumAge": "90 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "overallOfficials": [
+    {
+     "name": "ABBVIE INC.",
+     "affiliation": "AbbVie",
+     "role": "STUDY_DIRECTOR"
+    }
+   ],
+   "locations": [
+    {
+     "facility": "Stanford University School of Med /ID# 236922",
+     "city": "Stanford",
+     "state": "California",
+     "zip": "94305-2200",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.42411,
+      "lon": -122.16608
+     }
+    },
+    {
+     "facility": "Yale New Haven Hospital - Yale School of Medicine /ID# 238221",
+     "city": "New Haven",
+     "state": "Connecticut",
+     "zip": "06510-3206",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.30815,
+      "lon": -72.92816
+     }
+    },
+    {
+     "facility": "Medstar Washington Hospital Center /ID# 234322",
+     "city": "Washington D.C.",
+     "state": "District of Columbia",
+     "zip": "20010-3017",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.89511,
+      "lon": -77.03637
+     }
+    },
+    {
+     "facility": "Emory Saint Joseph's Hospital /ID# 234334",
+     "city": "Atlanta",
+     "state": "Georgia",
+     "zip": "30342-1731",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.749,
+      "lon": -84.38798
+     }
+    },
+    {
+     "facility": "Lutheran Medical Group /ID# 237990",
+     "city": "Fort Wayne",
+     "state": "Indiana",
+     "zip": "46804",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.1306,
+      "lon": -85.12886
+     }
+    },
+    {
+     "facility": "Ochsner Medical Center /ID# 238004",
+     "city": "New Orleans",
+     "state": "Louisiana",
+     "zip": "70121-2429",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.95465,
+      "lon": -90.07507
+     }
+    },
+    {
+     "facility": "University of Maryland Medical Center /ID# 234352",
+     "city": "Baltimore",
+     "state": "Maryland",
+     "zip": "21201-1544",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.29038,
+      "lon": -76.61219
+     }
+    },
+    {
+     "facility": "University of Michigan /ID# 236228",
+     "city": "Ann Arbor",
+     "state": "Michigan",
+     "zip": "48109-5000",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.27756,
+      "lon": -83.74088
+     }
+    },
+    {
+     "facility": "Washington University-School of Medicine /ID# 238121",
+     "city": "St Louis",
+     "state": "Missouri",
+     "zip": "63110",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.62727,
+      "lon": -90.19789
+     }
+    },
+    {
+     "facility": "Dartmouth-Hitchcock Medical Center /ID# 237530",
+     "city": "Lebanon",
+     "state": "New Hampshire",
+     "zip": "03756",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 43.64229,
+      "lon": -72.25176
+     }
+    },
+    {
+     "facility": "Icahn School of Medicine at Mount Sinai - The Mount Sinai Medical Center /ID# 234449",
+     "city": "New York",
+     "state": "New York",
+     "zip": "10029",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.71427,
+      "lon": -74.00597
+     }
+    },
+    {
+     "facility": "Mission Hospital /ID# 237231",
+     "city": "Asheville",
+     "state": "North Carolina",
+     "zip": "28801",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.60095,
+      "lon": -82.55402
+     }
+    },
+    {
+     "facility": "Duke University Medical Center /ID# 234314",
+     "city": "Durham",
+     "state": "North Carolina",
+     "zip": "27705-4410",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.99403,
+      "lon": -78.89862
+     }
+    },
+    {
+     "facility": "East Carolina University /ID# 237820",
+     "city": "Greenville",
+     "state": "North Carolina",
+     "zip": "27858",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.61266,
+      "lon": -77.36635
+     }
+    },
+    {
+     "facility": "Ohio State University Medical Center /ID# 234408",
+     "city": "Columbus",
+     "state": "Ohio",
+     "zip": "43210",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.96118,
+      "lon": -82.99879
+     }
+    },
+    {
+     "facility": "Medical University of South Carolina /ID# 236476",
+     "city": "Charleston",
+     "state": "South Carolina",
+     "zip": "29425",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.77632,
+      "lon": -79.93275
+     }
+    },
+    {
+     "facility": "Baylor Scott & White Research Institute /ID# 235937",
+     "city": "Plano",
+     "state": "Texas",
+     "zip": "75093",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.01984,
+      "lon": -96.69889
+     }
+    },
+    {
+     "facility": "University of Utah /ID# 237601",
+     "city": "Salt Lake City",
+     "state": "Utah",
+     "zip": "84112-5500",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.76078,
+      "lon": -111.89105
+     }
+    },
+    {
+     "facility": "University of Virginia /ID# 237611",
+     "city": "Charlottesville",
+     "state": "Virginia",
+     "zip": "22908",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.02931,
+      "lon": -78.47668
+     }
+    },
+    {
+     "facility": "Medizinische Universitaet Wien /ID# 238259",
+     "city": "Vienna",
+     "state": "State of Vienna",
+     "zip": "1090",
+     "country": "Austria",
+     "geoPoint": {
+      "lat": 48.20849,
+      "lon": 16.37208
+     }
+    },
+    {
+     "facility": "University of Ottawa Heart Institute /ID# 236012",
+     "city": "Ottawa",
+     "state": "Ontario",
+     "zip": "K1Y 4W7",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 45.41117,
+      "lon": -75.69812
+     }
+    },
+    {
+     "facility": "Toronto General Hospital /ID# 237680",
+     "city": "Toronto",
+     "state": "Ontario",
+     "zip": "M5G 2C4",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 43.65333,
+      "lon": -79.38389
+     }
+    },
+    {
+     "facility": "Montreal Heart Insitute /ID# 234859",
+     "city": "Montreal",
+     "state": "Quebec",
+     "zip": "H1T 1C8",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 45.50884,
+      "lon": -73.58781
+     }
+    },
+    {
+     "facility": "CHUM - Centre hospitalier de l'Universite de Montr\u00e9al /ID# 238163",
+     "city": "Montreal",
+     "state": "Quebec",
+     "zip": "H2X 3E4",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 45.50884,
+      "lon": -73.58781
+     }
+    },
+    {
+     "facility": "CIUSSS du Nord-de-l'ile-de-Montr\u00e9al_Hopital du Sacr\u00e9-Coeur de Montr\u00e9al /ID# 234316",
+     "city": "Montreal",
+     "state": "Quebec",
+     "zip": "H4J 1C5",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 45.50884,
+      "lon": -73.58781
+     }
+    },
+    {
+     "facility": "Institut universitaire de cardiologie et de pneumologie de Qu\u00e9bec - Universit\u00e9 L /ID# 237166",
+     "city": "Qu\u00e9bec",
+     "state": "Quebec",
+     "zip": "G1V 4G5",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 46.81228,
+      "lon": -71.21454
+     }
+    },
+    {
+     "facility": "Asklepios Klinik Harburg-Hamburg /ID# 234855",
+     "city": "Hamburg",
+     "zip": "21075",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 53.55073,
+      "lon": 9.99302
+     }
+    },
+    {
+     "facility": "ASST degli Spedali Civili di Brescia /ID# 234861",
+     "city": "Brescia",
+     "zip": "25123",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 45.53558,
+      "lon": 10.21472
+     }
+    },
+    {
+     "facility": "Academisch Medisch Centrum /ID# 237113",
+     "city": "Amsterdam",
+     "zip": "1105 AZ",
+     "country": "Netherlands",
+     "geoPoint": {
+      "lat": 52.37403,
+      "lon": 4.88969
+     }
+    },
+    {
+     "facility": "Hospital Cl\u00ednic. University of Barcelona /ID# 234853",
+     "city": "Barcelona",
+     "zip": "08039",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.38879,
+      "lon": 2.15899
+     }
+    },
+    {
+     "facility": "Orebro University Hospital Sweden /ID# 236047",
+     "city": "\u00d6rebro",
+     "state": "\u00d6rebro County",
+     "zip": "702 12",
+     "country": "Sweden",
+     "geoPoint": {
+      "lat": 59.27412,
+      "lon": 15.2066
+     }
+    },
+    {
+     "facility": "University Hospital Plymouth NHS Trust /ID# 234423",
+     "city": "Plymouth",
+     "zip": "PL6 5FP",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 50.37153,
+      "lon": -4.14305
+     }
+    }
+   ]
+  },
+  "referencesModule": {
+   "references": [
+    {
+     "pmid": "38661602",
+     "type": "DERIVED",
+     "citation": "Piccini JP, Ahlsson A, Dorian P, Gillinov AM, Kowey PR, Mack MJ, Milano CA, Noiseux N, Perrault LP, Ryan W, Steinberg JS, Voisine P, Waldron NH, Gleason KJ, Titanji W, Leaback RD, O'Sullivan A, Ferguson WG, Benussi S; NOVA-AF Investigators. Efficacy and Safety of Botulinum Toxin Type A for the Prevention of Postoperative Atrial Fibrillation. JACC Clin Electrophysiol. 2024 May;10(5):930-940. doi: 10.1016/j.jacep.2024.01.020. Epub 2024 Apr 24."
+    },
+    {
+     "pmid": "34687654",
+     "type": "DERIVED",
+     "citation": "Piccini JP, Ahlsson A, Dorian P, Gillinov MA, Kowey PR, Mack MJ, Milano CA, Perrault LP, Steinberg JS, Waldron NH, Adams LM, Bharucha DB, Brin MF, Ferguson WG, Benussi S. Design and Rationale of a Phase 2 Study of NeurOtoxin (Botulinum Toxin Type A) for the PreVention of Post-Operative Atrial Fibrillation - The NOVA Study. Am Heart J. 2022 Mar;245:51-59. doi: 10.1016/j.ahj.2021.10.114. Epub 2021 Oct 20."
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "YES",
+   "description": "AbbVie is committed to responsible data sharing regarding the clinical trials we sponsor. This includes access to anonymized, individual and trial-level data (analysis data sets), as well as other information (e.g., protocols, analyses plans, clinical study reports), as long as the trials are not part of an ongoing or planned regulatory submission. This includes requests for clinical trial data for unlicensed products and indications.",
+   "infoTypes": [
+    "STUDY_PROTOCOL",
+    "SAP",
+    "CSR"
+   ],
+   "timeFrame": "For details on when studies are available for sharing visit https://vivli.org/ourmember/abbvie/",
+   "accessCriteria": "Access to this clinical trial data can be requested by any qualified researchers who engage in rigorous independent scientific research, and will be provided following review and approval of a research proposal and statistical analysis plan and execution of a data sharing statement. Data requests can be submitted at any time after approval in the US and/or EU and a primary manuscript is accepted for publication. For more information on the process, or to submit a request, visit the following link https://www.abbvieclinicaltrials.com/hcp/data-sharing/",
+   "url": "https://vivli.org/ourmember/abbvie/"
+  }
+ },
+ "resultsSection": {
+  "participantFlowModule": {
+   "preAssignmentDetails": "A total of 323 subjects were randomized, of which 319 received study drug (Safety Population).",
+   "groups": [
+    {
+     "id": "FG000",
+     "title": "Placebo",
+     "description": "Injections of placebo were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+    },
+    {
+     "id": "FG001",
+     "title": "AGN-151607 (125 U)",
+     "description": "Injections of 25 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+    },
+    {
+     "id": "FG002",
+     "title": "AGN-151607 (250 U)",
+     "description": "Injections of 50 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+    }
+   ],
+   "periods": [
+    {
+     "title": "Randomized Population",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "108"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "106"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "109"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "105"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "105"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "109"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "3"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Did Not Receive Treatment",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "3"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Treated (Safety) Population",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "105"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "105"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "109"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "94"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "87"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "93"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "11"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "18"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "16"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Adverse Event",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Withdrawal by Subject",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "4"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "8"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "6"
+        }
+       ]
+      },
+      {
+       "type": "Lost to Follow-up",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "5"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "9"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "8"
+        }
+       ]
+      },
+      {
+       "type": "Death",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "2"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "baselineCharacteristicsModule": {
+   "groups": [
+    {
+     "id": "BG000",
+     "title": "Placebo",
+     "description": "Injections of placebo were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+    },
+    {
+     "id": "BG001",
+     "title": "AGN-151607 (125 U)",
+     "description": "Injections of 25 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+    },
+    {
+     "id": "BG002",
+     "title": "AGN-151607 (250 U)",
+     "description": "Injections of 50 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+    },
+    {
+     "id": "BG003",
+     "title": "Total",
+     "description": "Total of all reporting groups"
+    }
+   ],
+   "denoms": [
+    {
+     "units": "Participants",
+     "counts": [
+      {
+       "groupId": "BG000",
+       "value": "105"
+      },
+      {
+       "groupId": "BG001",
+       "value": "105"
+      },
+      {
+       "groupId": "BG002",
+       "value": "109"
+      },
+      {
+       "groupId": "BG003",
+       "value": "319"
+      }
+     ]
+    }
+   ],
+   "measures": [
+    {
+     "title": "Age, Categorical",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "<=18 years",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Between 18 and 65 years",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "43"
+          },
+          {
+           "groupId": "BG001",
+           "value": "42"
+          },
+          {
+           "groupId": "BG002",
+           "value": "45"
+          },
+          {
+           "groupId": "BG003",
+           "value": "130"
+          }
+         ]
+        },
+        {
+         "title": ">=65 years",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "62"
+          },
+          {
+           "groupId": "BG001",
+           "value": "63"
+          },
+          {
+           "groupId": "BG002",
+           "value": "64"
+          },
+          {
+           "groupId": "BG003",
+           "value": "189"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Age, Continuous",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "years",
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "66.8",
+           "spread": "6.76"
+          },
+          {
+           "groupId": "BG001",
+           "value": "66.8",
+           "spread": "6.54"
+          },
+          {
+           "groupId": "BG002",
+           "value": "67.2",
+           "spread": "7.01"
+          },
+          {
+           "groupId": "BG003",
+           "value": "66.9",
+           "spread": "6.76"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Sex: Female, Male",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Female",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "14"
+          },
+          {
+           "groupId": "BG001",
+           "value": "17"
+          },
+          {
+           "groupId": "BG002",
+           "value": "22"
+          },
+          {
+           "groupId": "BG003",
+           "value": "53"
+          }
+         ]
+        },
+        {
+         "title": "Male",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "91"
+          },
+          {
+           "groupId": "BG001",
+           "value": "88"
+          },
+          {
+           "groupId": "BG002",
+           "value": "87"
+          },
+          {
+           "groupId": "BG003",
+           "value": "266"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ethnicity (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "6"
+          },
+          {
+           "groupId": "BG001",
+           "value": "8"
+          },
+          {
+           "groupId": "BG002",
+           "value": "6"
+          },
+          {
+           "groupId": "BG003",
+           "value": "20"
+          }
+         ]
+        },
+        {
+         "title": "Not Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "99"
+          },
+          {
+           "groupId": "BG001",
+           "value": "97"
+          },
+          {
+           "groupId": "BG002",
+           "value": "103"
+          },
+          {
+           "groupId": "BG003",
+           "value": "299"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Race (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "American Indian or Alaska Native",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Asian",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "2"
+          },
+          {
+           "groupId": "BG003",
+           "value": "3"
+          }
+         ]
+        },
+        {
+         "title": "Native Hawaiian or Other Pacific Islander",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Black or African American",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "2"
+          },
+          {
+           "groupId": "BG001",
+           "value": "2"
+          },
+          {
+           "groupId": "BG002",
+           "value": "2"
+          },
+          {
+           "groupId": "BG003",
+           "value": "6"
+          }
+         ]
+        },
+        {
+         "title": "White",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "102"
+          },
+          {
+           "groupId": "BG001",
+           "value": "102"
+          },
+          {
+           "groupId": "BG002",
+           "value": "105"
+          },
+          {
+           "groupId": "BG003",
+           "value": "309"
+          }
+         ]
+        },
+        {
+         "title": "More than one race",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "1"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "1"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Type of Surgery",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Isolated Coronary Artery Bypass Graft (CABG) Surgery",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "65"
+          },
+          {
+           "groupId": "BG001",
+           "value": "68"
+          },
+          {
+           "groupId": "BG002",
+           "value": "70"
+          },
+          {
+           "groupId": "BG003",
+           "value": "203"
+          }
+         ]
+        },
+        {
+         "title": "Valve only Surgery",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "27"
+          },
+          {
+           "groupId": "BG001",
+           "value": "24"
+          },
+          {
+           "groupId": "BG002",
+           "value": "27"
+          },
+          {
+           "groupId": "BG003",
+           "value": "78"
+          }
+         ]
+        },
+        {
+         "title": "CABG and Valve Surgery",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "13"
+          },
+          {
+           "groupId": "BG001",
+           "value": "13"
+          },
+          {
+           "groupId": "BG002",
+           "value": "12"
+          },
+          {
+           "groupId": "BG003",
+           "value": "38"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Percentage of Participants With at Least 1 Continuous AF (Atrial Fibrillation or Atrial Flutter) Episode \u2265 30 Seconds During the First 30 Days Post-surgery",
+     "description": "At least one episode of continuous AF (atrial fibrillation or atrial flutter) sustained \u2265 30 seconds documented by monitoring ECG measurements using ECG patches (ePatch) placed on the participant's chest.",
+     "populationDescription": "All randomized participants who received study treatment and had at least 1 post-dose ECG (by ePatch) by Day 30 post-surgery.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "First 30 days following the initial intensive care unit (ICU) admission date after open-chest cardiac surgery.",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Injections of placebo were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151607 (125 U)",
+       "description": "Injections of 25 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "AGN-151607 (250 U)",
+       "description": "Injections of 50 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "102"
+        },
+        {
+         "groupId": "OG001",
+         "value": "104"
+        },
+        {
+         "groupId": "OG002",
+         "value": "106"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "46.1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "36.5"
+          },
+          {
+           "groupId": "OG002",
+           "value": "47.2"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG001"
+       ],
+       "groupDescription": "P-values and Risk Ratios (and their corresponding 95% CI) for each pairwise comparison of AGN-151607 versus Placebo are obtained from Cochran-Mantel-Haenszel (CMH) test controlling for type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.1612",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Risk Ratio (RR)",
+       "paramValue": "0.80",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.58",
+       "ciUpperLimit": "1.10"
+      },
+      {
+       "groupIds": [
+        "OG002"
+       ],
+       "groupDescription": "P-values and Risk Ratios (and their corresponding 95% CI) for each pairwise comparison of AGN-151607 versus Placebo are obtained from Cochran-Mantel-Haenszel (CMH) test controlling for type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.7789",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Risk Ratio (RR)",
+       "paramValue": "1.04",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.79",
+       "ciUpperLimit": "1.37"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Time Spent in Atrial Fibrillation or Atrial Flutter (AF Burden) During the First 30 Days Post-surgery",
+     "description": "The proportion of time an individual is in AF (atrial fibrillation or atrial flutter) during a monitoring period (expressed as a percentage) calculated as (the total time spent in AF during the first 30 days post-surgery divided by the total time of analyzable data obtained from the ECG patch during the first 30 days post-surgery) multiplied by 100. The calculation excludes continuous AF episodes \\< 30 seconds in duration.",
+     "populationDescription": "All randomized participants who received study treatment and had at least 1 post-dose ECG (by ePatch) by Day 30 post-surgery.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "percentage of time",
+     "timeFrame": "First 30 days following the initial ICU admission date after open-chest cardiac surgery.",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Injections of placebo were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151607 (125 U)",
+       "description": "Injections of 25 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "AGN-151607 (250 U)",
+       "description": "Injections of 50 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "102"
+        },
+        {
+         "groupId": "OG001",
+         "value": "104"
+        },
+        {
+         "groupId": "OG002",
+         "value": "106"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "4.84",
+           "spread": "14.898"
+          },
+          {
+           "groupId": "OG001",
+           "value": "4.41",
+           "spread": "14.976"
+          },
+          {
+           "groupId": "OG002",
+           "value": "5.45",
+           "spread": "15.821"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG001"
+       ],
+       "groupDescription": "P-value is obtained from stratified Wilcoxon (Van Elteren) test versus Placebo with type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years) as stratification factors.",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.2972",
+       "statisticalMethod": "stratified Wilcoxon (Van Elteren)"
+      },
+      {
+       "groupIds": [
+        "OG002"
+       ],
+       "groupDescription": "P-value is obtained from stratified Wilcoxon (Van Elteren) test versus Placebo with type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years) as stratification factors.",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.8722",
+       "statisticalMethod": "stratified Wilcoxon (Van Elteren)"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With at Least 1 Event of Symptomatic AF (Atrial Fibrillation or Atrial Flutter) During the First 30 Days Post-surgery",
+     "description": "At least 1 event of symptomatic AF (atrial fibrillation or atrial flutter) (symptoms occurring within 2 hours of an AF episode). For symptomatic AF, symptoms that occur in the interval that starts two hours prior to the onset of the AF episode and ends two hours after the conclusion of the AF episode will meet the definition of \"within 2 hours of an AF episode\".\n\nAF episode \u2265 30 seconds.",
+     "populationDescription": "All randomized participants who received study treatment and had at least 1 post-dose ECG (by ePatch) by Day 30 post-surgery.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "First 30 days following the initial ICU admission date after open-chest cardiac surgery.",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Injections of placebo were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151607 (125 U)",
+       "description": "Injections of 25 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "AGN-151607 (250 U)",
+       "description": "Injections of 50 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "102"
+        },
+        {
+         "groupId": "OG001",
+         "value": "104"
+        },
+        {
+         "groupId": "OG002",
+         "value": "106"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "13.7"
+          },
+          {
+           "groupId": "OG001",
+           "value": "13.5"
+          },
+          {
+           "groupId": "OG002",
+           "value": "13.2"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG001"
+       ],
+       "groupDescription": "P-values and Risk Ratios (and their corresponding 95% CI) for each pairwise comparison of AGN-151607 versus Placebo are obtained from Cochran-Mantel-Haenszel (CMH) test controlling for type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.9814",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Risk Ratio (RR)",
+       "paramValue": "0.99",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.50",
+       "ciUpperLimit": "1.96"
+      },
+      {
+       "groupIds": [
+        "OG002"
+       ],
+       "groupDescription": "P-values and Risk Ratios (and their corresponding 95% CI) for each pairwise comparison of AGN-151607 versus Placebo are obtained from Cochran-Mantel-Haenszel (CMH) test controlling for type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.9715",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Risk Ratio (RR)",
+       "paramValue": "0.99",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.50",
+       "ciUpperLimit": "1.97"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Time to First Occurrence of AF (Atrial Fibrillation or Atrial Flutter) During the First 30 Days Post-surgery",
+     "description": "Amount of time (days) to first AF (atrial fibrillation or atrial flutter) occurrence defined by first episode of AF lasting for \u2265 30 seconds.",
+     "populationDescription": "All randomized participants who received study treatment and had at least 1 post-dose ECG (by ePatch) by Day 30 post-surgery.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEDIAN",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "Days",
+     "timeFrame": "First 30 days following the initial ICU admission date after open-chest cardiac surgery.",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Injections of placebo were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151607 (125 U)",
+       "description": "Injections of 25 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "AGN-151607 (250 U)",
+       "description": "Injections of 50 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "102"
+        },
+        {
+         "groupId": "OG001",
+         "value": "104"
+        },
+        {
+         "groupId": "OG002",
+         "value": "106"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "NA",
+           "lowerLimit": "9.1",
+           "upperLimit": "NA",
+           "comment": "Insufficient number of participants with events"
+          },
+          {
+           "groupId": "OG001",
+           "value": "NA",
+           "lowerLimit": "NA",
+           "upperLimit": "NA",
+           "comment": "Insufficient number of participants with events"
+          },
+          {
+           "groupId": "OG002",
+           "value": "NA",
+           "lowerLimit": "13.2",
+           "upperLimit": "NA",
+           "comment": "Insufficient number of participants with events"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG001"
+       ],
+       "groupDescription": "P-value is from stratified log-rank test versus Placebo with type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years) as stratification factors.",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.1281",
+       "statisticalMethod": "Log Rank"
+      },
+      {
+       "groupIds": [
+        "OG002"
+       ],
+       "groupDescription": "P-value is from stratified log-rank test versus Placebo with type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years) as stratification factors.",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.8820",
+       "statisticalMethod": "Log Rank"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With at Least 1 Continuous AF (Atrial Fibrillation or Atrial Flutter) Episode \u2265 2 Minutes During the First 30 Days Post-surgery",
+     "description": "At least one episode of continuous AF (atrial fibrillation or atrial flutter) sustained \u2265 2 minutes documented by monitoring ECG measurements using ECG patches (ePatch) placed on the participant's chest.",
+     "populationDescription": "All randomized participants who received study treatment and had at least 1 post-dose ECG (by ePatch) by Day 30 post-surgery.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "First 30 days following the initial ICU admission date after open-chest cardiac surgery.",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Injections of placebo were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151607 (125 U)",
+       "description": "Injections of 25 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "AGN-151607 (250 U)",
+       "description": "Injections of 50 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "102"
+        },
+        {
+         "groupId": "OG001",
+         "value": "104"
+        },
+        {
+         "groupId": "OG002",
+         "value": "106"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "45.1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "35.6"
+          },
+          {
+           "groupId": "OG002",
+           "value": "46.2"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG001"
+       ],
+       "groupDescription": "P-values and Risk Ratios (and their corresponding 95% CI) for each pairwise comparison of AGN-151607 versus Placebo are obtained from Cochran-Mantel-Haenszel (CMH) test controlling for type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.1623",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Risk Ratio (RR)",
+       "paramValue": "0.79",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.57",
+       "ciUpperLimit": "1.10"
+      },
+      {
+       "groupIds": [
+        "OG002"
+       ],
+       "groupDescription": "P-values and Risk Ratios (and their corresponding 95% CI) for each pairwise comparison of AGN-151607 versus Placebo are obtained from Cochran-Mantel-Haenszel (CMH) test controlling for type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.7776",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Risk Ratio (RR)",
+       "paramValue": "1.04",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.78",
+       "ciUpperLimit": "1.39"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With at Least 1 Continuous AF (Atrial Fibrillation or Atrial Flutter) Episode \u2265 5 Minutes During the First 30 Days Post-surgery",
+     "description": "At least one episode of continuous AF (atrial fibrillation or atrial flutter) sustained \u2265 5 minutes documented by monitoring ECG measurements using ECG patches (ePatch) placed on the participant's chest.",
+     "populationDescription": "All randomized participants who received study treatment and had at least 1 post-dose ECG (by ePatch) by Day 30 post-surgery.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "First 30 days following the initial ICU admission date after open-chest cardiac surgery.",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Injections of placebo were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151607 (125 U)",
+       "description": "Injections of 25 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "AGN-151607 (250 U)",
+       "description": "Injections of 50 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "102"
+        },
+        {
+         "groupId": "OG001",
+         "value": "104"
+        },
+        {
+         "groupId": "OG002",
+         "value": "106"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "44.1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "34.6"
+          },
+          {
+           "groupId": "OG002",
+           "value": "46.2"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG001"
+       ],
+       "groupDescription": "P-values and Risk Ratios (and their corresponding 95% CI) for each pairwise comparison of AGN-151607 versus Placebo are obtained from Cochran-Mantel-Haenszel (CMH) test controlling for type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.1603",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Risk Ratio (RR)",
+       "paramValue": "0.79",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.56",
+       "ciUpperLimit": "1.10"
+      },
+      {
+       "groupIds": [
+        "OG002"
+       ],
+       "groupDescription": "P-values and Risk Ratios (and their corresponding 95% CI) for each pairwise comparison of AGN-151607 versus Placebo are obtained from Cochran-Mantel-Haenszel (CMH) test controlling for type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.6706",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Risk Ratio (RR)",
+       "paramValue": "1.06",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.80",
+       "ciUpperLimit": "1.42"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With at Least 1 Continuous AF (Atrial Fibrillation or Atrial Flutter) Episode \u2265 6 Minutes During the First 30 Days Post-surgery",
+     "description": "At least one episode of continuous AF (atrial fibrillation or atrial flutter) sustained \u2265 6 minutes documented by monitoring ECG measurements using ECG patches (ePatch) placed on the participant's chest.",
+     "populationDescription": "All randomized participants who received study treatment and had at least 1 post-dose ECG (by ePatch) by Day 30 post-surgery.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "First 30 days following the initial ICU admission date after open-chest cardiac surgery.",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Injections of placebo were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151607 (125 U)",
+       "description": "Injections of 25 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "AGN-151607 (250 U)",
+       "description": "Injections of 50 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "102"
+        },
+        {
+         "groupId": "OG001",
+         "value": "104"
+        },
+        {
+         "groupId": "OG002",
+         "value": "106"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "43.1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "33.7"
+          },
+          {
+           "groupId": "OG002",
+           "value": "45.3"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG001"
+       ],
+       "groupDescription": "P-values and Risk Ratios (and their corresponding 95% CI) for each pairwise comparison of AGN-151607 versus Placebo are obtained from Cochran-Mantel-Haenszel (CMH) test controlling for type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.1583",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Risk Ratio (RR)",
+       "paramValue": "0.78",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.55",
+       "ciUpperLimit": "1.10"
+      },
+      {
+       "groupIds": [
+        "OG002"
+       ],
+       "groupDescription": "P-values and Risk Ratios (and their corresponding 95% CI) for each pairwise comparison of AGN-151607 versus Placebo are obtained from Cochran-Mantel-Haenszel (CMH) test controlling for type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.6694",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Risk Ratio (RR)",
+       "paramValue": "1.07",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.80",
+       "ciUpperLimit": "1.43"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With at Least 1 Continuous AF (Atrial Fibrillation or Atrial Flutter) Episode \u2265 30 Minutes During the First 30 Days Post-surgery",
+     "description": "At least one episode of continuous AF (atrial fibrillation or atrial flutter) sustained \u2265 30 minutes documented by monitoring ECG measurements using ECG patches (ePatch) placed on the participant's chest.",
+     "populationDescription": "All randomized participants who received study treatment and had at least 1 post-dose ECG (by ePatch) by Day 30 post-surgery.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "First 30 days following the initial ICU admission date after open-chest cardiac surgery.",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Injections of placebo were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151607 (125 U)",
+       "description": "Injections of 25 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "AGN-151607 (250 U)",
+       "description": "Injections of 50 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "102"
+        },
+        {
+         "groupId": "OG001",
+         "value": "104"
+        },
+        {
+         "groupId": "OG002",
+         "value": "106"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "38.2"
+          },
+          {
+           "groupId": "OG001",
+           "value": "30.8"
+          },
+          {
+           "groupId": "OG002",
+           "value": "39.6"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG001"
+       ],
+       "groupDescription": "P-values and Risk Ratios (and their corresponding 95% CI) for each pairwise comparison of AGN-151607 versus Placebo are obtained from Cochran-Mantel-Haenszel (CMH) test controlling for type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.2578",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Risk Ratio (RR)",
+       "paramValue": "0.81",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.55",
+       "ciUpperLimit": "1.18"
+      },
+      {
+       "groupIds": [
+        "OG002"
+       ],
+       "groupDescription": "P-values and Risk Ratios (and their corresponding 95% CI) for each pairwise comparison of AGN-151607 versus Placebo are obtained from Cochran-Mantel-Haenszel (CMH) test controlling for type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.7526",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Risk Ratio (RR)",
+       "paramValue": "1.05",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.76",
+       "ciUpperLimit": "1.47"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With at Least 1 Continuous AF (Atrial Fibrillation or Atrial Flutter) Episode \u2265 1 Hour During the First 30 Days Post-surgery",
+     "description": "At least one episode of continuous AF (atrial fibrillation or atrial flutter) sustained \u2265 1 hour documented by monitoring ECG measurements using ECG patches (ePatch) placed on the participant's chest.",
+     "populationDescription": "All randomized participants who received study treatment and had at least 1 post-dose ECG (by ePatch) by Day 30 post-surgery.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "First 30 days following the initial ICU admission date after open-chest cardiac surgery.",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Injections of placebo were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151607 (125 U)",
+       "description": "Injections of 25 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "AGN-151607 (250 U)",
+       "description": "Injections of 50 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "102"
+        },
+        {
+         "groupId": "OG001",
+         "value": "104"
+        },
+        {
+         "groupId": "OG002",
+         "value": "106"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "37.3"
+          },
+          {
+           "groupId": "OG001",
+           "value": "29.8"
+          },
+          {
+           "groupId": "OG002",
+           "value": "37.7"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG001"
+       ],
+       "groupDescription": "P-values and Risk Ratios (and their corresponding 95% CI) for each pairwise comparison of AGN-151607 versus Placebo are obtained from Cochran-Mantel-Haenszel (CMH) test controlling for type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.2549",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Risk Ratio (RR)",
+       "paramValue": "0.80",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.55",
+       "ciUpperLimit": "1.18"
+      },
+      {
+       "groupIds": [
+        "OG002"
+       ],
+       "groupDescription": "P-values and Risk Ratios (and their corresponding 95% CI) for each pairwise comparison of AGN-151607 versus Placebo are obtained from Cochran-Mantel-Haenszel (CMH) test controlling for type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.8544",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Risk Ratio (RR)",
+       "paramValue": "1.03",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.73",
+       "ciUpperLimit": "1.45"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With at Least 1 Continuous AF (Atrial Fibrillation or Atrial Flutter) Episode \u2265 4 Hours During the First 30 Days Post-surgery",
+     "description": "At least one episode of continuous AF (atrial fibrillation or atrial flutter) sustained \u2265 4 hours documented by monitoring ECG measurements using ECG patches (ePatch) placed on the participant's chest.",
+     "populationDescription": "All randomized participants who received study treatment and had at least 1 post-dose ECG (by ePatch) by Day 30 post-surgery.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "First 30 days following the initial ICU admission date after open-chest cardiac surgery.",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Injections of placebo were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151607 (125 U)",
+       "description": "Injections of 25 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "AGN-151607 (250 U)",
+       "description": "Injections of 50 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "102"
+        },
+        {
+         "groupId": "OG001",
+         "value": "104"
+        },
+        {
+         "groupId": "OG002",
+         "value": "106"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "32.4"
+          },
+          {
+           "groupId": "OG001",
+           "value": "24.0"
+          },
+          {
+           "groupId": "OG002",
+           "value": "26.4"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG001"
+       ],
+       "groupDescription": "P-values and Risk Ratios (and their corresponding 95% CI) for each pairwise comparison of AGN-151607 versus Placebo are obtained from Cochran-Mantel-Haenszel (CMH) test controlling for type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.1718",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Risk Ratio (RR)",
+       "paramValue": "0.74",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.48",
+       "ciUpperLimit": "1.14"
+      },
+      {
+       "groupIds": [
+        "OG002"
+       ],
+       "groupDescription": "P-values and Risk Ratios (and their corresponding 95% CI) for each pairwise comparison of AGN-151607 versus Placebo are obtained from Cochran-Mantel-Haenszel (CMH) test controlling for type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.3801",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Risk Ratio (RR)",
+       "paramValue": "0.83",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.54",
+       "ciUpperLimit": "1.27"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With at Least 1 Continuous AF (Atrial Fibrillation or Atrial Flutter) Episode \u2265 6 Hours During the First 30 Days Post-surgery",
+     "description": "At least one episode of continuous AF (atrial fibrillation or atrial flutter) sustained \u2265 6 hours documented by monitoring ECG measurements using ECG patches (ePatch) placed on the participant's chest.",
+     "populationDescription": "All randomized participants who received study treatment and had at least 1 post-dose ECG (by ePatch) by Day 30 post-surgery.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "First 30 days following the initial ICU admission date after open-chest cardiac surgery.",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Injections of placebo were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151607 (125 U)",
+       "description": "Injections of 25 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "AGN-151607 (250 U)",
+       "description": "Injections of 50 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "102"
+        },
+        {
+         "groupId": "OG001",
+         "value": "104"
+        },
+        {
+         "groupId": "OG002",
+         "value": "106"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "25.5"
+          },
+          {
+           "groupId": "OG001",
+           "value": "22.1"
+          },
+          {
+           "groupId": "OG002",
+           "value": "20.8"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG001"
+       ],
+       "groupDescription": "P-values and Risk Ratios (and their corresponding 95% CI) for each pairwise comparison of AGN-151607 versus Placebo are obtained from Cochran-Mantel-Haenszel (CMH) test controlling for type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.5531",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Risk Ratio (RR)",
+       "paramValue": "0.87",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.54",
+       "ciUpperLimit": "1.39"
+      },
+      {
+       "groupIds": [
+        "OG002"
+       ],
+       "groupDescription": "P-values and Risk Ratios (and their corresponding 95% CI) for each pairwise comparison of AGN-151607 versus Placebo are obtained from Cochran-Mantel-Haenszel (CMH) test controlling for type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.4213",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Risk Ratio (RR)",
+       "paramValue": "0.82",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.51",
+       "ciUpperLimit": "1.33"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With at Least 1 Continuous AF (Atrial Fibrillation or Atrial Flutter) Episode \u2265 12 Hours During the First 30 Days Post-surgery",
+     "description": "At least one episode of continuous AF (atrial fibrillation or atrial flutter) sustained \u2265 12 hours documented by monitoring ECG measurements using ECG patches (ePatch) placed on the participant's chest.",
+     "populationDescription": "All randomized participants who received study treatment and had at least 1 post-dose ECG (by ePatch) by Day 30 post-surgery.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "First 30 days following the initial ICU admission date after open-chest cardiac surgery.",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Injections of placebo were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151607 (125 U)",
+       "description": "Injections of 25 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "AGN-151607 (250 U)",
+       "description": "Injections of 50 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "102"
+        },
+        {
+         "groupId": "OG001",
+         "value": "104"
+        },
+        {
+         "groupId": "OG002",
+         "value": "106"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "15.7"
+          },
+          {
+           "groupId": "OG001",
+           "value": "14.4"
+          },
+          {
+           "groupId": "OG002",
+           "value": "17.0"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG001"
+       ],
+       "groupDescription": "P-values and Risk Ratios (and their corresponding 95% CI) for each pairwise comparison of AGN-151607 versus Placebo are obtained from Cochran-Mantel-Haenszel (CMH) test controlling for type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.8040",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Risk Ratio (RR)",
+       "paramValue": "0.92",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.49",
+       "ciUpperLimit": "1.73"
+      },
+      {
+       "groupIds": [
+        "OG002"
+       ],
+       "groupDescription": "P-values and Risk Ratios (and their corresponding 95% CI) for each pairwise comparison of AGN-151607 versus Placebo are obtained from Cochran-Mantel-Haenszel (CMH) test controlling for type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.7573",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Risk Ratio (RR)",
+       "paramValue": "1.10",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.61",
+       "ciUpperLimit": "1.98"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With at Least 1 Continuous AF (Atrial Fibrillation or Atrial Flutter) Episode \u2265 24 Hours During the First 30 Days Post-surgery",
+     "description": "At least one episode of continuous AF (atrial fibrillation or atrial flutter) sustained \u2265 24 hours documented by monitoring ECG measurements using ECG patches (ePatch) placed on the participant's chest.",
+     "populationDescription": "All randomized participants who received study treatment and had at least 1 post-dose ECG (by ePatch) by Day 30 post-surgery.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "First 30 days following the initial ICU admission date after open-chest cardiac surgery.",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Injections of placebo were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151607 (125 U)",
+       "description": "Injections of 25 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "AGN-151607 (250 U)",
+       "description": "Injections of 50 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "102"
+        },
+        {
+         "groupId": "OG001",
+         "value": "104"
+        },
+        {
+         "groupId": "OG002",
+         "value": "106"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "9.8"
+          },
+          {
+           "groupId": "OG001",
+           "value": "6.7"
+          },
+          {
+           "groupId": "OG002",
+           "value": "12.3"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG001"
+       ],
+       "groupDescription": "P-values and Risk Ratios (and their corresponding 95% CI) for each pairwise comparison of AGN-151607 versus Placebo are obtained from Cochran-Mantel-Haenszel (CMH) test controlling for type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.4065",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Risk Ratio (RR)",
+       "paramValue": "0.69",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.28",
+       "ciUpperLimit": "1.67"
+      },
+      {
+       "groupIds": [
+        "OG002"
+       ],
+       "groupDescription": "P-values and Risk Ratios (and their corresponding 95% CI) for each pairwise comparison of AGN-151607 versus Placebo are obtained from Cochran-Mantel-Haenszel (CMH) test controlling for type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.5257",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Risk Ratio (RR)",
+       "paramValue": "1.28",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.60",
+       "ciUpperLimit": "2.70"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With at Least 1 Continuous Atrial Fibrillation (Excluding Atrial Flutter) Episode \u2265 30 Seconds During the First 30 Days Post-surgery",
+     "description": "At least one episode of continuous atrial fibrillation (excluding atrial flutter) sustained \u2265 30 seconds documented by monitoring ECG measurements using ECG patches (ePatch) placed on the participant's chest.",
+     "populationDescription": "All randomized participants who received study treatment and had at least 1 post-dose ECG (by ePatch) by Day 30 post-surgery.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "First 30 days following the initial ICU admission date after open-chest cardiac surgery.",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Injections of placebo were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151607 (125 U)",
+       "description": "Injections of 25 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "AGN-151607 (250 U)",
+       "description": "Injections of 50 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "102"
+        },
+        {
+         "groupId": "OG001",
+         "value": "104"
+        },
+        {
+         "groupId": "OG002",
+         "value": "106"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "43.1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "33.7"
+          },
+          {
+           "groupId": "OG002",
+           "value": "42.5"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG001"
+       ],
+       "groupDescription": "P-values and Risk Ratios (and their corresponding 95% CI) for each pairwise comparison of AGN-151607 versus Placebo are obtained from Cochran-Mantel-Haenszel (CMH) test controlling for type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.1612",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Risk Ratio (RR)",
+       "paramValue": "0.78",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.55",
+       "ciUpperLimit": "1.11"
+      },
+      {
+       "groupIds": [
+        "OG002"
+       ],
+       "groupDescription": "P-values and Risk Ratios (and their corresponding 95% CI) for each pairwise comparison of AGN-151607 versus Placebo are obtained from Cochran-Mantel-Haenszel (CMH) test controlling for type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.9966",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Risk Ratio (RR)",
+       "paramValue": "1.00",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.74",
+       "ciUpperLimit": "1.35"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With at Least 1 Continuous Atrial Flutter Episode \u2265 30 Seconds During the First 30 Days Post-surgery",
+     "description": "At least one episode of continuous atrial flutter sustained \u2265 30 seconds documented by monitoring ECG measurements using ECG patches (ePatch) placed on the participant's chest.",
+     "populationDescription": "All randomized participants who received study treatment and had at least 1 post-dose ECG (by ePatch) by Day 30 post-surgery.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "First 30 days following the initial ICU admission date after open-chest cardiac surgery.",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Injections of placebo were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151607 (125 U)",
+       "description": "Injections of 25 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "AGN-151607 (250 U)",
+       "description": "Injections of 50 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "102"
+        },
+        {
+         "groupId": "OG001",
+         "value": "104"
+        },
+        {
+         "groupId": "OG002",
+         "value": "106"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "12.7"
+          },
+          {
+           "groupId": "OG001",
+           "value": "8.7"
+          },
+          {
+           "groupId": "OG002",
+           "value": "15.1"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG001"
+       ],
+       "groupDescription": "P-values and Risk Ratios (and their corresponding 95% CI) for each pairwise comparison of AGN-151607 versus Placebo are obtained from Cochran-Mantel-Haenszel (CMH) test controlling for type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.3374",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Risk Ratio (RR)",
+       "paramValue": "0.68",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.30",
+       "ciUpperLimit": "1.52"
+      },
+      {
+       "groupIds": [
+        "OG002"
+       ],
+       "groupDescription": "P-values and Risk Ratios (and their corresponding 95% CI) for each pairwise comparison of AGN-151607 versus Placebo are obtained from Cochran-Mantel-Haenszel (CMH) test controlling for type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.5403",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Risk Ratio (RR)",
+       "paramValue": "1.23",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.62",
+       "ciUpperLimit": "2.45"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With at Least 1 Continuous Atrial Tachycardia Episode (Defined as the Duration of the Longest Supraventricular Tachycardia [SVT] Run) \u2265 30 Seconds During the First 30 Days Post-surgery",
+     "description": "At least one episode of continuous atrial tachycardia sustained \u2265 30 seconds documented by monitoring ECG measurements using ECG patches (ePatch) placed on the participant's chest.",
+     "populationDescription": "All randomized participants who received study treatment and had at least 1 post-dose ECG (by ePatch) by Day 30 post-surgery.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "First 30 days following the initial ICU admission date after open-chest cardiac surgery.",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Injections of placebo were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151607 (125 U)",
+       "description": "Injections of 25 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "AGN-151607 (250 U)",
+       "description": "Injections of 50 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "102"
+        },
+        {
+         "groupId": "OG001",
+         "value": "104"
+        },
+        {
+         "groupId": "OG002",
+         "value": "106"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "2.9"
+          },
+          {
+           "groupId": "OG001",
+           "value": "11.5"
+          },
+          {
+           "groupId": "OG002",
+           "value": "7.5"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG001"
+       ],
+       "groupDescription": "P-values and Risk Ratios (and their corresponding 95% CI) for each pairwise comparison of AGN-151607 versus Placebo are obtained from Cochran-Mantel-Haenszel (CMH) test controlling for type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.0163",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Risk Ratio (RR)",
+       "paramValue": "3.94",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "1.16",
+       "ciUpperLimit": "13.42"
+      },
+      {
+       "groupIds": [
+        "OG002"
+       ],
+       "groupDescription": "P-values and Risk Ratios (and their corresponding 95% CI) for each pairwise comparison of AGN-151607 versus Placebo are obtained from Cochran-Mantel-Haenszel (CMH) test controlling for type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.1101",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Risk Ratio (RR)",
+       "paramValue": "2.70",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.76",
+       "ciUpperLimit": "9.64"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With at Least 1 Continuous Episode of Either Atrial Fibrillation or Atrial Flutter or Atrial Tachycardia \u2265 30 Seconds During the First 30 Days Post-surgery",
+     "description": "At least one episode of continuous atrial fibrillation or atrial flutter or atrial tachycardia sustained \u2265 30 seconds documented by monitoring ECG measurements using ECG patches (ePatch) placed on the participant's chest.",
+     "populationDescription": "All randomized participants who received study treatment and had at least 1 post-dose ECG (by ePatch) by Day 30 post-surgery.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "First 30 days following the initial ICU admission date after open-chest cardiac surgery.",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Injections of placebo were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "AGN-151607 (125 U)",
+       "description": "Injections of 25 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "AGN-151607 (250 U)",
+       "description": "Injections of 50 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "102"
+        },
+        {
+         "groupId": "OG001",
+         "value": "104"
+        },
+        {
+         "groupId": "OG002",
+         "value": "106"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "48.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "41.3"
+          },
+          {
+           "groupId": "OG002",
+           "value": "51.9"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG001"
+       ],
+       "groupDescription": "P-values and Risk Ratios (and their corresponding 95% CI) for each pairwise comparison of AGN-151607 versus Placebo are obtained from Cochran-Mantel-Haenszel (CMH) test controlling for type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.3339",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Risk Ratio (RR)",
+       "paramValue": "0.86",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.64",
+       "ciUpperLimit": "1.16"
+      },
+      {
+       "groupIds": [
+        "OG002"
+       ],
+       "groupDescription": "P-values and Risk Ratios (and their corresponding 95% CI) for each pairwise comparison of AGN-151607 versus Placebo are obtained from Cochran-Mantel-Haenszel (CMH) test controlling for type of surgery (presence or absence of valve surgery) and age group (\\< 65 or \u2265 65 years).",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.4614",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Risk Ratio (RR)",
+       "paramValue": "1.10",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.85",
+       "ciUpperLimit": "1.42"
+      }
+     ]
+    }
+   ]
+  },
+  "adverseEventsModule": {
+   "frequencyThreshold": "5",
+   "timeFrame": "The length of this study was up to 367 days post single dose study treatment, plus up to 28 days before the first study day (randomization, Day 1). Of the 323 subjects enrolled and included in the All-Cause Mortality table, 4 did not receive treatment and, therefore, did not go beyond the 28-Day screening period. The median time followed for the 319 subjects who received a single treatment of Placebo, AGN-151607 125 Units, or AGN-151607 250 Units was 371.0, 372.0 and 371.0 days, respectively.",
+   "eventGroups": [
+    {
+     "id": "EG000",
+     "title": "Placebo",
+     "description": "Injections of placebo were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment.",
+     "deathsNumAffected": 1,
+     "deathsNumAtRisk": 108,
+     "seriousNumAffected": 36,
+     "seriousNumAtRisk": 105,
+     "otherNumAffected": 86,
+     "otherNumAtRisk": 105
+    },
+    {
+     "id": "EG001",
+     "title": "AGN-151607 (125 U)",
+     "description": "Injections of 25 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 106,
+     "seriousNumAffected": 38,
+     "seriousNumAtRisk": 105,
+     "otherNumAffected": 84,
+     "otherNumAtRisk": 105
+    },
+    {
+     "id": "EG002",
+     "title": "AGN-151607 (250 U)",
+     "description": "Injections of 50 U were made into each 1 of 5 fat pads. The total injection volume into each fat pad was 1 mL. One-time treatment.",
+     "deathsNumAffected": 2,
+     "deathsNumAtRisk": 109,
+     "seriousNumAffected": 28,
+     "seriousNumAtRisk": 109,
+     "otherNumAffected": 94,
+     "otherNumAtRisk": 109
+    }
+   ],
+   "seriousEvents": [
+    {
+     "term": "ANAEMIA",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "BLOOD LOSS ANAEMIA",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "COAGULOPATHY",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "THROMBOCYTOSIS",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "ACUTE LEFT VENTRICULAR FAILURE",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "ACUTE MYOCARDIAL INFARCTION",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "AORTIC VALVE INCOMPETENCE",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "ATRIAL FIBRILLATION",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 7,
+       "numAffected": 6,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 6,
+       "numAffected": 4,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "ATRIAL FLUTTER",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "ATRIOVENTRICULAR BLOCK",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "ATRIOVENTRICULAR BLOCK COMPLETE",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "BRADYCARDIA",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "CARDIAC ARREST",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "CARDIAC FAILURE",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "CARDIAC FAILURE ACUTE",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "CARDIOGENIC SHOCK",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "CORONARY ARTERY DISEASE",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "CORONARY ARTERY PERFORATION",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "MYOCARDIAL ISCHAEMIA",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "NODAL RHYTHM",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "PERICARDIAL EFFUSION",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "PERICARDITIS",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "SUPRAVENTRICULAR TACHYCARDIA",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "DIPLOPIA",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "AORTO-OESOPHAGEAL FISTULA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "DIARRHOEA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "DYSPHAGIA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "GASTROINTESTINAL HAEMORRHAGE",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "ILEUS",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "MELAENA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "ASTHENIA",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "PYREXIA",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "CHOLECYSTITIS ACUTE",
+     "organSystem": "Hepatobiliary disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "APPENDICITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "BACTERAEMIA",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "BRONCHITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "CELLULITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "COLONIC ABSCESS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "COVID-19",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "COVID-19 PNEUMONIA",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "DIVERTICULITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "ENDOCARDITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "MEDIASTINITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "OSTEOMYELITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "PNEUMONIA",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "SEPSIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "URINARY TRACT INFECTION",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "WOUND INFECTION",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "CORONARY SINUS INJURY",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "FALL",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "PERIPROCEDURAL MYOCARDIAL INFARCTION",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "POST PROCEDURAL HAEMORRHAGE",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "POSTOPERATIVE ILEUS",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "PROCEDURAL HAEMORRHAGE",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "SUBDURAL HAEMATOMA",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "TRANSFUSION-RELATED ACUTE LUNG INJURY",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "VASCULAR GRAFT OCCLUSION",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "VASCULAR PROCEDURE COMPLICATION",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "ALANINE AMINOTRANSFERASE INCREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "ASPARTATE AMINOTRANSFERASE INCREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "BLOOD CREATINE PHOSPHOKINASE INCREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "ELECTROENCEPHALOGRAM ABNORMAL",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "HAEMOGLOBIN DECREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "INTERNATIONAL NORMALISED RATIO INCREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "LACTIC ACIDOSIS",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "MUSCULAR WEAKNESS",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "ROTATOR CUFF SYNDROME",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "LUNG ADENOCARCINOMA",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "LUNG NEOPLASM",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "NON-SMALL CELL LUNG CANCER",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "RENAL CANCER",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "AMYOTROPHIC LATERAL SCLEROSIS",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "BELL'S PALSY",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "CEREBRAL ISCHAEMIA",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "CEREBROVASCULAR ACCIDENT",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 3,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "DIZZINESS",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "ENCEPHALOPATHY",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "FACIAL PARALYSIS",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "LOSS OF CONSCIOUSNESS",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "MYASTHENIA GRAVIS",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "SYNCOPE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "TRANSIENT ISCHAEMIC ATTACK",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "MENTAL STATUS CHANGES",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "ACUTE KIDNEY INJURY",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "HAEMATURIA",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "NEPHROLITHIASIS",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "URINARY RETENTION",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "ACUTE RESPIRATORY FAILURE",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "ASPIRATION",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "CHRONIC OBSTRUCTIVE PULMONARY DISEASE",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "DIAPHRAGMATIC PARALYSIS",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "DYSPNOEA",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "DYSPNOEA EXERTIONAL",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "HAEMOTHORAX",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "PLEURAL EFFUSION",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "PNEUMOTHORAX",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "PULMONARY EMBOLISM",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "PULMONARY OEDEMA",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "RESPIRATORY FAILURE",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "AORTIC PERFORATION",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "DEEP VEIN THROMBOSIS",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "HAEMATOMA",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "HAEMORRHAGE",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "HYPERTENSION",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "INTERMITTENT CLAUDICATION",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "ORTHOSTATIC HYPOTENSION",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "SHOCK HAEMORRHAGIC",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "THROMBOSIS",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 109
+      }
+     ]
+    }
+   ],
+   "otherEvents": [
+    {
+     "term": "ANAEMIA",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 28,
+       "numAffected": 27,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 20,
+       "numAffected": 19,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 30,
+       "numAffected": 30,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "ATRIAL FIBRILLATION",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 38,
+       "numAffected": 32,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 37,
+       "numAffected": 31,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 40,
+       "numAffected": 35,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "ATRIAL FLUTTER",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 6,
+       "numAffected": 5,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 7,
+       "numAffected": 7,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "BRADYCARDIA",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 8,
+       "numAffected": 7,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "PALPITATIONS",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 10,
+       "numAffected": 7,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 6,
+       "numAffected": 4,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "SINUS TACHYCARDIA",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 8,
+       "numAffected": 7,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "TACHYCARDIA",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 6,
+       "numAffected": 4,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 12,
+       "numAffected": 12,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "CONSTIPATION",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 10,
+       "numAffected": 10,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 9,
+       "numAffected": 7,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "NAUSEA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 25,
+       "numAffected": 25,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 27,
+       "numAffected": 25,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 30,
+       "numAffected": 29,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "VOMITING",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 7,
+       "numAffected": 7,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "FATIGUE",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 8,
+       "numAffected": 7,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "OEDEMA PERIPHERAL",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 15,
+       "numAffected": 13,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 11,
+       "numAffected": 10,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 10,
+       "numAffected": 10,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "PYREXIA",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 8,
+       "numAffected": 8,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 6,
+       "numAffected": 5,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "COVID-19",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 12,
+       "numAffected": 10,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "URINARY TRACT INFECTION",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 7,
+       "numAffected": 6,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "PROCEDURAL PAIN",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 20,
+       "numAffected": 20,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 21,
+       "numAffected": 20,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 21,
+       "numAffected": 21,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "VASOPLEGIA SYNDROME",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 13,
+       "numAffected": 13,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "HYPERGLYCAEMIA",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 16,
+       "numAffected": 14,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 19,
+       "numAffected": 17,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 17,
+       "numAffected": 17,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "HYPERVOLAEMIA",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 19,
+       "numAffected": 18,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 24,
+       "numAffected": 24,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 23,
+       "numAffected": 23,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "HYPOKALAEMIA",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 9,
+       "numAffected": 9,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "HYPOPHOSPHATAEMIA",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 7,
+       "numAffected": 7,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "MUSCULOSKELETAL CHEST PAIN",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 12,
+       "numAffected": 12,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 12,
+       "numAffected": 11,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 9,
+       "numAffected": 9,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "DIZZINESS",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 10,
+       "numAffected": 8,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "ANXIETY",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 3,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "DELIRIUM",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "INSOMNIA",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 16,
+       "numAffected": 16,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 17,
+       "numAffected": 17,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 12,
+       "numAffected": 12,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "ATELECTASIS",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 12,
+       "numAffected": 12,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 11,
+       "numAffected": 11,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 20,
+       "numAffected": 18,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "COUGH",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 7,
+       "numAffected": 6,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 7,
+       "numAffected": 7,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "DYSPNOEA",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 19,
+       "numAffected": 13,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 3,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 13,
+       "numAffected": 13,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "PLEURAL EFFUSION",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 15,
+       "numAffected": 14,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 11,
+       "numAffected": 10,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 24,
+       "numAffected": 22,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "PNEUMOTHORAX",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 7,
+       "numAffected": 7,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "DERMATITIS CONTACT",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "HYPERTENSION",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 9,
+       "numAffected": 8,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 7,
+       "numAffected": 7,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 109
+      }
+     ]
+    },
+    {
+     "term": "HYPOTENSION",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 18,
+       "numAffected": 15,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 10,
+       "numAffected": 10,
+       "numAtRisk": 105
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 20,
+       "numAffected": 17,
+       "numAtRisk": 109
+      }
+     ]
+    }
+   ]
+  },
+  "moreInfoModule": {
+   "certainAgreement": {
+    "piSponsorEmployee": false,
+    "restrictionType": "OTHER",
+    "restrictiveAgreement": true,
+    "otherDetails": "AbbVie requests that any investigator or institution that plans on presenting/publishing results disclosure, provide written notification of their request 60 days prior to their presentation/publication. AbbVie requests that no presentation/publication will be instituted until 12 months after a study is completed, or after the first presentation/publication whichever occurs first. A delay may be proposed of a presentation/publication if AbbVie needs to secure patent or proprietary protection."
+   },
+   "pointOfContact": {
+    "title": "Global Medical Services",
+    "organization": "AbbVie",
+    "email": "abbvieclinicaltrials@abbvie.com",
+    "phone": "800-633-9110"
+   }
+  }
+ },
+ "documentSection": {
+  "largeDocumentModule": {
+   "largeDocs": [
+    {
+     "typeAbbrev": "Prot",
+     "hasProtocol": true,
+     "hasSap": false,
+     "hasIcf": false,
+     "label": "Study Protocol",
+     "date": "2020-09-25",
+     "uploadDate": "2024-03-04T12:58",
+     "filename": "Prot_000.pdf",
+     "size": 3720339
+    },
+    {
+     "typeAbbrev": "SAP",
+     "hasProtocol": false,
+     "hasSap": true,
+     "hasIcf": false,
+     "label": "Statistical Analysis Plan",
+     "date": "2022-05-31",
+     "uploadDate": "2024-03-04T12:59",
+     "filename": "SAP_001.pdf",
+     "size": 1261455
+    }
+   ]
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-02",
+   "submissionTracking": {
+    "firstMcpInfo": {
+     "postDateStruct": {
+      "date": "2024-04-02",
+      "type": "ACTUAL"
+     }
+    }
+   }
+  }
+ },
+ "hasResults": true
+}

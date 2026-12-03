@@ -1,0 +1,2112 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT05652205",
+   "orgStudyIdInfo": {
+    "id": "M21-572"
+   },
+   "secondaryIdInfos": [
+    {
+     "id": "2022-501946-31-00",
+     "type": "OTHER",
+     "domain": "EU CT"
+    }
+   ],
+   "organization": {
+    "fullName": "AbbVie",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "A Study to Assess Adverse Events and Change in Symptoms With Linaclotide Versus Placebo in Pediatric Subjects, Ages 2 to 5 Years, With Functional Constipation",
+   "officialTitle": "A Phase 3, Multicenter, Randomized, Double-blind, Parallel-group, Safety and Efficacy Study of Linaclotide Versus Placebo in Pediatric Subjects, Ages 2 to 5 Years, With Functional Constipation (FC) With a 24-week Open-label Treatment Extension"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2026-04",
+   "overallStatus": "COMPLETED",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2022-12-29",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2025-09-02",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2025-09-02",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2022-12-02",
+   "studyFirstSubmitQcDate": "2022-12-06",
+   "studyFirstPostDateStruct": {
+    "date": "2022-12-15",
+    "type": "ACTUAL"
+   },
+   "resultsFirstSubmitDate": "2026-03-25",
+   "resultsFirstSubmitQcDate": "2026-04-27",
+   "resultsFirstPostDateStruct": {
+    "date": "2026-05-14",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2026-04-27",
+   "lastUpdatePostDateStruct": {
+    "date": "2026-05-14",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "AbbVie",
+    "class": "INDUSTRY"
+   },
+   "collaborators": [
+    {
+     "name": "Ironwood Pharmaceuticals, Inc.",
+     "class": "INDUSTRY"
+    }
+   ]
+  },
+  "oversightModule": {
+   "oversightHasDmc": true,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false,
+   "isUsExport": true
+  },
+  "descriptionModule": {
+   "briefSummary": "Functional constipation (FC) is a common healthcare problem in children of all ages, potentially due to genetic predisposition, inadequate fiber and fluid intake, and immobility. Currently, there are no pharmacological therapies approved for the treatment of FC. This study will assess adverse events and change in disease activity with linaclotide therapy in participants with FC.\n\nLinaclotide is an approved drug being developed for the treatment of FC in pediatric patients, ages 2 to 5, who meet modified Rome IV criteria for childhood FC. In Part 1 of this study, participants are placed in 1 of 2 groups, called treatment arms. Each group receives a different treatment. There is a 1 in 2 chance that participants will be assigned to placebo. All participants in Part 2 will receive linaclotide. Approximately 116 participants aged 2 to 5 years with FC will be enrolled in this study at around 45 sites worldwide.\n\nParticipants will receive daily doses of oral Linaclotide capsules or matching placebo for 12 weeks in Part 1 of the study. In Part 2, the open label long-term safety extension, participants with FC who completed study intervention in Part 1 of Study M21-572 or the Phase 2 Study LIN-MD-67 will receive linaclotide for 24 weeks.\n\nThere may be higher treatment burden for participants in this trial compared to their standard of care (due to study procedures). Participants will attend visits during the study at a hospital or clinic. The effect of the treatment will be checked by medical assessments, blood tests, checking for side effects and completing questionnaires."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Functional Constipation (FC)",
+    "Chronic Idiopathic Constipation (CIC)"
+   ],
+   "keywords": [
+    "Functional Constipation (FC)",
+    "Linaclotide",
+    "AGN-182139",
+    "Linzess"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE3"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "SEQUENTIAL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "QUADRUPLE",
+     "whoMasked": [
+      "PARTICIPANT",
+      "CARE_PROVIDER",
+      "INVESTIGATOR",
+      "OUTCOMES_ASSESSOR"
+     ]
+    }
+   },
+   "enrollmentInfo": {
+    "count": 123,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "Part 1: Placebo for Linaclotide",
+     "type": "PLACEBO_COMPARATOR",
+     "description": "Participants received placebo for linaclotide orally once daily (QD) for 12 weeks.",
+     "interventionNames": [
+      "Drug: Placebo for Linaclotide"
+     ]
+    },
+    {
+     "label": "Part 1: Linaclotide",
+     "type": "EXPERIMENTAL",
+     "description": "Participants received 72 \u00b5g linaclotide orally once daily (QD) for 12 weeks.",
+     "interventionNames": [
+      "Drug: Linaclotide"
+     ]
+    },
+    {
+     "label": "Part 2: Linaclotide",
+     "type": "EXPERIMENTAL",
+     "description": "Participants who received 72 \u00b5g linaclotide or placebo in Part 1 of this study or who entered Part 2 of this study from Study LIN-MD-67 (NCT04110145) were assigned to receive open-label linaclotide 72 \u00b5g orally once daily (QD) for 24 weeks at the start of Part 2.",
+     "interventionNames": [
+      "Drug: Linaclotide"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "Placebo for Linaclotide",
+     "description": "Capsule; oral",
+     "armGroupLabels": [
+      "Part 1: Placebo for Linaclotide"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Linaclotide",
+     "description": "Capsule; oral",
+     "armGroupLabels": [
+      "Part 1: Linaclotide",
+      "Part 2: Linaclotide"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Change From Baseline in 12-week Spontaneous Bowel Movement (SBM) Frequency Rate (SBMs/Week) Observed by the Primary Caregiver During the Double-blind Study Intervention Period",
+     "description": "An SBM is defined as a BM that occurs in the absence of laxative, enema, or suppository use on the calendar day of the BM or the calendar day before the BM. The caregiver/parent/guardian/legally authorized representative (LAR) will complete the electronic diary (eDiary), providing data for the SBM frequency rate up to the last dose date equivalent to the 12-week SBM frequency rate.\n\nBaseline values for efficacy endpoints related to daily eDiary responses were derived from the eDiary in the preintervention period, specifically the time period from 14 days before randomization and up to the time of randomization.",
+     "timeFrame": "Baseline to Week 12"
+    },
+    {
+     "measure": "Number of Participants With Treatment-Emergent Adverse Events",
+     "description": "An adverse event (AE) is defined as any untoward medical occurrence in a patient/clinical investigation subject administered a pharmaceutical product which doesn't necessarily have a causal relationship with this treatment. The investigator assesses the relationship of each event to the use of study drug. A serious adverse event (SAE) is an event that results in death, is life-threatening, requires or prolongs hospitalization, results in a congenital anomaly, persistent or significant disability/incapacity or is an important medical event that, based on medical judgment, may jeopardize the subject and may require medical or surgical intervention to prevent any of the outcomes listed above. Treatment-emergent adverse events/treatment-emergent serious adverse events (TEAEs/TESAEs) are defined as any event that began or worsened in severity on or after the first dose of study drug.",
+     "timeFrame": "From the time of study drug administration until 30 days or 5 half-lives after the last dose, up to 126 days in Period 1 and 226 days in Period 2"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Change From Baseline in 12-week Stool Consistency Observed by the Primary Caregiver During the Double-blind Study Intervention Period",
+     "description": "The caregiver/parent/guardian/legally authorized representative (LAR) rated and recorded in an eDiary the consistency of the stool for each BM using the Bristol Stool Form 7-point scale in which 1=Separate hard lumps, like nuts (hard to pass); 2=Sausage-shaped, but lumpy; 3=Like a sausage but with cracks on its surface; 4=Like a sausage or snake, smooth and soft; 5=Soft blobs with clear cut edges (easy to pass); 6=Fluffy pieces with ragged edges, a mushy stool; and 7=Watery, no solid pieces, entirely liquid. A response of \"I don't know\" was considered as a missing score. Lower scores indicate firmer stool consistency. A subject's stool consistency score for the study intervention period is the average of the non-missing BSFS scores for the primary caregiver-observed SBMs during that specific period.",
+     "timeFrame": "Baseline to Week 12"
+    },
+    {
+     "measure": "Change From Baseline in 12-week Straining Observed by the Primary Caregiver During the Double-blind Study Intervention Period",
+     "description": "The caregiver/parent/guardian/LAR rated and recorded in an eDiary the amount of straining they observed when the child passed the BM using two 3-point rating scales:. 1) For the bowel movement #X you were with the child for, did he/she grunt like he/she was straining? 0 = No, not at all; 1 = Yes, a little; 2 = Yes, a lot; I don't know. 2) For the bowel movement #X you were with the child for, did he/she make a face like he/she was straining? 0 = No, not at all; 1 = Yes, a little; 2 = Yes, a lot; I don't know. \"I don't know\" was considered a missing response. Higher scores indicate more straining. The subject's straining score was the average of the nonmissing average straining scores for all the primary caregiver-observed SBMs during the specific period.",
+     "timeFrame": "Baseline to Week 12"
+    },
+    {
+     "measure": "Change From Baseline in 12-week Proportion of Days With Fecal Incontinence During the Double-blind Study Intervention Period (for Those With Toileting Skills)",
+     "description": "Caregivers of children who have acquired toileting skills for BMs were asked about their child's fecal incontinence episodes. Toileting skills were assessed as part of the first daily diary, modified daily diary, or clinic diary and responses were carried through to the completion of the study.",
+     "timeFrame": "Baseline to Week 12"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n* Caregiver/parent/guardian/legally authorized representative (LAR) is willing and able to comply with procedures required in this protocol, prior to the initiation of any screening or study-specific procedures. In addition, the caregiver/parent/guardian/LAR who will be completing the electronic diary (eDiary) must be able to read and understand the assessments in the eDiary device and undergo training.\n* Participant meets modified Rome IV criteria for FC: For at least 1 month before Screening (Visit 1), the participant has had 2 or fewer defecations (with each defecation occurring in the absence of any laxative, suppository, or enema use during the preceding 24 hours) per week. In addition, at least once per week, participant must meet 1 or more of the following:\n\n  * History of retentive posturing or excessive volitional stool retention.\n  * History of painful or hard bowel movements (BMs).\n  * Presence of a large fecal mass in the rectum.\n  * History of large diameter stools.\n  * At least 1 episode of fecal incontinence per week after the acquisition of toileting skills, if applicable.\n\nExclusion Criteria:\n\n* Participant history of:\n\n  * Celiac disease, or positive serological test for celiac disease or the condition is suspected but has not been ruled out by endoscopic biopsy\n  * Cystic fibrosis\n  * Hypothyroidism that is untreated or treated with thyroid hormone at a dose that has not been stable for at least 3 months prior to Screening (Visit 1)\n  * Down's syndrome or any other chromosomal disorder\n  * Active anal fissure (i.e., participant reports having streaks of blood on the stool or on toilet paper and/or pain/crying with BM within 2 weeks prior to Screening). (Note: anal fissures that have resolved at least 2 weeks prior to screening would not be exclusionary.) However, if in the investigator's opinion, an anal fissure(s) may be the primary cause of participant's modified Rome IV FC criteria, the participant would not be eligible to participate in the study.\n  * Anatomic malformations (e.g., imperforate anus, anal stenosis, anterior displaced anus)\n  * Intestinal nerve or muscle disorders (e.g., Hirschprung disease, visceral myopathies, visceral neuropathies)\n  * Neuropathic conditions (e.g., spinal cord abnormalities, neurofibromatosis, tethered cord, spinal cord trauma)\n  * Lead toxicity, hypercalcemia\n  * Inflammatory bowel disease\n  * Childhood functional abdominal pain syndrome\n  * Poorly treated or poorly controlled psychiatric disorders that might influence his or her ability to participate in the study\n  * Lactose intolerance that is associated with symptoms which could confound the assessments in this study\n  * History of cancer. (Note: participants with a history of cancer are allowed provided that the malignancy has been in a complete remission before Randomization (Visit 2). A complete remission is defined as the disappearance of all signs of cancer in response to treatment.)\n* Has conditions that could interfere with drug absorption including but not limited to short bowel syndrome.",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "2 Years",
+   "maximumAge": "5 Years",
+   "stdAges": [
+    "CHILD"
+   ]
+  },
+  "contactsLocationsModule": {
+   "overallOfficials": [
+    {
+     "name": "ABBVIE INC.",
+     "affiliation": "AbbVie",
+     "role": "STUDY_DIRECTOR"
+    }
+   ],
+   "locations": [
+    {
+     "facility": "G & L Research, LLC /ID# 250658",
+     "city": "Foley",
+     "state": "Alabama",
+     "zip": "36535",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.40659,
+      "lon": -87.6836
+     }
+    },
+    {
+     "facility": "Velocity Clinical Research - Phoenix /ID# 266280",
+     "city": "Phoenix",
+     "state": "Arizona",
+     "zip": "85006",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.44838,
+      "lon": -112.07404
+     }
+    },
+    {
+     "facility": "HealthStar Research of Hot Springs PLLC /ID# 249481",
+     "city": "Hot Springs",
+     "state": "Arkansas",
+     "zip": "71913",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.5037,
+      "lon": -93.05518
+     }
+    },
+    {
+     "facility": "Applied Research Center of Arkansas /ID# 249764",
+     "city": "Little Rock",
+     "state": "Arkansas",
+     "zip": "72212-4187",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.74648,
+      "lon": -92.28959
+     }
+    },
+    {
+     "facility": "Advanced Research Center /ID# 249412",
+     "city": "Anaheim",
+     "state": "California",
+     "zip": "92805",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.83529,
+      "lon": -117.9145
+     }
+    },
+    {
+     "facility": "Kindred Medical Institute - Corona /ID# 249485",
+     "city": "Corona",
+     "state": "California",
+     "zip": "92879-3104",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.87529,
+      "lon": -117.56644
+     }
+    },
+    {
+     "facility": "Medical Ctr for Clin Research /ID# 254386",
+     "city": "San Diego",
+     "state": "California",
+     "zip": "92108",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.71571,
+      "lon": -117.16472
+     }
+    },
+    {
+     "facility": "Prohealth Research Center /ID# 249420",
+     "city": "Doral",
+     "state": "Florida",
+     "zip": "33166",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.81954,
+      "lon": -80.35533
+     }
+    },
+    {
+     "facility": "KIDZ Medical Services - Hollywood /ID# 250823",
+     "city": "Hollywood",
+     "state": "Florida",
+     "zip": "33021-6030",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.0112,
+      "lon": -80.14949
+     }
+    },
+    {
+     "facility": "Nemours Children's Health System /ID# 250881",
+     "city": "Jacksonville",
+     "state": "Florida",
+     "zip": "32207",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.33218,
+      "lon": -81.65565
+     }
+    },
+    {
+     "facility": "Kissimmee Clinical Research /ID# 252206",
+     "city": "Kissimmee",
+     "state": "Florida",
+     "zip": "34741",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.30468,
+      "lon": -81.41667
+     }
+    },
+    {
+     "facility": "South Miami Medical & Research Group Inc. /ID# 249418",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33155",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Valencia Medical & Research Center /ID# 250452",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33165",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Palmetto Professional Research /ID# 250875",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33172",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "South Florida Research Ph I-IV /ID# 252350",
+     "city": "Miami Springs",
+     "state": "Florida",
+     "zip": "33166-7225",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.82232,
+      "lon": -80.2895
+     }
+    },
+    {
+     "facility": "Velocity Clinical Research Macon /ID# 266516",
+     "city": "Macon",
+     "state": "Georgia",
+     "zip": "31210-6583",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.84069,
+      "lon": -83.6324
+     }
+    },
+    {
+     "facility": "Rophe Adult & Pediatric Medicine /ID# 250663",
+     "city": "Union City",
+     "state": "Georgia",
+     "zip": "30291",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.58706,
+      "lon": -84.54243
+     }
+    },
+    {
+     "facility": "Michael W. Simon, MD, PSC /ID# 250664",
+     "city": "Lexington",
+     "state": "Kentucky",
+     "zip": "40517",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.98869,
+      "lon": -84.47772
+     }
+    },
+    {
+     "facility": "Velocity Clinical Research - Lafayette /ID# 266751",
+     "city": "Lafayette",
+     "state": "Louisiana",
+     "zip": "70508",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.22409,
+      "lon": -92.01984
+     }
+    },
+    {
+     "facility": "Frederick County Pediatrics /ID# 249483",
+     "city": "New Market",
+     "state": "Maryland",
+     "zip": "21774-6154",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.3826,
+      "lon": -77.26943
+     }
+    },
+    {
+     "facility": "Michigan Center of Medical Research /ID# 251088",
+     "city": "Farmington Hills",
+     "state": "Michigan",
+     "zip": "48334",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.48531,
+      "lon": -83.37716
+     }
+    },
+    {
+     "facility": "MNGI Digestive Health, P. A. /ID# 249676",
+     "city": "Minneapolis",
+     "state": "Minnesota",
+     "zip": "55413-2195",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 44.97997,
+      "lon": -93.26384
+     }
+    },
+    {
+     "facility": "Velocity Clinical Research- Hastings Nebraska /ID# 252132",
+     "city": "Hastings",
+     "state": "Nebraska",
+     "zip": "68901-2640",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.58612,
+      "lon": -98.38839
+     }
+    },
+    {
+     "facility": "Rutgers New Jersey Medical School Campus, Doctors Office Center /ID# 250876",
+     "city": "Newark",
+     "state": "New Jersey",
+     "zip": "07103-2425",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.73566,
+      "lon": -74.17237
+     }
+    },
+    {
+     "facility": "Univ NC Chapel Hill /ID# 252044",
+     "city": "Chapel Hill",
+     "state": "North Carolina",
+     "zip": "27514-4220",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.9132,
+      "lon": -79.05584
+     }
+    },
+    {
+     "facility": "UH Cleveland Medical Center /ID# 250893",
+     "city": "Cleveland",
+     "state": "Ohio",
+     "zip": "44106",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.4995,
+      "lon": -81.69541
+     }
+    },
+    {
+     "facility": "IPS Research Company /ID# 250822",
+     "city": "Oklahoma City",
+     "state": "Oklahoma",
+     "zip": "73106",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.46756,
+      "lon": -97.51643
+     }
+    },
+    {
+     "facility": "Frontier Clinical Research, LLC - Scottdale /ID# 250656",
+     "city": "Scottdale",
+     "state": "Pennsylvania",
+     "zip": "15683",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.10035,
+      "lon": -79.58698
+     }
+    },
+    {
+     "facility": "Frontier Clinical Research - Smithfield /ID# 250657",
+     "city": "Smithfield",
+     "state": "Pennsylvania",
+     "zip": "15478",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.80313,
+      "lon": -79.80783
+     }
+    },
+    {
+     "facility": "Coastal Pediatric Research - West Ashley B /ID# 249413",
+     "city": "Charleston",
+     "state": "South Carolina",
+     "zip": "29414",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.77632,
+      "lon": -79.93275
+     }
+    },
+    {
+     "facility": "Tribe Clinical Research LLC /ID# 255656",
+     "city": "Greenville",
+     "state": "South Carolina",
+     "zip": "29607-4021",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.85262,
+      "lon": -82.39401
+     }
+    },
+    {
+     "facility": "Coastal Pediatric Research - Summerville /ID# 249423",
+     "city": "Summerville",
+     "state": "South Carolina",
+     "zip": "29486",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.0185,
+      "lon": -80.17565
+     }
+    },
+    {
+     "facility": "Tullahoma Pediatrics /ID# 250892",
+     "city": "Tullahoma",
+     "state": "Tennessee",
+     "zip": "37388",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.36202,
+      "lon": -86.20943
+     }
+    },
+    {
+     "facility": "Houston Clinical Research Associates /ID# 250779",
+     "city": "Houston",
+     "state": "Texas",
+     "zip": "77090-2633",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.76328,
+      "lon": -95.36327
+     }
+    },
+    {
+     "facility": "Prime Clinical Research - Mansfield - East Broad Street /ID# 266236",
+     "city": "Mansfield",
+     "state": "Texas",
+     "zip": "76063",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.56319,
+      "lon": -97.14168
+     }
+    },
+    {
+     "facility": "ClinPoint Trials /ID# 250448",
+     "city": "Waxahachie",
+     "state": "Texas",
+     "zip": "75165-1430",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.38653,
+      "lon": -96.84833
+     }
+    },
+    {
+     "facility": "Carilion Medical Center /ID# 249790",
+     "city": "Roanoke",
+     "state": "Virginia",
+     "zip": "24014",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.27097,
+      "lon": -79.94143
+     }
+    },
+    {
+     "facility": "Frontier Clinical Research - Kingwood /ID# 251154",
+     "city": "Kingwood",
+     "state": "West Virginia",
+     "zip": "26537-9797",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.47176,
+      "lon": -79.68339
+     }
+    },
+    {
+     "facility": "University Hospital Plovdiv /ID# 250814",
+     "city": "Tsentar",
+     "state": "Plovdiv",
+     "zip": "4001",
+     "country": "Bulgaria"
+    },
+    {
+     "facility": "UMHAT Kanev /ID# 250815",
+     "city": "Rousse",
+     "zip": "7002",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 43.84872,
+      "lon": 25.9534
+     }
+    },
+    {
+     "facility": "Acibadem City Clinic Tokuda University Hospital EAD /ID# 251234",
+     "city": "Sofia",
+     "zip": "1407",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 42.69751,
+      "lon": 23.32415
+     }
+    },
+    {
+     "facility": "Specialized Hospital For Active Treatment Of Children Diseases Prof. Ivan Mitev /ID# 251233",
+     "city": "Sofia",
+     "zip": "1606",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 42.69751,
+      "lon": 23.32415
+     }
+    },
+    {
+     "facility": "Nova Clinic /ID# 250816",
+     "city": "Varna",
+     "zip": "9000",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 43.21912,
+      "lon": 27.91024
+     }
+    },
+    {
+     "facility": "Amphia Ziekenhuis /ID# 251698",
+     "city": "Breda",
+     "state": "North Brabant",
+     "zip": "4818 CK",
+     "country": "Netherlands",
+     "geoPoint": {
+      "lat": 51.58656,
+      "lon": 4.77596
+     }
+    },
+    {
+     "facility": "Amsterdam UMC, locatie AMC /ID# 251295",
+     "city": "Amsterdam",
+     "state": "North Holland",
+     "zip": "1105 AZ",
+     "country": "Netherlands",
+     "geoPoint": {
+      "lat": 52.37403,
+      "lon": 4.88969
+     }
+    },
+    {
+     "facility": "Disc_Barts Health NHS Trust - The Royal London Hospital /ID# 251179",
+     "city": "London",
+     "state": "Greater London",
+     "zip": "E1 2ES",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.50853,
+      "lon": -0.12574
+     }
+    },
+    {
+     "facility": "Doncaster Royal Infirmary /ID# 252080",
+     "city": "Armthorpe Road",
+     "zip": "DN2 5LT",
+     "country": "United Kingdom"
+    },
+    {
+     "facility": "Northern Licolnshire and Goole NHS Foundation Trust /ID# 252007",
+     "city": "Grimsby",
+     "zip": "DN33 2BA",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 53.56539,
+      "lon": -0.07553
+     }
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "YES",
+   "description": "AbbVie is committed to responsible clinical trial data sharing. This includes access to anonymized, individual and trial-level data (analysis data sets), as well as other information.",
+   "infoTypes": [
+    "STUDY_PROTOCOL",
+    "SAP"
+   ],
+   "timeFrame": "For details on when studies are available for sharing visit https://vivli.org/ourmember/abbvie/",
+   "accessCriteria": "To learn more about the process, or to submit a request, visit the following link https://www.abbvieclinicaltrials.com/hcp/data-sharing/",
+   "url": "https://vivli.org/ourmember/abbvie/"
+  }
+ },
+ "resultsSection": {
+  "participantFlowModule": {
+   "preAssignmentDetails": "Participants were randomized in a 1:1 ratio to receive either 72 \u00b5g linaclotide or placebo during the 12-week double blind study period (Part 1). Randomization was stratified by age group (2 to 3 yrs of age and 4 to 5 yrs of age). Participants who received 72 \u00b5g linaclotide or placebo in Part 1 of this study or who entered Part 2 of this study from Study LIN-MD-67 (NCT04110145) were assigned to receive open-label linaclotide 72 \u00b5g orally once daily (QD) for 24 weeks at the start of Part 2.",
+   "recruitmentDetails": "This trial was conducted at 28 sites in 2 countries.\n\nParticipant Flow data are from the ITT 1 and 2 populations (all participants who received at least one dose of linaclotide in Parts 1 or 2, respectively).",
+   "groups": [
+    {
+     "id": "FG000",
+     "title": "Part 1: Placebo for Linaclotide",
+     "description": "Participants received placebo for linaclotide orally once daily (QD) for 12 weeks."
+    },
+    {
+     "id": "FG001",
+     "title": "Part 1: Linaclotide",
+     "description": "Participants received 72 \u00b5g linaclotide orally once daily (QD) for 12 weeks."
+    },
+    {
+     "id": "FG002",
+     "title": "Part 2: Linaclotide",
+     "description": "Participants who received 72 \u00b5g linaclotide or placebo in Part 1 of this study or who entered Part 2 of this study from Study LIN-MD-67 (NCT04110145) were assigned to receive open-label linaclotide 72 \u00b5g orally once daily (QD) for 24 weeks at the start of Part 2."
+    }
+   ],
+   "periods": [
+    {
+     "title": "Part 1 (Day 1 to Week 12)",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "61"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "62"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "54"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "57"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "7"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "5"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Other, not specified",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "2"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Lost to Follow-up",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "2"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Lack of Efficacy",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Withdrawal by Subject",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "2"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "3"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Part 2 (Day 1 to Week 24)",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "103"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "85"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "18"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Adverse Event",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "1"
+        }
+       ]
+      },
+      {
+       "type": "Other, not specified",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "2"
+        }
+       ]
+      },
+      {
+       "type": "Lost to Follow-up",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "5"
+        }
+       ]
+      },
+      {
+       "type": "Withdrawal by Subject",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "10"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "baselineCharacteristicsModule": {
+   "populationDescription": "ITT1: all randomized participants who received at least one dose of double blind study drug in Part 1.",
+   "groups": [
+    {
+     "id": "BG000",
+     "title": "Part 1: Placebo for Linaclotide",
+     "description": "Participants received placebo for linaclotide orally once daily (QD) for 12 weeks."
+    },
+    {
+     "id": "BG001",
+     "title": "Part 1: Linaclotide",
+     "description": "Participants received 72 \u00b5g linaclotide orally once daily (QD) for 12 weeks."
+    },
+    {
+     "id": "BG002",
+     "title": "Total",
+     "description": "Total of all reporting groups"
+    }
+   ],
+   "denoms": [
+    {
+     "units": "Participants",
+     "counts": [
+      {
+       "groupId": "BG000",
+       "value": "61"
+      },
+      {
+       "groupId": "BG001",
+       "value": "62"
+      },
+      {
+       "groupId": "BG002",
+       "value": "123"
+      }
+     ]
+    }
+   ],
+   "measures": [
+    {
+     "title": "Age, Continuous",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "years",
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "3.8",
+           "spread": "1.09"
+          },
+          {
+           "groupId": "BG001",
+           "value": "3.6",
+           "spread": "1.12"
+          },
+          {
+           "groupId": "BG002",
+           "value": "3.7",
+           "spread": "1.11"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Sex: Female, Male",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Female",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "37"
+          },
+          {
+           "groupId": "BG001",
+           "value": "39"
+          },
+          {
+           "groupId": "BG002",
+           "value": "76"
+          }
+         ]
+        },
+        {
+         "title": "Male",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "24"
+          },
+          {
+           "groupId": "BG001",
+           "value": "23"
+          },
+          {
+           "groupId": "BG002",
+           "value": "47"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ethnicity (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "23"
+          },
+          {
+           "groupId": "BG001",
+           "value": "21"
+          },
+          {
+           "groupId": "BG002",
+           "value": "44"
+          }
+         ]
+        },
+        {
+         "title": "Not Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "38"
+          },
+          {
+           "groupId": "BG001",
+           "value": "41"
+          },
+          {
+           "groupId": "BG002",
+           "value": "79"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Race (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "American Indian or Alaska Native",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Asian",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Native Hawaiian or Other Pacific Islander",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Black or African American",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "15"
+          },
+          {
+           "groupId": "BG001",
+           "value": "16"
+          },
+          {
+           "groupId": "BG002",
+           "value": "31"
+          }
+         ]
+        },
+        {
+         "title": "White",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "44"
+          },
+          {
+           "groupId": "BG001",
+           "value": "45"
+          },
+          {
+           "groupId": "BG002",
+           "value": "89"
+          }
+         ]
+        },
+        {
+         "title": "More than one race",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "1"
+          },
+          {
+           "groupId": "BG002",
+           "value": "2"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "1"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Change From Baseline in 12-week Spontaneous Bowel Movement (SBM) Frequency Rate (SBMs/Week) Observed by the Primary Caregiver During the Double-blind Study Intervention Period",
+     "description": "An SBM is defined as a BM that occurs in the absence of laxative, enema, or suppository use on the calendar day of the BM or the calendar day before the BM. The caregiver/parent/guardian/legally authorized representative (LAR) will complete the electronic diary (eDiary), providing data for the SBM frequency rate up to the last dose date equivalent to the 12-week SBM frequency rate.\n\nBaseline values for efficacy endpoints related to daily eDiary responses were derived from the eDiary in the preintervention period, specifically the time period from 14 days before randomization and up to the time of randomization.",
+     "populationDescription": "ITT1 population- all randomized participants who received at least one dose of double-blinded study drug in Part 1",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "Standard Error",
+     "unitOfMeasure": "SBMs/week",
+     "timeFrame": "Baseline to Week 12",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Part 1: Placebo for Linaclotide",
+       "description": "Participants received placebo for linaclotide orally once daily (QD) for 12 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Part 1: Linaclotide",
+       "description": "Participants received 72 \u00b5g linaclotide orally once daily (QD) for 12 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "61"
+        },
+        {
+         "groupId": "OG001",
+         "value": "62"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "1.418",
+           "spread": "0.2197"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.738",
+           "spread": "0.2188"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Linaclotide vs Placebo\n\nMissing data were imputed, assuming Missing Not at Random (MNAR). A postbaseline week value was considered missing if a subject had less than 4 completed diary days in that week.",
+       "nonInferiorityType": "SUPERIORITY",
+       "nonInferiorityComment": "Mixed effect model for repeated measures (MMRM) used with treatment, week, age group, treatment-by-week interaction term as factors and Baseline value as a covariate. Within/between group estimates are average of Least Squares estimates of the week values for the corresponding treatment using estimate statement from MMRM model. Within/between group estimates are combined based on multiple imputed data. Associated 95% CIs and p-values are based on combined between group estimates.",
+       "pValue": "=0.2929",
+       "statisticalMethod": "Mixed Effect Model Repeated Measurement",
+       "paramType": "LS Mean Difference",
+       "paramValue": "0.319",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-0.2758",
+       "ciUpperLimit": "0.9146",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.3037",
+       "estimateComment": "Difference = Linaclotide - Placebo"
+      }
+     ]
+    },
+    {
+     "type": "PRIMARY",
+     "title": "Number of Participants With Treatment-Emergent Adverse Events",
+     "description": "An adverse event (AE) is defined as any untoward medical occurrence in a patient/clinical investigation subject administered a pharmaceutical product which doesn't necessarily have a causal relationship with this treatment. The investigator assesses the relationship of each event to the use of study drug. A serious adverse event (SAE) is an event that results in death, is life-threatening, requires or prolongs hospitalization, results in a congenital anomaly, persistent or significant disability/incapacity or is an important medical event that, based on medical judgment, may jeopardize the subject and may require medical or surgical intervention to prevent any of the outcomes listed above. Treatment-emergent adverse events/treatment-emergent serious adverse events (TEAEs/TESAEs) are defined as any event that began or worsened in severity on or after the first dose of study drug.",
+     "populationDescription": "All randomized participants who received \u2265 1 dose of study drug in Parts 1 (SA1) or 2 (SA2)",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "calculatePct": false,
+     "timeFrame": "From the time of study drug administration until 30 days or 5 half-lives after the last dose, up to 126 days in Period 1 and 226 days in Period 2",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Part 1: Placebo for Linaclotide",
+       "description": "Participants received placebo for linaclotide orally once daily (QD) for 12 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Part 1: Linaclotide",
+       "description": "Participants received 72 \u00b5g linaclotide orally once daily (QD) for 12 weeks."
+      },
+      {
+       "id": "OG002",
+       "title": "Part 2: Linaclotide",
+       "description": "Participants who received 72 \u00b5g linaclotide or placebo in Part 1 of this study or who entered Part 2 of this study from Study LIN-MD-67 (NCT04110145) were assigned to receive open-label linaclotide 72 \u00b5g orally once daily (QD) for 24 weeks at the start of Part 2."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "61"
+        },
+        {
+         "groupId": "OG001",
+         "value": "62"
+        },
+        {
+         "groupId": "OG002",
+         "value": "103"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Any TEAE",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "15"
+          },
+          {
+           "groupId": "OG001",
+           "value": "16"
+          },
+          {
+           "groupId": "OG002",
+           "value": "39"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "TESAE",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0"
+          },
+          {
+           "groupId": "OG002",
+           "value": "1"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline in 12-week Stool Consistency Observed by the Primary Caregiver During the Double-blind Study Intervention Period",
+     "description": "The caregiver/parent/guardian/legally authorized representative (LAR) rated and recorded in an eDiary the consistency of the stool for each BM using the Bristol Stool Form 7-point scale in which 1=Separate hard lumps, like nuts (hard to pass); 2=Sausage-shaped, but lumpy; 3=Like a sausage but with cracks on its surface; 4=Like a sausage or snake, smooth and soft; 5=Soft blobs with clear cut edges (easy to pass); 6=Fluffy pieces with ragged edges, a mushy stool; and 7=Watery, no solid pieces, entirely liquid. A response of \"I don't know\" was considered as a missing score. Lower scores indicate firmer stool consistency. A subject's stool consistency score for the study intervention period is the average of the non-missing BSFS scores for the primary caregiver-observed SBMs during that specific period.",
+     "populationDescription": "Participants with analysis values at both Baseline and postbaseline (including imputed values) during the specified time period",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "Standard Error",
+     "unitOfMeasure": "units on a scale",
+     "timeFrame": "Baseline to Week 12",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Part 1: Placebo for Linaclotide",
+       "description": "Participants received placebo for linaclotide orally once daily (QD) for 12 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Part 1: Linaclotide",
+       "description": "Participants received 72 \u00b5g linaclotide orally once daily (QD) for 12 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "58"
+        },
+        {
+         "groupId": "OG001",
+         "value": "60"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.622",
+           "spread": "0.1162"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.998",
+           "spread": "0.1139"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Linaclotide vs Placebo\n\nMissing data were imputed, assuming Missing Not at Random (MNAR). A postbaseline week value was considered missing if a subject had less than 4 completed diary days in that week.",
+       "nonInferiorityType": "SUPERIORITY",
+       "nonInferiorityComment": "Mixed effect model for repeated measures (MMRM) used with treatment, week, age group, treatment-by-week interaction term as factors and Baseline value as a covariate. Within/between group estimates are average of Least Squares estimates of the week values for the corresponding treatment using estimate statement from MMRM model. Within/between group estimates are combined based on multiple imputed data. Associated 95% CIs and p-values are based on combined between group estimates.",
+       "pValue": "=0.0199",
+       "statisticalMethod": "Mixed Effect Model Repeated Measurement",
+       "paramType": "LS Mean Difference",
+       "paramValue": "0.376",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.0593",
+       "ciUpperLimit": "0.6918",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.1613",
+       "estimateComment": "Difference = Linaclotide - Placebo"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline in 12-week Straining Observed by the Primary Caregiver During the Double-blind Study Intervention Period",
+     "description": "The caregiver/parent/guardian/LAR rated and recorded in an eDiary the amount of straining they observed when the child passed the BM using two 3-point rating scales:. 1) For the bowel movement #X you were with the child for, did he/she grunt like he/she was straining? 0 = No, not at all; 1 = Yes, a little; 2 = Yes, a lot; I don't know. 2) For the bowel movement #X you were with the child for, did he/she make a face like he/she was straining? 0 = No, not at all; 1 = Yes, a little; 2 = Yes, a lot; I don't know. \"I don't know\" was considered a missing response. Higher scores indicate more straining. The subject's straining score was the average of the nonmissing average straining scores for all the primary caregiver-observed SBMs during the specific period.",
+     "populationDescription": "Participants with analysis values at both Baseline and postbaseline (including imputed values) during the specified time period",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "Standard Error",
+     "unitOfMeasure": "units on a scale",
+     "timeFrame": "Baseline to Week 12",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Part 1: Placebo for Linaclotide",
+       "description": "Participants received placebo for linaclotide orally once daily (QD) for 12 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Part 1: Linaclotide",
+       "description": "Participants received 72 \u00b5g linaclotide orally once daily (QD) for 12 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "58"
+        },
+        {
+         "groupId": "OG001",
+         "value": "60"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-0.526",
+           "spread": "0.0590"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-0.542",
+           "spread": "0.0574"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Linaclotide vs Placebo\n\nMissing data were imputed, assuming Missing Not at Random (MNAR). A postbaseline week value was considered missing if a subject had less than 4 completed diary days in that week.",
+       "nonInferiorityType": "SUPERIORITY",
+       "nonInferiorityComment": "Mixed effect model for repeated measures (MMRM) used with treatment, week, age group, treatment by-week interaction term as factors and Baseline value as a covariate. Within/between group estimates are average of Least Squares estimates of the week values for the corresponding treatment using estimate statement from MMRM model. Within/between group estimates are combined based on multiple imputed data. Associated 95% CIs and p-values are based on combined between group estimates.",
+       "pValue": "=0.8425",
+       "statisticalMethod": "Mixed Model for Repeated Measures (MMRM)",
+       "paramType": "LS Mean Difference",
+       "paramValue": "-0.016",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-0.1763",
+       "ciUpperLimit": "0.1439",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.0817",
+       "estimateComment": "Difference = Linaclotide - Placebo"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline in 12-week Proportion of Days With Fecal Incontinence During the Double-blind Study Intervention Period (for Those With Toileting Skills)",
+     "description": "Caregivers of children who have acquired toileting skills for BMs were asked about their child's fecal incontinence episodes. Toileting skills were assessed as part of the first daily diary, modified daily diary, or clinic diary and responses were carried through to the completion of the study.",
+     "populationDescription": "Participants who have acquired toileting skills with analysis values at both baseline and postbaseline (including imputed values) during the specified time period",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "Standard Error",
+     "unitOfMeasure": "proportion of days",
+     "timeFrame": "Baseline to Week 12",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Part 1: Placebo for Linaclotide",
+       "description": "Participants received placebo for linaclotide orally once daily (QD) for 12 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Part 1: Linaclotide",
+       "description": "Participants received 72 \u00b5g linaclotide orally once daily (QD) for 12 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "51"
+        },
+        {
+         "groupId": "OG001",
+         "value": "45"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.024",
+           "spread": "0.0139"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.018",
+           "spread": "0.0146"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Linaclotide vs Placebo\n\nMissing data were imputed, assuming Missing Not at Random (MNAR). A postbaseline week value was considered missing if a subject had less than 4 completed diary days in that week.",
+       "nonInferiorityType": "SUPERIORITY",
+       "nonInferiorityComment": "Mixed effect model for repeated measures (MMRM) used with treatment, week, age group, treatment-by-week interaction term as factors and Baseline value as a covariate. Within/between group estimates are average of Least Squares estimates of the week values for the corresponding treatment using estimate statement from MMRM model. Within/between group estimates are combined based on multiple imputed data. Associated 95% CIs and p-values are based on combined between group estimates.",
+       "pValue": "= 0.7606",
+       "statisticalMethod": "Mixed Model for Repeated Measures (MMRM)",
+       "paramType": "LS Mean Difference",
+       "paramValue": "-0.006",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-0.045",
+       "ciUpperLimit": "0.0329",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.0199",
+       "estimateComment": "Linaclotide - Placebo"
+      }
+     ]
+    }
+   ]
+  },
+  "adverseEventsModule": {
+   "frequencyThreshold": "2",
+   "timeFrame": "Study procedure-related AEs collected from informed consent until study drug start, up to 1 month. All adverse events were collected from the time of study drug administration until 30 days after the last dose, up to 126 days in Period 1 and 226 days in Period 2. After 30 days or 5 half-lives following the last dose of study drug/completion of study Tx, only spontaneously reported SAEs were collected (nonserious AEs were not collected).",
+   "description": "Median time on follow-up: Part 1 PBO (90 days); Part 1 LIN (87 days); Part 2 LIN (180 days).\n\nFor Part 2 of the study, all participants who were assigned to receive open-label linaclotide are included in the analysis of adverse events. There was one participant who was assigned to Part 2 but not treated.",
+   "eventGroups": [
+    {
+     "id": "EG000",
+     "title": "Part 1: Placebo for Linaclotide",
+     "description": "Participants received placebo for linaclotide orally once daily (QD) for 12 weeks.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 61,
+     "seriousNumAffected": 0,
+     "seriousNumAtRisk": 61,
+     "otherNumAffected": 5,
+     "otherNumAtRisk": 61
+    },
+    {
+     "id": "EG001",
+     "title": "Part 1: Linaclotide",
+     "description": "Participants received 72 \u00b5g linaclotide orally once daily (QD) for 12 weeks.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 62,
+     "seriousNumAffected": 0,
+     "seriousNumAtRisk": 62,
+     "otherNumAffected": 6,
+     "otherNumAtRisk": 62
+    },
+    {
+     "id": "EG002",
+     "title": "Part 2: Linaclotide",
+     "description": "Participants who received 72 \u00b5g linaclotide or placebo in Part 1 of this study or who entered Part 2 of this study from Study LIN-MD-67 (EudraCT 2019-002126-75) were assigned to receive open-label linaclotide 72 \u00b5g orally once daily (QD) for 24 weeks at the start of Part 2.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 104,
+     "seriousNumAffected": 1,
+     "seriousNumAtRisk": 104,
+     "otherNumAffected": 23,
+     "otherNumAtRisk": 104
+    }
+   ],
+   "seriousEvents": [
+    {
+     "term": "CONSTIPATION",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 104
+      }
+     ]
+    }
+   ],
+   "otherEvents": [
+    {
+     "term": "DIARRHOEA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 61
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 62
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 104
+      }
+     ]
+    },
+    {
+     "term": "PYREXIA",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 62
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 3,
+       "numAtRisk": 104
+      }
+     ]
+    },
+    {
+     "term": "COVID-19",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 104
+      }
+     ]
+    },
+    {
+     "term": "EAR INFECTION",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 5,
+       "numAffected": 4,
+       "numAtRisk": 104
+      }
+     ]
+    },
+    {
+     "term": "INFLUENZA",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 62
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 104
+      }
+     ]
+    },
+    {
+     "term": "NASOPHARYNGITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 62
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 104
+      }
+     ]
+    },
+    {
+     "term": "URINARY TRACT INFECTION",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 104
+      }
+     ]
+    },
+    {
+     "term": "VIRAL UPPER RESPIRATORY TRACT INFECTION",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 5,
+       "numAffected": 4,
+       "numAtRisk": 104
+      }
+     ]
+    },
+    {
+     "term": "COUGH",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 61
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 62
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 104
+      }
+     ]
+    }
+   ]
+  },
+  "moreInfoModule": {
+   "certainAgreement": {
+    "piSponsorEmployee": false,
+    "restrictionType": "OTHER",
+    "restrictiveAgreement": true,
+    "otherDetails": "AbbVie requests that any investigator or institution that plans on presenting/publishing results disclosure, provide written notification of their request 60 days prior to their presentation/publication. AbbVie requests that no presentation/publication will be instituted until 12 months after a study is completed, or after the first presentation/publication whichever occurs first. A delay may be proposed of a presentation/publication if AbbVie needs to secure patent or proprietary protection."
+   },
+   "pointOfContact": {
+    "title": "Global Medical Services",
+    "organization": "AbbVie",
+    "email": "abbvieclinicaltrials@abbvie.com",
+    "phone": "800-633-9110"
+   }
+  }
+ },
+ "documentSection": {
+  "largeDocumentModule": {
+   "largeDocs": [
+    {
+     "typeAbbrev": "Prot",
+     "hasProtocol": true,
+     "hasSap": false,
+     "hasIcf": false,
+     "label": "Study Protocol",
+     "date": "2025-02-20",
+     "uploadDate": "2026-03-23T15:41",
+     "filename": "Prot_000.pdf",
+     "size": 4581704
+    },
+    {
+     "typeAbbrev": "SAP",
+     "hasProtocol": false,
+     "hasSap": true,
+     "hasIcf": false,
+     "label": "Statistical Analysis Plan",
+     "date": "2025-04-02",
+     "uploadDate": "2026-03-23T15:42",
+     "filename": "SAP_001.pdf",
+     "size": 495830
+    }
+   ]
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-02",
+   "submissionTracking": {
+    "firstMcpInfo": {
+     "postDateStruct": {
+      "date": "2026-04-13",
+      "type": "ACTUAL"
+     }
+    }
+   }
+  },
+  "interventionBrowseModule": {
+   "meshes": [
+    {
+     "id": "C523483",
+     "term": "linaclotide"
+    }
+   ]
+  }
+ },
+ "hasResults": true
+}

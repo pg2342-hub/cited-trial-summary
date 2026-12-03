@@ -1,0 +1,3457 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT04309474",
+   "orgStudyIdInfo": {
+    "id": "M19-148"
+   },
+   "secondaryIdInfos": [
+    {
+     "id": "2019-003753-29",
+     "type": "EUDRACT_NUMBER"
+    }
+   ],
+   "organization": {
+    "fullName": "AbbVie",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "A Safety and Efficacy Study of Intravenous (IV) Elezanumab Assessing Change in Neurologic Function in Adult Participants With Acute Ischemic Stroke",
+   "officialTitle": "A Randomized, Double-Blind, Placebo-Controlled Proof-of-Concept Study to Assess the Safety and Efficacy of Elezanumab in Acute Ischemic Stroke",
+   "acronym": "EAISE"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2025-12",
+   "overallStatus": "COMPLETED",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2020-11-09",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2024-04-18",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2024-12-23",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2020-03-13",
+   "studyFirstSubmitQcDate": "2020-03-13",
+   "studyFirstPostDateStruct": {
+    "date": "2020-03-16",
+    "type": "ACTUAL"
+   },
+   "resultsFirstSubmitDate": "2025-11-12",
+   "resultsFirstSubmitQcDate": "2025-12-18",
+   "resultsFirstPostDateStruct": {
+    "date": "2025-12-22",
+    "type": "ACTUAL"
+   },
+   "dispFirstSubmitDate": "2025-03-11",
+   "dispFirstPostDateStruct": {
+    "date": "2025-12-22",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2025-12-18",
+   "lastUpdatePostDateStruct": {
+    "date": "2025-12-22",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "AbbVie",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": true,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false,
+   "isUsExport": false
+  },
+  "descriptionModule": {
+   "briefSummary": "Stroke is one of the leading causes death and major functional disability worldwide. Treatment options for acute stroke are limited with many patients having residual neurologic impairment. The purpose of this study is to evaluate the safety and efficacy of elezanumab and assess change in neurologic function in participants following an acute ischemic stroke.\n\nElezanumab is an investigational drug being developed for the treatment of acute ischemic stroke. This 52-week study is \"double-blinded', which means that neither the participants nor the study doctors will know who will be given elezanumab and who will be given placebo (does not contain treatment drug). Participants will be assigned to one of two groups, called treatment arms. Participants in one arm will receive elezanumab and participants in the other arm will receive placebo. There is a 1 in 2 chance that participants will be assigned to placebo. Approximately 120 subjects will be enrolled in 45 sites worldwide.\n\nParticipants will be randomized to elezanumab or placebo by intravenous (IV) infusion within 24 hours of \"last known normal\" (time when the participant was last known to be without signs and symptoms of the current stroke) and every 4 weeks thereafter for 48 weeks for a total of 13 doses.\n\nThere may be a higher treatment burden for participants in this trial compared to their standard of care. Participants will attend regular visits during the course of the study at a hospital or clinic. The effect of elezanumab will be checked by medical assessments, blood tests, evaluation of side effects, and completion of questionnaires."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Acute Ischemic Stroke"
+   ],
+   "keywords": [
+    "Acute Ischemic Stroke",
+    "ABT-555",
+    "Elezanumab",
+    "EAISE"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE2"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "TRIPLE",
+     "whoMasked": [
+      "PARTICIPANT",
+      "INVESTIGATOR",
+      "OUTCOMES_ASSESSOR"
+     ]
+    }
+   },
+   "enrollmentInfo": {
+    "count": 121,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "Elezanumab",
+     "type": "EXPERIMENTAL",
+     "description": "Participants will receive elezanumab 1800 mg",
+     "interventionNames": [
+      "Drug: Elezanumab"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "PLACEBO_COMPARATOR",
+     "description": "Participants will receive placebo for elezanumab",
+     "interventionNames": [
+      "Drug: Placebo"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "Elezanumab",
+     "description": "Intravenous (IV) infusion",
+     "armGroupLabels": [
+      "Elezanumab"
+     ],
+     "otherNames": [
+      "ABT-555"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Placebo",
+     "description": "Intravenous (IV) infusion",
+     "armGroupLabels": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Analysis of the National Institutes of Health Stroke Scale (NIHSS) Total Score Area Under the Curve During the Treatment Period",
+     "description": "The National Institutes of Health Stroke Scale (NIHSS) is a neurological examination used to quantitatively measure the severity of acute stroke by evaluating impact of cerebral infarction on level of consciousness, gaze, visual field, facial palsy, motor ability of arm and leg, limb ataxia, sensation, language, dysarthria, and extinction/inattention. Domains are scored on a scale of 0 to 2, 0 to 3, or 0 to 4, for a total range of 0 to 42 points with higher scores indicating impairment.\n\nThe monthly-adjusted AUC of the NIHSS total score for each treatment group was derived using the trapezoidal method and contrasts from a Mixed Model with Repeated Measures (MMRM). Please refer to the formula for AUCi in the Statistical Analysis Plan (SAP) where i = treatment group (placebo, elezanumab) and j = visit during the Treatment Period {Day 1, Day 2-4, Week 4, Week 8, Week 12, Week 24, Week 36, Week 52}.",
+     "timeFrame": "Day 1 through Week 52"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Responder Status Based on Modified Rankin Scale (mRS)",
+     "description": "The mRS is used to assess participant's disability and functional dependence. It is a 6-point scale ranging from 0 (no symptoms) to 5 (severe disability), with additional rating of 6 if the participant is deceased.",
+     "timeFrame": "Week 52"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n* Clinical diagnosis of acute ischemic stroke, supported by acute brain computed tomography (CT) or magnetic resonance imaging (MRI) consistent with the clinical diagnosis.\n* Able to randomize within 24 hours of last known normal.\n* National Institute of Health Stroke Scale (NIHSS) total score of 7 to 21, inclusive.\n* Participants or their legally authorized representative confirms that prior to index stroke, no significant impairment in participant's ability to perform activities of daily living without assistance.\n\nExclusion Criteria:\n\n* Evidence of severe stroke on imaging based on available acute imaging studies performed under the standard of care.\n* Evidence of acute seizure at the onset of index stroke without conclusive imaging of ischemic stroke.\n* Evidence of acute myocardial infarction.\n* Symptoms are considered likely to resolve within the subsequent few hours (e.g., transient ischemic attack \\[TIA\\]).\n* Known history prior to randomization of clinically significant medical conditions (other than current acute ischemic stroke) or any other reason, including any physical, psychological, or psychiatric condition that in the investigator's opinion would compromise the safety or interfere with the participant's participation in this study.\n* Known medical history of repeated episodes of complex migraine. Participants with history of complex migraine, but with imaging conclusively demonstrating an acute ischemic stroke are still allowed.\n* Female who is pregnant, breastfeeding, or considering becoming pregnant during the study or for within 39 weeks (5 half-lives) after the last dose of study drug.\n* Known receipt of any investigational product within 30 days or 5 half-lives of the drug (whichever is longer) prior to the first dose of study drug. No current enrollment in another interventional clinical study, including pharmacologic and behavioral interventional studies.",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "30 Years",
+   "maximumAge": "90 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "overallOfficials": [
+    {
+     "name": "ABBVIE INC.",
+     "affiliation": "AbbVie",
+     "role": "STUDY_DIRECTOR"
+    }
+   ],
+   "locations": [
+    {
+     "facility": "Mayo Clinic Arizona /ID# 214957",
+     "city": "Phoenix",
+     "state": "Arizona",
+     "zip": "85054",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.44838,
+      "lon": -112.07404
+     }
+    },
+    {
+     "facility": "Long Beach Medical Center /ID# 217210",
+     "city": "Long Beach",
+     "state": "California",
+     "zip": "90808-1731",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.76696,
+      "lon": -118.18923
+     }
+    },
+    {
+     "facility": "Georgetown University Hospital /ID# 216481",
+     "city": "Washington D.C.",
+     "state": "District of Columbia",
+     "zip": "20007",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.89511,
+      "lon": -77.03637
+     }
+    },
+    {
+     "facility": "Duplicate_Mayo Clinic /ID# 217567",
+     "city": "Jacksonville",
+     "state": "Florida",
+     "zip": "32224",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.33218,
+      "lon": -81.65565
+     }
+    },
+    {
+     "facility": "Northwestern University Feinberg School of Medicine /ID# 215047",
+     "city": "Chicago",
+     "state": "Illinois",
+     "zip": "60611-2927",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.85003,
+      "lon": -87.65005
+     }
+    },
+    {
+     "facility": "Duplicate_University of Kentucky Chandler Medical Center /ID# 216394",
+     "city": "Lexington",
+     "state": "Kentucky",
+     "zip": "40536",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.98869,
+      "lon": -84.47772
+     }
+    },
+    {
+     "facility": "University of Louisville Hospital /ID# 217569",
+     "city": "Louisville",
+     "state": "Kentucky",
+     "zip": "40202",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.25424,
+      "lon": -85.75941
+     }
+    },
+    {
+     "facility": "Tufts Medical Center /ID# 215053",
+     "city": "Boston",
+     "state": "Massachusetts",
+     "zip": "02111-1552",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.35843,
+      "lon": -71.05977
+     }
+    },
+    {
+     "facility": "University of Mississippi Medical Center /ID# 217587",
+     "city": "Jackson",
+     "state": "Mississippi",
+     "zip": "39216-4500",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.29876,
+      "lon": -90.18481
+     }
+    },
+    {
+     "facility": "St. Luke's Marion Bloch Neuroscience Institute /ID# 215028",
+     "city": "Kansas City",
+     "state": "Missouri",
+     "zip": "64111-3220",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.09973,
+      "lon": -94.57857
+     }
+    },
+    {
+     "facility": "Washington University-School of Medicine /ID# 214526",
+     "city": "St Louis",
+     "state": "Missouri",
+     "zip": "63110",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.62727,
+      "lon": -90.19789
+     }
+    },
+    {
+     "facility": "Hackensack Univ Med Ctr /ID# 218200",
+     "city": "Hackensack",
+     "state": "New Jersey",
+     "zip": "07601",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.88593,
+      "lon": -74.04347
+     }
+    },
+    {
+     "facility": "University of New Mexico School of Medicine /ID# 216827",
+     "city": "Albuquerque",
+     "state": "New Mexico",
+     "zip": "87131-0001",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.08449,
+      "lon": -106.65114
+     }
+    },
+    {
+     "facility": "Columbia University Medical Center /ID# 215122",
+     "city": "New York",
+     "state": "New York",
+     "zip": "10032-3729",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.71427,
+      "lon": -74.00597
+     }
+    },
+    {
+     "facility": "UH Cleveland Medical Center /ID# 215372",
+     "city": "Cleveland",
+     "state": "Ohio",
+     "zip": "44106",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.4995,
+      "lon": -81.69541
+     }
+    },
+    {
+     "facility": "Cleveland Clinic Main Campus /ID# 214635",
+     "city": "Cleveland",
+     "state": "Ohio",
+     "zip": "44195",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.4995,
+      "lon": -81.69541
+     }
+    },
+    {
+     "facility": "The Ohio State University /ID# 215036",
+     "city": "Columbus",
+     "state": "Ohio",
+     "zip": "43210",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.96118,
+      "lon": -82.99879
+     }
+    },
+    {
+     "facility": "Lehigh Valley Health Network /ID# 242446",
+     "city": "Allentown",
+     "state": "Pennsylvania",
+     "zip": "18103",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.60843,
+      "lon": -75.49018
+     }
+    },
+    {
+     "facility": "Thomas Jefferson University Hospital /ID# 215469",
+     "city": "Philadelphia",
+     "state": "Pennsylvania",
+     "zip": "19107",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.95238,
+      "lon": -75.16362
+     }
+    },
+    {
+     "facility": "University of Texas Health Science Center at Houston /ID# 215018",
+     "city": "Houston",
+     "state": "Texas",
+     "zip": "77030-1501",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.76328,
+      "lon": -95.36327
+     }
+    },
+    {
+     "facility": "Baylor Scott & White Medical Center- Temple /ID# 225513",
+     "city": "Temple",
+     "state": "Texas",
+     "zip": "76508-0001",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 31.09823,
+      "lon": -97.34278
+     }
+    },
+    {
+     "facility": "University of Virginia /ID# 215757",
+     "city": "Charlottesville",
+     "state": "Virginia",
+     "zip": "22908",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.02931,
+      "lon": -78.47668
+     }
+    },
+    {
+     "facility": "Duplicate_Royal North Shore Hospital /ID# 239083",
+     "city": "St Leonards",
+     "state": "New South Wales",
+     "zip": "2065",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -33.82344,
+      "lon": 151.19836
+     }
+    },
+    {
+     "facility": "The Royal Melbourne Hospital /ID# 240178",
+     "city": "Parkville",
+     "state": "Victoria",
+     "zip": "3050",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -37.78333,
+      "lon": 144.95
+     }
+    },
+    {
+     "facility": "University of Alberta Hospital /ID# 218370",
+     "city": "Edmonton",
+     "state": "Alberta",
+     "zip": "T6G 2B7",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 53.55014,
+      "lon": -113.46871
+     }
+    },
+    {
+     "facility": "Hamilton General Hospital /ID# 218970",
+     "city": "Hamilton",
+     "state": "Ontario",
+     "zip": "L8L 2X2",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 43.25011,
+      "lon": -79.84963
+     }
+    },
+    {
+     "facility": "Fukuoka University Chikushi Hospital /ID# 240629",
+     "city": "Chikushino-shi",
+     "state": "Fukuoka",
+     "zip": "818-8502",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 33.49631,
+      "lon": 130.5156
+     }
+    },
+    {
+     "facility": "Fukuoka Wajiro Hospital /ID# 239810",
+     "city": "Fukuoka",
+     "state": "Fukuoka",
+     "zip": "811-0213",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 33.6,
+      "lon": 130.41667
+     }
+    },
+    {
+     "facility": "National Hospital Organization Kagoshima Medical Center /ID# 240021",
+     "city": "Kagoshima",
+     "state": "Kagoshima-ken",
+     "zip": "892-0853",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 31.56667,
+      "lon": 130.55
+     }
+    },
+    {
+     "facility": "Nagano Municipal Hospital /ID# 240622",
+     "city": "Nagano",
+     "state": "Nagano",
+     "zip": "3818551",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 36.65,
+      "lon": 138.18333
+     }
+    },
+    {
+     "facility": "Yamaguchi Grand Medical Center /ID# 239892",
+     "city": "Hohu-shi",
+     "state": "Yamaguchi",
+     "zip": "747-8511",
+     "country": "Japan"
+    },
+    {
+     "facility": "Duplicate_Pusan National University Hospital /ID# 233769",
+     "city": "Busan",
+     "state": "Busan Gwang Yeogsi",
+     "zip": "49241",
+     "country": "South Korea",
+     "geoPoint": {
+      "lat": 35.10168,
+      "lon": 129.03004
+     }
+    },
+    {
+     "facility": "Duplicate_CHA University Bundang Medical Center /ID# 233503",
+     "city": "Seongnam-si",
+     "state": "Gyeonggido",
+     "zip": "13496",
+     "country": "South Korea",
+     "geoPoint": {
+      "lat": 37.43861,
+      "lon": 127.13778
+     }
+    },
+    {
+     "facility": "Seoul National University Hospital /ID# 233473",
+     "city": "Seoul",
+     "state": "Seoul Teugbyeolsi",
+     "zip": "03080",
+     "country": "South Korea",
+     "geoPoint": {
+      "lat": 37.566,
+      "lon": 126.9784
+     }
+    },
+    {
+     "facility": "Samsung Medical Center /ID# 234241",
+     "city": "Seoul",
+     "state": "Seoul Teugbyeolsi",
+     "zip": "06351",
+     "country": "South Korea",
+     "geoPoint": {
+      "lat": 37.566,
+      "lon": 126.9784
+     }
+    },
+    {
+     "facility": "Complejo Hospitalario Universitario A Coru\u00f1a /ID# 230080",
+     "city": "A Coru\u00f1a",
+     "state": "A Coruna",
+     "zip": "15006",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 43.37135,
+      "lon": -8.396
+     }
+    },
+    {
+     "facility": "Hospital Donostia /ID# 218034",
+     "city": "Donostia / San Sebastian",
+     "state": "Guipuzcoa",
+     "zip": "20014",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 43.31283,
+      "lon": -1.97499
+     }
+    },
+    {
+     "facility": "OSI Ezkerraldea-Enkarterri-Cruces /ID# 217529",
+     "city": "Barakaldo",
+     "state": "Vizcaya",
+     "zip": "48903",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 43.29639,
+      "lon": -2.98813
+     }
+    },
+    {
+     "facility": "Hospital Universitario Vall de Hebron /ID# 217087",
+     "city": "Barcelona",
+     "zip": "08035",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.38879,
+      "lon": 2.15899
+     }
+    },
+    {
+     "facility": "Hospital Universitario La Paz /ID# 216380",
+     "city": "Madrid",
+     "zip": "28046",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.4165,
+      "lon": -3.70256
+     }
+    },
+    {
+     "facility": "Hospital Universitario Virgen Macarena /ID# 216382",
+     "city": "Seville",
+     "zip": "41009",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 37.38283,
+      "lon": -5.97317
+     }
+    },
+    {
+     "facility": "Hospital Universitario Virgen del Rocio /ID# 216339",
+     "city": "Seville",
+     "zip": "41013",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 37.38283,
+      "lon": -5.97317
+     }
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "YES",
+   "description": "AbbVie is committed to responsible clinical trial data sharing. This includes access to anonymized, individual and trial-level data (analysis data sets), as well as other information.",
+   "infoTypes": [
+    "STUDY_PROTOCOL",
+    "SAP",
+    "CSR"
+   ],
+   "timeFrame": "For details on when studies are available for sharing visit https://vivli.org/ourmember/abbvie/",
+   "accessCriteria": "To learn more about the process, or to submit a request, visit the following link https://www.abbvieclinicaltrials.com/hcp/data-sharing/",
+   "url": "https://vivli.org/ourmember/abbvie/"
+  }
+ },
+ "resultsSection": {
+  "participantFlowModule": {
+   "groups": [
+    {
+     "id": "FG000",
+     "title": "Placebo",
+     "description": "Participants will receive placebo for elezanumab via Intravenous (IV) infusion."
+    },
+    {
+     "id": "FG001",
+     "title": "Elezanumab",
+     "description": "Participants will receive elezanumab 1800 mg via Intravenous (IV) infusion."
+    }
+   ],
+   "periods": [
+    {
+     "title": "Overall Study",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "comment": "Randomized subjects",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "60"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "61"
+        }
+       ]
+      },
+      {
+       "type": "Treated",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "60"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "59"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "comment": "Completed study treatment",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "39"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "41"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "21"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "20"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Randomized but not treated",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "2"
+        }
+       ]
+      },
+      {
+       "type": "Adverse Event",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "4"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "1"
+        }
+       ]
+      },
+      {
+       "type": "Withdrawal by Subject",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "6"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "9"
+        }
+       ]
+      },
+      {
+       "type": "Lost to Follow-up",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "2"
+        }
+       ]
+      },
+      {
+       "type": "Not disclosed",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "10"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "6"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "baselineCharacteristicsModule": {
+   "groups": [
+    {
+     "id": "BG000",
+     "title": "Placebo",
+     "description": "Participants will receive placebo for elezanumab via Intravenous (IV) infusion."
+    },
+    {
+     "id": "BG001",
+     "title": "Elezanumab",
+     "description": "Participants will receive elezanumab 1800 mg via Intravenous (IV) infusion."
+    },
+    {
+     "id": "BG002",
+     "title": "Total",
+     "description": "Total of all reporting groups"
+    }
+   ],
+   "denoms": [
+    {
+     "units": "Participants",
+     "counts": [
+      {
+       "groupId": "BG000",
+       "value": "60"
+      },
+      {
+       "groupId": "BG001",
+       "value": "59"
+      },
+      {
+       "groupId": "BG002",
+       "value": "119"
+      }
+     ]
+    }
+   ],
+   "measures": [
+    {
+     "title": "Age, Customized",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "title": "< 70 years",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "27"
+          },
+          {
+           "groupId": "BG001",
+           "value": "25"
+          },
+          {
+           "groupId": "BG002",
+           "value": "52"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "70 to < 80 years",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "18"
+          },
+          {
+           "groupId": "BG001",
+           "value": "19"
+          },
+          {
+           "groupId": "BG002",
+           "value": "37"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "\u2265 80 years",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "15"
+          },
+          {
+           "groupId": "BG001",
+           "value": "15"
+          },
+          {
+           "groupId": "BG002",
+           "value": "30"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Sex: Female, Male",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Female",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "32"
+          },
+          {
+           "groupId": "BG001",
+           "value": "24"
+          },
+          {
+           "groupId": "BG002",
+           "value": "56"
+          }
+         ]
+        },
+        {
+         "title": "Male",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "28"
+          },
+          {
+           "groupId": "BG001",
+           "value": "35"
+          },
+          {
+           "groupId": "BG002",
+           "value": "63"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ethnicity (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "7"
+          },
+          {
+           "groupId": "BG001",
+           "value": "5"
+          },
+          {
+           "groupId": "BG002",
+           "value": "12"
+          }
+         ]
+        },
+        {
+         "title": "Not Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "53"
+          },
+          {
+           "groupId": "BG001",
+           "value": "54"
+          },
+          {
+           "groupId": "BG002",
+           "value": "107"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Race (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "American Indian or Alaska Native",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Asian",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "9"
+          },
+          {
+           "groupId": "BG001",
+           "value": "10"
+          },
+          {
+           "groupId": "BG002",
+           "value": "19"
+          }
+         ]
+        },
+        {
+         "title": "Native Hawaiian or Other Pacific Islander",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Black or African American",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "4"
+          },
+          {
+           "groupId": "BG001",
+           "value": "4"
+          },
+          {
+           "groupId": "BG002",
+           "value": "8"
+          }
+         ]
+        },
+        {
+         "title": "White",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "46"
+          },
+          {
+           "groupId": "BG001",
+           "value": "45"
+          },
+          {
+           "groupId": "BG002",
+           "value": "91"
+          }
+         ]
+        },
+        {
+         "title": "More than one race",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "1"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Analysis of the National Institutes of Health Stroke Scale (NIHSS) Total Score Area Under the Curve During the Treatment Period",
+     "description": "The National Institutes of Health Stroke Scale (NIHSS) is a neurological examination used to quantitatively measure the severity of acute stroke by evaluating impact of cerebral infarction on level of consciousness, gaze, visual field, facial palsy, motor ability of arm and leg, limb ataxia, sensation, language, dysarthria, and extinction/inattention. Domains are scored on a scale of 0 to 2, 0 to 3, or 0 to 4, for a total range of 0 to 42 points with higher scores indicating impairment.\n\nThe monthly-adjusted AUC of the NIHSS total score for each treatment group was derived using the trapezoidal method and contrasts from a Mixed Model with Repeated Measures (MMRM). Please refer to the formula for AUCi in the Statistical Analysis Plan (SAP) where i = treatment group (placebo, elezanumab) and j = visit during the Treatment Period {Day 1, Day 2-4, Week 4, Week 8, Week 12, Week 24, Week 36, Week 52}.",
+     "populationDescription": "Full Analysis Set\n\nNote: The AUC for each treatment group, as well as the difference in AUCs (placebo minus elezanumab) and their respective standard errors and confidence intervals are presented.",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "units on a scale",
+     "timeFrame": "Day 1 through Week 52",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants will receive placebo for elezanumab via Intravenous (IV) infusion."
+      },
+      {
+       "id": "OG001",
+       "title": "Elezanumab",
+       "description": "Participants will receive elezanumab 1800 mg via Intravenous (IV) infusion."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "60"
+        },
+        {
+         "groupId": "OG001",
+         "value": "59"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "3.83",
+           "lowerLimit": "2.642",
+           "upperLimit": "5.024"
+          },
+          {
+           "groupId": "OG001",
+           "value": "3.13",
+           "lowerLimit": "1.938",
+           "upperLimit": "4.317"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "OTHER",
+       "nonInferiorityComment": "A statistical test was not performed.",
+       "paramType": "Area under the curve (AUC)",
+       "paramValue": "0.71",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-0.764",
+       "ciUpperLimit": "2.175",
+       "estimateComment": "AUC analyses based on trapezoidal rule using contrast derived from MMRM with stratification factors, treatment, visit, and a treatment by visit interaction included in the model.\n\nPosterior probability that the difference in AUC exceeds 0.6 = 0.557"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Responder Status Based on Modified Rankin Scale (mRS)",
+     "description": "The mRS is used to assess participant's disability and functional dependence. It is a 6-point scale ranging from 0 (no symptoms) to 5 (severe disability), with additional rating of 6 if the participant is deceased.",
+     "populationDescription": "Full Analysis Set\n\nN indicates the number of subjects with non-missing values at each time point.",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "Week 52",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants will receive placebo for elezanumab via Intravenous (IV) infusion."
+      },
+      {
+       "id": "OG001",
+       "title": "Elezanumab",
+       "description": "Participants will receive elezanumab 1800 mg via Intravenous (IV) infusion."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "46"
+        },
+        {
+         "groupId": "OG001",
+         "value": "38"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "28"
+          },
+          {
+           "groupId": "OG001",
+           "value": "29"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "OTHER",
+       "nonInferiorityComment": "A statistical test was not performed.",
+       "paramType": "Odds Ratio of LS Means",
+       "paramValue": "1.74",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.71",
+       "ciUpperLimit": "4.24",
+       "estimateComment": "Point estimate for responder rate (defined as having an mRS score of 0, 1, or 2), odds ratio and 95% confidence intervals based on a generalized linear mixed model (GLMM)."
+      }
+     ]
+    }
+   ]
+  },
+  "adverseEventsModule": {
+   "frequencyThreshold": "5",
+   "timeFrame": "All-cause mortality and adverse event tables include events reported from the time of informed consent to the end of the study. The median time on follow-up was 608.5 and 607 days for Placebo and Elezanumab 1800 mg, respectively.",
+   "eventGroups": [
+    {
+     "id": "EG000",
+     "title": "Placebo",
+     "description": "Participants will receive placebo for elezanumab via Intravenous (IV) infusion.",
+     "deathsNumAffected": 7,
+     "deathsNumAtRisk": 60,
+     "seriousNumAffected": 23,
+     "seriousNumAtRisk": 60,
+     "otherNumAffected": 52,
+     "otherNumAtRisk": 60
+    },
+    {
+     "id": "EG001",
+     "title": "Elezanumab",
+     "description": "Participants will receive elezanumab 1800 mg via Intravenous (IV) infusion.",
+     "deathsNumAffected": 1,
+     "deathsNumAtRisk": 61,
+     "seriousNumAffected": 18,
+     "seriousNumAtRisk": 61,
+     "otherNumAffected": 49,
+     "otherNumAtRisk": 61
+    }
+   ],
+   "seriousEvents": [
+    {
+     "term": "ANAEMIA",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "IRON DEFICIENCY ANAEMIA",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "THROMBOCYTOPENIA",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "ACUTE CORONARY SYNDROME",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "ACUTE MYOCARDIAL INFARCTION",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "ATRIAL THROMBOSIS",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "CARDIAC VENTRICULAR THROMBOSIS",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "CORONARY ARTERY DISEASE",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "SINUS NODE DYSFUNCTION",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "ATRIAL SEPTAL DEFECT",
+     "organSystem": "Congenital, familial and genetic disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "GASTROINTESTINAL ARTERIOVENOUS MALFORMATION",
+     "organSystem": "Congenital, familial and genetic disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "VERTIGO",
+     "organSystem": "Ear and labyrinth disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "RETINAL HAEMORRHAGE",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "CONSTIPATION",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "NEUTROPENIC COLITIS",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "ASTHENIA",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "MUCOSAL DRYNESS",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "NON-CARDIAC CHEST PAIN",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "CHOLECYSTITIS",
+     "organSystem": "Hepatobiliary disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "COVID-19",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "ENDOCARDITIS BACTERIAL",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "ESCHERICHIA BACTERAEMIA",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "HAEMOPHILUS INFECTION",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "PNEUMONIA",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "PNEUMONIA ASPIRATION",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "PNEUMONIA BACTERIAL",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "PNEUMONIA STAPHYLOCOCCAL",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "PSEUDOMEMBRANOUS COLITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "SEPTIC SHOCK",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "FALL",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "FEMORAL NECK FRACTURE",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "HUMERUS FRACTURE",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "PROCEDURAL HAEMORRHAGE",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "RIB FRACTURE",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "VASCULAR PSEUDOANEURYSM",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "TROPONIN INCREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "DIABETES MELLITUS INADEQUATE CONTROL",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "HYPOKALAEMIA",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "MALNUTRITION",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "ARTHRITIS",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "MUSCULAR WEAKNESS",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "MYELOPROLIFERATIVE NEOPLASM",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "APHASIA",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "BASILAR ARTERY THROMBOSIS",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "BRAIN OEDEMA",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "CEREBRAL HAEMORRHAGE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "CEREBRAL INFARCTION",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "CEREBROVASCULAR ACCIDENT",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "DYSARTHRIA",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "FACIAL PARALYSIS",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "HAEMORRHAGE INTRACRANIAL",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "HAEMORRHAGIC TRANSFORMATION STROKE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "HEMIPARESIS",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "ISCHAEMIC STROKE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "LACUNAR INFARCTION",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "PARTIAL SEIZURES",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "PRESYNCOPE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "SEIZURE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "SOMNOLENCE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "DELIRIUM",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "ACUTE KIDNEY INJURY",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "HAEMATURIA",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "ACUTE PULMONARY OEDEMA",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "PULMONARY EMBOLISM",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "RESPIRATORY FAILURE",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "DEEP VEIN THROMBOSIS",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "HAEMATOMA",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    }
+   ],
+   "otherEvents": [
+    {
+     "term": "ATRIAL FIBRILLATION",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 10,
+       "numAffected": 8,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "BRADYCARDIA",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 4,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "DRY EYE",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "CONSTIPATION",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 14,
+       "numAffected": 13,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 13,
+       "numAffected": 11,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "DIARRHOEA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "GASTROOESOPHAGEAL REFLUX DISEASE",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "NAUSEA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 7,
+       "numAffected": 7,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "FATIGUE",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "OEDEMA PERIPHERAL",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "PERIPHERAL SWELLING",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "PYREXIA",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "COVID-19",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 10,
+       "numAffected": 10,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "URINARY TRACT INFECTION",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 16,
+       "numAffected": 11,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 16,
+       "numAffected": 13,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "FALL",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 15,
+       "numAffected": 11,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 7,
+       "numAffected": 5,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "SKIN LACERATION",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 6,
+       "numAffected": 4,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "DIABETES MELLITUS",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "HYPOKALAEMIA",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "ARTHRALGIA",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 9,
+       "numAffected": 8,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "BACK PAIN",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "PAIN IN EXTREMITY",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "DIZZINESS",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 3,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "HAEMORRHAGIC TRANSFORMATION STROKE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 7,
+       "numAffected": 7,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "HEADACHE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 11,
+       "numAffected": 10,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 8,
+       "numAffected": 7,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "SYNCOPE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 6,
+       "numAffected": 5,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "ANXIETY",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 6,
+       "numAffected": 5,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "DEPRESSED MOOD",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 3,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 6,
+       "numAffected": 4,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "DEPRESSION",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "INSOMNIA",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 10,
+       "numAffected": 10,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "ACUTE KIDNEY INJURY",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "HAEMATURIA",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 6,
+       "numAffected": 5,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "URINARY RETENTION",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "RASH",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 4,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "HYPERTENSION",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 13,
+       "numAffected": 10,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 61
+      }
+     ]
+    },
+    {
+     "term": "HYPOTENSION",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 60
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 61
+      }
+     ]
+    }
+   ]
+  },
+  "moreInfoModule": {
+   "certainAgreement": {
+    "piSponsorEmployee": false,
+    "restrictiveAgreement": false
+   },
+   "pointOfContact": {
+    "title": "ABBVIE CALL CENTER",
+    "organization": "AbbVie",
+    "email": "abbvieclinicaltrials@abbvie.com",
+    "phone": "844-663-3742"
+   }
+  }
+ },
+ "documentSection": {
+  "largeDocumentModule": {
+   "largeDocs": [
+    {
+     "typeAbbrev": "Prot",
+     "hasProtocol": true,
+     "hasSap": false,
+     "hasIcf": false,
+     "label": "Study Protocol",
+     "date": "2022-03-25",
+     "uploadDate": "2025-11-12T16:24",
+     "filename": "Prot_000.pdf",
+     "size": 1418873
+    },
+    {
+     "typeAbbrev": "SAP",
+     "hasProtocol": false,
+     "hasSap": true,
+     "hasIcf": false,
+     "label": "Statistical Analysis Plan",
+     "date": "2024-05-08",
+     "uploadDate": "2025-11-12T16:25",
+     "filename": "SAP_001.pdf",
+     "size": 386070
+    }
+   ]
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-02",
+   "submissionTracking": {
+    "firstMcpInfo": {
+     "postDateStruct": {
+      "date": "2025-11-21",
+      "type": "ACTUAL"
+     }
+    }
+   }
+  },
+  "conditionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D000083242",
+     "term": "Ischemic Stroke"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D020521",
+     "term": "Stroke"
+    },
+    {
+     "id": "D002561",
+     "term": "Cerebrovascular Disorders"
+    },
+    {
+     "id": "D001927",
+     "term": "Brain Diseases"
+    },
+    {
+     "id": "D002493",
+     "term": "Central Nervous System Diseases"
+    },
+    {
+     "id": "D009422",
+     "term": "Nervous System Diseases"
+    },
+    {
+     "id": "D014652",
+     "term": "Vascular Diseases"
+    },
+    {
+     "id": "D002318",
+     "term": "Cardiovascular Diseases"
+    }
+   ]
+  },
+  "interventionBrowseModule": {
+   "meshes": [
+    {
+     "id": "C000723102",
+     "term": "elezanumab"
+    }
+   ]
+  }
+ },
+ "hasResults": true
+}

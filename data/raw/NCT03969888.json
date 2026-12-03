@@ -1,0 +1,7106 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT03969888",
+   "orgStudyIdInfo": {
+    "id": "M19-530"
+   },
+   "secondaryIdInfos": [
+    {
+     "id": "2019-000750-63",
+     "type": "EUDRACT_NUMBER"
+    }
+   ],
+   "organization": {
+    "fullName": "AbbVie",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "A Phase 2 Study of ABBV-3067 Alone and in Combination With ABBV-2222",
+   "officialTitle": "A Phase 2 Study of ABBV-3067 Alone and in Combination With ABBV-2222 in Cystic Fibrosis Subjects Who Are Homozygous for the F508del Mutation"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2023-06",
+   "overallStatus": "COMPLETED",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2019-12-11",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2022-06-09",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2022-06-09",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2019-05-30",
+   "studyFirstSubmitQcDate": "2019-05-30",
+   "studyFirstPostDateStruct": {
+    "date": "2019-05-31",
+    "type": "ACTUAL"
+   },
+   "resultsFirstSubmitDate": "2023-06-08",
+   "resultsFirstSubmitQcDate": "2023-06-08",
+   "resultsFirstPostDateStruct": {
+    "date": "2023-06-28",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2023-06-08",
+   "lastUpdatePostDateStruct": {
+    "date": "2023-06-28",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "AbbVie",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": false,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false,
+   "isUsExport": false
+  },
+  "descriptionModule": {
+   "briefSummary": "This study will evaluate the safety, tolerability, and efficacy of ABBV-3067 given alone and in combination with various doses of ABBV-2222 in adults with Cystic Fibrosis who are homozygous for the F508del mutation."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Cystic Fibrosis"
+   ],
+   "keywords": [
+    "Cystic Fibrosis",
+    "ABBV-3067",
+    "ABBV-2222, F508del Mutation"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE2"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "QUADRUPLE",
+     "whoMasked": [
+      "PARTICIPANT",
+      "CARE_PROVIDER",
+      "INVESTIGATOR",
+      "OUTCOMES_ASSESSOR"
+     ]
+    }
+   },
+   "enrollmentInfo": {
+    "count": 78,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "ABBV-3067 50 mg + Placebo for ABBV-2222",
+     "type": "EXPERIMENTAL",
+     "description": "Participants received ABBV-3067 50 mg tablet orally once daily (QD) plus placebo matching ABBV-2222 capsule, orally QD for 28 days.",
+     "interventionNames": [
+      "Drug: ABBV-3067",
+      "Drug: Placebo ABBV-2222"
+     ]
+    },
+    {
+     "label": "ABBV-3067 150 mg + Placebo for ABBV-2222",
+     "type": "EXPERIMENTAL",
+     "description": "Participants received ABBV-3067 150 mg tablet orally QD plus placebo matching ABBV-2222 capsule, orally QD for 28 days.",
+     "interventionNames": [
+      "Drug: ABBV-3067",
+      "Drug: Placebo ABBV-2222"
+     ]
+    },
+    {
+     "label": "ABBV-3067 150 mg + ABBV-2222 10 mg",
+     "type": "EXPERIMENTAL",
+     "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 10 mg capsule orally QD for 28 days.",
+     "interventionNames": [
+      "Drug: ABBV-3067",
+      "Drug: ABBV-2222"
+     ]
+    },
+    {
+     "label": "ABBV-3067 150 mg + ABBV-2222 30 mg",
+     "type": "EXPERIMENTAL",
+     "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 30 mg capsule orally QD for 28 days.",
+     "interventionNames": [
+      "Drug: ABBV-3067",
+      "Drug: ABBV-2222"
+     ]
+    },
+    {
+     "label": "ABBV-3067 150 mg + ABBV-2222 100 mg",
+     "type": "EXPERIMENTAL",
+     "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 100 mg capsule orally QD for 28 days.",
+     "interventionNames": [
+      "Drug: ABBV-3067",
+      "Drug: ABBV-2222"
+     ]
+    },
+    {
+     "label": "ABBV-3067 150 mg + ABBV-2222 200 mg",
+     "type": "EXPERIMENTAL",
+     "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 200 mg capsule, orally QD for 28 days.",
+     "interventionNames": [
+      "Drug: ABBV-3067",
+      "Drug: ABBV-2222"
+     ]
+    },
+    {
+     "label": "ABBV-3067 150 mg + ABBV-2222 300 mg",
+     "type": "EXPERIMENTAL",
+     "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 300 mg capsule, orally QD for 28 days.",
+     "interventionNames": [
+      "Drug: ABBV-3067",
+      "Drug: ABBV-2222"
+     ]
+    },
+    {
+     "label": "Placebo for ABBV-3067 + Placebo for ABBV-2222",
+     "type": "PLACEBO_COMPARATOR",
+     "description": "Participants received placebo matching ABBV-3067 tablet orally QD plus placebo matching ABBV-2222 capsule, orally QD for 28 days.",
+     "interventionNames": [
+      "Drug: Placebo ABBV-3067",
+      "Drug: Placebo ABBV-2222"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "ABBV-3067",
+     "description": "Tablet taken orally.",
+     "armGroupLabels": [
+      "ABBV-3067 150 mg + ABBV-2222 10 mg",
+      "ABBV-3067 150 mg + ABBV-2222 100 mg",
+      "ABBV-3067 150 mg + ABBV-2222 200 mg",
+      "ABBV-3067 150 mg + ABBV-2222 30 mg",
+      "ABBV-3067 150 mg + ABBV-2222 300 mg",
+      "ABBV-3067 150 mg + Placebo for ABBV-2222",
+      "ABBV-3067 50 mg + Placebo for ABBV-2222"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Placebo ABBV-3067",
+     "description": "Tablet taken orally.",
+     "armGroupLabels": [
+      "Placebo for ABBV-3067 + Placebo for ABBV-2222"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "ABBV-2222",
+     "description": "Capsule taken orally.",
+     "armGroupLabels": [
+      "ABBV-3067 150 mg + ABBV-2222 10 mg",
+      "ABBV-3067 150 mg + ABBV-2222 100 mg",
+      "ABBV-3067 150 mg + ABBV-2222 200 mg",
+      "ABBV-3067 150 mg + ABBV-2222 30 mg",
+      "ABBV-3067 150 mg + ABBV-2222 300 mg"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Placebo ABBV-2222",
+     "description": "Capsule taken orally.",
+     "armGroupLabels": [
+      "ABBV-3067 150 mg + Placebo for ABBV-2222",
+      "ABBV-3067 50 mg + Placebo for ABBV-2222",
+      "Placebo for ABBV-3067 + Placebo for ABBV-2222"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Absolute Change From Baseline Through Day 29 in Percent Predicted Forced Expiratory Volume in 1 Second (ppFEV1)",
+     "description": "FEV1 is the volume of air that can forcibly be blown out in one second, after full inspiration and is used as a measure of lung function. Mixed-effect model with repeated measures (MMRM) was used for the analyses.",
+     "timeFrame": "Day 1 (Baseline) through Day 29"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Absolute Change From Baseline Through Day 29 in Sweat Chloride (SwCl)",
+     "description": "Sweat collection was performed to evaluate sweat chloride concentration. SwCl is a biomarker of cystic fibrosis transmembrane conductance regulator (CFTR) activity. Persons with CF have higher levels of chloride in their sweat. MMRM was used for the analysis.",
+     "timeFrame": "Day 1 (Baseline) through Day 29"
+    },
+    {
+     "measure": "Absolute Change From Baseline Through Day 29 in Forced Vital Capacity (FVC)",
+     "description": "FVC is the total amount of air exhaled during forced expiratory volume (FEV) test and is a lung function test that is measured during spirometry. MMRM was used for the analyses.",
+     "timeFrame": "Day 1 (Baseline) through Day 29"
+    },
+    {
+     "measure": "Absolute Change From Baseline Through Day 29 in Forced Expiratory Flow at Mid-lung Capacity (FEF25-75)",
+     "description": "FEF25-75 is a lung function test that is measured during spirometry, and is defined as the forced expiratory flow between 25% and 75% of vital capacity (mid-lung capacity). MMRM was used for analyses.",
+     "timeFrame": "Day 1 (Baseline) through Day 29"
+    },
+    {
+     "measure": "Relative Change From Baseline Through Day 29 in Percent Predicted Forced Expiratory Volume in 1 Second (ppFEV1)",
+     "description": "FEV1 is the volume of air that can forcibly be blown out in one second, after full inspiration and is used as a measure of lung function. MMRM was used for analyses.",
+     "timeFrame": "Day 1 (Baseline) through Day 29"
+    },
+    {
+     "measure": "Relative Change From Baseline Through Day 29 in Forced Expiratory Flow at Mid-lung Capacity (FEF25-75)",
+     "description": "FEF25-75 is a lung function test that is measured during spirometry, and is defined as the forced expiratory flow between 25% and 75% of vital capacity (mid-lung capacity). MMRM was used for analyses.",
+     "timeFrame": "Day 1 (Baseline) through Day 29"
+    },
+    {
+     "measure": "Relative Change From Baseline Through Day 29 in Forced Vital Capacity (FVC)",
+     "description": "FVC is the total amount of air exhaled during FEV test and is a lung function test that is measured during spirometry. MMRM was used for the analyses.",
+     "timeFrame": "Day 1 (Baseline) through Day 29"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n* Confirmed clinical diagnosis of Cystic Fibrosis (CF) who are homozygous for the F508del CF transmembrane conductance regulator (CFTR) mutation\n* Stable pulmonary status\n* Lung function \\>= 40 and \\<= 90% of predicted normal for age, gender and height at Screening\n\nExclusion Criteria:\n\n* History of solid organ or hematopoietic transplant\n* Cirrhosis with portal hypertension\n* Use of CFTR modulator therapy within 60 days prior to Screening",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "18 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "overallOfficials": [
+    {
+     "name": "ABBVIE INC.",
+     "affiliation": "AbbVie",
+     "role": "STUDY_DIRECTOR"
+    }
+   ],
+   "locations": [
+    {
+     "facility": "University of Arkansas /ID# 212541",
+     "city": "Little Rock",
+     "state": "Arkansas",
+     "zip": "72205",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.74648,
+      "lon": -92.28959
+     }
+    },
+    {
+     "facility": "Tampa General Hospital /ID# 212342",
+     "city": "Tampa",
+     "state": "Florida",
+     "zip": "33606",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 27.94752,
+      "lon": -82.45843
+     }
+    },
+    {
+     "facility": "University of Iowa Hospitals and Clinics /ID# 212351",
+     "city": "Iowa City",
+     "state": "Iowa",
+     "zip": "52242",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.66113,
+      "lon": -91.53017
+     }
+    },
+    {
+     "facility": "Univ Michigan Med Ctr /ID# 212657",
+     "city": "Ann Arbor",
+     "state": "Michigan",
+     "zip": "48109",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.27756,
+      "lon": -83.74088
+     }
+    },
+    {
+     "facility": "Cardinal Glennon Children's Hospital /ID# 212349",
+     "city": "St Louis",
+     "state": "Missouri",
+     "zip": "63104",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.62727,
+      "lon": -90.19789
+     }
+    },
+    {
+     "facility": "Washington University-School of Medicine /ID# 212352",
+     "city": "St Louis",
+     "state": "Missouri",
+     "zip": "63110",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.62727,
+      "lon": -90.19789
+     }
+    },
+    {
+     "facility": "Nationwide Children's Hospital /ID# 213158",
+     "city": "Columbus",
+     "state": "Ohio",
+     "zip": "43205-2664",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.96118,
+      "lon": -82.99879
+     }
+    },
+    {
+     "facility": "Medical University of South Carolina /ID# 212187",
+     "city": "Charleston",
+     "state": "South Carolina",
+     "zip": "29425",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.77632,
+      "lon": -79.93275
+     }
+    },
+    {
+     "facility": "Vanderbilt University Medical Center /ID# 212353",
+     "city": "Nashville",
+     "state": "Tennessee",
+     "zip": "37232",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.16589,
+      "lon": -86.78444
+     }
+    },
+    {
+     "facility": "University of Utah /ID# 212350",
+     "city": "Salt Lake City",
+     "state": "Utah",
+     "zip": "84112-5500",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.76078,
+      "lon": -111.89105
+     }
+    },
+    {
+     "facility": "Uza /Id# 213412",
+     "city": "Edegem",
+     "state": "Antwerpen",
+     "zip": "2650",
+     "country": "Belgium",
+     "geoPoint": {
+      "lat": 51.15662,
+      "lon": 4.44504
+     }
+    },
+    {
+     "facility": "Cliniques Universitaires de Bruxelles Hopital Erasme /ID# 213413",
+     "city": "Brussels",
+     "state": "Brussels Capital",
+     "zip": "1070",
+     "country": "Belgium",
+     "geoPoint": {
+      "lat": 50.85045,
+      "lon": 4.34878
+     }
+    },
+    {
+     "facility": "UZ Brussel /ID# 212812",
+     "city": "Jette",
+     "state": "Brussels Capital",
+     "zip": "1090",
+     "country": "Belgium",
+     "geoPoint": {
+      "lat": 50.87309,
+      "lon": 4.33419
+     }
+    },
+    {
+     "facility": "UZ Gent /ID# 213411",
+     "city": "Ghent",
+     "state": "Oost-Vlaanderen",
+     "zip": "9000",
+     "country": "Belgium",
+     "geoPoint": {
+      "lat": 51.05,
+      "lon": 3.71667
+     }
+    },
+    {
+     "facility": "Universitair Ziekenhuis Leuven /ID# 213050",
+     "city": "Leuven",
+     "state": "Vlaams-Brabant",
+     "zip": "3000",
+     "country": "Belgium",
+     "geoPoint": {
+      "lat": 50.87959,
+      "lon": 4.70093
+     }
+    },
+    {
+     "facility": "University of Calgary /ID# 212555",
+     "city": "Calgary",
+     "state": "Alberta",
+     "zip": "T2N 4Z6",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 51.05011,
+      "lon": -114.08529
+     }
+    },
+    {
+     "facility": "St. Paul's Hospital /ID# 212554",
+     "city": "Vancouver",
+     "state": "British Columbia",
+     "zip": "V6Z 1Y6",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 49.24966,
+      "lon": -123.11934
+     }
+    },
+    {
+     "facility": "QEII - Health Sciences Centre /ID# 212656",
+     "city": "Halifax",
+     "state": "Nova Scotia",
+     "zip": "B3H 2Y9",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 44.64269,
+      "lon": -63.57688
+     }
+    },
+    {
+     "facility": "Unity Health Toronto - St. Michael's Hospital /ID# 212552",
+     "city": "Toronto",
+     "state": "Ontario",
+     "zip": "M5B 1W8",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 43.65333,
+      "lon": -79.38389
+     }
+    },
+    {
+     "facility": "CHUM - Centre hospitalier de l'Universite de Montr\u00e9al /ID# 227815",
+     "city": "Montreal",
+     "state": "Quebec",
+     "zip": "H2X 3E4",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 45.50884,
+      "lon": -73.58781
+     }
+    },
+    {
+     "facility": "McGill University Health Center Research Institute /ID# 212553",
+     "city": "Montreal",
+     "state": "Quebec",
+     "zip": "H4A 3J1",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 45.50884,
+      "lon": -73.58781
+     }
+    },
+    {
+     "facility": "Institut universitaire de cardiologie et de pneumologie de Qu\u00e9bec - Universit\u00e9 L /ID# 212655",
+     "city": "Qu\u00e9bec",
+     "state": "Quebec",
+     "zip": "G1V 4G5",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 46.81228,
+      "lon": -71.21454
+     }
+    },
+    {
+     "facility": "Fakultni Nemocnice Brno /ID# 213437",
+     "city": "Brno",
+     "zip": "625 00",
+     "country": "Czechia",
+     "geoPoint": {
+      "lat": 49.19522,
+      "lon": 16.60796
+     }
+    },
+    {
+     "facility": "Fakultni Nemocnice v Motole /ID# 212966",
+     "city": "Prague",
+     "zip": "150 06",
+     "country": "Czechia",
+     "geoPoint": {
+      "lat": 50.08804,
+      "lon": 14.42076
+     }
+    },
+    {
+     "facility": "Chu de Nice-Hopital L'Archet Ii /Id# 212862",
+     "city": "Nice",
+     "state": "Alpes-Maritimes",
+     "zip": "06200",
+     "country": "France",
+     "geoPoint": {
+      "lat": 43.70313,
+      "lon": 7.26608
+     }
+    },
+    {
+     "facility": "HCL - Hopital Lyon Sud /ID# 212899",
+     "city": "Pierre-B\u00e9nite",
+     "state": "Auvergne-Rh\u00f4ne-Alpes",
+     "zip": "69495",
+     "country": "France",
+     "geoPoint": {
+      "lat": 45.70359,
+      "lon": 4.82424
+     }
+    },
+    {
+     "facility": "CHU Bordeaux - Hopital Haut Leveque /ID# 212898",
+     "city": "Pessac",
+     "state": "Gironde",
+     "zip": "33604",
+     "country": "France",
+     "geoPoint": {
+      "lat": 44.80565,
+      "lon": -0.6324
+     }
+    },
+    {
+     "facility": "CHU Montpellier - H\u00f4pital Saint Eloi /ID# 212856",
+     "city": "Montpellier",
+     "state": "Herault",
+     "zip": "34295",
+     "country": "France",
+     "geoPoint": {
+      "lat": 43.61093,
+      "lon": 3.87635
+     }
+    },
+    {
+     "facility": "AP-HP - Hopital Cochin /ID# 212864",
+     "city": "Paris",
+     "zip": "75014",
+     "country": "France",
+     "geoPoint": {
+      "lat": 48.85341,
+      "lon": 2.3488
+     }
+    },
+    {
+     "facility": "CHU de Reims - H\u00f4pital Maison Blanche /ID# 212910",
+     "city": "Reims",
+     "zip": "51092",
+     "country": "France",
+     "geoPoint": {
+      "lat": 49.26526,
+      "lon": 4.02853
+     }
+    },
+    {
+     "facility": "Fondation ILDYS /ID# 212857",
+     "city": "Roscoff",
+     "zip": "29684",
+     "country": "France",
+     "geoPoint": {
+      "lat": 48.72381,
+      "lon": -3.98709
+     }
+    },
+    {
+     "facility": "CHU Nantes - Hopital Laennec /ID# 212897",
+     "city": "Saint-Herblain",
+     "zip": "44800",
+     "country": "France",
+     "geoPoint": {
+      "lat": 47.21154,
+      "lon": -1.651
+     }
+    },
+    {
+     "facility": "Orszagos Koranyi Pulmonologiai Intezet /ID# 213494",
+     "city": "Budapest",
+     "zip": "1121",
+     "country": "Hungary",
+     "geoPoint": {
+      "lat": 47.49835,
+      "lon": 19.04045
+     }
+    },
+    {
+     "facility": "HagaZiekenhuis /ID# 212926",
+     "city": "The Hague",
+     "zip": "2545 AA",
+     "country": "Netherlands",
+     "geoPoint": {
+      "lat": 52.07667,
+      "lon": 4.29861
+     }
+    },
+    {
+     "facility": "Universitair Medisch Centrum Utrecht /ID# 212935",
+     "city": "Utrecht",
+     "zip": "3584 CX",
+     "country": "Netherlands",
+     "geoPoint": {
+      "lat": 52.09083,
+      "lon": 5.12222
+     }
+    },
+    {
+     "facility": "Greenlane Clinical Centre /ID# 221103",
+     "city": "Epsom",
+     "state": "Auckland",
+     "zip": "1051",
+     "country": "New Zealand",
+     "geoPoint": {
+      "lat": -36.88745,
+      "lon": 174.77059
+     }
+    },
+    {
+     "facility": "Christchurch Hospital /ID# 221105",
+     "city": "Christchurch",
+     "state": "Canterbury",
+     "zip": "8011",
+     "country": "New Zealand",
+     "geoPoint": {
+      "lat": -43.53333,
+      "lon": 172.63333
+     }
+    },
+    {
+     "facility": "Dunedin Hospital /ID# 221104",
+     "city": "Otago",
+     "state": "Otago",
+     "zip": "9016",
+     "country": "New Zealand"
+    },
+    {
+     "facility": "Waikato Hospital /ID# 221102",
+     "city": "Hamilton",
+     "state": "Waikato Region",
+     "zip": "3240",
+     "country": "New Zealand",
+     "geoPoint": {
+      "lat": -37.78333,
+      "lon": 175.28333
+     }
+    },
+    {
+     "facility": "Szpital Dzieciecy Polanki /ID# 221330",
+     "city": "Gdansk",
+     "state": "Pomeranian Voivodeship",
+     "zip": "80-308",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 54.35227,
+      "lon": 18.64912
+     }
+    },
+    {
+     "facility": "Institut za zdravstvenu zastitu majke i deteta Srbije Dr Vukan Cupic /ID# 212820",
+     "city": "Belgrade",
+     "state": "Beograd",
+     "zip": "11000",
+     "country": "Serbia",
+     "geoPoint": {
+      "lat": 44.80401,
+      "lon": 20.46513
+     }
+    },
+    {
+     "facility": "Univerzitna nemocnica Bratislava Nemocnica Ruzinov /ID# 213146",
+     "city": "Bratislava",
+     "zip": "821 01",
+     "country": "Slovakia",
+     "geoPoint": {
+      "lat": 48.14816,
+      "lon": 17.10674
+     }
+    },
+    {
+     "facility": "Univerzitna nemocnica Bratislava Nemocnica Ruzinov /ID# 213596",
+     "city": "Bratislava",
+     "zip": "821 06",
+     "country": "Slovakia",
+     "geoPoint": {
+      "lat": 48.14816,
+      "lon": 17.10674
+     }
+    },
+    {
+     "facility": "Barts Health NHS Trust /ID# 213016",
+     "city": "London",
+     "state": "London, City of",
+     "zip": "E1 2ES",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.50853,
+      "lon": -0.12574
+     }
+    },
+    {
+     "facility": "Nottingham University Hospitals NHS Trust /ID# 212531",
+     "city": "Nottingham",
+     "state": "Nottinghamshire",
+     "zip": "NG5 1PB",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 52.9536,
+      "lon": -1.15047
+     }
+    },
+    {
+     "facility": "Cardiff & Vale University Health Board /ID# 212504",
+     "city": "Cardiff",
+     "state": "Wales",
+     "zip": "CF14 4XN",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.48,
+      "lon": -3.18
+     }
+    },
+    {
+     "facility": "Royal Papworth Hospital NHS Foundation Trust /ID# 212507",
+     "city": "Cambridge",
+     "zip": "CB2 0AY",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 52.2,
+      "lon": 0.11667
+     }
+    },
+    {
+     "facility": "Leeds Teaching Hospitals NHS Trust /ID# 212491",
+     "city": "Leeds",
+     "zip": "LS9 7TF",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 53.79648,
+      "lon": -1.54785
+     }
+    },
+    {
+     "facility": "Liverpool Heart and Chest Hospital NHS Foundation Trust /ID# 212291",
+     "city": "Liverpool",
+     "zip": "L14 3PE",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 53.41058,
+      "lon": -2.97794
+     }
+    },
+    {
+     "facility": "Royal Brompton and Harefield Hospitals /ID# 212490",
+     "city": "London",
+     "zip": "SW3 6NP",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.50853,
+      "lon": -0.12574
+     }
+    },
+    {
+     "facility": "The Newcastle Upon Tyne Hospitals NHS Foundation Trust /ID# 212665",
+     "city": "Newcastle upon Tyne",
+     "zip": "NE7 7DN",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 54.97328,
+      "lon": -1.61396
+     }
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "YES",
+   "description": "AbbVie is committed to responsible data sharing regarding the clinical trials we sponsor. This includes access to anonymized, individual and trial-level data (analysis data sets), as well as other information (e.g., protocols, analyses plans, clinical study reports), as long as the trials are not part of an ongoing or planned regulatory submission. This includes requests for clinical trial data for unlicensed products and indications.",
+   "infoTypes": [
+    "STUDY_PROTOCOL",
+    "SAP",
+    "CSR"
+   ],
+   "timeFrame": "For details on when studies are available for sharing visit https://vivli.org/ourmember/abbvie/",
+   "accessCriteria": "Access to this clinical trial data can be requested by any qualified researchers who engage in rigorous independent scientific research, and will be provided following review and approval of a research proposal and statistical analysis plan and execution of a data sharing statement. Data requests can be submitted at any time after approval in the US and/or EU and a primary manuscript is accepted for publication. For more information on the process, or to submit a request, visit the following link https://www.abbvieclinicaltrials.com/hcp/data-sharing/",
+   "url": "https://vivli.org/ourmember/abbvie/"
+  }
+ },
+ "resultsSection": {
+  "participantFlowModule": {
+   "preAssignmentDetails": "Participants with Cystic Fibrosis (CF) who are homozygous for the F508del mutation were enrolled in this 2-part study to receive ABBV-3067 alone and in combination with ABBV-2222 for 28 days. In Part 1 participants received 2 different doses of ABBV-3067 as a single agent, and 5 different doses of ABBV-2222 as dual-combination therapy with ABBV-3067 at a fixed dose. Part 2 of the study was not conducted as it was deemed not enrollable by the time Part 1 was completed.",
+   "groups": [
+    {
+     "id": "FG000",
+     "title": "ABBV-3067 50 mg + Placebo for ABBV-2222",
+     "description": "Participants received ABBV-3067 50 mg tablet orally once daily (QD) plus placebo matching ABBV-2222 capsule, orally QD for 28 days."
+    },
+    {
+     "id": "FG001",
+     "title": "ABBV-3067 150 mg + Placebo for ABBV-2222",
+     "description": "Participants received ABBV-3067 150 mg tablet orally QD plus placebo matching ABBV-2222 capsule, orally QD for 28 days."
+    },
+    {
+     "id": "FG002",
+     "title": "ABBV-3067 150 mg + ABBV-2222 10 mg",
+     "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 10 mg capsule orally QD for 28 days."
+    },
+    {
+     "id": "FG003",
+     "title": "ABBV-3067 150 mg + ABBV-2222 30 mg",
+     "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 30 mg capsule orally QD for 28 days."
+    },
+    {
+     "id": "FG004",
+     "title": "ABBV-3067 150 mg + ABBV-2222 100 mg",
+     "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 100 mg capsule orally QD for 28 days."
+    },
+    {
+     "id": "FG005",
+     "title": "ABBV-3067 150 mg + ABBV-2222 200 mg",
+     "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 200 mg capsule, orally QD for 28 days."
+    },
+    {
+     "id": "FG006",
+     "title": "ABBV-3067 150 mg + ABBV-2222 300 mg",
+     "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 300 mg capsule, orally QD for 28 days."
+    },
+    {
+     "id": "FG007",
+     "title": "Placebo for ABBV-3067 + Placebo for ABBV-2222",
+     "description": "Participants received placebo matching ABBV-3067 tablet orally QD plus placebo matching ABBV-2222 capsule, orally QD for 28 days."
+    }
+   ],
+   "periods": [
+    {
+     "title": "Overall Study",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "6"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "7"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "5"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "12"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "11"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "12"
+        },
+        {
+         "groupId": "FG006",
+         "numSubjects": "14"
+        },
+        {
+         "groupId": "FG007",
+         "numSubjects": "11"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "6"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "7"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "4"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "12"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "11"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "12"
+        },
+        {
+         "groupId": "FG006",
+         "numSubjects": "13"
+        },
+        {
+         "groupId": "FG007",
+         "numSubjects": "10"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG006",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG007",
+         "numSubjects": "1"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Never Received Study Drug",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG006",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG007",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Reason Not Specified",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG006",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG007",
+         "numSubjects": "1"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "baselineCharacteristicsModule": {
+   "populationDescription": "Full Analysis Set (FAS) includes all randomized participants who received at least 1 dose of study drug.",
+   "groups": [
+    {
+     "id": "BG000",
+     "title": "ABBV-3067 50 mg + Placebo for ABBV-2222",
+     "description": "Participants received ABBV-3067 50 mg tablet orally QD plus placebo matching ABBV-2222 capsule, orally QD for 28 days."
+    },
+    {
+     "id": "BG001",
+     "title": "ABBV-3067 150 mg + Placebo for ABBV-2222",
+     "description": "Participants received ABBV-3067 150 mg tablet orally QD plus placebo matching ABBV-2222 capsule, orally QD for 28 days."
+    },
+    {
+     "id": "BG002",
+     "title": "ABBV-3067 150 mg + ABBV-2222 10 mg",
+     "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 10 mg capsule orally QD for 28 days."
+    },
+    {
+     "id": "BG003",
+     "title": "ABBV-3067 150 mg + ABBV-2222 30 mg",
+     "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 30 mg capsule orally QD for 28 days."
+    },
+    {
+     "id": "BG004",
+     "title": "ABBV-3067 150 mg + ABBV-2222 100 mg",
+     "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 100 mg capsule orally QD for 28 days."
+    },
+    {
+     "id": "BG005",
+     "title": "ABBV-3067 150 mg + ABBV-2222 200 mg",
+     "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 200 mg capsule, orally QD for 28 days."
+    },
+    {
+     "id": "BG006",
+     "title": "ABBV-3067 150 mg + ABBV-2222 300 mg",
+     "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 300 mg capsule, orally QD for 28 days."
+    },
+    {
+     "id": "BG007",
+     "title": "Placebo for ABBV-3067 + Placebo for ABBV-2222",
+     "description": "Participants received placebo matching ABBV-3067 tablet orally QD plus placebo matching ABBV-2222 capsule, orally QD for 28 days."
+    },
+    {
+     "id": "BG008",
+     "title": "Total",
+     "description": "Total of all reporting groups"
+    }
+   ],
+   "denoms": [
+    {
+     "units": "Participants",
+     "counts": [
+      {
+       "groupId": "BG000",
+       "value": "6"
+      },
+      {
+       "groupId": "BG001",
+       "value": "7"
+      },
+      {
+       "groupId": "BG002",
+       "value": "5"
+      },
+      {
+       "groupId": "BG003",
+       "value": "12"
+      },
+      {
+       "groupId": "BG004",
+       "value": "11"
+      },
+      {
+       "groupId": "BG005",
+       "value": "12"
+      },
+      {
+       "groupId": "BG006",
+       "value": "14"
+      },
+      {
+       "groupId": "BG007",
+       "value": "11"
+      },
+      {
+       "groupId": "BG008",
+       "value": "78"
+      }
+     ]
+    }
+   ],
+   "measures": [
+    {
+     "title": "Age, Continuous",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "years",
+     "classes": [
+      {
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "6"
+          },
+          {
+           "groupId": "BG001",
+           "value": "7"
+          },
+          {
+           "groupId": "BG002",
+           "value": "5"
+          },
+          {
+           "groupId": "BG003",
+           "value": "12"
+          },
+          {
+           "groupId": "BG004",
+           "value": "11"
+          },
+          {
+           "groupId": "BG005",
+           "value": "12"
+          },
+          {
+           "groupId": "BG006",
+           "value": "14"
+          },
+          {
+           "groupId": "BG007",
+           "value": "11"
+          },
+          {
+           "groupId": "BG008",
+           "value": "78"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "26.5",
+           "spread": "4.46"
+          },
+          {
+           "groupId": "BG001",
+           "value": "31.6",
+           "spread": "7.39"
+          },
+          {
+           "groupId": "BG002",
+           "value": "36.4",
+           "spread": "15.50"
+          },
+          {
+           "groupId": "BG003",
+           "value": "33.8",
+           "spread": "12.67"
+          },
+          {
+           "groupId": "BG004",
+           "value": "32.5",
+           "spread": "12.53"
+          },
+          {
+           "groupId": "BG005",
+           "value": "32.5",
+           "spread": "13.13"
+          },
+          {
+           "groupId": "BG006",
+           "value": "31.9",
+           "spread": "9.00"
+          },
+          {
+           "groupId": "BG007",
+           "value": "26.8",
+           "spread": "6.68"
+          },
+          {
+           "groupId": "BG008",
+           "value": "31.5",
+           "spread": "10.64"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Sex: Female, Male",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "6"
+          },
+          {
+           "groupId": "BG001",
+           "value": "7"
+          },
+          {
+           "groupId": "BG002",
+           "value": "5"
+          },
+          {
+           "groupId": "BG003",
+           "value": "12"
+          },
+          {
+           "groupId": "BG004",
+           "value": "11"
+          },
+          {
+           "groupId": "BG005",
+           "value": "12"
+          },
+          {
+           "groupId": "BG006",
+           "value": "14"
+          },
+          {
+           "groupId": "BG007",
+           "value": "11"
+          },
+          {
+           "groupId": "BG008",
+           "value": "78"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "title": "Female",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "5"
+          },
+          {
+           "groupId": "BG001",
+           "value": "3"
+          },
+          {
+           "groupId": "BG002",
+           "value": "2"
+          },
+          {
+           "groupId": "BG003",
+           "value": "6"
+          },
+          {
+           "groupId": "BG004",
+           "value": "5"
+          },
+          {
+           "groupId": "BG005",
+           "value": "2"
+          },
+          {
+           "groupId": "BG006",
+           "value": "3"
+          },
+          {
+           "groupId": "BG007",
+           "value": "4"
+          },
+          {
+           "groupId": "BG008",
+           "value": "30"
+          }
+         ]
+        },
+        {
+         "title": "Male",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "4"
+          },
+          {
+           "groupId": "BG002",
+           "value": "3"
+          },
+          {
+           "groupId": "BG003",
+           "value": "6"
+          },
+          {
+           "groupId": "BG004",
+           "value": "6"
+          },
+          {
+           "groupId": "BG005",
+           "value": "10"
+          },
+          {
+           "groupId": "BG006",
+           "value": "11"
+          },
+          {
+           "groupId": "BG007",
+           "value": "7"
+          },
+          {
+           "groupId": "BG008",
+           "value": "48"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ethnicity (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "6"
+          },
+          {
+           "groupId": "BG001",
+           "value": "7"
+          },
+          {
+           "groupId": "BG002",
+           "value": "5"
+          },
+          {
+           "groupId": "BG003",
+           "value": "12"
+          },
+          {
+           "groupId": "BG004",
+           "value": "11"
+          },
+          {
+           "groupId": "BG005",
+           "value": "12"
+          },
+          {
+           "groupId": "BG006",
+           "value": "14"
+          },
+          {
+           "groupId": "BG007",
+           "value": "11"
+          },
+          {
+           "groupId": "BG008",
+           "value": "78"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "title": "Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          },
+          {
+           "groupId": "BG004",
+           "value": "0"
+          },
+          {
+           "groupId": "BG005",
+           "value": "0"
+          },
+          {
+           "groupId": "BG006",
+           "value": "0"
+          },
+          {
+           "groupId": "BG007",
+           "value": "0"
+          },
+          {
+           "groupId": "BG008",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Not Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "6"
+          },
+          {
+           "groupId": "BG001",
+           "value": "7"
+          },
+          {
+           "groupId": "BG002",
+           "value": "5"
+          },
+          {
+           "groupId": "BG003",
+           "value": "12"
+          },
+          {
+           "groupId": "BG004",
+           "value": "11"
+          },
+          {
+           "groupId": "BG005",
+           "value": "12"
+          },
+          {
+           "groupId": "BG006",
+           "value": "14"
+          },
+          {
+           "groupId": "BG007",
+           "value": "11"
+          },
+          {
+           "groupId": "BG008",
+           "value": "78"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          },
+          {
+           "groupId": "BG004",
+           "value": "0"
+          },
+          {
+           "groupId": "BG005",
+           "value": "0"
+          },
+          {
+           "groupId": "BG006",
+           "value": "0"
+          },
+          {
+           "groupId": "BG007",
+           "value": "0"
+          },
+          {
+           "groupId": "BG008",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Race (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "6"
+          },
+          {
+           "groupId": "BG001",
+           "value": "7"
+          },
+          {
+           "groupId": "BG002",
+           "value": "5"
+          },
+          {
+           "groupId": "BG003",
+           "value": "12"
+          },
+          {
+           "groupId": "BG004",
+           "value": "11"
+          },
+          {
+           "groupId": "BG005",
+           "value": "12"
+          },
+          {
+           "groupId": "BG006",
+           "value": "14"
+          },
+          {
+           "groupId": "BG007",
+           "value": "11"
+          },
+          {
+           "groupId": "BG008",
+           "value": "78"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "title": "American Indian or Alaska Native",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          },
+          {
+           "groupId": "BG004",
+           "value": "0"
+          },
+          {
+           "groupId": "BG005",
+           "value": "0"
+          },
+          {
+           "groupId": "BG006",
+           "value": "0"
+          },
+          {
+           "groupId": "BG007",
+           "value": "0"
+          },
+          {
+           "groupId": "BG008",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Asian",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          },
+          {
+           "groupId": "BG004",
+           "value": "0"
+          },
+          {
+           "groupId": "BG005",
+           "value": "0"
+          },
+          {
+           "groupId": "BG006",
+           "value": "0"
+          },
+          {
+           "groupId": "BG007",
+           "value": "0"
+          },
+          {
+           "groupId": "BG008",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Native Hawaiian or Other Pacific Islander",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          },
+          {
+           "groupId": "BG004",
+           "value": "0"
+          },
+          {
+           "groupId": "BG005",
+           "value": "0"
+          },
+          {
+           "groupId": "BG006",
+           "value": "0"
+          },
+          {
+           "groupId": "BG007",
+           "value": "0"
+          },
+          {
+           "groupId": "BG008",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Black or African American",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          },
+          {
+           "groupId": "BG004",
+           "value": "0"
+          },
+          {
+           "groupId": "BG005",
+           "value": "0"
+          },
+          {
+           "groupId": "BG006",
+           "value": "0"
+          },
+          {
+           "groupId": "BG007",
+           "value": "0"
+          },
+          {
+           "groupId": "BG008",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "White",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "6"
+          },
+          {
+           "groupId": "BG001",
+           "value": "7"
+          },
+          {
+           "groupId": "BG002",
+           "value": "5"
+          },
+          {
+           "groupId": "BG003",
+           "value": "12"
+          },
+          {
+           "groupId": "BG004",
+           "value": "11"
+          },
+          {
+           "groupId": "BG005",
+           "value": "12"
+          },
+          {
+           "groupId": "BG006",
+           "value": "14"
+          },
+          {
+           "groupId": "BG007",
+           "value": "11"
+          },
+          {
+           "groupId": "BG008",
+           "value": "78"
+          }
+         ]
+        },
+        {
+         "title": "More than one race",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          },
+          {
+           "groupId": "BG004",
+           "value": "0"
+          },
+          {
+           "groupId": "BG005",
+           "value": "0"
+          },
+          {
+           "groupId": "BG006",
+           "value": "0"
+          },
+          {
+           "groupId": "BG007",
+           "value": "0"
+          },
+          {
+           "groupId": "BG008",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          },
+          {
+           "groupId": "BG004",
+           "value": "0"
+          },
+          {
+           "groupId": "BG005",
+           "value": "0"
+          },
+          {
+           "groupId": "BG006",
+           "value": "0"
+          },
+          {
+           "groupId": "BG007",
+           "value": "0"
+          },
+          {
+           "groupId": "BG008",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Percent Predicted Forced Expiratory Volume in 1 Second (ppFEV1 ) at Baseline",
+     "description": "FEV1 is the volume of air that can forcibly be blown out in one second, after full inspiration.",
+     "populationDescription": "Number analyzed are the number of participants with data available for analysis for ppFEV1 at baseline",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "percent predicted FEV1 (%)",
+     "classes": [
+      {
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "6"
+          },
+          {
+           "groupId": "BG001",
+           "value": "7"
+          },
+          {
+           "groupId": "BG002",
+           "value": "4"
+          },
+          {
+           "groupId": "BG003",
+           "value": "12"
+          },
+          {
+           "groupId": "BG004",
+           "value": "11"
+          },
+          {
+           "groupId": "BG005",
+           "value": "12"
+          },
+          {
+           "groupId": "BG006",
+           "value": "13"
+          },
+          {
+           "groupId": "BG007",
+           "value": "11"
+          },
+          {
+           "groupId": "BG008",
+           "value": "76"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "67.0",
+           "spread": "15.89"
+          },
+          {
+           "groupId": "BG001",
+           "value": "68.6",
+           "spread": "11.16"
+          },
+          {
+           "groupId": "BG002",
+           "value": "65.8",
+           "spread": "18.96"
+          },
+          {
+           "groupId": "BG003",
+           "value": "64.6",
+           "spread": "16.84"
+          },
+          {
+           "groupId": "BG004",
+           "value": "68.1",
+           "spread": "14.48"
+          },
+          {
+           "groupId": "BG005",
+           "value": "62.0",
+           "spread": "15.18"
+          },
+          {
+           "groupId": "BG006",
+           "value": "67.6",
+           "spread": "17.83"
+          },
+          {
+           "groupId": "BG007",
+           "value": "67.8",
+           "spread": "13.19"
+          },
+          {
+           "groupId": "BG008",
+           "value": "66.3",
+           "spread": "14.96"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Absolute Change From Baseline Through Day 29 in Percent Predicted Forced Expiratory Volume in 1 Second (ppFEV1)",
+     "description": "FEV1 is the volume of air that can forcibly be blown out in one second, after full inspiration and is used as a measure of lung function. Mixed-effect model with repeated measures (MMRM) was used for the analyses.",
+     "populationDescription": "FAS included all randomized participants who received at least 1 dose of study drug. Overall number of participants are the number of participants with data available for analyses.",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percent predicted FEV1 (%)",
+     "timeFrame": "Day 1 (Baseline) through Day 29",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "ABBV-3067 50 mg + Placebo for ABBV-2222",
+       "description": "Participants received ABBV-3067 50 mg tablet orally QD plus placebo matching ABBV-2222 capsule, orally QD for 28 days."
+      },
+      {
+       "id": "OG001",
+       "title": "ABBV-3067 150 mg + Placebo for ABBV-2222",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus placebo matching ABBV-2222 capsule, orally QD for 28 days."
+      },
+      {
+       "id": "OG002",
+       "title": "ABBV-3067 150 mg + ABBV-2222 10 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 10 mg capsule orally QD for 28 days."
+      },
+      {
+       "id": "OG003",
+       "title": "ABBV-3067 150 mg + ABBV-2222 30 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 30 mg capsule orally QD for 28 days."
+      },
+      {
+       "id": "OG004",
+       "title": "ABBV-3067 150 mg + ABBV-2222 100 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 100 mg capsule orally QD for 28 days."
+      },
+      {
+       "id": "OG005",
+       "title": "ABBV-3067 150 mg + ABBV-2222 200 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 200 mg capsule, orally QD for 28 days."
+      },
+      {
+       "id": "OG006",
+       "title": "ABBV-3067 150 mg + ABBV-2222 300 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 300 mg capsule, orally QD for 28 days."
+      },
+      {
+       "id": "OG007",
+       "title": "Placebo for ABBV-3067 + Placebo for ABBV-2222",
+       "description": "Participants received placebo matching ABBV-3067 tablet orally QD plus placebo matching ABBV-2222 capsule, orally QD for 28 days."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "5"
+        },
+        {
+         "groupId": "OG001",
+         "value": "5"
+        },
+        {
+         "groupId": "OG002",
+         "value": "2"
+        },
+        {
+         "groupId": "OG003",
+         "value": "5"
+        },
+        {
+         "groupId": "OG004",
+         "value": "10"
+        },
+        {
+         "groupId": "OG005",
+         "value": "11"
+        },
+        {
+         "groupId": "OG006",
+         "value": "11"
+        },
+        {
+         "groupId": "OG007",
+         "value": "9"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.3",
+           "lowerLimit": "-4.38",
+           "upperLimit": "4.98"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-2.2",
+           "lowerLimit": "-7.03",
+           "upperLimit": "2.66"
+          },
+          {
+           "groupId": "OG002",
+           "value": "2.0",
+           "lowerLimit": "-5.07",
+           "upperLimit": "9.07"
+          },
+          {
+           "groupId": "OG003",
+           "value": "4.5",
+           "lowerLimit": "-0.16",
+           "upperLimit": "9.08"
+          },
+          {
+           "groupId": "OG004",
+           "value": "0.3",
+           "lowerLimit": "-3.13",
+           "upperLimit": "3.68"
+          },
+          {
+           "groupId": "OG005",
+           "value": "4.0",
+           "lowerLimit": "0.79",
+           "upperLimit": "7.28"
+          },
+          {
+           "groupId": "OG006",
+           "value": "2.4",
+           "lowerLimit": "-0.85",
+           "upperLimit": "5.74"
+          },
+          {
+           "groupId": "OG007",
+           "value": "-2.2",
+           "lowerLimit": "-5.83",
+           "upperLimit": "1.43"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Absolute Change From Baseline Through Day 29 in Sweat Chloride (SwCl)",
+     "description": "Sweat collection was performed to evaluate sweat chloride concentration. SwCl is a biomarker of cystic fibrosis transmembrane conductance regulator (CFTR) activity. Persons with CF have higher levels of chloride in their sweat. MMRM was used for the analysis.",
+     "populationDescription": "FAS included all randomized participants who received at least 1 dose of study drug. Overall number of participants are the number of participants with data available for analyses.",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "millimole per liter (mmol/L)",
+     "timeFrame": "Day 1 (Baseline) through Day 29",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "ABBV-3067 50 mg + Placebo for ABBV-2222",
+       "description": "Participants received ABBV-3067 50 mg tablet orally once daily (QD) plus placebo matching ABBV-2222 capsule, orally QD for 28 days."
+      },
+      {
+       "id": "OG001",
+       "title": "ABBV-3067 150 mg + Placebo for ABBV-2222",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus placebo matching ABBV-2222 capsule, orally QD for 28 days."
+      },
+      {
+       "id": "OG002",
+       "title": "ABBV-3067 150 mg + ABBV-2222 10 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 10 mg capsule orally QD for 28 days."
+      },
+      {
+       "id": "OG003",
+       "title": "ABBV-3067 150 mg + ABBV-2222 30 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 30 mg capsule orally QD for 28 days."
+      },
+      {
+       "id": "OG004",
+       "title": "ABBV-3067 150 mg + ABBV-2222 100 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 100 mg capsule orally QD for 28 days."
+      },
+      {
+       "id": "OG005",
+       "title": "ABBV-3067 150 mg + ABBV-2222 200 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 200 mg capsule, orally QD for 28 days."
+      },
+      {
+       "id": "OG006",
+       "title": "ABBV-3067 150 mg + ABBV-2222 300 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 300 mg capsule, orally QD for 28 days."
+      },
+      {
+       "id": "OG007",
+       "title": "Placebo for ABBV-3067 + Placebo for ABBV-2222",
+       "description": "Participants received placebo matching ABBV-3067 tablet orally QD plus placebo matching ABBV-2222 capsule, orally QD for 28 days."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "5"
+        },
+        {
+         "groupId": "OG001",
+         "value": "7"
+        },
+        {
+         "groupId": "OG002",
+         "value": "3"
+        },
+        {
+         "groupId": "OG003",
+         "value": "11"
+        },
+        {
+         "groupId": "OG004",
+         "value": "10"
+        },
+        {
+         "groupId": "OG005",
+         "value": "12"
+        },
+        {
+         "groupId": "OG006",
+         "value": "13"
+        },
+        {
+         "groupId": "OG007",
+         "value": "9"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-4.5",
+           "lowerLimit": "-15.78",
+           "upperLimit": "6.81"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-8.9",
+           "lowerLimit": "-18.64",
+           "upperLimit": "0.78"
+          },
+          {
+           "groupId": "OG002",
+           "value": "-2.3",
+           "lowerLimit": "-16.76",
+           "upperLimit": "12.25"
+          },
+          {
+           "groupId": "OG003",
+           "value": "-15.7",
+           "lowerLimit": "-23.37",
+           "upperLimit": "-7.98"
+          },
+          {
+           "groupId": "OG004",
+           "value": "-12.3",
+           "lowerLimit": "-20.34",
+           "upperLimit": "-4.26"
+          },
+          {
+           "groupId": "OG005",
+           "value": "-18.6",
+           "lowerLimit": "-25.98",
+           "upperLimit": "-11.16"
+          },
+          {
+           "groupId": "OG006",
+           "value": "-19.9",
+           "lowerLimit": "-27.17",
+           "upperLimit": "-12.64"
+          },
+          {
+           "groupId": "OG007",
+           "value": "-2.1",
+           "lowerLimit": "-10.63",
+           "upperLimit": "6.36"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Absolute Change From Baseline Through Day 29 in Forced Vital Capacity (FVC)",
+     "description": "FVC is the total amount of air exhaled during forced expiratory volume (FEV) test and is a lung function test that is measured during spirometry. MMRM was used for the analyses.",
+     "populationDescription": "FAS included all randomized participants who received at least 1 dose of study drug. Overall number of participants are the number of participants with data available for analyses.",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "liter (L)",
+     "timeFrame": "Day 1 (Baseline) through Day 29",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "ABBV-3067 50 mg + Placebo for ABBV-2222",
+       "description": "Participants received ABBV-3067 50 mg tablet orally QD plus placebo matching ABBV-2222 capsule, orally QD for 28 days."
+      },
+      {
+       "id": "OG001",
+       "title": "ABBV-3067 150 mg + Placebo for ABBV-2222",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus placebo matching ABBV-2222 capsule, orally QD for 28 days."
+      },
+      {
+       "id": "OG002",
+       "title": "ABBV-3067 150 mg + ABBV-2222 10 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 10 mg capsule orally QD for 28 days."
+      },
+      {
+       "id": "OG003",
+       "title": "ABBV-3067 150 mg + ABBV-2222 30 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 30 mg capsule orally QD for 28 days."
+      },
+      {
+       "id": "OG004",
+       "title": "ABBV-3067 150 mg + ABBV-2222 100 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 100 mg capsule orally QD for 28 days."
+      },
+      {
+       "id": "OG005",
+       "title": "ABBV-3067 150 mg + ABBV-2222 200 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 200 mg capsule, orally QD for 28 days."
+      },
+      {
+       "id": "OG006",
+       "title": "ABBV-3067 150 mg + ABBV-2222 300 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 300 mg capsule, orally QD for 28 days."
+      },
+      {
+       "id": "OG007",
+       "title": "Placebo for ABBV-3067 + Placebo for ABBV-2222",
+       "description": "Participants received placebo matching ABBV-3067 tablet orally QD plus placebo matching ABBV-2222 capsule, orally QD for 28 days."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "5"
+        },
+        {
+         "groupId": "OG001",
+         "value": "5"
+        },
+        {
+         "groupId": "OG002",
+         "value": "2"
+        },
+        {
+         "groupId": "OG003",
+         "value": "5"
+        },
+        {
+         "groupId": "OG004",
+         "value": "10"
+        },
+        {
+         "groupId": "OG005",
+         "value": "11"
+        },
+        {
+         "groupId": "OG006",
+         "value": "11"
+        },
+        {
+         "groupId": "OG007",
+         "value": "9"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.0",
+           "lowerLimit": "-0.22",
+           "upperLimit": "0.23"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-0.0",
+           "lowerLimit": "-0.24",
+           "upperLimit": "0.20"
+          },
+          {
+           "groupId": "OG002",
+           "value": "0.0",
+           "lowerLimit": "-0.28",
+           "upperLimit": "0.35"
+          },
+          {
+           "groupId": "OG003",
+           "value": "0.1",
+           "lowerLimit": "-0.16",
+           "upperLimit": "0.28"
+          },
+          {
+           "groupId": "OG004",
+           "value": "0.1",
+           "lowerLimit": "-0.08",
+           "upperLimit": "0.24"
+          },
+          {
+           "groupId": "OG005",
+           "value": "0.0",
+           "lowerLimit": "-0.11",
+           "upperLimit": "0.19"
+          },
+          {
+           "groupId": "OG006",
+           "value": "0.0",
+           "lowerLimit": "-0.12",
+           "upperLimit": "0.19"
+          },
+          {
+           "groupId": "OG007",
+           "value": "-0.2",
+           "lowerLimit": "-0.38",
+           "upperLimit": "-0.03"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Absolute Change From Baseline Through Day 29 in Forced Expiratory Flow at Mid-lung Capacity (FEF25-75)",
+     "description": "FEF25-75 is a lung function test that is measured during spirometry, and is defined as the forced expiratory flow between 25% and 75% of vital capacity (mid-lung capacity). MMRM was used for analyses.",
+     "populationDescription": "FAS included all randomized participants who received at least 1 dose of study drug. Overall number of participants are the number of participants with data available for analyses.",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "liter per seconds (L/sec)",
+     "timeFrame": "Day 1 (Baseline) through Day 29",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "ABBV-3067 50 mg + Placebo for ABBV-2222",
+       "description": "Participants received ABBV-3067 50 mg tablet orally QD plus placebo matching ABBV-2222 capsule, orally QD for 28 days."
+      },
+      {
+       "id": "OG001",
+       "title": "ABBV-3067 150 mg + Placebo for ABBV-2222",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus placebo matching ABBV-2222 capsule, orally QD for 28 days."
+      },
+      {
+       "id": "OG002",
+       "title": "ABBV-3067 150 mg + ABBV-2222 10 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 10 mg capsule orally QD for 28 days."
+      },
+      {
+       "id": "OG003",
+       "title": "ABBV-3067 150 mg + ABBV-2222 30 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 30 mg capsule orally QD for 28 days."
+      },
+      {
+       "id": "OG004",
+       "title": "ABBV-3067 150 mg + ABBV-2222 100 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 100 mg capsule orally QD for 28 days."
+      },
+      {
+       "id": "OG005",
+       "title": "ABBV-3067 150 mg + ABBV-2222 200 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 200 mg capsule, orally QD for 28 days."
+      },
+      {
+       "id": "OG006",
+       "title": "ABBV-3067 150 mg + ABBV-2222 300 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 300 mg capsule, orally QD for 28 days."
+      },
+      {
+       "id": "OG007",
+       "title": "Placebo for ABBV-3067 + Placebo for ABBV-2222",
+       "description": "Participants received placebo matching ABBV-3067 tablet orally QD plus placebo matching ABBV-2222 capsule, orally QD for 28 days."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "5"
+        },
+        {
+         "groupId": "OG001",
+         "value": "5"
+        },
+        {
+         "groupId": "OG002",
+         "value": "2"
+        },
+        {
+         "groupId": "OG003",
+         "value": "5"
+        },
+        {
+         "groupId": "OG004",
+         "value": "10"
+        },
+        {
+         "groupId": "OG005",
+         "value": "11"
+        },
+        {
+         "groupId": "OG006",
+         "value": "11"
+        },
+        {
+         "groupId": "OG007",
+         "value": "9"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.0",
+           "lowerLimit": "-0.27",
+           "upperLimit": "0.29"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-0.0",
+           "lowerLimit": "-0.29",
+           "upperLimit": "0.27"
+          },
+          {
+           "groupId": "OG002",
+           "value": "0.2",
+           "lowerLimit": "-0.26",
+           "upperLimit": "0.57"
+          },
+          {
+           "groupId": "OG003",
+           "value": "0.2",
+           "lowerLimit": "-0.08",
+           "upperLimit": "0.47"
+          },
+          {
+           "groupId": "OG004",
+           "value": "-0.0",
+           "lowerLimit": "-0.23",
+           "upperLimit": "0.18"
+          },
+          {
+           "groupId": "OG005",
+           "value": "0.3",
+           "lowerLimit": "0.08",
+           "upperLimit": "0.47"
+          },
+          {
+           "groupId": "OG006",
+           "value": "0.1",
+           "lowerLimit": "-0.08",
+           "upperLimit": "0.31"
+          },
+          {
+           "groupId": "OG007",
+           "value": "0.0",
+           "lowerLimit": "-0.20",
+           "upperLimit": "0.24"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Relative Change From Baseline Through Day 29 in Percent Predicted Forced Expiratory Volume in 1 Second (ppFEV1)",
+     "description": "FEV1 is the volume of air that can forcibly be blown out in one second, after full inspiration and is used as a measure of lung function. MMRM was used for analyses.",
+     "populationDescription": "FAS included all randomized participants who received at least 1 dose of study drug. Overall number of participants are the number of participants with data available for analyses.",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percent predicted FEV1",
+     "timeFrame": "Day 1 (Baseline) through Day 29",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "ABBV-3067 50 mg + Placebo for ABBV-2222",
+       "description": "Participants received ABBV-3067 50 mg tablet orally QD plus placebo matching ABBV-2222 capsule, orally QD for 28 days."
+      },
+      {
+       "id": "OG001",
+       "title": "ABBV-3067 150 mg + Placebo for ABBV-2222",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus placebo matching ABBV-2222 capsule, orally QD for 28 days."
+      },
+      {
+       "id": "OG002",
+       "title": "ABBV-3067 150 mg + ABBV-2222 10 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 10 mg capsule orally QD for 28 days."
+      },
+      {
+       "id": "OG003",
+       "title": "ABBV-3067 150 mg + ABBV-2222 30 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 30 mg capsule orally QD for 28 days."
+      },
+      {
+       "id": "OG004",
+       "title": "ABBV-3067 150 mg + ABBV-2222 100 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 100 mg capsule orally QD for 28 days."
+      },
+      {
+       "id": "OG005",
+       "title": "ABBV-3067 150 mg + ABBV-2222 200 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 200 mg capsule, orally QD for 28 days."
+      },
+      {
+       "id": "OG006",
+       "title": "ABBV-3067 150 mg + ABBV-2222 300 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 300 mg capsule, orally QD for 28 days."
+      },
+      {
+       "id": "OG007",
+       "title": "Placebo for ABBV-3067 + Placebo for ABBV-2222",
+       "description": "Participants received placebo matching ABBV-3067 tablet orally QD plus placebo matching ABBV-2222 capsule, orally QD for 28 days."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "5"
+        },
+        {
+         "groupId": "OG001",
+         "value": "5"
+        },
+        {
+         "groupId": "OG002",
+         "value": "2"
+        },
+        {
+         "groupId": "OG003",
+         "value": "5"
+        },
+        {
+         "groupId": "OG004",
+         "value": "10"
+        },
+        {
+         "groupId": "OG005",
+         "value": "11"
+        },
+        {
+         "groupId": "OG006",
+         "value": "11"
+        },
+        {
+         "groupId": "OG007",
+         "value": "9"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "1.0",
+           "lowerLimit": "-6.22",
+           "upperLimit": "8.22"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-2.9",
+           "lowerLimit": "-10.38",
+           "upperLimit": "4.60"
+          },
+          {
+           "groupId": "OG002",
+           "value": "3.4",
+           "lowerLimit": "-7.46",
+           "upperLimit": "14.34"
+          },
+          {
+           "groupId": "OG003",
+           "value": "8.0",
+           "lowerLimit": "0.87",
+           "upperLimit": "15.14"
+          },
+          {
+           "groupId": "OG004",
+           "value": "1.4",
+           "lowerLimit": "-3.82",
+           "upperLimit": "6.69"
+          },
+          {
+           "groupId": "OG005",
+           "value": "5.7",
+           "lowerLimit": "0.70",
+           "upperLimit": "10.73"
+          },
+          {
+           "groupId": "OG006",
+           "value": "4.7",
+           "lowerLimit": "-0.35",
+           "upperLimit": "9.84"
+          },
+          {
+           "groupId": "OG007",
+           "value": "-3.3",
+           "lowerLimit": "-8.86",
+           "upperLimit": "2.34"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Relative Change From Baseline Through Day 29 in Forced Expiratory Flow at Mid-lung Capacity (FEF25-75)",
+     "description": "FEF25-75 is a lung function test that is measured during spirometry, and is defined as the forced expiratory flow between 25% and 75% of vital capacity (mid-lung capacity). MMRM was used for analyses.",
+     "populationDescription": "FAS included all randomized participants who received at least 1 dose of study drug. Overall number of participants are the number of participants with data available for analyses.",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "L/sec",
+     "timeFrame": "Day 1 (Baseline) through Day 29",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "ABBV-3067 50 mg + Placebo for ABBV-2222",
+       "description": "Participants received ABBV-3067 50 mg tablet orally QD plus placebo matching ABBV-2222 capsule, orally QD for 28 days."
+      },
+      {
+       "id": "OG001",
+       "title": "ABBV-3067 150 mg + Placebo for ABBV-2222",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus placebo matching ABBV-2222 capsule, orally QD for 28 days."
+      },
+      {
+       "id": "OG002",
+       "title": "ABBV-3067 150 mg + ABBV-2222 10 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 10 mg capsule orally QD for 28 days."
+      },
+      {
+       "id": "OG003",
+       "title": "ABBV-3067 150 mg + ABBV-2222 30 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 30 mg capsule orally QD for 28 days."
+      },
+      {
+       "id": "OG004",
+       "title": "ABBV-3067 150 mg + ABBV-2222 100 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 100 mg capsule orally QD for 28 days."
+      },
+      {
+       "id": "OG005",
+       "title": "ABBV-3067 150 mg + ABBV-2222 200 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 200 mg capsule, orally QD for 28 days."
+      },
+      {
+       "id": "OG006",
+       "title": "ABBV-3067 150 mg + ABBV-2222 300 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 300 mg capsule, orally QD for 28 days."
+      },
+      {
+       "id": "OG007",
+       "title": "Placebo for ABBV-3067 + Placebo for ABBV-2222",
+       "description": "Participants received placebo matching ABBV-3067 tablet orally QD plus placebo matching ABBV-2222 capsule, orally QD for 28 days."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "5"
+        },
+        {
+         "groupId": "OG001",
+         "value": "5"
+        },
+        {
+         "groupId": "OG002",
+         "value": "2"
+        },
+        {
+         "groupId": "OG003",
+         "value": "5"
+        },
+        {
+         "groupId": "OG004",
+         "value": "10"
+        },
+        {
+         "groupId": "OG005",
+         "value": "11"
+        },
+        {
+         "groupId": "OG006",
+         "value": "11"
+        },
+        {
+         "groupId": "OG007",
+         "value": "9"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.8",
+           "lowerLimit": "-18.01",
+           "upperLimit": "19.55"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-0.1",
+           "lowerLimit": "-18.94",
+           "upperLimit": "18.76"
+          },
+          {
+           "groupId": "OG002",
+           "value": "8.8",
+           "lowerLimit": "-18.69",
+           "upperLimit": "36.38"
+          },
+          {
+           "groupId": "OG003",
+           "value": "19.9",
+           "lowerLimit": "1.61",
+           "upperLimit": "38.28"
+          },
+          {
+           "groupId": "OG004",
+           "value": "0.1",
+           "lowerLimit": "-13.46",
+           "upperLimit": "13.65"
+          },
+          {
+           "groupId": "OG005",
+           "value": "18.5",
+           "lowerLimit": "5.60",
+           "upperLimit": "31.50"
+          },
+          {
+           "groupId": "OG006",
+           "value": "10.9",
+           "lowerLimit": "-2.21",
+           "upperLimit": "24.01"
+          },
+          {
+           "groupId": "OG007",
+           "value": "1.0",
+           "lowerLimit": "-13.69",
+           "upperLimit": "15.62"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Relative Change From Baseline Through Day 29 in Forced Vital Capacity (FVC)",
+     "description": "FVC is the total amount of air exhaled during FEV test and is a lung function test that is measured during spirometry. MMRM was used for the analyses.",
+     "populationDescription": "FAS included all randomized participants who received at least 1 dose of study drug. Overall number of participants are the number of participants with data available for analyses.",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "liter",
+     "timeFrame": "Day 1 (Baseline) through Day 29",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "ABBV-3067 50 mg + Placebo for ABBV-2222",
+       "description": "Participants received ABBV-3067 50 mg tablet orally QD plus placebo matching ABBV-2222 capsule, orally QD for 28 days."
+      },
+      {
+       "id": "OG001",
+       "title": "ABBV-3067 150 mg + Placebo for ABBV-2222",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus placebo matching ABBV-2222 capsule, orally QD for 28 days."
+      },
+      {
+       "id": "OG002",
+       "title": "ABBV-3067 150 mg + ABBV-2222 10 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 10 mg capsule orally QD for 28 days."
+      },
+      {
+       "id": "OG003",
+       "title": "ABBV-3067 150 mg + ABBV-2222 30 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 30 mg capsule orally QD for 28 days."
+      },
+      {
+       "id": "OG004",
+       "title": "ABBV-3067 150 mg + ABBV-2222 100 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 100 mg capsule orally QD for 28 days."
+      },
+      {
+       "id": "OG005",
+       "title": "ABBV-3067 150 mg + ABBV-2222 200 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 200 mg capsule, orally QD for 28 days."
+      },
+      {
+       "id": "OG006",
+       "title": "ABBV-3067 150 mg + ABBV-2222 300 mg",
+       "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 300 mg capsule, orally QD for 28 days."
+      },
+      {
+       "id": "OG007",
+       "title": "Placebo for ABBV-3067 + Placebo for ABBV-2222",
+       "description": "Participants received placebo matching ABBV-3067 tablet orally QD plus placebo matching ABBV-2222 capsule, orally QD for 28 days."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "5"
+        },
+        {
+         "groupId": "OG001",
+         "value": "5"
+        },
+        {
+         "groupId": "OG002",
+         "value": "2"
+        },
+        {
+         "groupId": "OG003",
+         "value": "5"
+        },
+        {
+         "groupId": "OG004",
+         "value": "10"
+        },
+        {
+         "groupId": "OG005",
+         "value": "11"
+        },
+        {
+         "groupId": "OG006",
+         "value": "11"
+        },
+        {
+         "groupId": "OG007",
+         "value": "9"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.1",
+           "lowerLimit": "-5.20",
+           "upperLimit": "5.35"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-1.0",
+           "lowerLimit": "-6.38",
+           "upperLimit": "4.30"
+          },
+          {
+           "groupId": "OG002",
+           "value": "0.2",
+           "lowerLimit": "-7.37",
+           "upperLimit": "7.82"
+          },
+          {
+           "groupId": "OG003",
+           "value": "2.2",
+           "lowerLimit": "-3.03",
+           "upperLimit": "7.43"
+          },
+          {
+           "groupId": "OG004",
+           "value": "2.2",
+           "lowerLimit": "-1.51",
+           "upperLimit": "6.01"
+          },
+          {
+           "groupId": "OG005",
+           "value": "0.9",
+           "lowerLimit": "-2.77",
+           "upperLimit": "4.54"
+          },
+          {
+           "groupId": "OG006",
+           "value": "1.1",
+           "lowerLimit": "-2.58",
+           "upperLimit": "4.73"
+          },
+          {
+           "groupId": "OG007",
+           "value": "-4.3",
+           "lowerLimit": "-8.37",
+           "upperLimit": "-0.20"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "adverseEventsModule": {
+   "frequencyThreshold": "5",
+   "timeFrame": "All-cause mortality is reported from enrollment to end of study; maximum median time was 28.0 days. Treatment-emergent adverse events (TEAEs) and serious adverse events (SAEs) were collected from first dose of study drug until 30 days after last dose of study drug (Up to 63 days); mean duration on study drug was 28.3 days.",
+   "description": "All-cause mortality: all enrolled participants. SAEs and other adverse events: FAS includes all randomized participants who received at least 1 dose of study drug.",
+   "eventGroups": [
+    {
+     "id": "EG000",
+     "title": "ABBV-3067 50 mg + Placebo for ABBV-2222",
+     "description": "Participants received ABBV-3067 50 mg tablet orally QD plus placebo matching ABBV-2222 capsule, orally QD for 28 days.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 6,
+     "seriousNumAffected": 0,
+     "seriousNumAtRisk": 6,
+     "otherNumAffected": 2,
+     "otherNumAtRisk": 6
+    },
+    {
+     "id": "EG001",
+     "title": "ABBV-3067 150 mg + Placebo for ABBV-2222",
+     "description": "Participants received ABBV-3067 150 mg tablet orally QD plus placebo matching ABBV-2222 capsule, orally QD for 28 days.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 7,
+     "seriousNumAffected": 0,
+     "seriousNumAtRisk": 7,
+     "otherNumAffected": 5,
+     "otherNumAtRisk": 7
+    },
+    {
+     "id": "EG002",
+     "title": "ABBV-3067 150 mg + ABBV-2222 10 mg",
+     "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 10 mg capsule orally QD for 28 days.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 4,
+     "seriousNumAffected": 0,
+     "seriousNumAtRisk": 4,
+     "otherNumAffected": 4,
+     "otherNumAtRisk": 4
+    },
+    {
+     "id": "EG003",
+     "title": "ABBV-3067 150 mg + ABBV-2222 30 mg",
+     "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 30 mg capsule orally QD for 28 days.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 12,
+     "seriousNumAffected": 2,
+     "seriousNumAtRisk": 12,
+     "otherNumAffected": 8,
+     "otherNumAtRisk": 12
+    },
+    {
+     "id": "EG004",
+     "title": "ABBV-3067 150 mg + ABBV-2222 100 mg",
+     "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 100 mg capsule orally QD for 28 days.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 11,
+     "seriousNumAffected": 0,
+     "seriousNumAtRisk": 11,
+     "otherNumAffected": 10,
+     "otherNumAtRisk": 11
+    },
+    {
+     "id": "EG005",
+     "title": "ABBV-3067 150 mg + ABBV-2222 200 mg",
+     "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 200 mg capsule, orally QD for 28 days.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 12,
+     "seriousNumAffected": 0,
+     "seriousNumAtRisk": 12,
+     "otherNumAffected": 6,
+     "otherNumAtRisk": 12
+    },
+    {
+     "id": "EG006",
+     "title": "ABBV-3067 150 mg + ABBV-2222 300 mg",
+     "description": "Participants received ABBV-3067 150 mg tablet orally QD plus ABBV-2222 300 mg capsule, orally QD for 28 days.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 13,
+     "seriousNumAffected": 0,
+     "seriousNumAtRisk": 13,
+     "otherNumAffected": 6,
+     "otherNumAtRisk": 13
+    },
+    {
+     "id": "EG007",
+     "title": "Placebo for ABBV-3067 + Placebo for ABBV-2222",
+     "description": "Participants received placebo matching ABBV-3067 tablet orally QD plus placebo matching ABBV-2222 capsule, orally QD for 28 days.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 11,
+     "seriousNumAffected": 0,
+     "seriousNumAtRisk": 11,
+     "otherNumAffected": 6,
+     "otherNumAtRisk": 11
+    }
+   ],
+   "seriousEvents": [
+    {
+     "term": "ILEUS",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "CHOLECYSTITIS ACUTE",
+     "organSystem": "Hepatobiliary disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    }
+   ],
+   "otherEvents": [
+    {
+     "term": "CYSTIC FIBROSIS",
+     "organSystem": "Congenital, familial and genetic disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "VERTIGO",
+     "organSystem": "Ear and labyrinth disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "MYOPIA",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "ABDOMINAL DISCOMFORT",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "ABDOMINAL PAIN",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "ABDOMINAL PAIN UPPER",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "DIARRHOEA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "DRY MOUTH",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "DYSPEPSIA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "FAECES DISCOLOURED",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "FREQUENT BOWEL MOVEMENTS",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "NAUSEA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "RETCHING",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "VOMITING",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "CHEST DISCOMFORT",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "CHEST PAIN",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "FATIGUE",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "PYREXIA",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "BACTERIURIA",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "INFECTIVE PULMONARY EXACERBATION OF CYSTIC FIBROSIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "NASOPHARYNGITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "ORAL HERPES",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "RASH PUSTULAR",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "RESPIRATORY TRACT INFECTION VIRAL",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "SIALOADENITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "SINUSITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "UPPER RESPIRATORY TRACT INFECTION",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "ARTHROPOD BITE",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "LIMB INJURY",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "MUSCLE STRAIN",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "BLOOD CREATINE PHOSPHOKINASE INCREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "BLOOD GLUCOSE DECREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "C-REACTIVE PROTEIN INCREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "FORCED EXPIRATORY VOLUME DECREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "INTERNATIONAL NORMALISED RATIO INCREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "NEUTROPHIL COUNT INCREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "WHITE BLOOD CELL COUNT INCREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "DECREASED APPETITE",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "HYPOGLYCAEMIA",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "INCREASED APPETITE",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "BACK PAIN",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "MYALGIA",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "MYOSITIS",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "DIZZINESS",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "HEADACHE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "PRESYNCOPE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "PANIC ATTACK",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "ASTHMA",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "BRONCHOSPASM",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "COUGH",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "DRY THROAT",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "EPISTAXIS",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "HAEMOPTYSIS",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "INCREASED VISCOSITY OF UPPER RESPIRATORY SECRETION",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "PHARYNGEAL ERYTHEMA",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "PLEURITIC PAIN",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "PRODUCTIVE COUGH",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "RALES",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "SPUTUM INCREASED",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "WHEEZING",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "ACNE",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "ALOPECIA",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "PAPULE",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "RASH",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "URTICARIA",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      }
+     ]
+    },
+    {
+     "term": "FLUSHING",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 25.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 6
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 7
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 4
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 11
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 12
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 13
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 11
+      }
+     ]
+    }
+   ]
+  },
+  "moreInfoModule": {
+   "certainAgreement": {
+    "piSponsorEmployee": false,
+    "restrictionType": "OTHER",
+    "restrictiveAgreement": true,
+    "otherDetails": "AbbVie requests that any investigator or institution that plans on presenting/publishing results disclosure, provide written notification of their request 60 days prior to their presentation/publication. AbbVie requests that no presentation/publication will be instituted until 12 months after a study is completed, or after the first presentation/publication whichever occurs first. A delay may be proposed of a presentation/publication if AbbVie needs to secure patent or proprietary protection."
+   },
+   "pointOfContact": {
+    "title": "Global Medical Services",
+    "organization": "AbbVie",
+    "email": "abbvieclinicaltrials@abbvie.com",
+    "phone": "800-633-9110"
+   }
+  }
+ },
+ "documentSection": {
+  "largeDocumentModule": {
+   "largeDocs": [
+    {
+     "typeAbbrev": "Prot",
+     "hasProtocol": true,
+     "hasSap": false,
+     "hasIcf": false,
+     "label": "Study Protocol",
+     "date": "2022-02-04",
+     "uploadDate": "2023-06-08T11:54",
+     "filename": "Prot_000.pdf",
+     "size": 3240778
+    },
+    {
+     "typeAbbrev": "SAP",
+     "hasProtocol": false,
+     "hasSap": true,
+     "hasIcf": false,
+     "label": "Statistical Analysis Plan",
+     "date": "2021-07-27",
+     "uploadDate": "2023-06-08T11:55",
+     "filename": "SAP_001.pdf",
+     "size": 445907
+    }
+   ]
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-02",
+   "removedCountries": [
+    "Romania",
+    "Spain"
+   ]
+  },
+  "conditionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D003550",
+     "term": "Cystic Fibrosis"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D010182",
+     "term": "Pancreatic Diseases"
+    },
+    {
+     "id": "D004066",
+     "term": "Digestive System Diseases"
+    },
+    {
+     "id": "D008171",
+     "term": "Lung Diseases"
+    },
+    {
+     "id": "D012140",
+     "term": "Respiratory Tract Diseases"
+    },
+    {
+     "id": "D030342",
+     "term": "Genetic Diseases, Inborn"
+    },
+    {
+     "id": "D009358",
+     "term": "Congenital, Hereditary, and Neonatal Diseases and Abnormalities"
+    },
+    {
+     "id": "D007232",
+     "term": "Infant, Newborn, Diseases"
+    }
+   ]
+  },
+  "interventionBrowseModule": {
+   "meshes": [
+    {
+     "id": "C000708865",
+     "term": "GLPG2222"
+    }
+   ]
+  }
+ },
+ "hasResults": true
+}

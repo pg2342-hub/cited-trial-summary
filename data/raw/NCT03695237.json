@@ -1,0 +1,6278 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT03695237",
+   "orgStudyIdInfo": {
+    "id": "M16-904"
+   },
+   "organization": {
+    "fullName": "AbbVie",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "A Study to Evaluate Leuprolide Acetate 45 mg 6-Month Formulation in Children With Central Precocious Puberty (CPP)",
+   "officialTitle": "A Phase 3, Multicenter, Open-Label, Two-Part Study to Evaluate the Safety, Efficacy, Pharmacokinetics, and Pharmacodynamics of Leuprolide Acetate 45 mg 6-Month Depot Formulation in Children With Central Precocious Puberty (CPP)"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2024-05",
+   "overallStatus": "COMPLETED",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2018-10-24",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2021-05-06",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2023-11-29",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2018-10-02",
+   "studyFirstSubmitQcDate": "2018-10-02",
+   "studyFirstPostDateStruct": {
+    "date": "2018-10-04",
+    "type": "ACTUAL"
+   },
+   "resultsFirstSubmitDate": "2023-04-18",
+   "resultsFirstSubmitQcDate": "2023-05-12",
+   "resultsFirstPostDateStruct": {
+    "date": "2023-05-16",
+    "type": "ACTUAL"
+   },
+   "dispFirstSubmitDate": "2021-05-25",
+   "dispFirstPostDateStruct": {
+    "date": "2023-05-16",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2024-05-01",
+   "lastUpdatePostDateStruct": {
+    "date": "2024-05-29",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "AbbVie",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": false,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false,
+   "isUsExport": false
+  },
+  "descriptionModule": {
+   "briefSummary": "The primary objective of the study is to assess the safety and efficacy of a leuprolide acetate (LA) 45 mg 6-month depot formulation for the treatment of CPP in children who are either na\u00efve to treatment with a gonadotropin-releasing hormone agonist (GnRHa) or who have been previously treated with a GnRHa."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Central Precocious Puberty (CPP)"
+   ],
+   "keywords": [
+    "Central Precocious Puberty (CPP)",
+    "Leuprolide Acetate (LA)"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE3"
+   ],
+   "designInfo": {
+    "allocation": "NA",
+    "interventionModel": "SINGLE_GROUP",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "NONE"
+    }
+   },
+   "enrollmentInfo": {
+    "count": 45,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "Leuprolide Acetate (LA)",
+     "type": "EXPERIMENTAL",
+     "description": "Participants received leuprolide acetate (LA) 45 mg every 6 months administered as an intramuscular injection for up to 144 weeks.",
+     "interventionNames": [
+      "Drug: Leuprolide Acetate (LA)"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "Leuprolide Acetate (LA)",
+     "description": "Administered intramuscularly as an injection",
+     "armGroupLabels": [
+      "Leuprolide Acetate (LA)"
+     ],
+     "otherNames": [
+      "Lupron Depot"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Percentage of Participants With Suppression of Peak Gonadotropin-releasing Hormone Agonist (GnRHa)-Stimulated Luteinizing Hormone (LH) to Less Than 4 mlU/mL at Week 24",
+     "description": "Suppression of GnRHa-stimulated luteinizing hormone (LH) was measured using a peak GnRHa stimulation test, performed using subcutaneous injection with an aqueous formulation of leuprolide acetate at 20 \u00b5g/kg.\n\nPeak stimulated LH was calculated by taking the maximum LH concentrations measured from blood samples taken at 30 or 60 min following the GnRHa stimulation test.\n\nSuppression of GnRHa-stimulated luteinizing hormone is defined as peak stimulated LH less than 4 mIU/mL.",
+     "timeFrame": "Week 24 (prior to the Week 24 dose); samples for LH measurement were taken 30 and 60 minutes after the stimulation test injection."
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Part 1: Percentage of Participants With Suppression of Peak GnRHa-stimulated LH to Less Than 4 mlU/mL at Weeks 12, 20, 44, and 48",
+     "description": "Suppression of GnRHa-stimulated luteinizing hormone (LH) was measured using a peak GnRHa stimulation test, performed using subcutaneous injection with an aqueous formulation of leuprolide acetate at 20 \u00b5g/kg.\n\nPeak stimulated LH was calculated by taking the maximum LH concentrations measured from blood samples taken at 30 or 60 min following the GnRHa stimulation test.\n\nSuppression of GnRHa-stimulated luteinizing hormone is defined as peak stimulated LH less than 4 mIU/mL.",
+     "timeFrame": "Weeks 12, 20, 44, and 48 (prior to Week 48 dose); samples for LH measurement were taken 30 and 60 minutes after the stimulation test injection."
+    },
+    {
+     "measure": "Part 1: Percentage of Female Participants With Suppression of Basal Estradiol to < 20 pg/mL at Weeks 12, 20, 24, 44, and 48",
+     "description": "Estradiol concentrations were measured from blood samples taken at each study visit prior to stimulation testing (and prior to study drug administration at Weeks 24 and 48).",
+     "timeFrame": "Weeks 12, 20, 24, 44, and 48"
+    },
+    {
+     "measure": "Part 1: Percentage of Male Participants With Suppression of Basal Testosterone to < 30 ng/dL at Weeks 12, 20, 24, 44, and 48",
+     "description": "Testosterone concentrations were measured from blood samples taken at each study visit prior to stimulation testing (and prior to study drug administration for Weeks 24 and 48).",
+     "timeFrame": "Weeks 12, 20, 24, 44, and 48"
+    },
+    {
+     "measure": "Parts 1 and 2: Percentage of Participants With Suppression of the Physical Signs of Puberty",
+     "description": "Breast development in females and testicular volume or genital development in males was assessed using modified Tanner staging, on a scale from Stage 1 (prepubertal) to Stage 5 (adult characteristics).\n\nFemales: Suppression is defined as regression or no progression of breast development according to modified Tanner staging.\n\nMales: Suppression is defined as regression or no progression in testicular volume and genital staging according to modified Tanner staging.",
+     "timeFrame": "Part 1: Weeks 24 and 48; Part 2: Weeks 72, 96, 120, and 144"
+    },
+    {
+     "measure": "Parts 1 and 2: Change From Baseline in Incremental Growth Rate",
+     "description": "Growth rate (height in centimeter/year) was calculated both prior to treatment in the study and during the study. For Baseline calculation a historical measurement of height at least 6 months prior to Screening and the Screening value was used.",
+     "timeFrame": "Part 1: Baseline and Weeks 4, 12, 20, 24, 44, and 48; Part 2: Weeks 72, 96, 120, and 144"
+    },
+    {
+     "measure": "Parts 1 and 2: Ratio of Change From Baseline in Bone Age to Change From Baseline in Chronological Age",
+     "description": "Bone age was assessed from radiographs of the hand and wrist by a central imaging vendor using the BoneXpert automated system.\n\nA ratio less than 1 indicates less advancement of bone age compared to chronological age.",
+     "timeFrame": "Part 1: Baseline and Weeks 24 and 48; Part 2: Weeks 72, 96, 120, and 144"
+    },
+    {
+     "measure": "Part 2: Percentage of Participants With Maintenance of Suppression of GnRHa-stimulated LH (< 4 mlU/mL)",
+     "description": "Suppression of GnRHa-stimulated luteinizing hormone (LH) was measured using a peak GnRHa stimulation test, performed using subcutaneous injection with an aqueous formulation of leuprolide acetate at 20 \u00b5g/kg.\n\nPeak stimulated LH was calculated by taking the maximum LH concentrations measured from blood samples taken at 30 or 60 min following the GnRHa stimulation test.\n\nSuppression of GnRHa-stimulated luteinizing hormone is defined as peak stimulated LH less than 4 mIU/mL.",
+     "timeFrame": "Weeks 72, 96, 120, and 144"
+    },
+    {
+     "measure": "Part 2: Percentage of Female Participants With Maintenance of Suppression of Basal Estradiol to < 20 pg/mL",
+     "description": "Estradiol concentrations were measured from blood samples taken at each study visit prior to stimulation testing.",
+     "timeFrame": "Weeks 72, 96, 120, and 144"
+    },
+    {
+     "measure": "Part 2: Percentage of Male Participants With Maintenance of Suppression of Basal Testosterone to < 30 ng/dL",
+     "description": "Male participants with maintenance of suppression of testosterone to \\< 30 ng/dL are assessed",
+     "timeFrame": "Weeks 72, 96, 120, and 144"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n* Children with CPP who are na\u00efve to treatment with a gonadotropin-releasing hormone agonist (GnRHa) (females 2 - 8 years of age, or males 2 - 9 years of age) or who have been on standard GnRHa therapy for at least 6 months (females 2 - 10 years of age, or males 2 - 11 years of age).\n* No history of clinically significant medical conditions or any other reason that the investigator determines would make the participant an unsuitable candidate to receive study drug.",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "2 Years",
+   "maximumAge": "11 Years",
+   "stdAges": [
+    "CHILD"
+   ]
+  },
+  "contactsLocationsModule": {
+   "overallOfficials": [
+    {
+     "name": "ABBVIE INC.",
+     "affiliation": "AbbVie",
+     "role": "STUDY_DIRECTOR"
+    }
+   ],
+   "locations": [
+    {
+     "facility": "Pediatric Endocrinology Associates /ID# 200629",
+     "city": "Long Beach",
+     "state": "California",
+     "zip": "90806-1651",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.76696,
+      "lon": -118.18923
+     }
+    },
+    {
+     "facility": "Rady Children's Hospital San Diego /ID# 202491",
+     "city": "San Diego",
+     "state": "California",
+     "zip": "92123",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.71571,
+      "lon": -117.16472
+     }
+    },
+    {
+     "facility": "Children's Hospital Colorado /ID# 201645",
+     "city": "Aurora",
+     "state": "Colorado",
+     "zip": "80045",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.72943,
+      "lon": -104.83192
+     }
+    },
+    {
+     "facility": "Pediatric Endocrine Associates /ID# 201089",
+     "city": "Greenwood Village",
+     "state": "Colorado",
+     "zip": "80111",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.61721,
+      "lon": -104.95081
+     }
+    },
+    {
+     "facility": "Nemours Children's Health System /ID# 201331",
+     "city": "Jacksonville",
+     "state": "Florida",
+     "zip": "32207",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.33218,
+      "lon": -81.65565
+     }
+    },
+    {
+     "facility": "Arnold Palmer Hospital /ID# 201624",
+     "city": "Orlando",
+     "state": "Florida",
+     "zip": "32806",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.53834,
+      "lon": -81.37924
+     }
+    },
+    {
+     "facility": "Van Meter Pediatric Endocrinology /ID# 201688",
+     "city": "Atlanta",
+     "state": "Georgia",
+     "zip": "30318-2508",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.749,
+      "lon": -84.38798
+     }
+    },
+    {
+     "facility": "Rocky Mountain Diabetes and Osteoporosis Center /ID# 209878",
+     "city": "Idaho Falls",
+     "state": "Idaho",
+     "zip": "83404-7596",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 43.46658,
+      "lon": -112.03414
+     }
+    },
+    {
+     "facility": "Indiana University /ID# 200526",
+     "city": "Indianapolis",
+     "state": "Indiana",
+     "zip": "46202",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.76838,
+      "lon": -86.15804
+     }
+    },
+    {
+     "facility": "Pediatric Endocrine Associates /ID# 202396",
+     "city": "Boston",
+     "state": "Massachusetts",
+     "zip": "02114",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.35843,
+      "lon": -71.05977
+     }
+    },
+    {
+     "facility": "University of Minnesota /ID# 200508",
+     "city": "Minneapolis",
+     "state": "Minnesota",
+     "zip": "55455-1450",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 44.97997,
+      "lon": -93.26384
+     }
+    },
+    {
+     "facility": "Children's Mercy Hospital/ID# 200221",
+     "city": "Kansas City",
+     "state": "Missouri",
+     "zip": "64111",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.09973,
+      "lon": -94.57857
+     }
+    },
+    {
+     "facility": "University of Oklahoma /ID# 200659",
+     "city": "Tulsa",
+     "state": "Oklahoma",
+     "zip": "74135-2527",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.15398,
+      "lon": -95.99277
+     }
+    },
+    {
+     "facility": "Penn State Hershey Medical Ctr /ID# 200287",
+     "city": "Hershey",
+     "state": "Pennsylvania",
+     "zip": "17033-2360",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.28592,
+      "lon": -76.65025
+     }
+    },
+    {
+     "facility": "Children's Hospital of Philadelphia - Main /ID# 203846",
+     "city": "Philadelphia",
+     "state": "Pennsylvania",
+     "zip": "19104-4319",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.95238,
+      "lon": -75.16362
+     }
+    },
+    {
+     "facility": "Cook Children's Med. Center /ID# 212937",
+     "city": "Fort Worth",
+     "state": "Texas",
+     "zip": "76104",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.72541,
+      "lon": -97.32085
+     }
+    },
+    {
+     "facility": "Multicare Institute for Research and Innovation /ID# 202188",
+     "city": "Tacoma",
+     "state": "Washington",
+     "zip": "98405",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 47.25288,
+      "lon": -122.44429
+     }
+    },
+    {
+     "facility": "Pediatric Endocrine Research Associates /ID# 200131",
+     "city": "San Juan",
+     "zip": "00935",
+     "country": "Puerto Rico",
+     "geoPoint": {
+      "lat": 18.46633,
+      "lon": -66.10572
+     }
+    }
+   ]
+  },
+  "referencesModule": {
+   "seeAlsoLinks": [
+    {
+     "label": "Related Info",
+     "url": "http://www.rxabbvie.com/"
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "YES",
+   "description": "AbbVie is committed to responsible data sharing regarding the clinical trials we sponsor. This includes access to anonymized, individual and trial-level data (analysis data sets), as well as other information (e.g., protocols, analyses plans, clinical study reports), as long as the trials are not part of an ongoing or planned regulatory submission. This includes requests for clinical trial data for unlicensed products and indications.",
+   "infoTypes": [
+    "STUDY_PROTOCOL",
+    "SAP",
+    "CSR"
+   ],
+   "timeFrame": "For details on when studies are available for sharing visit https://vivli.org/ourmember/abbvie/",
+   "accessCriteria": "Access to this clinical trial data can be requested by any qualified researchers who engage in rigorous independent scientific research, and will be provided following review and approval of a research proposal and statistical analysis plan and execution of a data sharing statement. Data requests can be submitted at any time after approval in the US and/or EU and a primary manuscript is accepted for publication. For more information on the process, or to submit a request, visit the following link https://www.abbvieclinicaltrials.com/hcp/data-sharing/",
+   "url": "https://vivli.org/ourmember/abbvie/"
+  }
+ },
+ "resultsSection": {
+  "participantFlowModule": {
+   "preAssignmentDetails": "The study was conducted in 2 parts. In Part 1, leuprolide acetate (LA) 45 mg 6-month depot formulation was evaluated from Baseline to Week 48. Following completion of Part 1 assessments, participants continued in Part 2 (extension period) to evaluate long-term treatment of LA 45 mg 6-month depot formulation (up to 24 months).",
+   "recruitmentDetails": "Participants were enrolled at 16 sites in the United States including Puerto Rico.\n\nThe study enrolled pediatric participants with central precocious puberty (CPP) who were either na\u00efve to treatment with a gonadotropin-releasing hormone receptor agonist (GnRHa) or who had been previously treated with a GnRHa.",
+   "groups": [
+    {
+     "id": "FG000",
+     "title": "Leuprolide Acetate - Previously Treated",
+     "description": "Participants who had been previously treated with a GnRHa for at least 6 months prior to enrollment received leuprolide acetate (LA) 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1 and for up to an additional 96 weeks in Part 2."
+    },
+    {
+     "id": "FG001",
+     "title": "Leuprolide Acetate - Treament Na\u00efve",
+     "description": "Participants without previous GnRHa treatment prior to enrollment (treatment na\u00efve) received leuprolide acetate 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1 and for up to an additional 96 weeks in Part 2."
+    }
+   ],
+   "periods": [
+    {
+     "title": "Overall Study",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "18"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "27"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "8"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "20"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "10"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "7"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Withdrawal by Subject",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "3"
+        }
+       ]
+      },
+      {
+       "type": "Lost to Follow-up",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "2"
+        }
+       ]
+      },
+      {
+       "type": "Other, Not Specified",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "8"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "2"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "baselineCharacteristicsModule": {
+   "groups": [
+    {
+     "id": "BG000",
+     "title": "Leuprolide Acetate - Previously Treated",
+     "description": "Participants who had been previously treated with a GnRHa for at least 6 months prior to enrollment received leuprolide acetate (LA) 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1."
+    },
+    {
+     "id": "BG001",
+     "title": "Leuprolide Acetate - Treament Na\u00efve",
+     "description": "Participants without previous GnRHa treatment prior to enrollment (treatment na\u00efve) received leuprolide acetate 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1."
+    },
+    {
+     "id": "BG002",
+     "title": "Total",
+     "description": "Total of all reporting groups"
+    }
+   ],
+   "denoms": [
+    {
+     "units": "Participants",
+     "counts": [
+      {
+       "groupId": "BG000",
+       "value": "18"
+      },
+      {
+       "groupId": "BG001",
+       "value": "27"
+      },
+      {
+       "groupId": "BG002",
+       "value": "45"
+      }
+     ]
+    }
+   ],
+   "measures": [
+    {
+     "title": "Age, Continuous",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "years",
+     "classes": [
+      {
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "18"
+          },
+          {
+           "groupId": "BG001",
+           "value": "27"
+          },
+          {
+           "groupId": "BG002",
+           "value": "45"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "8.1",
+           "spread": "1.73"
+          },
+          {
+           "groupId": "BG001",
+           "value": "7.7",
+           "spread": "0.83"
+          },
+          {
+           "groupId": "BG002",
+           "value": "7.8",
+           "spread": "1.27"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Sex: Female, Male",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "18"
+          },
+          {
+           "groupId": "BG001",
+           "value": "27"
+          },
+          {
+           "groupId": "BG002",
+           "value": "45"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "title": "Female",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "17"
+          },
+          {
+           "groupId": "BG001",
+           "value": "24"
+          },
+          {
+           "groupId": "BG002",
+           "value": "41"
+          }
+         ]
+        },
+        {
+         "title": "Male",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "3"
+          },
+          {
+           "groupId": "BG002",
+           "value": "4"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ethnicity (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "18"
+          },
+          {
+           "groupId": "BG001",
+           "value": "27"
+          },
+          {
+           "groupId": "BG002",
+           "value": "45"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "title": "Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "2"
+          },
+          {
+           "groupId": "BG001",
+           "value": "9"
+          },
+          {
+           "groupId": "BG002",
+           "value": "11"
+          }
+         ]
+        },
+        {
+         "title": "Not Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "16"
+          },
+          {
+           "groupId": "BG001",
+           "value": "18"
+          },
+          {
+           "groupId": "BG002",
+           "value": "34"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Race (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "18"
+          },
+          {
+           "groupId": "BG001",
+           "value": "27"
+          },
+          {
+           "groupId": "BG002",
+           "value": "45"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "title": "American Indian or Alaska Native",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "1"
+          }
+         ]
+        },
+        {
+         "title": "Asian",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "1"
+          }
+         ]
+        },
+        {
+         "title": "Native Hawaiian or Other Pacific Islander",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Black or African American",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "4"
+          },
+          {
+           "groupId": "BG001",
+           "value": "3"
+          },
+          {
+           "groupId": "BG002",
+           "value": "7"
+          }
+         ]
+        },
+        {
+         "title": "White",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "12"
+          },
+          {
+           "groupId": "BG001",
+           "value": "18"
+          },
+          {
+           "groupId": "BG002",
+           "value": "30"
+          }
+         ]
+        },
+        {
+         "title": "More than one race",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "6"
+          },
+          {
+           "groupId": "BG002",
+           "value": "6"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Age at onset of CPP",
+     "populationDescription": "Reported by sex and overall",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "years",
+     "classes": [
+      {
+       "title": "Females",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "17"
+          },
+          {
+           "groupId": "BG001",
+           "value": "24"
+          },
+          {
+           "groupId": "BG002",
+           "value": "41"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "5.9",
+           "spread": "2.37"
+          },
+          {
+           "groupId": "BG001",
+           "value": "6.7",
+           "spread": "0.99"
+          },
+          {
+           "groupId": "BG002",
+           "value": "6.4",
+           "spread": "1.74"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Males",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "3"
+          },
+          {
+           "groupId": "BG002",
+           "value": "4"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "2.1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "6.9",
+           "spread": "2.58"
+          },
+          {
+           "groupId": "BG002",
+           "value": "5.7",
+           "spread": "3.19"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Overall",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "18"
+          },
+          {
+           "groupId": "BG001",
+           "value": "27"
+          },
+          {
+           "groupId": "BG002",
+           "value": "45"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "5.7",
+           "spread": "2.46"
+          },
+          {
+           "groupId": "BG001",
+           "value": "6.8",
+           "spread": "1.18"
+          },
+          {
+           "groupId": "BG002",
+           "value": "6.3",
+           "spread": "1.86"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Percentage of Participants With Suppression of Peak Gonadotropin-releasing Hormone Agonist (GnRHa)-Stimulated Luteinizing Hormone (LH) to Less Than 4 mlU/mL at Week 24",
+     "description": "Suppression of GnRHa-stimulated luteinizing hormone (LH) was measured using a peak GnRHa stimulation test, performed using subcutaneous injection with an aqueous formulation of leuprolide acetate at 20 \u00b5g/kg.\n\nPeak stimulated LH was calculated by taking the maximum LH concentrations measured from blood samples taken at 30 or 60 min following the GnRHa stimulation test.\n\nSuppression of GnRHa-stimulated luteinizing hormone is defined as peak stimulated LH less than 4 mIU/mL.",
+     "populationDescription": "The Full Analysis Set (FAS) consists of all participants who received at least 1 dose of study drug. Participants with missing GnRHa-stimulated LH results at Week 24 were counted as not achieving suppression.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Week 24 (prior to the Week 24 dose); samples for LH measurement were taken 30 and 60 minutes after the stimulation test injection.",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Leuprolide Acetate - Previously Treated",
+       "description": "Participants who had been previously treated with a GnRHa for at least 6 months prior to enrollment received leuprolide acetate 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1."
+      },
+      {
+       "id": "OG001",
+       "title": "Leuprolide Acetate - Treament Na\u00efve",
+       "description": "Participants without previous GnRHa treatment prior to enrollment (treatment na\u00efve) received leuprolide acetate 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1."
+      },
+      {
+       "id": "OG002",
+       "title": "Leuprolide Acetate - Overall",
+       "description": "Participants received leuprolide acetate 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "18"
+        },
+        {
+         "groupId": "OG001",
+         "value": "27"
+        },
+        {
+         "groupId": "OG002",
+         "value": "45"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "94.4",
+           "lowerLimit": "72.7",
+           "upperLimit": "99.9"
+          },
+          {
+           "groupId": "OG001",
+           "value": "81.5",
+           "lowerLimit": "61.9",
+           "upperLimit": "93.7"
+          },
+          {
+           "groupId": "OG002",
+           "value": "86.7",
+           "lowerLimit": "73.2",
+           "upperLimit": "95.0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Part 1: Percentage of Participants With Suppression of Peak GnRHa-stimulated LH to Less Than 4 mlU/mL at Weeks 12, 20, 44, and 48",
+     "description": "Suppression of GnRHa-stimulated luteinizing hormone (LH) was measured using a peak GnRHa stimulation test, performed using subcutaneous injection with an aqueous formulation of leuprolide acetate at 20 \u00b5g/kg.\n\nPeak stimulated LH was calculated by taking the maximum LH concentrations measured from blood samples taken at 30 or 60 min following the GnRHa stimulation test.\n\nSuppression of GnRHa-stimulated luteinizing hormone is defined as peak stimulated LH less than 4 mIU/mL.",
+     "populationDescription": "The Full Analysis Set (FAS) consists of all participants who received at least 1 dose of study drug. Participants with missing GnRHa-stimulated LH results at a specific visit were counted as not achieving suppression for that visit.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Weeks 12, 20, 44, and 48 (prior to Week 48 dose); samples for LH measurement were taken 30 and 60 minutes after the stimulation test injection.",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Leuprolide Acetate - Previously Treated",
+       "description": "Participants who had been previously treated with a GnRHa for at least 6 months prior to enrollment received leuprolide acetate 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1."
+      },
+      {
+       "id": "OG001",
+       "title": "Leuprolide Acetate - Treament Na\u00efve",
+       "description": "Participants without previous GnRHa treatment prior to enrollment (treatment na\u00efve) received leuprolide acetate 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1."
+      },
+      {
+       "id": "OG002",
+       "title": "Leuprolide Acetate - Overall",
+       "description": "Participants received leuprolide acetate 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "18"
+        },
+        {
+         "groupId": "OG001",
+         "value": "27"
+        },
+        {
+         "groupId": "OG002",
+         "value": "45"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Week 12",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "83.3",
+           "lowerLimit": "58.6",
+           "upperLimit": "96.4"
+          },
+          {
+           "groupId": "OG001",
+           "value": "88.9",
+           "lowerLimit": "70.8",
+           "upperLimit": "97.7"
+          },
+          {
+           "groupId": "OG002",
+           "value": "86.7",
+           "lowerLimit": "73.2",
+           "upperLimit": "95.0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 20",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "94.4",
+           "lowerLimit": "72.7",
+           "upperLimit": "99.9"
+          },
+          {
+           "groupId": "OG001",
+           "value": "85.2",
+           "lowerLimit": "66.3",
+           "upperLimit": "95.8"
+          },
+          {
+           "groupId": "OG002",
+           "value": "88.9",
+           "lowerLimit": "76.0",
+           "upperLimit": "96.3"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 44",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "88.9",
+           "lowerLimit": "65.3",
+           "upperLimit": "98.6"
+          },
+          {
+           "groupId": "OG001",
+           "value": "88.9",
+           "lowerLimit": "70.8",
+           "upperLimit": "97.7"
+          },
+          {
+           "groupId": "OG002",
+           "value": "88.9",
+           "lowerLimit": "76.0",
+           "upperLimit": "96.3"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 48",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "83.3",
+           "lowerLimit": "58.6",
+           "upperLimit": "96.4"
+          },
+          {
+           "groupId": "OG001",
+           "value": "92.6",
+           "lowerLimit": "75.7",
+           "upperLimit": "99.1"
+          },
+          {
+           "groupId": "OG002",
+           "value": "88.9",
+           "lowerLimit": "76.0",
+           "upperLimit": "96.3"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Part 1: Percentage of Female Participants With Suppression of Basal Estradiol to < 20 pg/mL at Weeks 12, 20, 24, 44, and 48",
+     "description": "Estradiol concentrations were measured from blood samples taken at each study visit prior to stimulation testing (and prior to study drug administration at Weeks 24 and 48).",
+     "populationDescription": "Full analysis set; female participants with available data at each time point",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Weeks 12, 20, 24, 44, and 48",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Leuprolide Acetate - Previously Treated",
+       "description": "Participants who had been previously treated with a GnRHa for at least 6 months prior to enrollment received leuprolide acetate 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1."
+      },
+      {
+       "id": "OG001",
+       "title": "Leuprolide Acetate - Treament Na\u00efve",
+       "description": "Participants without previous GnRHa treatment prior to enrollment (treatment na\u00efve) received leuprolide acetate 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1."
+      },
+      {
+       "id": "OG002",
+       "title": "Leuprolide Acetate - Overall",
+       "description": "Participants received leuprolide acetate 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "17"
+        },
+        {
+         "groupId": "OG001",
+         "value": "24"
+        },
+        {
+         "groupId": "OG002",
+         "value": "41"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Week 12",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "16"
+          },
+          {
+           "groupId": "OG001",
+           "value": "22"
+          },
+          {
+           "groupId": "OG002",
+           "value": "38"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "100.0",
+           "lowerLimit": "79.4",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "95.5",
+           "lowerLimit": "77.2",
+           "upperLimit": "99.9"
+          },
+          {
+           "groupId": "OG002",
+           "value": "97.4",
+           "lowerLimit": "86.2",
+           "upperLimit": "99.9"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 20",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "16"
+          },
+          {
+           "groupId": "OG001",
+           "value": "23"
+          },
+          {
+           "groupId": "OG002",
+           "value": "39"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "100.0",
+           "lowerLimit": "79.4",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "95.7",
+           "lowerLimit": "78.1",
+           "upperLimit": "99.9"
+          },
+          {
+           "groupId": "OG002",
+           "value": "97.4",
+           "lowerLimit": "86.5",
+           "upperLimit": "99.9"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 24",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "17"
+          },
+          {
+           "groupId": "OG001",
+           "value": "21"
+          },
+          {
+           "groupId": "OG002",
+           "value": "38"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "100.0",
+           "lowerLimit": "80.5",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "95.2",
+           "lowerLimit": "76.2",
+           "upperLimit": "99.9"
+          },
+          {
+           "groupId": "OG002",
+           "value": "97.4",
+           "lowerLimit": "86.2",
+           "upperLimit": "99.9"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 44",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "17"
+          },
+          {
+           "groupId": "OG001",
+           "value": "23"
+          },
+          {
+           "groupId": "OG002",
+           "value": "40"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "100.0",
+           "lowerLimit": "80.5",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "100.0",
+           "lowerLimit": "85.2",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG002",
+           "value": "100.0",
+           "lowerLimit": "91.2",
+           "upperLimit": "100.0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 48",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "16"
+          },
+          {
+           "groupId": "OG001",
+           "value": "24"
+          },
+          {
+           "groupId": "OG002",
+           "value": "40"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "100.0",
+           "lowerLimit": "79.4",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "100.0",
+           "lowerLimit": "85.8",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG002",
+           "value": "100.0",
+           "lowerLimit": "91.2",
+           "upperLimit": "100.0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Part 1: Percentage of Male Participants With Suppression of Basal Testosterone to < 30 ng/dL at Weeks 12, 20, 24, 44, and 48",
+     "description": "Testosterone concentrations were measured from blood samples taken at each study visit prior to stimulation testing (and prior to study drug administration for Weeks 24 and 48).",
+     "populationDescription": "Full analysis set; male participants with available data at each time point",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Weeks 12, 20, 24, 44, and 48",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Leuprolide Acetate - Previously Treated",
+       "description": "Participants who had been previously treated with a GnRHa for at least 6 months prior to enrollment received leuprolide acetate 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1."
+      },
+      {
+       "id": "OG001",
+       "title": "Leuprolide Acetate - Treament Na\u00efve",
+       "description": "Participants without previous GnRHa treatment prior to enrollment (treatment na\u00efve) received leuprolide acetate 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1."
+      },
+      {
+       "id": "OG002",
+       "title": "Leuprolide Acetate - Overall",
+       "description": "Participants received leuprolide acetate 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "1"
+        },
+        {
+         "groupId": "OG001",
+         "value": "3"
+        },
+        {
+         "groupId": "OG002",
+         "value": "4"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Week 12",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "2"
+          },
+          {
+           "groupId": "OG002",
+           "value": "3"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "100.0",
+           "lowerLimit": "2.5",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "100.0",
+           "lowerLimit": "15.8",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG002",
+           "value": "100.0",
+           "lowerLimit": "29.2",
+           "upperLimit": "100.0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 20",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "2"
+          },
+          {
+           "groupId": "OG002",
+           "value": "3"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "100.0",
+           "lowerLimit": "2.5",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "100.0",
+           "lowerLimit": "15.8",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG002",
+           "value": "100.0",
+           "lowerLimit": "29.2",
+           "upperLimit": "100.0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 24",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "3"
+          },
+          {
+           "groupId": "OG002",
+           "value": "4"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "100.0",
+           "lowerLimit": "2.5",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "100.0",
+           "lowerLimit": "29.2",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG002",
+           "value": "100.0",
+           "lowerLimit": "39.8",
+           "upperLimit": "100.0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 44",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "3"
+          },
+          {
+           "groupId": "OG002",
+           "value": "4"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "100.0",
+           "lowerLimit": "2.5",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "100.0",
+           "lowerLimit": "29.2",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG002",
+           "value": "100.0",
+           "lowerLimit": "39.8",
+           "upperLimit": "100.0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 48",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "3"
+          },
+          {
+           "groupId": "OG002",
+           "value": "4"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "100.0",
+           "lowerLimit": "2.5",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "100.0",
+           "lowerLimit": "29.2",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG002",
+           "value": "100.0",
+           "lowerLimit": "39.8",
+           "upperLimit": "100.0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Parts 1 and 2: Percentage of Participants With Suppression of the Physical Signs of Puberty",
+     "description": "Breast development in females and testicular volume or genital development in males was assessed using modified Tanner staging, on a scale from Stage 1 (prepubertal) to Stage 5 (adult characteristics).\n\nFemales: Suppression is defined as regression or no progression of breast development according to modified Tanner staging.\n\nMales: Suppression is defined as regression or no progression in testicular volume and genital staging according to modified Tanner staging.",
+     "populationDescription": "Full analysis set; results for males and females (with an assessment at each time point) are reported separately.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Part 1: Weeks 24 and 48; Part 2: Weeks 72, 96, 120, and 144",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Leuprolide Acetate - Previously Treated",
+       "description": "Participants who had been previously treated with a GnRHa for at least 6 months prior to enrollment received leuprolide acetate 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1 and for up to an additional 96 weeks in Part 2."
+      },
+      {
+       "id": "OG001",
+       "title": "Leuprolide Acetate - Treament Na\u00efve",
+       "description": "Participants without previous GnRHa treatment prior to enrollment (treatment na\u00efve) received leuprolide acetate 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1 and for up to an additional 96 weeks in Part 2."
+      },
+      {
+       "id": "OG002",
+       "title": "Leuprolide Acetate - Overall",
+       "description": "Participants received leuprolide acetate 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1 and for up to an additional 96 weeks in Part 2."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "18"
+        },
+        {
+         "groupId": "OG001",
+         "value": "27"
+        },
+        {
+         "groupId": "OG002",
+         "value": "45"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Females: Week 24",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "17"
+          },
+          {
+           "groupId": "OG001",
+           "value": "24"
+          },
+          {
+           "groupId": "OG002",
+           "value": "41"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "94.1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "91.7"
+          },
+          {
+           "groupId": "OG002",
+           "value": "92.7"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Females: Week 48",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "17"
+          },
+          {
+           "groupId": "OG001",
+           "value": "24"
+          },
+          {
+           "groupId": "OG002",
+           "value": "41"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "88.2"
+          },
+          {
+           "groupId": "OG001",
+           "value": "91.7"
+          },
+          {
+           "groupId": "OG002",
+           "value": "90.2"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Females: Week 72",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "16"
+          },
+          {
+           "groupId": "OG001",
+           "value": "23"
+          },
+          {
+           "groupId": "OG002",
+           "value": "39"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "93.8"
+          },
+          {
+           "groupId": "OG001",
+           "value": "95.7"
+          },
+          {
+           "groupId": "OG002",
+           "value": "94.9"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Females: Week 96",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "14"
+          },
+          {
+           "groupId": "OG001",
+           "value": "21"
+          },
+          {
+           "groupId": "OG002",
+           "value": "35"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "100"
+          },
+          {
+           "groupId": "OG001",
+           "value": "90.5"
+          },
+          {
+           "groupId": "OG002",
+           "value": "94.3"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Females: Week 120",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "12"
+          },
+          {
+           "groupId": "OG001",
+           "value": "19"
+          },
+          {
+           "groupId": "OG002",
+           "value": "31"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "91.7"
+          },
+          {
+           "groupId": "OG001",
+           "value": "89.5"
+          },
+          {
+           "groupId": "OG002",
+           "value": "90.3"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Females: Week 144",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "6"
+          },
+          {
+           "groupId": "OG001",
+           "value": "16"
+          },
+          {
+           "groupId": "OG002",
+           "value": "22"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "83.3"
+          },
+          {
+           "groupId": "OG001",
+           "value": "87.5"
+          },
+          {
+           "groupId": "OG002",
+           "value": "86.4"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Males: Week 24",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "3"
+          },
+          {
+           "groupId": "OG002",
+           "value": "4"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "66.7"
+          },
+          {
+           "groupId": "OG002",
+           "value": "50.0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Males: Week 48",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "3"
+          },
+          {
+           "groupId": "OG002",
+           "value": "4"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "100"
+          },
+          {
+           "groupId": "OG001",
+           "value": "66.7"
+          },
+          {
+           "groupId": "OG002",
+           "value": "75.0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Males: Week 72",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "3"
+          },
+          {
+           "groupId": "OG002",
+           "value": "4"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "66.7"
+          },
+          {
+           "groupId": "OG002",
+           "value": "50.0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Males: Week 96",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "3"
+          },
+          {
+           "groupId": "OG002",
+           "value": "4"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "100"
+          },
+          {
+           "groupId": "OG001",
+           "value": "66.7"
+          },
+          {
+           "groupId": "OG002",
+           "value": "75.0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Males: Week 120",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "3"
+          },
+          {
+           "groupId": "OG002",
+           "value": "4"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "66.7"
+          },
+          {
+           "groupId": "OG002",
+           "value": "50.0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Males: Week 144",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1"
+          },
+          {
+           "groupId": "OG002",
+           "value": "2"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "100"
+          },
+          {
+           "groupId": "OG002",
+           "value": "50.0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Parts 1 and 2: Change From Baseline in Incremental Growth Rate",
+     "description": "Growth rate (height in centimeter/year) was calculated both prior to treatment in the study and during the study. For Baseline calculation a historical measurement of height at least 6 months prior to Screening and the Screening value was used.",
+     "populationDescription": "Full analysis set; participants with available data at Baseline (43 participants) and each time point.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "cm/year",
+     "timeFrame": "Part 1: Baseline and Weeks 4, 12, 20, 24, 44, and 48; Part 2: Weeks 72, 96, 120, and 144",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Leuprolide Acetate - Previously Treated",
+       "description": "Participants who had been previously treated with a GnRHa for at least 6 months prior to enrollment received leuprolide acetate 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1 and for up to an additional 96 weeks in Part 2."
+      },
+      {
+       "id": "OG001",
+       "title": "Leuprolide Acetate - Treament Na\u00efve",
+       "description": "Participants without previous GnRHa treatment prior to enrollment (treatment na\u00efve) received leuprolide acetate 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1 and for up to an additional 96 weeks in Part 2."
+      },
+      {
+       "id": "OG002",
+       "title": "Leuprolide Acetate - Overall",
+       "description": "Participants received leuprolide acetate 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1 and for up to an additional 96 weeks in Part 2."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "17"
+        },
+        {
+         "groupId": "OG001",
+         "value": "26"
+        },
+        {
+         "groupId": "OG002",
+         "value": "43"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Week 4",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "17"
+          },
+          {
+           "groupId": "OG001",
+           "value": "26"
+          },
+          {
+           "groupId": "OG002",
+           "value": "43"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-0.6",
+           "spread": "9.99"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-0.9",
+           "spread": "10.52"
+          },
+          {
+           "groupId": "OG002",
+           "value": "-0.8",
+           "spread": "10.19"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 12",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "16"
+          },
+          {
+           "groupId": "OG001",
+           "value": "25"
+          },
+          {
+           "groupId": "OG002",
+           "value": "41"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-0.6",
+           "spread": "4.09"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-2.9",
+           "spread": "5.42"
+          },
+          {
+           "groupId": "OG002",
+           "value": "-2.0",
+           "spread": "5.02"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 20",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "16"
+          },
+          {
+           "groupId": "OG001",
+           "value": "24"
+          },
+          {
+           "groupId": "OG002",
+           "value": "40"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-0.5",
+           "spread": "2.61"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-3.8",
+           "spread": "4.69"
+          },
+          {
+           "groupId": "OG002",
+           "value": "-2.5",
+           "spread": "4.28"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 24",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "17"
+          },
+          {
+           "groupId": "OG001",
+           "value": "26"
+          },
+          {
+           "groupId": "OG002",
+           "value": "43"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-0.5",
+           "spread": "2.81"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-3.7",
+           "spread": "4.28"
+          },
+          {
+           "groupId": "OG002",
+           "value": "-2.4",
+           "spread": "4.03"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 44",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "17"
+          },
+          {
+           "groupId": "OG001",
+           "value": "25"
+          },
+          {
+           "groupId": "OG002",
+           "value": "42"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-0.4",
+           "spread": "2.48"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-4.1",
+           "spread": "3.77"
+          },
+          {
+           "groupId": "OG002",
+           "value": "-2.6",
+           "spread": "3.76"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 48",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "16"
+          },
+          {
+           "groupId": "OG001",
+           "value": "26"
+          },
+          {
+           "groupId": "OG002",
+           "value": "42"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-0.3",
+           "spread": "2.67"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-3.5",
+           "spread": "4.71"
+          },
+          {
+           "groupId": "OG002",
+           "value": "-2.3",
+           "spread": "4.32"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 72",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "16"
+          },
+          {
+           "groupId": "OG001",
+           "value": "25"
+          },
+          {
+           "groupId": "OG002",
+           "value": "41"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-0.5",
+           "spread": "2.09"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-4.3",
+           "spread": "3.53"
+          },
+          {
+           "groupId": "OG002",
+           "value": "-2.8",
+           "spread": "3.55"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 96",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "15"
+          },
+          {
+           "groupId": "OG001",
+           "value": "23"
+          },
+          {
+           "groupId": "OG002",
+           "value": "38"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-0.6",
+           "spread": "2.29"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-4.9",
+           "spread": "3.43"
+          },
+          {
+           "groupId": "OG002",
+           "value": "-3.2",
+           "spread": "3.68"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 120",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "13"
+          },
+          {
+           "groupId": "OG001",
+           "value": "21"
+          },
+          {
+           "groupId": "OG002",
+           "value": "34"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-1.2",
+           "spread": "1.96"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-5.6",
+           "spread": "3.27"
+          },
+          {
+           "groupId": "OG002",
+           "value": "-3.9",
+           "spread": "3.54"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 144",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "7"
+          },
+          {
+           "groupId": "OG001",
+           "value": "16"
+          },
+          {
+           "groupId": "OG002",
+           "value": "23"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-1.0",
+           "spread": "1.63"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-5.3",
+           "spread": "2.76"
+          },
+          {
+           "groupId": "OG002",
+           "value": "-4.0",
+           "spread": "3.19"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Parts 1 and 2: Ratio of Change From Baseline in Bone Age to Change From Baseline in Chronological Age",
+     "description": "Bone age was assessed from radiographs of the hand and wrist by a central imaging vendor using the BoneXpert automated system.\n\nA ratio less than 1 indicates less advancement of bone age compared to chronological age.",
+     "populationDescription": "Full analysis set; based on non missing observations.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "ratio",
+     "timeFrame": "Part 1: Baseline and Weeks 24 and 48; Part 2: Weeks 72, 96, 120, and 144",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Leuprolide Acetate - Previously Treated",
+       "description": "Participants who had been previously treated with a GnRHa for at least 6 months prior to enrollment received leuprolide acetate 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1 and for up to an additional 96 weeks in Part 2."
+      },
+      {
+       "id": "OG001",
+       "title": "Leuprolide Acetate - Treament Na\u00efve",
+       "description": "Participants without previous GnRHa treatment prior to enrollment (treatment na\u00efve) received leuprolide acetate 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1 and for up to an additional 96 weeks in Part 2."
+      },
+      {
+       "id": "OG002",
+       "title": "Leuprolide Acetate - Overall",
+       "description": "Participants received leuprolide acetate 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1 and for up to an additional 96 weeks in Part 2."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "18"
+        },
+        {
+         "groupId": "OG001",
+         "value": "27"
+        },
+        {
+         "groupId": "OG002",
+         "value": "45"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Week 24",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "18"
+          },
+          {
+           "groupId": "OG001",
+           "value": "27"
+          },
+          {
+           "groupId": "OG002",
+           "value": "45"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.5",
+           "spread": "0.80"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.7",
+           "spread": "0.56"
+          },
+          {
+           "groupId": "OG002",
+           "value": "0.6",
+           "spread": "0.66"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 48",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "18"
+          },
+          {
+           "groupId": "OG001",
+           "value": "27"
+          },
+          {
+           "groupId": "OG002",
+           "value": "45"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.2",
+           "spread": "1.36"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.6",
+           "spread": "0.41"
+          },
+          {
+           "groupId": "OG002",
+           "value": "0.5",
+           "spread": "0.93"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 72",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "17"
+          },
+          {
+           "groupId": "OG001",
+           "value": "26"
+          },
+          {
+           "groupId": "OG002",
+           "value": "43"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.6",
+           "spread": "0.31"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.6",
+           "spread": "0.38"
+          },
+          {
+           "groupId": "OG002",
+           "value": "0.6",
+           "spread": "0.35"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 96",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "15"
+          },
+          {
+           "groupId": "OG001",
+           "value": "24"
+          },
+          {
+           "groupId": "OG002",
+           "value": "39"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.6",
+           "spread": "0.32"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.7",
+           "spread": "0.28"
+          },
+          {
+           "groupId": "OG002",
+           "value": "0.6",
+           "spread": "0.29"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 120",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "13"
+          },
+          {
+           "groupId": "OG001",
+           "value": "22"
+          },
+          {
+           "groupId": "OG002",
+           "value": "35"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.5",
+           "spread": "0.28"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.6",
+           "spread": "0.34"
+          },
+          {
+           "groupId": "OG002",
+           "value": "0.6",
+           "spread": "0.32"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 144",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "7"
+          },
+          {
+           "groupId": "OG001",
+           "value": "17"
+          },
+          {
+           "groupId": "OG002",
+           "value": "24"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.6",
+           "spread": "0.26"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.6",
+           "spread": "0.24"
+          },
+          {
+           "groupId": "OG002",
+           "value": "0.6",
+           "spread": "0.24"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Part 2: Percentage of Participants With Maintenance of Suppression of GnRHa-stimulated LH (< 4 mlU/mL)",
+     "description": "Suppression of GnRHa-stimulated luteinizing hormone (LH) was measured using a peak GnRHa stimulation test, performed using subcutaneous injection with an aqueous formulation of leuprolide acetate at 20 \u00b5g/kg.\n\nPeak stimulated LH was calculated by taking the maximum LH concentrations measured from blood samples taken at 30 or 60 min following the GnRHa stimulation test.\n\nSuppression of GnRHa-stimulated luteinizing hormone is defined as peak stimulated LH less than 4 mIU/mL.",
+     "populationDescription": "Full analysis set; observed cases.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Weeks 72, 96, 120, and 144",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Leuprolide Acetate - Previously Treated",
+       "description": "Participants who had been previously treated with a GnRHa for at least 6 months prior to enrollment received leuprolide acetate 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1 and for up to an additional 96 weeks in Part 2."
+      },
+      {
+       "id": "OG001",
+       "title": "Leuprolide Acetate - Treament Na\u00efve",
+       "description": "Participants without previous GnRHa treatment prior to enrollment (treatment na\u00efve) received leuprolide acetate 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1 and for up to an additional 96 weeks in Part 2."
+      },
+      {
+       "id": "OG002",
+       "title": "Leuprolide Acetate - Overall",
+       "description": "Participants received leuprolide acetate 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1 and for up to an additional 96 weeks in Part 2."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "17"
+        },
+        {
+         "groupId": "OG001",
+         "value": "26"
+        },
+        {
+         "groupId": "OG002",
+         "value": "43"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Week 72",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "17"
+          },
+          {
+           "groupId": "OG001",
+           "value": "26"
+          },
+          {
+           "groupId": "OG002",
+           "value": "43"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "88.2",
+           "lowerLimit": "63.6",
+           "upperLimit": "98.5"
+          },
+          {
+           "groupId": "OG001",
+           "value": "96.2",
+           "lowerLimit": "80.4",
+           "upperLimit": "99.9"
+          },
+          {
+           "groupId": "OG002",
+           "value": "93.0",
+           "lowerLimit": "80.9",
+           "upperLimit": "98.5"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 96",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "15"
+          },
+          {
+           "groupId": "OG001",
+           "value": "23"
+          },
+          {
+           "groupId": "OG002",
+           "value": "38"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "93.3",
+           "lowerLimit": "68.1",
+           "upperLimit": "99.8"
+          },
+          {
+           "groupId": "OG001",
+           "value": "95.7",
+           "lowerLimit": "78.1",
+           "upperLimit": "99.9"
+          },
+          {
+           "groupId": "OG002",
+           "value": "94.7",
+           "lowerLimit": "82.3",
+           "upperLimit": "99.4"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 120",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "13"
+          },
+          {
+           "groupId": "OG001",
+           "value": "22"
+          },
+          {
+           "groupId": "OG002",
+           "value": "35"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "100.0",
+           "lowerLimit": "75.3",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "100.0",
+           "lowerLimit": "84.6",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG002",
+           "value": "100.0",
+           "lowerLimit": "90.0",
+           "upperLimit": "100.0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 144",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "7"
+          },
+          {
+           "groupId": "OG001",
+           "value": "16"
+          },
+          {
+           "groupId": "OG002",
+           "value": "23"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "100.0",
+           "lowerLimit": "59.0",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "100.0",
+           "lowerLimit": "79.4",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG002",
+           "value": "100.0",
+           "lowerLimit": "85.2",
+           "upperLimit": "100.0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Part 2: Percentage of Female Participants With Maintenance of Suppression of Basal Estradiol to < 20 pg/mL",
+     "description": "Estradiol concentrations were measured from blood samples taken at each study visit prior to stimulation testing.",
+     "populationDescription": "Full analysis set; participants with non-missing observations.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Weeks 72, 96, 120, and 144",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Leuprolide Acetate - Previously Treated",
+       "description": "Participants who had been previously treated with a GnRHa for at least 6 months prior to enrollment received leuprolide acetate 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1 and for up to an additional 96 weeks in Part 2."
+      },
+      {
+       "id": "OG001",
+       "title": "Leuprolide Acetate - Treament Na\u00efve",
+       "description": "Participants without previous GnRHa treatment prior to enrollment (treatment na\u00efve) received leuprolide acetate 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1 and for up to an additional 96 weeks in Part 2."
+      },
+      {
+       "id": "OG002",
+       "title": "Leuprolide Acetate - Overall",
+       "description": "Participants received leuprolide acetate 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1 and for up to an additional 96 weeks in Part 2."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "16"
+        },
+        {
+         "groupId": "OG001",
+         "value": "23"
+        },
+        {
+         "groupId": "OG002",
+         "value": "39"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Week 72",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "16"
+          },
+          {
+           "groupId": "OG001",
+           "value": "23"
+          },
+          {
+           "groupId": "OG002",
+           "value": "39"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "100.0",
+           "lowerLimit": "79.4",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "100.0",
+           "lowerLimit": "85.2",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG002",
+           "value": "100.0",
+           "lowerLimit": "91.0",
+           "upperLimit": "100.0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 96",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "14"
+          },
+          {
+           "groupId": "OG001",
+           "value": "20"
+          },
+          {
+           "groupId": "OG002",
+           "value": "34"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "100.0",
+           "lowerLimit": "76.8",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "100.0",
+           "lowerLimit": "83.2",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG002",
+           "value": "100.0",
+           "lowerLimit": "89.7",
+           "upperLimit": "100.0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 120",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "11"
+          },
+          {
+           "groupId": "OG001",
+           "value": "19"
+          },
+          {
+           "groupId": "OG002",
+           "value": "30"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "100.0",
+           "lowerLimit": "71.5",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "100.0",
+           "lowerLimit": "82.4",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG002",
+           "value": "100.0",
+           "lowerLimit": "88.4",
+           "upperLimit": "100.0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 144",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "6"
+          },
+          {
+           "groupId": "OG001",
+           "value": "15"
+          },
+          {
+           "groupId": "OG002",
+           "value": "21"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "100.0",
+           "lowerLimit": "54.1",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "100.0",
+           "lowerLimit": "78.2",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG002",
+           "value": "100.0",
+           "lowerLimit": "83.9",
+           "upperLimit": "100.0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Part 2: Percentage of Male Participants With Maintenance of Suppression of Basal Testosterone to < 30 ng/dL",
+     "description": "Male participants with maintenance of suppression of testosterone to \\< 30 ng/dL are assessed",
+     "populationDescription": "Full analysis set; participants with non-missing observations.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Weeks 72, 96, 120, and 144",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Leuprolide Acetate - Previously Treated",
+       "description": "Participants who had been previously treated with a GnRHa for at least 6 months prior to enrollment received leuprolide acetate 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1 and for up to an additional 96 weeks in Part 2."
+      },
+      {
+       "id": "OG001",
+       "title": "Leuprolide Acetate - Treament Na\u00efve",
+       "description": "Participants without previous GnRHa treatment prior to enrollment (treatment na\u00efve) received leuprolide acetate 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1 and for up to an additional 96 weeks in Part 2."
+      },
+      {
+       "id": "OG002",
+       "title": "Leuprolide Acetate - Overall",
+       "description": "Participants received leuprolide acetate 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1 and for up to an additional 96 weeks in Part 2."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "1"
+        },
+        {
+         "groupId": "OG001",
+         "value": "3"
+        },
+        {
+         "groupId": "OG002",
+         "value": "4"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Week 72",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "3"
+          },
+          {
+           "groupId": "OG002",
+           "value": "4"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "100.0",
+           "lowerLimit": "2.5",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "100.0",
+           "lowerLimit": "29.2",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG002",
+           "value": "100.0",
+           "lowerLimit": "39.8",
+           "upperLimit": "100.0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 96",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "3"
+          },
+          {
+           "groupId": "OG002",
+           "value": "4"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "100.0",
+           "lowerLimit": "2.5",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "100.0",
+           "lowerLimit": "29.2",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG002",
+           "value": "100.0",
+           "lowerLimit": "39.8",
+           "upperLimit": "100.0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 120",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "3"
+          },
+          {
+           "groupId": "OG002",
+           "value": "4"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "100.0",
+           "lowerLimit": "2.5",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "100.0",
+           "lowerLimit": "29.2",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG002",
+           "value": "100.0",
+           "lowerLimit": "39.8",
+           "upperLimit": "100.0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 144",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1"
+          },
+          {
+           "groupId": "OG002",
+           "value": "2"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "100.0",
+           "lowerLimit": "2.5",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "100.0",
+           "lowerLimit": "2.5",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG002",
+           "value": "100.0",
+           "lowerLimit": "15.8",
+           "upperLimit": "100.0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "adverseEventsModule": {
+   "frequencyThreshold": "5",
+   "timeFrame": "From screening through end of study; median 949.5 and 1092.0 days for previously-treated and treatment-na\u00efve participants, respectively.",
+   "eventGroups": [
+    {
+     "id": "EG000",
+     "title": "Leuprolide Acetate - Previously Treated",
+     "description": "Participants who had been previously treated with a GnRHa for at least 6 months prior to enrollment received leuprolide acetate (LA) 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1 and for up to an additional 96 weeks in Part 2.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 18,
+     "seriousNumAffected": 0,
+     "seriousNumAtRisk": 18,
+     "otherNumAffected": 18,
+     "otherNumAtRisk": 18
+    },
+    {
+     "id": "EG001",
+     "title": "Leuprolide Acetate - Treament Na\u00efve",
+     "description": "Participants without previous GnRHa treatment prior to enrollment (treatment na\u00efve) received leuprolide acetate 45 mg every 6 months administered as an intramuscular injection for up to 48 weeks in Part 1 and for up to an additional 96 weeks in Part 2.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 27,
+     "seriousNumAffected": 1,
+     "seriousNumAtRisk": 27,
+     "otherNumAffected": 27,
+     "otherNumAtRisk": 27
+    }
+   ],
+   "seriousEvents": [
+    {
+     "term": "AFFECTIVE DISORDER",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 27
+      }
+     ]
+    }
+   ],
+   "otherEvents": [
+    {
+     "term": "ANAEMIA",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "IRON DEFICIENCY ANAEMIA",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "LYMPHADENOPATHY",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "EAR PAIN",
+     "organSystem": "Ear and labyrinth disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "EYE PAIN",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "PHOTOPSIA",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "ABDOMINAL PAIN",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 3,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "ABDOMINAL PAIN LOWER",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "ABDOMINAL PAIN UPPER",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "CONSTIPATION",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "DIARRHOEA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "HAEMATOCHEZIA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "LIP BLISTER",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "NAUSEA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "ORAL PAIN",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "TOOTH IMPACTED",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "TOOTHACHE",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "VOMITING",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 3,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "CHEST PAIN",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "CRYING",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "FATIGUE",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "FEELING HOT",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "GAIT DISTURBANCE",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "INJECTED LIMB MOBILITY DECREASED",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "INJECTION SITE BRUISING",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "INJECTION SITE DISCOMFORT",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "INJECTION SITE ERYTHEMA",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "INJECTION SITE PAIN",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 39,
+       "numAffected": 16,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 94,
+       "numAffected": 26,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "INJECTION SITE PRURITUS",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "INJECTION SITE REACTION",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 6,
+       "numAffected": 4,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 18,
+       "numAffected": 9,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "INJECTION SITE SWELLING",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 3,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "INJECTION SITE WARMTH",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "MALAISE",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "MEDICAL DEVICE PAIN",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "PAIN",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 9,
+       "numAffected": 5,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 7,
+       "numAffected": 5,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "PYREXIA",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 6,
+       "numAffected": 5,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "SWELLING",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "TENDERNESS",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 1,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "MULTIPLE ALLERGIES",
+     "organSystem": "Immune system disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "SEASONAL ALLERGY",
+     "organSystem": "Immune system disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "COVID-19",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 10,
+       "numAffected": 9,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "GASTROENTERITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "GASTROENTERITIS VIRAL",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "INFLUENZA",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 4,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "LICE INFESTATION",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "NASOPHARYNGITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 6,
+       "numAffected": 4,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 7,
+       "numAffected": 3,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "OTITIS EXTERNA",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "PHARYNGITIS STREPTOCOCCAL",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 6,
+       "numAffected": 4,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "SINUSITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 3,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "TINEA VERSICOLOUR",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "UPPER RESPIRATORY TRACT INFECTION",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 8,
+       "numAffected": 7,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "VIRAL UPPER RESPIRATORY TRACT INFECTION",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "CONTUSION",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "FALL",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "FOOT FRACTURE",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "FRACTURED COCCYX",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "HAND FRACTURE",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "HUMAN BITE",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "LIGAMENT SPRAIN",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "MUSCLE STRAIN",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "NAIL INJURY",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "TIBIA FRACTURE",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "WEIGHT INCREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "ABNORMAL WEIGHT GAIN",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "IRON DEFICIENCY",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "ARTHRALGIA",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "BACK PAIN",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "JOINT RANGE OF MOTION DECREASED",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "KNEE DEFORMITY",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "MYALGIA",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 3,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "PAIN IN EXTREMITY",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "CLUSTER HEADACHE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "DIZZINESS",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "HEADACHE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 14,
+       "numAffected": 9,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 20,
+       "numAffected": 9,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "AFFECTIVE DISORDER",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "AGGRESSION",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "ANGER",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 3,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "ANXIETY",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "ATTENTION DEFICIT HYPERACTIVITY DISORDER",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "DEPRESSED MOOD",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "EMOTIONAL DISORDER",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 7,
+       "numAffected": 5,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "HALLUCINATION, AUDITORY",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "INITIAL INSOMNIA",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "INSOMNIA",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "IRRITABILITY",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "MOOD ALTERED",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 7,
+       "numAffected": 5,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "MOOD SWINGS",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "TEARFULNESS",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "BREAST PAIN",
+     "organSystem": "Reproductive system and breast disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "BREAST TENDERNESS",
+     "organSystem": "Reproductive system and breast disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "NIPPLE PAIN",
+     "organSystem": "Reproductive system and breast disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "VAGINAL DISCHARGE",
+     "organSystem": "Reproductive system and breast disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "VAGINAL HAEMORRHAGE",
+     "organSystem": "Reproductive system and breast disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "VULVOVAGINAL DISCOMFORT",
+     "organSystem": "Reproductive system and breast disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "VULVOVAGINAL PRURITUS",
+     "organSystem": "Reproductive system and breast disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "BRONCHOSPASM",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "COUGH",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 3,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 7,
+       "numAffected": 6,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "DYSPNOEA",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "NASAL CONGESTION",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "OROPHARYNGEAL PAIN",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 6,
+       "numAffected": 5,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "RHINORRHOEA",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 2,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "SINUS CONGESTION",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "SNEEZING",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "WHEEZING",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "ACNE",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "ECZEMA",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "ERYTHEMA",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "HYPERHIDROSIS",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "PRURITUS",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "RASH",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "SKIN ODOUR ABNORMAL",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 27
+      }
+     ]
+    },
+    {
+     "term": "HOT FLUSH",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 18
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 27
+      }
+     ]
+    }
+   ]
+  },
+  "moreInfoModule": {
+   "certainAgreement": {
+    "piSponsorEmployee": false,
+    "restrictionType": "OTHER",
+    "restrictiveAgreement": true,
+    "otherDetails": "AbbVie requests that any investigator or institution that plans on presenting/publishing results disclosure, provide written notification of their request 60 days prior to their presentation/publication. AbbVie requests that no presentation/publication will be instituted until 12 months after a study is completed, or after the first presentation/publication whichever occurs first. A delay may be proposed of a presentation/publication if AbbVie needs to secure patent or proprietary protection."
+   },
+   "pointOfContact": {
+    "title": "Global Medical Services",
+    "organization": "AbbVie",
+    "email": "abbvieclinicaltrials@abbvie.com",
+    "phone": "800-633-9110"
+   }
+  }
+ },
+ "documentSection": {
+  "largeDocumentModule": {
+   "largeDocs": [
+    {
+     "typeAbbrev": "Prot",
+     "hasProtocol": true,
+     "hasSap": false,
+     "hasIcf": false,
+     "label": "Study Protocol",
+     "date": "2020-08-05",
+     "uploadDate": "2023-04-18T13:17",
+     "filename": "Prot_000.pdf",
+     "size": 5264348
+    },
+    {
+     "typeAbbrev": "SAP",
+     "hasProtocol": false,
+     "hasSap": true,
+     "hasIcf": false,
+     "label": "Statistical Analysis Plan",
+     "date": "2021-12-21",
+     "uploadDate": "2023-04-18T13:18",
+     "filename": "SAP_001.pdf",
+     "size": 429149
+    }
+   ]
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-02",
+   "submissionTracking": {
+    "firstMcpInfo": {
+     "postDateStruct": {
+      "date": "2023-05-11",
+      "type": "ACTUAL"
+     }
+    }
+   }
+  },
+  "conditionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D011629",
+     "term": "Puberty, Precocious"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D006058",
+     "term": "Gonadal Disorders"
+    },
+    {
+     "id": "D004700",
+     "term": "Endocrine System Diseases"
+    }
+   ]
+  },
+  "interventionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D016729",
+     "term": "Leuprolide"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D007987",
+     "term": "Gonadotropin-Releasing Hormone"
+    },
+    {
+     "id": "D010906",
+     "term": "Pituitary Hormone-Releasing Hormones"
+    },
+    {
+     "id": "D007028",
+     "term": "Hypothalamic Hormones"
+    },
+    {
+     "id": "D036361",
+     "term": "Peptide Hormones"
+    },
+    {
+     "id": "D006728",
+     "term": "Hormones"
+    },
+    {
+     "id": "D006730",
+     "term": "Hormones, Hormone Substitutes, and Hormone Antagonists"
+    },
+    {
+     "id": "D009479",
+     "term": "Neuropeptides"
+    },
+    {
+     "id": "D010455",
+     "term": "Peptides"
+    },
+    {
+     "id": "D000602",
+     "term": "Amino Acids, Peptides, and Proteins"
+    },
+    {
+     "id": "D009842",
+     "term": "Oligopeptides"
+    },
+    {
+     "id": "D009419",
+     "term": "Nerve Tissue Proteins"
+    },
+    {
+     "id": "D011506",
+     "term": "Proteins"
+    }
+   ]
+  }
+ },
+ "hasResults": true
+}

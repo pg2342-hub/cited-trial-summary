@@ -1,0 +1,2793 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT04713592",
+   "orgStudyIdInfo": {
+    "id": "M15-994"
+   },
+   "secondaryIdInfos": [
+    {
+     "id": "2020-000581-42"
+    }
+   ],
+   "organization": {
+    "fullName": "AbbVie",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "Study of Subcutaneous (Injected Under the Skin) Risankizumab to Assess Change in Disease Symptoms in Adult Participants With Moderate to Severe Plaque Psoriasis With Palmoplantar Involvement",
+   "officialTitle": "IMMprint: A Phase 3b Multicenter, Randomized, Double-Blind, Parallel-Group, Placebo-Controlled Study Evaluating Safety and Efficacy of Risankizumab Compared to Placebo in Adult Subjects With Moderate to Severe Plaque Psoriasis With Palmoplantar (Non-Pustular) Involvement (PPPsO)",
+   "acronym": "IMMprint"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2024-06",
+   "overallStatus": "COMPLETED",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2021-02-26",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2023-04-20",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2023-04-20",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2021-01-13",
+   "studyFirstSubmitQcDate": "2021-01-14",
+   "studyFirstPostDateStruct": {
+    "date": "2021-01-19",
+    "type": "ACTUAL"
+   },
+   "resultsFirstSubmitDate": "2024-03-18",
+   "resultsFirstSubmitQcDate": "2024-06-13",
+   "resultsFirstPostDateStruct": {
+    "date": "2024-06-14",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2024-06-13",
+   "lastUpdatePostDateStruct": {
+    "date": "2024-06-14",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "AbbVie",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": false,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false,
+   "isUsExport": false
+  },
+  "descriptionModule": {
+   "briefSummary": "Plaque Psoriasis is a chronic inflammatory disease in which skin cells build up and develop scaly red and white patches on the skin. It is caused by an overactive immune system where the body attacks healthy tissue by mistake. Palmoplantar (non-pustular) plaque psoriasis (PPPsO) represents a localized form of psoriasis in palms and soles. This study will evaluate how safe risankizumab is for the treatment of plaque psoriasis with palmoplantar involvement and to assess change in disease symptoms.\n\nRisankizumab is an approved drug for the treatment of psoriasis. Study doctors put the participants in 1 of 2 groups, called treatment arms. Each group receives a different treatment. There is a 1 in 2 chance that participants will be assigned to placebo in Period A. In Period B, all the participants will receive risankizumab. Around 168 adult participants with a moderate to severe plaque psoriasis will be enrolled in approximately 55 sites across the world.\n\nParticipants will receive single subcutaneous (administered under the skin) risankizumab or placebo in period A (16 weeks). In period B (36 weeks), all participants will receive subcutaneous risankizumab once every 12 weeks.\n\nThere may be higher treatment burden for participants in this trial compared to their standard of care. Participants will attend regular visits during the study at a hospital or clinic. The effect of the treatment will be checked by medical assessments, blood tests, checking for side effects and completing questionnaires."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Psoriasis"
+   ],
+   "keywords": [
+    "Psoriasis",
+    "Plaque Psoriasis",
+    "Moderate to Severe Plaque Psoriasis",
+    "Plaque Psoriasis with Palmoplantar (Non-Pustular) Involvement (PPPsO)",
+    "Risankizumab",
+    "SKYRIZI",
+    "ABBV-066"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE3"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "QUADRUPLE",
+     "whoMasked": [
+      "PARTICIPANT",
+      "CARE_PROVIDER",
+      "INVESTIGATOR",
+      "OUTCOMES_ASSESSOR"
+     ]
+    }
+   },
+   "enrollmentInfo": {
+    "count": 174,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "Placebo",
+     "type": "PLACEBO_COMPARATOR",
+     "description": "Participants received subcutaneous placebo injections during the 16-week Double-blind Period at Baseline (Day 1) and Week 4. Starting at Week 16, all participants received open-label risankizumab 150 mg subcutaneous injections once every 12 weeks (q12w) at Weeks 16, 28, and 40.",
+     "interventionNames": [
+      "Drug: Placebo for Risankizumab",
+      "Drug: Risankizumab"
+     ]
+    },
+    {
+     "label": "Risankizumab",
+     "type": "EXPERIMENTAL",
+     "description": "Participants received risankizumab 150 mg subcutaneous injections during the 16-week Double-blind Period at Baseline (Day 1) and Week 4. Starting at Week 16, all participants received open-label risankizumab 150 mg subcutaneous injections once every 12 weeks (q12w) at Weeks 16, 28, and 40.",
+     "interventionNames": [
+      "Drug: Risankizumab"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "Placebo for Risankizumab",
+     "description": "Subcutaneous (SC) Injection",
+     "armGroupLabels": [
+      "Placebo"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Risankizumab",
+     "description": "Subcutaneous (SC) Injection",
+     "armGroupLabels": [
+      "Placebo",
+      "Risankizumab"
+     ],
+     "otherNames": [
+      "ABBV-066",
+      "SKYRIZI"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Percentage of Participants Achieving Palmoplantar Investigator's Global Assessment (ppIGA) of \"Clear\" or \"Almost Clear\" (0 or 1) With at Least a 2-point Reduction From Baseline at Week 16",
+     "description": "The ppIGA is a 5-point score ranging from 0 to 4, based on the investigator's assessment of the average erythema (redness), induration (thickness), and scaling of all palmoplantar (non-pustular) psoriatic lesions. A lower score indicates lower severity, with 0 being \"clear\" and 1 being \"almost clear.\"",
+     "timeFrame": "Baseline, Week 16"
+    },
+    {
+     "measure": "Number of Participants With Treatment-Emergent Adverse Events",
+     "description": "An adverse event (AE) is defined as any untoward medical occurrence in a patient or clinical investigation participant administered a pharmaceutical product which does not necessarily have a causal relationship with this treatment. The investigator assesses the relationship of each event to the use of study drug. A serious adverse event (SAE) is an event that results in death, is life-threatening, requires or prolongs hospitalization, results in a congenital anomaly, persistent or significant disability/incapacity or is an important medical event that, based on medical judgment, may jeopardize the participant and may require medical or surgical intervention to prevent any of the outcomes listed above. Treatment-emergent adverse events/treatment-emergent serious adverse events (TEAEs/TESAEs) are defined as any event that began or worsened in severity on or after the first dose of study drug.",
+     "timeFrame": "From the first dose of study drug in the Double-blind Period up to 140 days after the last dose; from the first dose of study drug in the Open-label Period up to 140 days after the last dose and the end of study date (up to 60 weeks)"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Percentage of Participants Achieving \u2265 75% Improvement From Baseline in Palmoplantar Psoriasis Area and Severity Index (PPASI 75) Response at Week 16",
+     "description": "PPASI is a linear combination of percent of surface area of hands and feet that are affected and the severity of erythema, induration, and desquamation with scores ranging from 0 to 72. Higher scores indicate more severe disease.",
+     "timeFrame": "Baseline, Week 16"
+    },
+    {
+     "measure": "Percentage of Participants Achieving \u2265 90% Improvement From Baseline in Palmoplantar Psoriasis Area and Severity Index (PPASI 90) Response at Week 16",
+     "description": "PPASI is a linear combination of percent of surface area of hands and feet that are affected and the severity of erythema, induration, and desquamation with scores ranging from 0 to 72. Higher scores indicate more severe disease.",
+     "timeFrame": "Baseline, Week 16"
+    },
+    {
+     "measure": "Percentage of Participants Achieving Static Physician's Global Assessment (sPGA) of \"Clear\" or \"Almost Clear\" (0 or 1) With at Least a 2-point Reduction From Baseline at Week 16",
+     "description": "sPGA is a 5-point score ranging from 0 to 4, based on the physician's assessment of the average thickness, erythema, and scaling of all psoriatic lesions. Higher scores indicate more severe disease.",
+     "timeFrame": "Baseline, Week 16"
+    },
+    {
+     "measure": "Percentage of Participants Achieving 100% Improvement From Baseline in Palmoplantar Psoriasis Area and Severity Index (PPASI 100) Response at Week 16",
+     "description": "PPASI is a linear combination of percent of surface area of hands and feet that are affected and the severity of erythema, induration, and desquamation with scores ranging from 0 to 72. Higher scores indicate more severe disease.",
+     "timeFrame": "Baseline, Week 16"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosis of chronic palmoplantar plaque psoriasis (PPPsO) (with or without psoriatic arthritis) for at least 6 months before Baseline and a Palmoplantar Investigator's Global Assessment (ppIGA) of moderate or severe, at Screening and Baseline.\n* Must have at Screening and Baseline a plaque psoriasis (PsO) body surface area (BSA) involvement of greater than or equal to one percent, an Static Physician's Global Assessment (sPGA) score of moderate to severe (greater than or equal to three), a PPASI moderate to severe (greater than or equal to eight), at least one additional PsO plaque outside of the palms and soles.\n* Must be a candidate for systemic therapy as assessed by the investigator.\n* Previously had inadequately controlled disease by topicals, phototherapy and/or systemic treatments.\n\nExclusion Criteria:\n\n* History of PsO other than chronic plaque type PsO\n* History of current drug-induced PsO or a drug-induced exacerbation of pre-existing psoriasis.\n* Ongoing inflammatory skin diseases other than PsO and psoriatic arthritis that could interfere with PsO assessments.\n* Evidence of Hepatitis B virus (HBV) or hepatitis C virus (HCV) infection, human immunodeficiency virus (HIV), Active tuberculosis, Active systemic infection/clinically important infections in the last two weeks prior to Baseline.\n* Prior exposure to risankizumab.",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "18 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "overallOfficials": [
+    {
+     "name": "ABBVIE INC.",
+     "affiliation": "AbbVie",
+     "role": "STUDY_DIRECTOR"
+    }
+   ],
+   "locations": [
+    {
+     "facility": "Advanced Research Associates - Glendale /ID# 219197",
+     "city": "Glendale",
+     "state": "Arizona",
+     "zip": "85308",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.53865,
+      "lon": -112.18599
+     }
+    },
+    {
+     "facility": "Burke Pharmaceutical Research /ID# 223349",
+     "city": "Hot Springs",
+     "state": "Arkansas",
+     "zip": "71913-6404",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.5037,
+      "lon": -93.05518
+     }
+    },
+    {
+     "facility": "NW Arkansas Clinical Trials Center /ID# 231602",
+     "city": "Rogers",
+     "state": "Arkansas",
+     "zip": "72758",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.33202,
+      "lon": -94.11854
+     }
+    },
+    {
+     "facility": "Dermatology Research Associates /ID# 219195",
+     "city": "Los Angeles",
+     "state": "California",
+     "zip": "90045",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.05223,
+      "lon": -118.24368
+     }
+    },
+    {
+     "facility": "Integrative Skin Science and Research /ID# 219216",
+     "city": "Sacramento",
+     "state": "California",
+     "zip": "95815",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.58157,
+      "lon": -121.4944
+     }
+    },
+    {
+     "facility": "Medderm Associates /ID# 219210",
+     "city": "San Diego",
+     "state": "California",
+     "zip": "92103",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.71571,
+      "lon": -117.16472
+     }
+    },
+    {
+     "facility": "Colorado Center for Dermatology, PLLC /ID# 219223",
+     "city": "Centennial",
+     "state": "Colorado",
+     "zip": "80111-1724",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.57916,
+      "lon": -104.87692
+     }
+    },
+    {
+     "facility": "Skin Care Research - Hollywood /ID# 219184",
+     "city": "Hollywood",
+     "state": "Florida",
+     "zip": "33021-6748",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.0112,
+      "lon": -80.14949
+     }
+    },
+    {
+     "facility": "GSI Clinical Research, LLC /ID# 219175",
+     "city": "Margate",
+     "state": "Florida",
+     "zip": "33063",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.24453,
+      "lon": -80.20644
+     }
+    },
+    {
+     "facility": "Savin Medical Group, LLC /ID# 227754",
+     "city": "Miami Lakes",
+     "state": "Florida",
+     "zip": "33014-2490",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.90871,
+      "lon": -80.30866
+     }
+    },
+    {
+     "facility": "Lenus Research & Medical Group /ID# 219202",
+     "city": "Sweetwater",
+     "state": "Florida",
+     "zip": "33172",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.76343,
+      "lon": -80.37311
+     }
+    },
+    {
+     "facility": "Hamilton Research, LLC /ID# 219224",
+     "city": "Alpharetta",
+     "state": "Georgia",
+     "zip": "30022",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.07538,
+      "lon": -84.29409
+     }
+    },
+    {
+     "facility": "Arlington Dermatology /ID# 219211",
+     "city": "Rolling Meadows",
+     "state": "Illinois",
+     "zip": "60008",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.08419,
+      "lon": -88.01313
+     }
+    },
+    {
+     "facility": "Northshore University Health System Dermatology Clinical Trials Unit /ID# 219220",
+     "city": "Skokie",
+     "state": "Illinois",
+     "zip": "60077",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.03336,
+      "lon": -87.73339
+     }
+    },
+    {
+     "facility": "Dawes Fretzin, LLC /ID# 219219",
+     "city": "Indianapolis",
+     "state": "Indiana",
+     "zip": "46256",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.76838,
+      "lon": -86.15804
+     }
+    },
+    {
+     "facility": "The Dermatology Center PSC - New Albany /ID# 219183",
+     "city": "New Albany",
+     "state": "Indiana",
+     "zip": "47150",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.28562,
+      "lon": -85.82413
+     }
+    },
+    {
+     "facility": "Epiphany Dermatology of Kansas LLC /ID# 219208",
+     "city": "Overland Park",
+     "state": "Kansas",
+     "zip": "66210",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.98223,
+      "lon": -94.67079
+     }
+    },
+    {
+     "facility": "Allcutis Research LLC /ID# 222272",
+     "city": "Methuen",
+     "state": "Massachusetts",
+     "zip": "01844-5864",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.7262,
+      "lon": -71.19089
+     }
+    },
+    {
+     "facility": "David Fivenson, MD, PLC /ID# 219180",
+     "city": "Ann Arbor",
+     "state": "Michigan",
+     "zip": "48103",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.27756,
+      "lon": -83.74088
+     }
+    },
+    {
+     "facility": "Henry Ford Medical Center /ID# 219205",
+     "city": "Detroit",
+     "state": "Michigan",
+     "zip": "48202-3046",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.33143,
+      "lon": -83.04575
+     }
+    },
+    {
+     "facility": "Advanced Dermatology of the Midlands /ID# 219207",
+     "city": "Omaha",
+     "state": "Nebraska",
+     "zip": "68144-1105",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.25626,
+      "lon": -95.94043
+     }
+    },
+    {
+     "facility": "Psoriasis Treatment Center of Central New Jersey /ID# 219201",
+     "city": "East Windsor",
+     "state": "New Jersey",
+     "zip": "08520",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.268,
+      "lon": -74.54043
+     }
+    },
+    {
+     "facility": "Forest Hills Dermatology Group /ID# 219200",
+     "city": "Kew Gardens",
+     "state": "New York",
+     "zip": "11415",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.71427,
+      "lon": -73.83097
+     }
+    },
+    {
+     "facility": "Icahn School of Medicine at Mount Sinai /ID# 219206",
+     "city": "New York",
+     "state": "New York",
+     "zip": "10029-6504",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.71427,
+      "lon": -74.00597
+     }
+    },
+    {
+     "facility": "ClinOhio Research Services /ID# 222298",
+     "city": "Columbus",
+     "state": "Ohio",
+     "zip": "43213-4440",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.96118,
+      "lon": -82.99879
+     }
+    },
+    {
+     "facility": "University of Pittsburgh MC /ID# 219203",
+     "city": "Pittsburgh",
+     "state": "Pennsylvania",
+     "zip": "15260",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.44062,
+      "lon": -79.99589
+     }
+    },
+    {
+     "facility": "Velocity Clinical Research-Providence /ID# 223350",
+     "city": "East Greenwich",
+     "state": "Rhode Island",
+     "zip": "02818",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.66038,
+      "lon": -71.45589
+     }
+    },
+    {
+     "facility": "Palmetto Clinical Trial Services /ID# 222275",
+     "city": "Fountain Inn",
+     "state": "South Carolina",
+     "zip": "29644-1928",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.68901,
+      "lon": -82.19567
+     }
+    },
+    {
+     "facility": "Palmetto Clinical Trial Services /ID# 222299",
+     "city": "Fountain Inn",
+     "state": "South Carolina",
+     "zip": "29644-1928",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.68901,
+      "lon": -82.19567
+     }
+    },
+    {
+     "facility": "International Clinical Research - Tennessee LLC /ID# 220930",
+     "city": "Murfreesboro",
+     "state": "Tennessee",
+     "zip": "37130-2450",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.84562,
+      "lon": -86.39027
+     }
+    },
+    {
+     "facility": "Menter Dermatology Res Inst /ID# 219161",
+     "city": "Dallas",
+     "state": "Texas",
+     "zip": "75246",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.78306,
+      "lon": -96.80667
+     }
+    },
+    {
+     "facility": "Center for Clinical Studies - Houston (Binz) /ID# 219221",
+     "city": "Houston",
+     "state": "Texas",
+     "zip": "77004-8097",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.76328,
+      "lon": -95.36327
+     }
+    },
+    {
+     "facility": "Advanced Clinical Research - Woseth Dermatology /ID# 224750",
+     "city": "Salt Lake City",
+     "state": "Utah",
+     "zip": "84117-4209",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.76078,
+      "lon": -111.89105
+     }
+    },
+    {
+     "facility": "Virginia Clinical Research, Inc. /ID# 219181",
+     "city": "Norfolk",
+     "state": "Virginia",
+     "zip": "23507",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.84681,
+      "lon": -76.28522
+     }
+    },
+    {
+     "facility": "Beacon Dermatology Inc /ID# 220940",
+     "city": "Calgary",
+     "state": "Alberta",
+     "zip": "T3E 0B2",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 51.05011,
+      "lon": -114.08529
+     }
+    },
+    {
+     "facility": "Dr. Chih-ho Hong Medical Inc. /ID# 220941",
+     "city": "Surrey",
+     "state": "British Columbia",
+     "zip": "V3R 6A7",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 49.10635,
+      "lon": -122.82509
+     }
+    },
+    {
+     "facility": "Dr. Irina Turchin PC Inc. /ID# 220938",
+     "city": "Fredericton",
+     "state": "New Brunswick",
+     "zip": "E3B 1G9",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 45.94541,
+      "lon": -66.66558
+     }
+    },
+    {
+     "facility": "NewLab Clinical Research Inc. /ID# 220934",
+     "city": "St. John's",
+     "state": "Newfoundland and Labrador",
+     "zip": "A1C 2H5",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 47.56494,
+      "lon": -52.70931
+     }
+    },
+    {
+     "facility": "Dr. S.K. Siddha Medicine Professional Corporation /ID# 220936",
+     "city": "Newmarket",
+     "state": "Ontario",
+     "zip": "L3Y 5G8",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 44.05011,
+      "lon": -79.46631
+     }
+    },
+    {
+     "facility": "Research Toronto /ID# 220939",
+     "city": "Toronto",
+     "state": "Ontario",
+     "zip": "M4W 2N4",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 43.65333,
+      "lon": -79.38389
+     }
+    },
+    {
+     "facility": "Innovaderm Research Inc. /ID# 222126",
+     "city": "Montreal",
+     "state": "Quebec",
+     "zip": "H2X 2V1",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 45.50884,
+      "lon": -73.58781
+     }
+    },
+    {
+     "facility": "Centre de Recherche dermatologique du Quebec Metropolitain /ID# 220935",
+     "city": "Qu\u00e9bec",
+     "state": "Quebec",
+     "zip": "G1V 4X7",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 46.81228,
+      "lon": -71.21454
+     }
+    },
+    {
+     "facility": "Dr. Samuel Sanchez PSC /ID# 218789",
+     "city": "Caguas",
+     "zip": "00727",
+     "country": "Puerto Rico",
+     "geoPoint": {
+      "lat": 18.23412,
+      "lon": -66.0485
+     }
+    },
+    {
+     "facility": "Alma M. Cruz Santana, MD-Private practice /ID# 218790",
+     "city": "Carolina",
+     "zip": "00985",
+     "country": "Puerto Rico",
+     "geoPoint": {
+      "lat": 18.38078,
+      "lon": -65.95739
+     }
+    },
+    {
+     "facility": "Pan American Center for Oncology Trials, LLC /ID# 218788",
+     "city": "Rio Piedras",
+     "zip": "00935",
+     "country": "Puerto Rico",
+     "geoPoint": {
+      "lat": 18.39745,
+      "lon": -66.04989
+     }
+    },
+    {
+     "facility": "Clinical Research Puerto Rico /ID# 218787",
+     "city": "San Juan",
+     "zip": "00909",
+     "country": "Puerto Rico",
+     "geoPoint": {
+      "lat": 18.46633,
+      "lon": -66.10572
+     }
+    },
+    {
+     "facility": "GCM Medical Group, PSC /ID# 218786",
+     "city": "San Juan",
+     "zip": "00917",
+     "country": "Puerto Rico",
+     "geoPoint": {
+      "lat": 18.46633,
+      "lon": -66.10572
+     }
+    },
+    {
+     "facility": "Hospital Universitario Basurto /ID# 220904",
+     "city": "Bilbao",
+     "state": "Vizcaya",
+     "zip": "48013",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 43.26271,
+      "lon": -2.92528
+     }
+    },
+    {
+     "facility": "Hospital Universitario de la Princesa /ID# 224911",
+     "city": "Madrid",
+     "zip": "28006",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.4165,
+      "lon": -3.70256
+     }
+    },
+    {
+     "facility": "Hospital Universitario Ramon y Cajal /ID# 220908",
+     "city": "Madrid",
+     "zip": "28034",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.4165,
+      "lon": -3.70256
+     }
+    },
+    {
+     "facility": "Hospital Regional Universitario de Malaga /ID# 220900",
+     "city": "M\u00e1laga",
+     "zip": "29011",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 36.72016,
+      "lon": -4.42034
+     }
+    },
+    {
+     "facility": "Hospital Universitario Virgen del Rocio /ID# 220907",
+     "city": "Seville",
+     "zip": "41013",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 37.38283,
+      "lon": -5.97317
+     }
+    },
+    {
+     "facility": "Hospital General Universitario de Valencia /ID# 220898",
+     "city": "Valencia",
+     "zip": "46014",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 39.47391,
+      "lon": -0.37966
+     }
+    },
+    {
+     "facility": "Hospital Universitario y Politecnico La Fe /ID# 220903",
+     "city": "Valencia",
+     "zip": "46026",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 39.47391,
+      "lon": -0.37966
+     }
+    },
+    {
+     "facility": "Hospital Clinico Universitario Lozano Blesa /ID# 222492",
+     "city": "Zaragoza",
+     "zip": "50009",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.65606,
+      "lon": -0.87734
+     }
+    }
+   ]
+  },
+  "referencesModule": {
+   "references": [
+    {
+     "pmid": "39208985",
+     "type": "DERIVED",
+     "citation": "Lebwohl M, Bukhalo M, Stein Gold L, Glick B, Llamas-Velasco M, Sanchez-Rivera S, Pan A, Zhan T, Drogaris L, Douglas K, St John G, Espaillat R, Bissonnette R. A randomized phase 3b study evaluating the safety and efficacy of risankizumab in adult patients with moderate-to-severe plaque psoriasis with non-pustular palmoplantar involvement. J Am Acad Dermatol. 2024 Dec;91(6):1150-1157. doi: 10.1016/j.jaad.2024.07.1521. Epub 2024 Aug 30."
+    }
+   ],
+   "seeAlsoLinks": [
+    {
+     "label": "Related Info",
+     "url": "https://www.rxabbvie.com"
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "YES",
+   "description": "AbbVie is committed to responsible data sharing regarding the clinical trials we sponsor. This includes access to anonymized, individual and trial-level data (analysis data sets), as well as other information (e.g., protocols, analyses plans, clinical study reports), as long as the trials are not part of an ongoing or planned regulatory submission. This includes requests for clinical trial data for unlicensed products and indications.",
+   "infoTypes": [
+    "STUDY_PROTOCOL",
+    "SAP",
+    "CSR"
+   ],
+   "timeFrame": "For details on when studies are available for sharing visit https://vivli.org/ourmember/abbvie/",
+   "accessCriteria": "Access to this clinical trial data can be requested by any qualified researchers who engage in rigorous independent scientific research, and will be provided following review and approval of a research proposal and statistical analysis plan and execution of a data sharing statement. Data requests can be submitted at any time after approval in the US and/or EU and a primary manuscript is accepted for publication. For more information on the process, or to submit a request, visit the following link https://www.abbvieclinicaltrials.com/hcp/data-sharing/",
+   "url": "https://vivli.org/ourmember/abbvie/"
+  }
+ },
+ "resultsSection": {
+  "participantFlowModule": {
+   "preAssignmentDetails": "Eligible participants were randomized at the Baseline visit in a 1:1 ratio to receive either risankizumab 150 mg as a single SC injection, or matching placebo during the Double-blind Period. Study drug administration occurred at Baseline and Week 4. Starting at Week 16, participants received open-label risankizumab 150 mg once every 12 weeks (q12w) at Weeks 16, 28, and 40. The final efficacy evaluation took place at Week 52.",
+   "groups": [
+    {
+     "id": "FG000",
+     "title": "Placebo",
+     "description": "Participants received subcutaneous placebo injections during the 16-week Double-blind Period at Baseline (Day 1) and Week 4."
+    },
+    {
+     "id": "FG001",
+     "title": "Risankizumab",
+     "description": "Participants received risankizumab 150 mg subcutaneous injections during the 16-week Double-blind Period at Baseline (Day 1) and Week 4."
+    },
+    {
+     "id": "FG002",
+     "title": "Placebo/Risankizumab",
+     "description": "Participants received placebo injections during the Double-blind Period. Starting at Week 16, participants received open-label risankizumab 150 mg subcutaneous injections once every 12 weeks (q12w) at Weeks 16, 28, and 40."
+    },
+    {
+     "id": "FG003",
+     "title": "Risankizumab/Risankizumab",
+     "description": "Participants received risankizumab injections during the Double-blind Period. Starting at Week 16, participants received open-label risankizumab 150 mg subcutaneous injections once every 12 weeks (q12w) at Weeks 16, 28, and 40."
+    }
+   ],
+   "periods": [
+    {
+     "title": "Double-blind Period (Baseline - Week 16)",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "87"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "87"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "81"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "84"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "6"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "3"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Adverse Event",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Withdrawal by Subject",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "6"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "2"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Open-label Period (Week 16 - Week 52)",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "81"
+        },
+        {
+         "groupId": "FG003",
+         "comment": "Entered Open-Label Period",
+         "numSubjects": "84"
+        }
+       ]
+      },
+      {
+       "type": "Entered Open-label Period and Received Study Drug",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "81"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "81"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "59"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "61"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "22"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "23"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Adverse Event",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "2"
+        }
+       ]
+      },
+      {
+       "type": "Withdrawal by Subject",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "3"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "5"
+        }
+       ]
+      },
+      {
+       "type": "Lost to Follow-up",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "1"
+        }
+       ]
+      },
+      {
+       "type": "Lack of Efficacy",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "1"
+        }
+       ]
+      },
+      {
+       "type": "Other, not specified",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "16"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "14"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "baselineCharacteristicsModule": {
+   "populationDescription": "Intent to Treat Population: all randomized participants, analyzed according to the treatment groups to which they were randomized during the Double-blind Period",
+   "groups": [
+    {
+     "id": "BG000",
+     "title": "Placebo",
+     "description": "Participants received subcutaneous placebo injections during the 16-week Double-blind Period at Baseline (Day 1) and Week 4. Starting at Week 16, all participants received open-label risankizumab 150 mg subcutaneous injections once every 12 weeks (q12w) at Weeks 16, 28, and 40."
+    },
+    {
+     "id": "BG001",
+     "title": "Risankizumab",
+     "description": "Participants received risankizumab 150 mg subcutaneous injections during the 16-week Double-blind Period at Baseline (Day 1) and Week 4. Starting at Week 16, all participants received open-label risankizumab 150 mg subcutaneous injections once every 12 weeks (q12w) at Weeks 16, 28, and 40."
+    },
+    {
+     "id": "BG002",
+     "title": "Total",
+     "description": "Total of all reporting groups"
+    }
+   ],
+   "denoms": [
+    {
+     "units": "Participants",
+     "counts": [
+      {
+       "groupId": "BG000",
+       "value": "87"
+      },
+      {
+       "groupId": "BG001",
+       "value": "87"
+      },
+      {
+       "groupId": "BG002",
+       "value": "174"
+      }
+     ]
+    }
+   ],
+   "measures": [
+    {
+     "title": "Age, Continuous",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "years",
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "53.9",
+           "spread": "14.30"
+          },
+          {
+           "groupId": "BG001",
+           "value": "56.9",
+           "spread": "12.93"
+          },
+          {
+           "groupId": "BG002",
+           "value": "55.4",
+           "spread": "13.67"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Sex: Female, Male",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "calculatePct": false,
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Female",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "45"
+          },
+          {
+           "groupId": "BG001",
+           "value": "40"
+          },
+          {
+           "groupId": "BG002",
+           "value": "85"
+          }
+         ]
+        },
+        {
+         "title": "Male",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "42"
+          },
+          {
+           "groupId": "BG001",
+           "value": "47"
+          },
+          {
+           "groupId": "BG002",
+           "value": "89"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ethnicity (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "calculatePct": false,
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "25"
+          },
+          {
+           "groupId": "BG001",
+           "value": "28"
+          },
+          {
+           "groupId": "BG002",
+           "value": "53"
+          }
+         ]
+        },
+        {
+         "title": "Not Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "62"
+          },
+          {
+           "groupId": "BG001",
+           "value": "59"
+          },
+          {
+           "groupId": "BG002",
+           "value": "121"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Race (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "calculatePct": false,
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "American Indian or Alaska Native",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "1"
+          },
+          {
+           "groupId": "BG002",
+           "value": "2"
+          }
+         ]
+        },
+        {
+         "title": "Asian",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "5"
+          },
+          {
+           "groupId": "BG001",
+           "value": "9"
+          },
+          {
+           "groupId": "BG002",
+           "value": "14"
+          }
+         ]
+        },
+        {
+         "title": "Native Hawaiian or Other Pacific Islander",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "1"
+          }
+         ]
+        },
+        {
+         "title": "Black or African American",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "6"
+          },
+          {
+           "groupId": "BG001",
+           "value": "3"
+          },
+          {
+           "groupId": "BG002",
+           "value": "9"
+          }
+         ]
+        },
+        {
+         "title": "White",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "74"
+          },
+          {
+           "groupId": "BG001",
+           "value": "74"
+          },
+          {
+           "groupId": "BG002",
+           "value": "148"
+          }
+         ]
+        },
+        {
+         "title": "More than one race",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Baseline ppIGA score",
+     "description": "The Palmoplantar Investigator's Global Assessment (ppIGA) is a 5-point score ranging from 0 to 4, based on the investigator's assessment of the average erythema (redness), induration (thickness), and scaling of all palmoplantar (non-pustular) psoriatic lesions. A lower score indicates lower severity.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "calculatePct": false,
+     "classes": [
+      {
+       "title": "Clear",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Almost Clear",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Mild",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Moderate",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "68"
+          },
+          {
+           "groupId": "BG001",
+           "value": "67"
+          },
+          {
+           "groupId": "BG002",
+           "value": "135"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Severe",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "19"
+          },
+          {
+           "groupId": "BG001",
+           "value": "20"
+          },
+          {
+           "groupId": "BG002",
+           "value": "39"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Baseline PPASI score",
+     "description": "The Palmoplantar Psoriasis Area and Severity Index (PPASI) is a linear combination of percent of surface area of hands and feet that are affected and the severity of erythema, induration, and desquamation with scores ranging from 0 to 72. Higher scores indicate more severe disease.",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "units on a scale",
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "22.46",
+           "spread": "12.141"
+          },
+          {
+           "groupId": "BG001",
+           "value": "22.48",
+           "spread": "13.647"
+          },
+          {
+           "groupId": "BG002",
+           "value": "22.47",
+           "spread": "12.878"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Baseline sPGA score",
+     "description": "The Static Physician's Global Assessment (sPGA) is a 5-point score ranging from 0 to 4, based on the physician's assessment of the average thickness, erythema, and scaling of all psoriatic lesions. Higher scores indicate more severe disease.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "calculatePct": false,
+     "classes": [
+      {
+       "title": "Clear",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Almost Clear",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Mild",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Moderate",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "75"
+          },
+          {
+           "groupId": "BG001",
+           "value": "77"
+          },
+          {
+           "groupId": "BG002",
+           "value": "152"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Severe",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "12"
+          },
+          {
+           "groupId": "BG001",
+           "value": "10"
+          },
+          {
+           "groupId": "BG002",
+           "value": "22"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Percentage of Participants Achieving Palmoplantar Investigator's Global Assessment (ppIGA) of \"Clear\" or \"Almost Clear\" (0 or 1) With at Least a 2-point Reduction From Baseline at Week 16",
+     "description": "The ppIGA is a 5-point score ranging from 0 to 4, based on the investigator's assessment of the average erythema (redness), induration (thickness), and scaling of all palmoplantar (non-pustular) psoriatic lesions. A lower score indicates lower severity, with 0 being \"clear\" and 1 being \"almost clear.\"",
+     "populationDescription": "Intent-to-Treat (ITT) Population: all randomized participants. Non-Responder Imputation incorporating multiple imputation to handle missing data due to COVID-19 (NRI-C) was used to handle missing data.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Baseline, Week 16",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants received subcutaneous placebo injections during the 16-week Double-blind Period at Baseline (Day 1) and Week 4."
+      },
+      {
+       "id": "OG001",
+       "title": "Risankizumab",
+       "description": "Participants received risankizumab 150 mg subcutaneous injections during the 16-week Double-blind Period at Baseline (Day 1) and Week 4."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "87"
+        },
+        {
+         "groupId": "OG001",
+         "value": "87"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "16.1",
+           "lowerLimit": "8.4",
+           "upperLimit": "23.8"
+          },
+          {
+           "groupId": "OG001",
+           "value": "33.3",
+           "lowerLimit": "23.4",
+           "upperLimit": "43.2"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Risankizumab vs Placebo at Week 16",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "=0.006",
+       "pValueComment": "P-value based on Cochran-Mantel-Haenszel (CMH) test adjusted for Baseline ppIGA and Baseline BSA categories for comparison of treatment groups based on non-responder imputation incorporating multiple imputation to handle missing data due to COVID-19.",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Rate Difference",
+       "paramValue": "17.2",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "5.0",
+       "ciUpperLimit": "29.3",
+       "estimateComment": "Difference: Risankizumab - Placebo"
+      }
+     ]
+    },
+    {
+     "type": "PRIMARY",
+     "title": "Number of Participants With Treatment-Emergent Adverse Events",
+     "description": "An adverse event (AE) is defined as any untoward medical occurrence in a patient or clinical investigation participant administered a pharmaceutical product which does not necessarily have a causal relationship with this treatment. The investigator assesses the relationship of each event to the use of study drug. A serious adverse event (SAE) is an event that results in death, is life-threatening, requires or prolongs hospitalization, results in a congenital anomaly, persistent or significant disability/incapacity or is an important medical event that, based on medical judgment, may jeopardize the participant and may require medical or surgical intervention to prevent any of the outcomes listed above. Treatment-emergent adverse events/treatment-emergent serious adverse events (TEAEs/TESAEs) are defined as any event that began or worsened in severity on or after the first dose of study drug.",
+     "populationDescription": "All participants who were randomized and received at least 1 dose of study drug in the Double-blind Period; all participants who received at least 1 dose of study drug in the Open-label Period.",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "calculatePct": false,
+     "timeFrame": "From the first dose of study drug in the Double-blind Period up to 140 days after the last dose; from the first dose of study drug in the Open-label Period up to 140 days after the last dose and the end of study date (up to 60 weeks)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants received subcutaneous placebo injections during the 16-week Double-blind Period at Baseline (Day 1) and Week 4."
+      },
+      {
+       "id": "OG001",
+       "title": "Risankizumab",
+       "description": "Participants received risankizumab 150 mg subcutaneous injections during the 16-week Double-blind Period at Baseline (Day 1) and Week 4."
+      },
+      {
+       "id": "OG002",
+       "title": "Placebo/Risankizumab",
+       "description": "Participants received placebo injections during the Double-blind Period. Starting at Week 16, participants received open-label risankizumab 150 mg subcutaneous injections once every 12 weeks (q12w) at Weeks 16, 28, and 40."
+      },
+      {
+       "id": "OG003",
+       "title": "Risankizumab/Risankizumab",
+       "description": "Participants received risankizumab injections during the Double-blind Period. Starting at Week 16, participants received open-label risankizumab 150 mg subcutaneous injections once every 12 weeks (q12w) at Weeks 16, 28, and 40."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "87"
+        },
+        {
+         "groupId": "OG001",
+         "value": "86"
+        },
+        {
+         "groupId": "OG002",
+         "value": "81"
+        },
+        {
+         "groupId": "OG003",
+         "value": "81"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Any TEAE",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "20"
+          },
+          {
+           "groupId": "OG001",
+           "value": "25"
+          },
+          {
+           "groupId": "OG002",
+           "value": "29"
+          },
+          {
+           "groupId": "OG003",
+           "value": "40"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "TESAE",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "5"
+          },
+          {
+           "groupId": "OG002",
+           "value": "0"
+          },
+          {
+           "groupId": "OG003",
+           "value": "5"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants Achieving \u2265 75% Improvement From Baseline in Palmoplantar Psoriasis Area and Severity Index (PPASI 75) Response at Week 16",
+     "description": "PPASI is a linear combination of percent of surface area of hands and feet that are affected and the severity of erythema, induration, and desquamation with scores ranging from 0 to 72. Higher scores indicate more severe disease.",
+     "populationDescription": "Intent-to-Treat (ITT) Population: all randomized participants. Non-Responder Imputation incorporating multiple imputation to handle missing data due to COVID-19 (NRI-C) was used to handle missing data.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Baseline, Week 16",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants received subcutaneous placebo injections during the 16-week Double-blind Period at Baseline (Day 1) and Week 4."
+      },
+      {
+       "id": "OG001",
+       "title": "Risankizumab",
+       "description": "Participants received risankizumab 150 mg subcutaneous injections during the 16-week Double-blind Period at Baseline (Day 1) and Week 4."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "87"
+        },
+        {
+         "groupId": "OG001",
+         "value": "87"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "14.9",
+           "lowerLimit": "7.5",
+           "upperLimit": "22.4"
+          },
+          {
+           "groupId": "OG001",
+           "value": "42.5",
+           "lowerLimit": "32.1",
+           "upperLimit": "52.9"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Risankizumab vs Placebo at Week 16",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.001",
+       "pValueComment": "P-value based on Cochran-Mantel-Haenszel (CMH) test adjusted for Baseline ppIGA and Baseline BSA categories for comparison of treatment groups based on non-responder imputation incorporating multiple imputation to handle missing data due to COVID-19.",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Rate Difference",
+       "paramValue": "27.6",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "15.4",
+       "ciUpperLimit": "39.7",
+       "estimateComment": "Difference: Risankizumab - Placebo"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants Achieving \u2265 90% Improvement From Baseline in Palmoplantar Psoriasis Area and Severity Index (PPASI 90) Response at Week 16",
+     "description": "PPASI is a linear combination of percent of surface area of hands and feet that are affected and the severity of erythema, induration, and desquamation with scores ranging from 0 to 72. Higher scores indicate more severe disease.",
+     "populationDescription": "Intent-to-Treat (ITT) Population: all randomized participants. Non-Responder Imputation incorporating multiple imputation to handle missing data due to COVID-19 (NRI-C) was used to handle missing data.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Baseline, Week 16",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants received subcutaneous placebo injections during the 16-week Double-blind Period at Baseline (Day 1) and Week 4."
+      },
+      {
+       "id": "OG001",
+       "title": "Risankizumab",
+       "description": "Participants received risankizumab 150 mg subcutaneous injections during the 16-week Double-blind Period at Baseline (Day 1) and Week 4."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "87"
+        },
+        {
+         "groupId": "OG001",
+         "value": "87"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "5.7",
+           "lowerLimit": "0.9",
+           "upperLimit": "10.6"
+          },
+          {
+           "groupId": "OG001",
+           "value": "27.6",
+           "lowerLimit": "18.2",
+           "upperLimit": "37.0"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Risankizumab vs Placebo at Week 16",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.001",
+       "pValueComment": "P-value based on Cochran-Mantel-Haenszel (CMH) test adjusted for Baseline ppIGA and Baseline BSA categories for comparison of treatment groups based on non-responder imputation incorporating multiple imputation to handle missing data due to COVID-19.",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Rate Difference",
+       "paramValue": "21.8",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "11.5",
+       "ciUpperLimit": "32.1",
+       "estimateComment": "Difference: Risankizumab - Placebo"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants Achieving Static Physician's Global Assessment (sPGA) of \"Clear\" or \"Almost Clear\" (0 or 1) With at Least a 2-point Reduction From Baseline at Week 16",
+     "description": "sPGA is a 5-point score ranging from 0 to 4, based on the physician's assessment of the average thickness, erythema, and scaling of all psoriatic lesions. Higher scores indicate more severe disease.",
+     "populationDescription": "Intent-to-Treat (ITT) Population: all randomized participants. Non-Responder Imputation incorporating multiple imputation to handle missing data due to COVID-19 (NRI-C) was used to handle missing data.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Baseline, Week 16",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants received subcutaneous placebo injections during the 16-week Double-blind Period at Baseline (Day 1) and Week 4."
+      },
+      {
+       "id": "OG001",
+       "title": "Risankizumab",
+       "description": "Participants received risankizumab 150 mg subcutaneous injections during the 16-week Double-blind Period at Baseline (Day 1) and Week 4."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "87"
+        },
+        {
+         "groupId": "OG001",
+         "value": "87"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "11.5",
+           "lowerLimit": "4.8",
+           "upperLimit": "18.2"
+          },
+          {
+           "groupId": "OG001",
+           "value": "32.2",
+           "lowerLimit": "22.4",
+           "upperLimit": "42.0"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Risankizumab vs Placebo at Week 16",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.001",
+       "pValueComment": "P-value based on Cochran-Mantel-Haenszel (CMH) test adjusted for Baseline ppIGA and Baseline BSA categories for comparison of treatment groups based on non-responder imputation incorporating multiple imputation to handle missing data due to COVID-19.",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Rate Difference",
+       "paramValue": "20.7",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "9.1",
+       "ciUpperLimit": "32.2",
+       "estimateComment": "Difference: Risankizumab - Placebo"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants Achieving 100% Improvement From Baseline in Palmoplantar Psoriasis Area and Severity Index (PPASI 100) Response at Week 16",
+     "description": "PPASI is a linear combination of percent of surface area of hands and feet that are affected and the severity of erythema, induration, and desquamation with scores ranging from 0 to 72. Higher scores indicate more severe disease.",
+     "populationDescription": "Intent-to-Treat (ITT) Population: all randomized participants. Non-Responder Imputation incorporating multiple imputation to handle missing data due to COVID-19 (NRI-C) was used to handle missing data.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Baseline, Week 16",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Participants received subcutaneous placebo injections during the 16-week Double-blind Period at Baseline (Day 1) and Week 4."
+      },
+      {
+       "id": "OG001",
+       "title": "Risankizumab",
+       "description": "Participants received risankizumab 150 mg subcutaneous injections during the 16-week Double-blind Period at Baseline (Day 1) and Week 4."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "87"
+        },
+        {
+         "groupId": "OG001",
+         "value": "87"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "1.1",
+           "lowerLimit": "0.0",
+           "upperLimit": "3.4"
+          },
+          {
+           "groupId": "OG001",
+           "value": "17.2",
+           "lowerLimit": "9.3",
+           "upperLimit": "25.2"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Risankizumab vs Placebo at Week 16",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.001",
+       "pValueComment": "P-value based on Cochran-Mantel-Haenszel (CMH) test adjusted for Baseline ppIGA and Baseline BSA categories for comparison of treatment groups based on non-responder imputation incorporating multiple imputation to handle missing data due to COVID-19.",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Rate Difference",
+       "paramValue": "16.2",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "8.2",
+       "ciUpperLimit": "24.3",
+       "estimateComment": "Difference: Risankizumab - Placebo"
+      }
+     ]
+    }
+   ]
+  },
+  "adverseEventsModule": {
+   "frequencyThreshold": "5",
+   "timeFrame": "All-cause mortality and adverse events based on Intent-to-Treat (ITT) during the two study periods from the time of informed consent. Those randomized to Placebo in the Double-blind Period who didn't continue into the Open-label Period weren't included in Open-label Period ITT population. Median time on follow-up was 112 days for placebo and risankizumab groups during the Double-blind Period and 309 days for placebo/risankizumab and risankizumab/risankizumab groups during the Open-label Period.",
+   "eventGroups": [
+    {
+     "id": "EG000",
+     "title": "Placebo (Double-blind Period)",
+     "description": "Participants received subcutaneous placebo injections during the 16-week Double-blind Period at Baseline (Day 1) and Week 4. AEs and SAEs were collected from the time of informed consent and during the Double-blind period, as long as it did not exceed the start date of the Open-label period.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 87,
+     "seriousNumAffected": 0,
+     "seriousNumAtRisk": 87,
+     "otherNumAffected": 2,
+     "otherNumAtRisk": 87
+    },
+    {
+     "id": "EG001",
+     "title": "Risankizumab (Double-blind Period)",
+     "description": "Participants received risankizumab 150 mg subcutaneous injections during the 16-week Double-blind Period at Baseline (Day 1) and Week 4. AEs and SAEs were collected from the time of informed consent and during the Double-blind period, as long as it did not exceed the start date of the Open-label period.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 87,
+     "seriousNumAffected": 5,
+     "seriousNumAtRisk": 87,
+     "otherNumAffected": 2,
+     "otherNumAtRisk": 87
+    },
+    {
+     "id": "EG002",
+     "title": "Placebo/Risankizumab (Open-label Period)",
+     "description": "Participants received placebo injections during the Double-blind Period and risankizumab injections during the Open-label Period. AEs and SAEs were collected from the start date of the Open-label period.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 81,
+     "seriousNumAffected": 0,
+     "seriousNumAtRisk": 81,
+     "otherNumAffected": 8,
+     "otherNumAtRisk": 81
+    },
+    {
+     "id": "EG003",
+     "title": "Risankizumab/Risankizumab (Open-label Period)",
+     "description": "Participants received risankizumab injections during both the Double-blind Period and the Open-label Period. AEs and SAEs were collected from the start date of the Open-label period.",
+     "deathsNumAffected": 1,
+     "deathsNumAtRisk": 84,
+     "seriousNumAffected": 5,
+     "seriousNumAtRisk": 84,
+     "otherNumAffected": 12,
+     "otherNumAtRisk": 84
+    }
+   ],
+   "seriousEvents": [
+    {
+     "term": "ANGINA UNSTABLE",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 87
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 87
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 81
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 84
+      }
+     ]
+    },
+    {
+     "term": "CARDIAC FAILURE CONGESTIVE",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 87
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 87
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 81
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 84
+      }
+     ]
+    },
+    {
+     "term": "CORONARY ARTERY DISEASE",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 87
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 87
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 81
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 84
+      }
+     ]
+    },
+    {
+     "term": "MYOCARDIAL INFARCTION",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 87
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 87
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 81
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 84
+      }
+     ]
+    },
+    {
+     "term": "GASTROINTESTINAL HAEMORRHAGE",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 87
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 87
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 81
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 84
+      }
+     ]
+    },
+    {
+     "term": "CHEST PAIN",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 87
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 87
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 81
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 84
+      }
+     ]
+    },
+    {
+     "term": "COVID-19 PNEUMONIA",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 87
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 87
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 81
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 84
+      }
+     ]
+    },
+    {
+     "term": "TENDON RUPTURE",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 87
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 87
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 81
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 84
+      }
+     ]
+    },
+    {
+     "term": "SYNCOPE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 87
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 87
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 81
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 84
+      }
+     ]
+    },
+    {
+     "term": "ACUTE RESPIRATORY FAILURE",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 87
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 87
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 81
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 84
+      }
+     ]
+    },
+    {
+     "term": "CHRONIC OBSTRUCTIVE PULMONARY DISEASE",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 87
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 87
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 81
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 84
+      }
+     ]
+    }
+   ],
+   "otherEvents": [
+    {
+     "term": "COVID-19",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 87
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 87
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 10,
+       "numAffected": 8,
+       "numAtRisk": 81
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 13,
+       "numAffected": 12,
+       "numAtRisk": 84
+      }
+     ]
+    }
+   ]
+  },
+  "moreInfoModule": {
+   "certainAgreement": {
+    "piSponsorEmployee": false,
+    "restrictionType": "OTHER",
+    "restrictiveAgreement": true,
+    "otherDetails": "AbbVie requests that any investigator or institution that plans on presenting/publishing results disclosure, provide written notification of their request 60 days prior to their presentation/publication. AbbVie requests that no presentation/publication will be instituted until 12 months after a study is completed, or after the first presentation/publication whichever occurs first. A delay may be proposed of a presentation/publication if AbbVie needs to secure patent or proprietary protection."
+   },
+   "pointOfContact": {
+    "title": "Global Medical Services",
+    "organization": "AbbVie",
+    "email": "abbvieclinicaltrials@abbvie.com",
+    "phone": "800-633-9110"
+   }
+  }
+ },
+ "documentSection": {
+  "largeDocumentModule": {
+   "largeDocs": [
+    {
+     "typeAbbrev": "Prot",
+     "hasProtocol": true,
+     "hasSap": false,
+     "hasIcf": false,
+     "label": "Study Protocol",
+     "date": "2021-06-10",
+     "uploadDate": "2024-03-18T16:14",
+     "filename": "Prot_000.pdf",
+     "size": 2252711
+    },
+    {
+     "typeAbbrev": "SAP",
+     "hasProtocol": false,
+     "hasSap": true,
+     "hasIcf": false,
+     "label": "Statistical Analysis Plan",
+     "date": "2023-05-16",
+     "uploadDate": "2024-03-18T16:15",
+     "filename": "SAP_001.pdf",
+     "size": 678764
+    }
+   ]
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-02",
+   "submissionTracking": {
+    "firstMcpInfo": {
+     "postDateStruct": {
+      "date": "2024-04-16",
+      "type": "ACTUAL"
+     }
+    }
+   }
+  },
+  "conditionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D011565",
+     "term": "Psoriasis"
+    },
+    {
+     "id": "D000072662",
+     "term": "Margins of Excision"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D017444",
+     "term": "Skin Diseases, Papulosquamous"
+    },
+    {
+     "id": "D012871",
+     "term": "Skin Diseases"
+    },
+    {
+     "id": "D017437",
+     "term": "Skin and Connective Tissue Diseases"
+    },
+    {
+     "id": "D065308",
+     "term": "Morphological and Microscopic Findings"
+    },
+    {
+     "id": "D013568",
+     "term": "Pathological Conditions, Signs and Symptoms"
+    }
+   ]
+  },
+  "interventionBrowseModule": {
+   "meshes": [
+    {
+     "id": "C000601773",
+     "term": "risankizumab"
+    }
+   ]
+  }
+ },
+ "hasResults": true
+}

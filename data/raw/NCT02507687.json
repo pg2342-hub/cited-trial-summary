@@ -1,0 +1,6113 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT02507687",
+   "orgStudyIdInfo": {
+    "id": "192024-093"
+   },
+   "secondaryIdInfos": [
+    {
+     "id": "2015-002131-18",
+     "type": "EUDRACT_NUMBER"
+    }
+   ],
+   "organization": {
+    "fullName": "AbbVie",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "Comparison of Bimatoprost Sustained Release (SR) to Selective Laser Trabeculoplasty (SLT) in Adults With Open-Angle Glaucoma or Ocular Hypertension",
+   "officialTitle": "A Comparison of Bimatoprost SR to Selective Laser Trabeculoplasty in Patients With Open-Angle Glaucoma or Ocular Hypertension"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2024-04",
+   "overallStatus": "COMPLETED",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": true,
+    "nctId": "NCT05338606",
+    "statusForNctId": "NO_LONGER_AVAILABLE"
+   },
+   "startDateStruct": {
+    "date": "2015-08-27",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2021-11-24",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2023-05-31",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2015-07-22",
+   "studyFirstSubmitQcDate": "2015-07-23",
+   "studyFirstPostDateStruct": {
+    "date": "2015-07-24",
+    "type": "ESTIMATED"
+   },
+   "resultsFirstSubmitDate": "2024-03-18",
+   "resultsFirstSubmitQcDate": "2024-04-16",
+   "resultsFirstPostDateStruct": {
+    "date": "2024-05-10",
+    "type": "ACTUAL"
+   },
+   "dispFirstSubmitDate": "2022-11-01",
+   "dispFirstSubmitQcDate": "2022-11-01",
+   "dispFirstPostDateStruct": {
+    "date": "2022-11-04",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2024-04-16",
+   "lastUpdatePostDateStruct": {
+    "date": "2024-05-10",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "AbbVie",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": false,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false,
+   "isUsExport": false
+  },
+  "descriptionModule": {
+   "briefSummary": "This study will evaluate the intraocular pressure (IOP)-lowering effect and safety of bimatoprost SR compared with selective laser trabeculoplasty in patients with open-angle glaucoma or ocular hypertension who are not adequately managed with topical IOP-lowering medication for reasons other than medication efficacy (e.g., due to intolerance or nonadherence)."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Glaucoma, Open-Angle",
+    "Ocular Hypertension"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE3"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "TRIPLE",
+     "whoMasked": [
+      "PARTICIPANT",
+      "CARE_PROVIDER",
+      "OUTCOMES_ASSESSOR"
+     ]
+    }
+   },
+   "enrollmentInfo": {
+    "count": 240,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "Stage 1: SLT (Primary Eye) / Bimatoprost SR 15 \u00b5g (Contralateral Eye)",
+     "type": "EXPERIMENTAL",
+     "description": "Participants enrolled prior to implementation of Protocol Amendment 3 receive the following treatment in each eye:\n\nAssigned Primary Eye: Selective laser trabeculoplasty (SLT) administered on Day 1 followed by up to three sham bimatoprost SR administrations.\n\nContralateral Eye: Sham SLT administered on Day 1 followed by up to three bimatoprost SR 15 \u00b5g administrations.\n\nBimatoprost SR/sham bimatoprost SR is administered on Day 4 (Cycle 1) and at Week 16 (Cycle 2) and Week 32 (Cycle 3; participants who reach Week 32 prior to implementation of Protocol Amendment 3 only).",
+     "interventionNames": [
+      "Drug: Bimatoprost SR",
+      "Drug: Sham Bimatoprost SR",
+      "Procedure: Selective Laser Trabeculoplasty",
+      "Procedure: Sham Selective Laser Trabeculoplasty"
+     ]
+    },
+    {
+     "label": "Stage 1: Bimatoprost SR 15 \u00b5g (Primary Eye) / SLT (Contralateral Eye)",
+     "type": "EXPERIMENTAL",
+     "description": "Participants enrolled prior to implementation of Protocol Amendment 3 receive the following treatment in each eye:\n\nAssigned Primary Eye: Sham SLT administered on Day 1 followed by up to three bimatoprost SR 15 \u00b5g administrations.\n\nContralateral Eye: SLT administered on Day 1 followed by up to three sham bimatoprost SR administrations.\n\nBimatoprost SR/sham bimatoprost SR is administered on Day 4 (Cycle 1) and at Week 16 (Cycle 2) and Week 32 (Cycle 3; participants who reach Week 32 prior to implementation of Protocol Amendment 3 only).",
+     "interventionNames": [
+      "Drug: Bimatoprost SR",
+      "Drug: Sham Bimatoprost SR",
+      "Procedure: Selective Laser Trabeculoplasty",
+      "Procedure: Sham Selective Laser Trabeculoplasty"
+     ]
+    },
+    {
+     "label": "Stage 2: SLT (Primary Eye) / Bimatoprost SR 10 \u00b5g (Contralateral Eye)",
+     "type": "EXPERIMENTAL",
+     "description": "Participants enrolled after implementation of Protocol Amendment 3 receive the following treatment in each eye:\n\nAssigned Primary Eye: SLT administered on Day 1 followed by up to two sham bimatoprost SR administrations.\n\nContralateral Eye: Sham SLT administered on Day 1 followed by up to two bimatoprost SR 10 \u00b5g administrations.\n\nBimatoprost SR/sham bimatoprost SR is administered on Day 4 (Cycle 1) and at Week 16 (Cycle 2). After implementation of Protocol Amendment 6, Cycle 2 retreatment could occur after Week 16 and prior to Month 12 based on when retreatment criteria are met.",
+     "interventionNames": [
+      "Drug: Bimatoprost SR",
+      "Drug: Sham Bimatoprost SR",
+      "Procedure: Selective Laser Trabeculoplasty",
+      "Procedure: Sham Selective Laser Trabeculoplasty"
+     ]
+    },
+    {
+     "label": "Stage 2: Bimatoprost SR 10 \u00b5g (Primary Eye) / SLT (Contralateral Eye)",
+     "type": "EXPERIMENTAL",
+     "description": "Participants enrolled after implementation of Protocol Amendment 3 receive the following treatment in each eye:\n\nAssigned Primary Eye: Sham SLT administered on Day 1 followed by up to two bimatoprost SR 10 \u00b5g administrations.\n\nContralateral Eye: SLT administered on Day 1 followed by up to two sham bimatoprost SR administrations.\n\nBimatoprost SR/sham bimatoprost SR is administered on Day 4 (Cycle 1) and at Week 16 (Cycle 2). After implementation of Protocol Amendment 6, Cycle 2 retreatment could occur after Week 16 and prior to Month 12 based on when retreatment criteria were met.",
+     "interventionNames": [
+      "Drug: Bimatoprost SR",
+      "Drug: Sham Bimatoprost SR",
+      "Procedure: Selective Laser Trabeculoplasty",
+      "Procedure: Sham Selective Laser Trabeculoplasty"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "Bimatoprost SR",
+     "description": "Bimatoprost SR is a biodegradable, sustained-release, preservative-free bimatoprost implant, preloaded in an applicator for administration. The Bimatoprost SR implant is injected into the anterior chamber via the corneal limbus using the prefilled applicator.",
+     "armGroupLabels": [
+      "Stage 1: Bimatoprost SR 15 \u00b5g (Primary Eye) / SLT (Contralateral Eye)",
+      "Stage 1: SLT (Primary Eye) / Bimatoprost SR 15 \u00b5g (Contralateral Eye)",
+      "Stage 2: Bimatoprost SR 10 \u00b5g (Primary Eye) / SLT (Contralateral Eye)",
+      "Stage 2: SLT (Primary Eye) / Bimatoprost SR 10 \u00b5g (Contralateral Eye)"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Sham Bimatoprost SR",
+     "description": "Sham bimatoprost SR performed using the same procedure as for Bimatoprost SR using an needleless applicator that touches the eye at the area of insertion but does not deliver an implant into the anterior chamber.",
+     "armGroupLabels": [
+      "Stage 1: Bimatoprost SR 15 \u00b5g (Primary Eye) / SLT (Contralateral Eye)",
+      "Stage 1: SLT (Primary Eye) / Bimatoprost SR 15 \u00b5g (Contralateral Eye)",
+      "Stage 2: Bimatoprost SR 10 \u00b5g (Primary Eye) / SLT (Contralateral Eye)",
+      "Stage 2: SLT (Primary Eye) / Bimatoprost SR 10 \u00b5g (Contralateral Eye)"
+     ]
+    },
+    {
+     "type": "PROCEDURE",
+     "name": "Selective Laser Trabeculoplasty",
+     "description": "SLT is a laser procedure that targets the melanin, or pigment, in specific cells of the eye.\n\nAn ophthalmologist performed 360 degrees of SLT using a standardized method.",
+     "armGroupLabels": [
+      "Stage 1: Bimatoprost SR 15 \u00b5g (Primary Eye) / SLT (Contralateral Eye)",
+      "Stage 1: SLT (Primary Eye) / Bimatoprost SR 15 \u00b5g (Contralateral Eye)",
+      "Stage 2: Bimatoprost SR 10 \u00b5g (Primary Eye) / SLT (Contralateral Eye)",
+      "Stage 2: SLT (Primary Eye) / Bimatoprost SR 10 \u00b5g (Contralateral Eye)"
+     ]
+    },
+    {
+     "type": "PROCEDURE",
+     "name": "Sham Selective Laser Trabeculoplasty",
+     "description": "Sham SLT is performed on the contralateral eye using the same method as for SLT, with the exception that the laser is not switched to the active state.",
+     "armGroupLabels": [
+      "Stage 1: Bimatoprost SR 15 \u00b5g (Primary Eye) / SLT (Contralateral Eye)",
+      "Stage 1: SLT (Primary Eye) / Bimatoprost SR 15 \u00b5g (Contralateral Eye)",
+      "Stage 2: Bimatoprost SR 10 \u00b5g (Primary Eye) / SLT (Contralateral Eye)",
+      "Stage 2: SLT (Primary Eye) / Bimatoprost SR 10 \u00b5g (Contralateral Eye)"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Change From Baseline in Intraocular Pressure at Week 4",
+     "description": "Intraocular pressure was measured at 8 am (Hour 0) at each visit in each eye using the Goldmann applanation tonometer. A negative change from Baseline indicates a decrease (improvement) in intraocular pressure. A mixed-effects model with repeated measures (MMRM) was used for the analysis. IOP measurements obtained after initiation of non-study IOP-lowering treatment in an eye were excluded from the analysis.",
+     "timeFrame": "Baseline and Week 4"
+    },
+    {
+     "measure": "Change From Baseline in Intraocular Pressure at Week 12",
+     "description": "Intraocular pressure was measured at 8 am (Hour 0) at each visit in each eye using the Goldmann applanation tonometer. A negative change from Baseline indicates a decrease (improvement) in intraocular pressure. An MMRM was used for the analysis. IOP measurements obtained after initiation of non-study IOP-lowering treatment in an eye were excluded from the analysis.",
+     "timeFrame": "Baseline and Week 12"
+    },
+    {
+     "measure": "Change From Baseline in Intraocular Pressure at Week 24",
+     "description": "Intraocular pressure was measured at 8 am (Hour 0) at each visit in each eye using the Goldmann applanation tonometer. A negative change from Baseline indicates a decrease (improvement) in intraocular pressure. An MMRM was used for the analysis. IOP measurements obtained after initiation of non-study IOP-lowering treatment in an eye were excluded from the analysis.",
+     "timeFrame": "Baseline and Week 24"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Time to Initial Use of Non-study IOP-lowering Treatment",
+     "description": "The time from the date of initial treatment to the date date of first use of non-study IOP-lowering treatment (rescue) was analyzed using the Kaplan-Meier method.\n\nIf a participant did not use any non-study IOP-lowering treatment in an eye, then the event (initial use of non-study IOP-lowering treatment) time was censored at the study exit date or the last visit date if the study exit date was not available.",
+     "timeFrame": "From first administration of study treatment to the end of study; overall median follow-up time of 728 days."
+    },
+    {
+     "measure": "Percentage of Eyes Achieving \u2265 20% Reduction in IOP From Baseline Regardless of Cycle",
+     "description": "Intraocular pressure was measured at 8 am (Hour 0) at each visit in each eye using the Goldmann applanation tonometer.\n\nFor by-cycle analyses, cycle number refers to the administration cycle for bimatoprost SR, or sham bimatoprost SR administration in SLT-treated eyes. For SLT-treated eyes cycle number does not refer to SLT administrations, because SLT was only performed once (Day 1). The Day/Week number refers to the number of days/weeks after bimatoprost SR/sham bimatoprost SR administration.\n\nIOP measurements obtained after initiation of non-study IOP-lowering treatment in an eye were excluded from the analysis.",
+     "timeFrame": "Baseline, Day 2, Weeks 4, 8, 12, 15, 20, 24, 28, 31, 36, 40, 44, 47, 52, Months 13, 14, 15, 16, 18, 20, 22, 24"
+    },
+    {
+     "measure": "Change From Baseline in IOP at Weeks 8, 15, and 20",
+     "description": "IOP was measured at 8 am (Hour 0) at each visit in each eye using the Goldmann applanation tonometer. A negative change from Baseline indicates a decrease (improvement) in intraocular pressure. IOP measurements obtained after initiation of non-study IOP-lowering treatment in an eye were excluded from the analysis.",
+     "timeFrame": "Baseline and Weeks 8, 15, and 20"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosis of either open-angle glaucoma or ocular hypertension in each eye that require IOP lowering treatment.\n* In the investigator's opinion, patient's IOP is not adequately managed with topical medication for reasons other than medication efficacy (eg, due to intolerance or nonadherence).\n* In the investigator's opinion, both eyes can be treated adequately with topical prostamide, prostaglandin, or prostaglandin analog eye drops as the sole therapy if medication was taken as directed, or with SLT monotherapy.\n\nExclusion Criteria:\n\n* History of previous laser trabeculoplasty\n* History or evidence of complicated cataract surgery: eg, surgery resulting in complicated lens placement (such as anterior chamber intraocular lens implant \\[IOL\\], sulcus IOL, aphakia, etc) or intraoperative complications (such as a posterior capsular tear \\[with or without vitreous loss\\], substantial iris trauma, etc) or history of phakic IOL insertion for refractive error correction\n* Intraocular surgery (including cataract surgery) and/or any ocular laser surgery within the 6 months prior to treatment\n* Previous use of commercially available Bimatoprost SR; concurrent enrollment in another Allergan Bimatoprost SR study; or previous enrollment in which an implant was received.",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "18 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "overallOfficials": [
+    {
+     "name": "ABBVIE INC.",
+     "affiliation": "AbbVie",
+     "role": "STUDY_DIRECTOR"
+    }
+   ],
+   "locations": [
+    {
+     "facility": "Trinity Research Group /ID# 234598",
+     "city": "Dothan",
+     "state": "Alabama",
+     "zip": "36301",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 31.22323,
+      "lon": -85.39049
+     }
+    },
+    {
+     "facility": "Arizona Advanced Eye Research Institute /ID# 234947",
+     "city": "Glendale",
+     "state": "Arizona",
+     "zip": "85306",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.53865,
+      "lon": -112.18599
+     }
+    },
+    {
+     "facility": "Arizona Glaucoma Specialists /ID# 235066",
+     "city": "Phoenix",
+     "state": "Arizona",
+     "zip": "85050-4265",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.44838,
+      "lon": -112.07404
+     }
+    },
+    {
+     "facility": "M&M Eye Institute /ID# 235391",
+     "city": "Prescott",
+     "state": "Arizona",
+     "zip": "86301",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.54002,
+      "lon": -112.4685
+     }
+    },
+    {
+     "facility": "Walman Eye Center /ID# 236054",
+     "city": "Sun City",
+     "state": "Arizona",
+     "zip": "85351",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.59754,
+      "lon": -112.27182
+     }
+    },
+    {
+     "facility": "California Center for Clin Res /ID# 237412",
+     "city": "Arcadia",
+     "state": "California",
+     "zip": "91007",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.13973,
+      "lon": -118.03534
+     }
+    },
+    {
+     "facility": "Orange County Ophthalmology /ID# 235995",
+     "city": "Garden Grove",
+     "state": "California",
+     "zip": "92843",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.77391,
+      "lon": -117.94145
+     }
+    },
+    {
+     "facility": "Speciality Eye Care Medical Group /ID# 236001",
+     "city": "Glendale",
+     "state": "California",
+     "zip": "91203",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.14251,
+      "lon": -118.25508
+     }
+    },
+    {
+     "facility": "Lugene Eye Institute /ID# 237042",
+     "city": "Glendale",
+     "state": "California",
+     "zip": "91204",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.14251,
+      "lon": -118.25508
+     }
+    },
+    {
+     "facility": "Lakeside Vision Center /ID# 234971",
+     "city": "Irvine",
+     "state": "California",
+     "zip": "92604",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.66946,
+      "lon": -117.82311
+     }
+    },
+    {
+     "facility": "California Eye Specialists Medical Group Inc. /ID# 235999",
+     "city": "Pasadena",
+     "state": "California",
+     "zip": "91107",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.14778,
+      "lon": -118.14452
+     }
+    },
+    {
+     "facility": "North Bay Eye Associates Inc. /ID# 235429",
+     "city": "Petaluma",
+     "state": "California",
+     "zip": "94954-2387",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.23242,
+      "lon": -122.63665
+     }
+    },
+    {
+     "facility": "Pacific Eye Associates /ID# 235326",
+     "city": "San Francisco",
+     "state": "California",
+     "zip": "94115",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.77493,
+      "lon": -122.41942
+     }
+    },
+    {
+     "facility": "Wolstan & Goldberg Eye Associates /ID# 235166",
+     "city": "Torrance",
+     "state": "California",
+     "zip": "90505",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.83585,
+      "lon": -118.34063
+     }
+    },
+    {
+     "facility": "Segal Drug Trials Inc. /ID# 235169",
+     "city": "Delray Beach",
+     "state": "Florida",
+     "zip": "33484",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.46146,
+      "lon": -80.07282
+     }
+    },
+    {
+     "facility": "Eye Associates of South West Florida /ID# 235424",
+     "city": "Fort Myers",
+     "state": "Florida",
+     "zip": "33901-9311",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.62168,
+      "lon": -81.84059
+     }
+    },
+    {
+     "facility": "Levenson Eye Associates Inc. /ID# 235021",
+     "city": "Jacksonville",
+     "state": "Florida",
+     "zip": "32204",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.33218,
+      "lon": -81.65565
+     }
+    },
+    {
+     "facility": "University of Florida /ID# 236876",
+     "city": "Jacksonville",
+     "state": "Florida",
+     "zip": "32209",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.33218,
+      "lon": -81.65565
+     }
+    },
+    {
+     "facility": "Ocala Eye PA /ID# 235431",
+     "city": "Ocala",
+     "state": "Florida",
+     "zip": "34474",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.1872,
+      "lon": -82.14009
+     }
+    },
+    {
+     "facility": "Dr. Andrew Gardner Logan, FL /ID# 236946",
+     "city": "Tamarac",
+     "state": "Florida",
+     "zip": "33321",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.21286,
+      "lon": -80.24977
+     }
+    },
+    {
+     "facility": "University of South Florida /ID# 237737",
+     "city": "Tampa",
+     "state": "Florida",
+     "zip": "33612",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 27.94752,
+      "lon": -82.45843
+     }
+    },
+    {
+     "facility": "Clayton Eye Clinical Research, LLC /ID# 236678",
+     "city": "Morrow",
+     "state": "Georgia",
+     "zip": "30260-4180",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.58317,
+      "lon": -84.33937
+     }
+    },
+    {
+     "facility": "University of Illinois at Chicago Illinois Eye and Ear Infirmary /ID# 234875",
+     "city": "Chicago",
+     "state": "Illinois",
+     "zip": "60612",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.85003,
+      "lon": -87.65005
+     }
+    },
+    {
+     "facility": "Sabates Eye Centers /ID# 234868",
+     "city": "Leawood",
+     "state": "Kansas",
+     "zip": "66211",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.96667,
+      "lon": -94.6169
+     }
+    },
+    {
+     "facility": "Cincinnati Eye Institute- Edgewood /ID# 236714",
+     "city": "Edgewood",
+     "state": "Kentucky",
+     "zip": "41017-3415",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.01867,
+      "lon": -84.58189
+     }
+    },
+    {
+     "facility": "The Eye Care Institute /ID# 236690",
+     "city": "Louisville",
+     "state": "Kentucky",
+     "zip": "40206-1738",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.25424,
+      "lon": -85.75941
+     }
+    },
+    {
+     "facility": "Advanced Glaucoma Specialists /ID# 234799",
+     "city": "Reading",
+     "state": "Massachusetts",
+     "zip": "01867",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.52565,
+      "lon": -71.09533
+     }
+    },
+    {
+     "facility": "Fraser Eye Center /ID# 235791",
+     "city": "Fraser",
+     "state": "Michigan",
+     "zip": "48026",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.5392,
+      "lon": -82.94937
+     }
+    },
+    {
+     "facility": "Midwest Vision Research Foundation at Pepose Vision Institute /ID# 235879",
+     "city": "Chesterfield",
+     "state": "Missouri",
+     "zip": "63017",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.66311,
+      "lon": -90.57707
+     }
+    },
+    {
+     "facility": "Northern New Jersey Eye Institute PA /ID# 234944",
+     "city": "South Orange",
+     "state": "New Jersey",
+     "zip": "07079-1855",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.74899,
+      "lon": -74.26126
+     }
+    },
+    {
+     "facility": "Eye Associates of New Mexico /ID# 235115",
+     "city": "Albuquerque",
+     "state": "New Mexico",
+     "zip": "87109",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.08449,
+      "lon": -106.65114
+     }
+    },
+    {
+     "facility": "Albemarle Clinical Trials LLC /ID# 235144",
+     "city": "Elizabeth City",
+     "state": "North Carolina",
+     "zip": "27909",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.2946,
+      "lon": -76.25105
+     }
+    },
+    {
+     "facility": "Duplicate_Cornerstone Eye Care /ID# 235047",
+     "city": "High Point",
+     "state": "North Carolina",
+     "zip": "27262",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.95569,
+      "lon": -80.00532
+     }
+    },
+    {
+     "facility": "Bagan Strinden Vision /ID# 234898",
+     "city": "Fargo",
+     "state": "North Dakota",
+     "zip": "58103",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 46.87719,
+      "lon": -96.7898
+     }
+    },
+    {
+     "facility": "Oklahoma Eye Surgeons /ID# 235848",
+     "city": "Oklahoma City",
+     "state": "Oklahoma",
+     "zip": "73112",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.46756,
+      "lon": -97.51643
+     }
+    },
+    {
+     "facility": "Scott and Christie and Associates /ID# 234594",
+     "city": "Cranberry Township",
+     "state": "Pennsylvania",
+     "zip": "16066",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.68496,
+      "lon": -80.10714
+     }
+    },
+    {
+     "facility": "Eye Care Specialists /ID# 235129",
+     "city": "Kingston",
+     "state": "Pennsylvania",
+     "zip": "18704",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.26175,
+      "lon": -75.89686
+     }
+    },
+    {
+     "facility": "Family Eye Group P.C. /ID# 236114",
+     "city": "Lancaster",
+     "state": "Pennsylvania",
+     "zip": "17601-2644",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.03788,
+      "lon": -76.30551
+     }
+    },
+    {
+     "facility": "Wills Eye Hospital /ID# 236487",
+     "city": "Philadelphia",
+     "state": "Pennsylvania",
+     "zip": "19107",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.95238,
+      "lon": -75.16362
+     }
+    },
+    {
+     "facility": "Carolinas Centers for Sight,PC /ID# 237017",
+     "city": "Florence",
+     "state": "South Carolina",
+     "zip": "29501",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.19543,
+      "lon": -79.76256
+     }
+    },
+    {
+     "facility": "Chattanooga Eye Institute /ID# 235250",
+     "city": "Chattanooga",
+     "state": "Tennessee",
+     "zip": "37411",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.04563,
+      "lon": -85.30968
+     }
+    },
+    {
+     "facility": "ATX Clinical Trials Inc. dba Keystone Research /ID# 235869",
+     "city": "Austin",
+     "state": "Texas",
+     "zip": "78731",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.26715,
+      "lon": -97.74306
+     }
+    },
+    {
+     "facility": "Cross Eye Center /ID# 236116",
+     "city": "Bellaire",
+     "state": "Texas",
+     "zip": "77401",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.70579,
+      "lon": -95.45883
+     }
+    },
+    {
+     "facility": "Houston Eye Associates /ID# 237883",
+     "city": "Houston",
+     "state": "Texas",
+     "zip": "77025",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.76328,
+      "lon": -95.36327
+     }
+    },
+    {
+     "facility": "Baylor College of Medicine - Baylor Medical Center /ID# 237148",
+     "city": "Houston",
+     "state": "Texas",
+     "zip": "77030-3411",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.76328,
+      "lon": -95.36327
+     }
+    },
+    {
+     "facility": "San Antonio Eye Center /ID# 235632",
+     "city": "San Antonio",
+     "state": "Texas",
+     "zip": "78215",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.42412,
+      "lon": -98.49363
+     }
+    },
+    {
+     "facility": "Eye associates /ID# 236501",
+     "city": "San Antonio",
+     "state": "Texas",
+     "zip": "78229",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.42412,
+      "lon": -98.49363
+     }
+    },
+    {
+     "facility": "Medical Center Ophthalmology Associates /ID# 235016",
+     "city": "San Antonio",
+     "state": "Texas",
+     "zip": "78240-1502",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.42412,
+      "lon": -98.49363
+     }
+    },
+    {
+     "facility": "Emerson Clinical Research Institute /ID# 235977",
+     "city": "Falls Church",
+     "state": "Virginia",
+     "zip": "22046",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.88233,
+      "lon": -77.17109
+     }
+    },
+    {
+     "facility": "Piedmont Eye Center /ID# 234533",
+     "city": "Lynchburg",
+     "state": "Virginia",
+     "zip": "24502",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.41375,
+      "lon": -79.14225
+     }
+    },
+    {
+     "facility": "West Virginia University Eye Institute /ID# 235174",
+     "city": "Morgantown",
+     "state": "West Virginia",
+     "zip": "26501",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.62953,
+      "lon": -79.9559
+     }
+    },
+    {
+     "facility": "Queensland Eye Institute /ID# 236074",
+     "city": "South Brisbane",
+     "state": "Queensland",
+     "zip": "4101",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -27.48034,
+      "lon": 153.02049
+     }
+    },
+    {
+     "facility": "Eye Surgery Associates /ID# 235872",
+     "city": "East Melbourne",
+     "state": "Victoria",
+     "zip": "3002",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -37.81667,
+      "lon": 144.9879
+     }
+    },
+    {
+     "facility": "Melbourne Eye Specialists /ID# 234614",
+     "city": "Fitzroy",
+     "state": "Victoria",
+     "zip": "VIC3065",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -37.79839,
+      "lon": 144.97833
+     }
+    },
+    {
+     "facility": "Waverley Eye Clinic /ID# 234997",
+     "city": "Glen Waverley",
+     "state": "Victoria",
+     "zip": "3150",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -37.87811,
+      "lon": 145.16476
+     }
+    },
+    {
+     "facility": "The Lions Eye Institute /ID# 236832",
+     "city": "Nedlands",
+     "state": "Western Australia",
+     "zip": "6009",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -31.98184,
+      "lon": 115.8073
+     }
+    },
+    {
+     "facility": "Essendon Eye Clinic /ID# 235433",
+     "city": "Essendon",
+     "zip": "3040",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -37.74981,
+      "lon": 144.9109
+     }
+    },
+    {
+     "facility": "Geelong Eye Clinic /ID# 236118",
+     "city": "Geelong",
+     "zip": "3220",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -38.14711,
+      "lon": 144.36069
+     }
+    },
+    {
+     "facility": "Vision Eye Institute /ID# 236003",
+     "city": "Melbourne",
+     "zip": "3058",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -37.814,
+      "lon": 144.96332
+     }
+    },
+    {
+     "facility": "Ophthalmology Clinic Bellevue /ID# 234631",
+     "city": "Montreal",
+     "state": "Quebec",
+     "zip": "H1V 1G5",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 45.50884,
+      "lon": -73.58781
+     }
+    },
+    {
+     "facility": "Rigshospitalet Glostrup /ID# 237709",
+     "city": "Glostrup Municipality",
+     "state": "Capital Region",
+     "zip": "2600",
+     "country": "Denmark",
+     "geoPoint": {
+      "lat": 55.6666,
+      "lon": 12.40377
+     }
+    },
+    {
+     "facility": "Chu Angers /Id# 237805",
+     "city": "Angers",
+     "zip": "49933",
+     "country": "France",
+     "geoPoint": {
+      "lat": 47.47156,
+      "lon": -0.55202
+     }
+    },
+    {
+     "facility": "Polyclinique de la Baie /ID# 235842",
+     "city": "Avranches",
+     "zip": "50300",
+     "country": "France",
+     "geoPoint": {
+      "lat": 48.68436,
+      "lon": -1.35686
+     }
+    },
+    {
+     "facility": "CHU Bordeaux - Hopital Pellegrin /ID# 237705",
+     "city": "Bordeaux",
+     "zip": "33000",
+     "country": "France",
+     "geoPoint": {
+      "lat": 44.84124,
+      "lon": -0.58046
+     }
+    },
+    {
+     "facility": "Clinique Honore Cave - Pharmacie /ID# 235925",
+     "city": "Montauban",
+     "zip": "82000",
+     "country": "France",
+     "geoPoint": {
+      "lat": 44.01759,
+      "lon": 1.3542
+     }
+    },
+    {
+     "facility": "CHU de Nice - Hospital Pasteur 2 /ID# 235844",
+     "city": "Nice",
+     "zip": "06000",
+     "country": "France",
+     "geoPoint": {
+      "lat": 43.70313,
+      "lon": 7.26608
+     }
+    },
+    {
+     "facility": "CHU Strasbourg - Hopital Civil /ID# 237837",
+     "city": "Strasbourg",
+     "zip": "67091",
+     "country": "France",
+     "geoPoint": {
+      "lat": 48.58392,
+      "lon": 7.74553
+     }
+    },
+    {
+     "facility": "Chu Toulouse Purpan - Hopital Pierre Paul Riquet /ID# 235841",
+     "city": "Toulouse",
+     "zip": "31000",
+     "country": "France",
+     "geoPoint": {
+      "lat": 43.60426,
+      "lon": 1.44367
+     }
+    },
+    {
+     "facility": "Internationale Innovative Ophthalmochirurgie /ID# 235263",
+     "city": "D\u00fcsseldorf",
+     "state": "North Rhine-Westphalia",
+     "zip": "40212",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.22319,
+      "lon": 6.77927
+     }
+    },
+    {
+     "facility": "Charite Universitaetsklinikum Berlin - Campus Virchow /ID# 235966",
+     "city": "Berlin",
+     "zip": "13353",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 52.52437,
+      "lon": 13.41053
+     }
+    },
+    {
+     "facility": "Universitaetsklinikum Magdeburg /ID# 237284",
+     "city": "Magdeburg",
+     "zip": "39120",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 52.13129,
+      "lon": 11.63189
+     }
+    },
+    {
+     "facility": "Tel Aviv Sourasky Medical Center /ID# 237211",
+     "city": "Tel Aviv",
+     "state": "Tel Aviv",
+     "zip": "6423906",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 32.08088,
+      "lon": 34.78057
+     }
+    },
+    {
+     "facility": "Rambam Health Care Campus /ID# 237741",
+     "city": "Haifa",
+     "zip": "3109601",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 32.81303,
+      "lon": 34.99928
+     }
+    },
+    {
+     "facility": "The Lady Davis Carmel Medical Center /ID# 236757",
+     "city": "Haifa",
+     "zip": "34362",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 32.81303,
+      "lon": 34.99928
+     }
+    },
+    {
+     "facility": "Galilee Medical Center /ID# 235742",
+     "city": "Nahariya",
+     "zip": "2210001",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 33.00892,
+      "lon": 35.09814
+     }
+    },
+    {
+     "facility": "Rabin Medical Center /ID# 237698",
+     "city": "Petah Tikva",
+     "zip": "4941492",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 32.0888,
+      "lon": 34.88666
+     }
+    },
+    {
+     "facility": "Auckland Eye Hospital /ID# 235253",
+     "city": "Remuera",
+     "state": "Auckland",
+     "zip": "1050",
+     "country": "New Zealand",
+     "geoPoint": {
+      "lat": -36.88041,
+      "lon": 174.79819
+     }
+    },
+    {
+     "facility": "Southern Eye Specialists /ID# 236081",
+     "city": "Christchurch",
+     "state": "Canterbury",
+     "zip": "8013",
+     "country": "New Zealand",
+     "geoPoint": {
+      "lat": -43.53333,
+      "lon": 172.63333
+     }
+    },
+    {
+     "facility": "Capital Eye Specialists /ID# 236111",
+     "city": "Wellington",
+     "zip": "6011",
+     "country": "New Zealand",
+     "geoPoint": {
+      "lat": -41.28664,
+      "lon": 174.77557
+     }
+    },
+    {
+     "facility": "Asian Eye Institute /ID# 235092",
+     "city": "Makati City",
+     "zip": "1200",
+     "country": "Philippines",
+     "geoPoint": {
+      "lat": 14.55027,
+      "lon": 121.03269
+     }
+    },
+    {
+     "facility": "Peregrine Eye and Laser Institute /ID# 236220",
+     "city": "Makati City",
+     "zip": "1209",
+     "country": "Philippines",
+     "geoPoint": {
+      "lat": 14.55027,
+      "lon": 121.03269
+     }
+    },
+    {
+     "facility": "American Eye Center /ID# 235320",
+     "city": "Makati City",
+     "zip": "1229",
+     "country": "Philippines",
+     "geoPoint": {
+      "lat": 14.55027,
+      "lon": 121.03269
+     }
+    },
+    {
+     "facility": "Cardinal Santos Medical Center /ID# 235325",
+     "city": "San Juan City",
+     "zip": "1502",
+     "country": "Philippines",
+     "geoPoint": {
+      "lat": 14.6,
+      "lon": 121.0333
+     }
+    },
+    {
+     "facility": "Centrum Diagnostyki i Mikrochirurgii Oka - LENS dr n. med. Slawomir Zalewski /ID# 235929",
+     "city": "Olsztyn",
+     "zip": "10-424",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 53.78376,
+      "lon": 20.49272
+     }
+    },
+    {
+     "facility": "Clinical ophthalmology hospital n.a. V.P. Vihodtsev. /ID# 236041",
+     "city": "Omsk",
+     "zip": "644024",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 54.99244,
+      "lon": 73.36859
+     }
+    },
+    {
+     "facility": "Samara State Medical University /ID# 236997",
+     "city": "Samara",
+     "zip": "443099",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 53.20767,
+      "lon": 50.13553
+     }
+    },
+    {
+     "facility": "University Hospital of Derby and Burton NHS Foundation Trust /ID# 237129",
+     "city": "Derby",
+     "state": "Derbyshire",
+     "zip": "DE22 3NE",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 52.92277,
+      "lon": -1.47663
+     }
+    },
+    {
+     "facility": "Queen Mary's Hospital /ID# 234899",
+     "city": "Greater London",
+     "state": "Kent",
+     "zip": "DA14 6LT",
+     "country": "United Kingdom"
+    },
+    {
+     "facility": "Guys and St Thomas NHS Foundation Trust /ID# 236806",
+     "city": "London",
+     "state": "London, City of",
+     "zip": "SE1 9RT",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.50853,
+      "lon": -0.12574
+     }
+    },
+    {
+     "facility": "Epsom & St Helier University Hospital NHS Trust /ID# 236902",
+     "city": "Carshalton",
+     "state": "Surrey",
+     "zip": "SM5 1AA",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.36829,
+      "lon": -0.16755
+     }
+    },
+    {
+     "facility": "Cambridge University Hospitals NHS Foundation Trust /ID# 238315",
+     "city": "Cambridge",
+     "zip": "CB2 0QQ",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 52.2,
+      "lon": 0.11667
+     }
+    },
+    {
+     "facility": "NHS Lothian /ID# 237450",
+     "city": "Edinburgh",
+     "zip": "EH3 9HE",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 55.95206,
+      "lon": -3.19648
+     }
+    },
+    {
+     "facility": "Moorfields Eye Hospital NHS Foundation Trust /ID# 237708",
+     "city": "London",
+     "zip": "EC1V 2PD",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.50853,
+      "lon": -0.12574
+     }
+    },
+    {
+     "facility": "Imperial College Healthcare NHS Trust /ID# 234777",
+     "city": "London",
+     "zip": "W2 1NY",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.50853,
+      "lon": -0.12574
+     }
+    },
+    {
+     "facility": "Manchester University NHS Foundation Trust /ID# 237318",
+     "city": "Manchester",
+     "zip": "M13 9WL",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 53.48095,
+      "lon": -2.23743
+     }
+    }
+   ]
+  },
+  "referencesModule": {
+   "references": [
+    {
+     "pmid": "39800203",
+     "type": "DERIVED",
+     "citation": "Kolko M, Tatham AJ, Lim KS, Wells AP, Shiu M, Uy HS, Sarkisian SR Jr, Ho Q, Jiao J, Kim K, Goodkin ML, Bejanian M, Robinson MR, Paauw JD; ATHENA STUDY GROUP. Phase 3, Randomized, Comparison Study of Intracameral Bimatoprost Implant 10 microg and Selective Laser Trabeculoplasty. Am J Ophthalmol. 2025 Apr;272:19-37. doi: 10.1016/j.ajo.2024.12.026. Epub 2025 Jan 10."
+    },
+    {
+     "pmid": "35943114",
+     "type": "DERIVED",
+     "citation": "Rolim-de-Moura CR, Paranhos A Jr, Loutfi M, Burton D, Wormald R, Evans JR. Laser trabeculoplasty for open-angle glaucoma and ocular hypertension. Cochrane Database Syst Rev. 2022 Aug 9;8(8):CD003919. doi: 10.1002/14651858.CD003919.pub3."
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "YES",
+   "description": "AbbVie is committed to responsible data sharing regarding the clinical trials we sponsor. This includes access to anonymized, individual and trial-level data (analysis data sets), as well as other information (e.g., protocols, analyses plans, clinical study reports), as long as the trials are not part of an ongoing or planned regulatory submission. This includes requests for clinical trial data for unlicensed products and indications.",
+   "infoTypes": [
+    "STUDY_PROTOCOL",
+    "SAP",
+    "CSR"
+   ],
+   "timeFrame": "For details on when studies are available for sharing visit https://vivli.org/ourmember/abbvie/",
+   "accessCriteria": "Access to this clinical trial data can be requested by any qualified researchers who engage in rigorous independent scientific research, and will be provided following review and approval of a research proposal and statistical analysis plan and execution of a data sharing statement. Data requests can be submitted at any time after approval in the US and/or EU and a primary manuscript is accepted for publication. For more information on the process, or to submit a request, visit the following link https://www.abbvieclinicaltrials.com/hcp/data-sharing/",
+   "url": "https://vivli.org/ourmember/abbvie/"
+  }
+ },
+ "resultsSection": {
+  "participantFlowModule": {
+   "preAssignmentDetails": "The primary eye was randomized to receive either bimatoprost sustained release (SR) or selective laser trabeculoplasty (SLT) using a 1:1 ratio. If the primary eye received bimatoprost SR, the contralateral eye received SLT. If the primary eye received SLT, the contralateral eye received bimatoprost SR.",
+   "recruitmentDetails": "Participants were randomized at 61 sites in 11 countries (Australia, Canada, Germany, Denmark, France, Great Britain, Israel, New Zealand, Philippines, Poland, and the US).\n\nThe eye with the higher intraocular pressure (IOP) at Baseline was assigned as the primary eye. If Baseline IOP was the same in both eyes, the right eye was the primary eye.",
+   "groups": [
+    {
+     "id": "FG000",
+     "title": "Stage 1: SLT (Primary Eye) / Bimatoprost SR 15 \u00b5g (Contralateral Eye)",
+     "description": "Participants enrolled prior to implementation of Protocol Amendment 3 (August 2018) received the following treatment in each eye:\n\nAssigned Primary Eye: Selective laser trabeculoplasty (SLT) administered on Day 1 followed by up to three sham bimatoprost SR administrations.\n\nContralateral Eye: Sham SLT administered on Day 1 followed by up to three bimatoprost SR 15 \u00b5g administrations.\n\nBimatoprost SR/sham bimatoprost SR was administered on Day 4 (Cycle 1) and at Week 16 (Cycle 2) and Week 32 (Cycle 3; participants who reached Week 32 prior to implementation of Protocol Amendment 3 only)."
+    },
+    {
+     "id": "FG001",
+     "title": "Stage 1: Bimatoprost SR 15 \u00b5g (Primary Eye) / SLT (Contralateral Eye)",
+     "description": "Participants enrolled prior to implementation of Protocol Amendment 3 received the following treatment in each eye:\n\nAssigned Primary Eye: Sham SLT administered on Day 1 followed by up to three bimatoprost SR 15 \u00b5g administrations.\n\nContralateral Eye: SLT administered on Day 1 followed by up to three sham bimatoprost SR administrations.\n\nBimatoprost SR/sham bimatoprost SR was administered on Day 4 (Cycle 1) and at Week 16 (Cycle 2) and Week 32 (Cycle 3; participants who reached Week 32 prior to implementation of Protocol Amendment 3 only)."
+    },
+    {
+     "id": "FG002",
+     "title": "Stage 2: SLT (Primary Eye) / Bimatoprost SR 10 \u00b5g (Contralateral Eye)",
+     "description": "Participants enrolled after implementation of Protocol Amendment 3 received the following treatment in each eye:\n\nAssigned Primary Eye: SLT administered on Day 1 followed by up to two sham bimatoprost SR administrations.\n\nContralateral Eye: Sham SLT administered on Day 1 followed by up to two bimatoprost SR 10 \u00b5g administrations.\n\nBimatoprost SR/sham bimatoprost SR was administered on Day 4 (Cycle 1) and at Week 16 (Cycle 2). After implementation of Protocol Amendment 6, Cycle 2 retreatment could have occurred after Week 16 and prior to Month 12 based on when retreatment criteria were met."
+    },
+    {
+     "id": "FG003",
+     "title": "Stage 2: Bimatoprost SR 10 \u00b5g (Primary Eye) / SLT (Contralateral Eye)",
+     "description": "Participants enrolled after implementation of Protocol Amendment 3 received the following treatment in each eye:\n\nAssigned Primary Eye: Sham SLT administered on Day 1 followed by up to two bimatoprost SR 10 \u00b5g administrations.\n\nContralateral Eye: SLT administered on Day 1 followed by up to two sham bimatoprost SR administrations.\n\nBimatoprost SR/sham bimatoprost SR was administered on Day 4 (Cycle 1) and at Week 16 (Cycle 2). After implementation of Protocol Amendment 6, Cycle 2 retreatment could have occurred after Week 16 and prior to Month 12 based on when retreatment criteria were met."
+    }
+   ],
+   "periods": [
+    {
+     "title": "Overall Study",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "29"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "28"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "92"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "91"
+        }
+       ]
+      },
+      {
+       "type": "Received Treatment",
+       "comment": "Participants are counted as treated if either eye received study treatment.",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "29"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "27"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "90"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "90"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "24"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "22"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "77"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "78"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "5"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "6"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "15"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "13"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Adverse Event",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "3"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "2"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "2"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "2"
+        }
+       ]
+      },
+      {
+       "type": "Withdrawal by Subject",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "4"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "6"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "6"
+        }
+       ]
+      },
+      {
+       "type": "Protocol Violation",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "2"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Lost to Follow-up",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "2"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "1"
+        }
+       ]
+      },
+      {
+       "type": "Screen Failure",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Other, Not Specified",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "2"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "4"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "baselineCharacteristicsModule": {
+   "groups": [
+    {
+     "id": "BG000",
+     "title": "Stage 1: SLT (Primary Eye) / Bimatoprost SR 15 \u03bcg (Contralateral Eye)",
+     "description": "Participants enrolled prior to implementation of Protocol Amendment 3 (August 2018) received the following treatment in each eye:\n\nAssigned Primary Eye: Selective laser trabeculoplasty (SLT) administered on Day 1 followed by up to three sham bimatoprost SR administrations.\n\nContralateral Eye: Sham SLT administered on Day 1 followed by up to three bimatoprost SR 15 \u03bcg administrations.\n\nBimatoprost SR/sham bimatoprost SR was administered on Day 4 (Cycle 1) and at Week 16 (Cycle 2) and Week 32 (Cycle 3; participants who reached Week 32 prior to implementation of Protocol Amendment 3 only)."
+    },
+    {
+     "id": "BG001",
+     "title": "Stage 1: Bimatoprost SR 15 \u03bcg (Primary Eye) / SLT Contralateral Eye)",
+     "description": "Participants enrolled prior to implementation of Protocol Amendment 3 received the following treatment in each eye:\n\nAssigned Primary Eye: Sham SLT administered on Day 1 followed by up to three bimatoprost SR 15 \u03bcg administrations. Contralateral Eye: SLT administered on Day 1 followed by up to three sham bimatoprost SR administrations.\n\nBimatoprost SR/sham bimatoprost SR was administered on Day 4 (Cycle 1) and at Week 16 (Cycle 2) and Week 32 (Cycle 3; participants who reached Week 32 prior to implementation of Protocol Amendment 3 only)."
+    },
+    {
+     "id": "BG002",
+     "title": "Stage 2: SLT (Primary Eye) / Bimatoprost SR 10 \u03bcg (Contralateral Eye)",
+     "description": "Participants enrolled after implementation of Protocol Amendment 3 received the following treatment in each eye:\n\nAssigned Primary Eye: SLT administered on Day 1 followed by up to two sham bimatoprost SR administrations.\n\nContralateral Eye: Sham SLT administered on Day 1 followed by up to two bimatoprost SR 10 \u03bcg administrations. Bimatoprost SR/sham bimatoprost SR was administered on Day 4 (Cycle 1) and at Week 16 (Cycle 2). After implementation of Protocol Amendment 6, Cycle 2 retreatment could have occurred after Week 16 and prior to Month 12 based on when retreatment criteria were met."
+    },
+    {
+     "id": "BG003",
+     "title": "Stage 2: Bimatoprost SR 10 \u03bcg (Primary Eye) / SLT (Contralateral Eye)",
+     "description": "Participants enrolled after implementation of Protocol Amendment 3 received the following treatment in each eye: Assigned Primary Eye: Sham SLT administered on Day 1 followed by up to two bimatoprost SR 10 \u03bcg administrations. Contralateral Eye: SLT administered on Day 1 followed by up to two sham bimatoprost SR administrations.\n\nBimatoprost SR/sham bimatoprost SR was administered on Day 4 (Cycle 1) and at Week 16 (Cycle 2). After implementation of Protocol Amendment 6, Cycle 2 retreatment could have occurred after Week 16 and prior to Month 12 based on when retreatment criteria were met."
+    },
+    {
+     "id": "BG004",
+     "title": "Total",
+     "description": "Total of all reporting groups"
+    }
+   ],
+   "denoms": [
+    {
+     "units": "Participants",
+     "counts": [
+      {
+       "groupId": "BG000",
+       "value": "29"
+      },
+      {
+       "groupId": "BG001",
+       "value": "28"
+      },
+      {
+       "groupId": "BG002",
+       "value": "92"
+      },
+      {
+       "groupId": "BG003",
+       "value": "91"
+      },
+      {
+       "groupId": "BG004",
+       "value": "240"
+      }
+     ]
+    }
+   ],
+   "measures": [
+    {
+     "title": "Age, Continuous",
+     "populationDescription": "Demographic data were analyzed separately for participants in Stage 1 and Stage 2.",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "years",
+     "classes": [
+      {
+       "title": "Stage 1",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "29"
+          },
+          {
+           "groupId": "BG001",
+           "value": "28"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          },
+          {
+           "groupId": "BG004",
+           "value": "57"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "64.9",
+           "spread": "12.32"
+          },
+          {
+           "groupId": "BG001",
+           "value": "59.6",
+           "spread": "13.59"
+          },
+          {
+           "groupId": "BG004",
+           "value": "62.3",
+           "spread": "13.11"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Stage 2",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "92"
+          },
+          {
+           "groupId": "BG003",
+           "value": "91"
+          },
+          {
+           "groupId": "BG004",
+           "value": "183"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG002",
+           "value": "62.6",
+           "spread": "11.61"
+          },
+          {
+           "groupId": "BG003",
+           "value": "62.1",
+           "spread": "10.74"
+          },
+          {
+           "groupId": "BG004",
+           "value": "62.4",
+           "spread": "11.16"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Sex: Female, Male",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "29"
+          },
+          {
+           "groupId": "BG001",
+           "value": "28"
+          },
+          {
+           "groupId": "BG002",
+           "value": "92"
+          },
+          {
+           "groupId": "BG003",
+           "value": "91"
+          },
+          {
+           "groupId": "BG004",
+           "value": "240"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "title": "Female",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "16"
+          },
+          {
+           "groupId": "BG001",
+           "value": "12"
+          },
+          {
+           "groupId": "BG002",
+           "value": "46"
+          },
+          {
+           "groupId": "BG003",
+           "value": "48"
+          },
+          {
+           "groupId": "BG004",
+           "value": "122"
+          }
+         ]
+        },
+        {
+         "title": "Male",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "13"
+          },
+          {
+           "groupId": "BG001",
+           "value": "16"
+          },
+          {
+           "groupId": "BG002",
+           "value": "46"
+          },
+          {
+           "groupId": "BG003",
+           "value": "43"
+          },
+          {
+           "groupId": "BG004",
+           "value": "118"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ethnicity (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "29"
+          },
+          {
+           "groupId": "BG001",
+           "value": "28"
+          },
+          {
+           "groupId": "BG002",
+           "value": "92"
+          },
+          {
+           "groupId": "BG003",
+           "value": "91"
+          },
+          {
+           "groupId": "BG004",
+           "value": "240"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "title": "Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "4"
+          },
+          {
+           "groupId": "BG002",
+           "value": "6"
+          },
+          {
+           "groupId": "BG003",
+           "value": "10"
+          },
+          {
+           "groupId": "BG004",
+           "value": "21"
+          }
+         ]
+        },
+        {
+         "title": "Not Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "28"
+          },
+          {
+           "groupId": "BG001",
+           "value": "24"
+          },
+          {
+           "groupId": "BG002",
+           "value": "86"
+          },
+          {
+           "groupId": "BG003",
+           "value": "81"
+          },
+          {
+           "groupId": "BG004",
+           "value": "219"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          },
+          {
+           "groupId": "BG004",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Race/Ethnicity, Customized",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "participants",
+     "classes": [
+      {
+       "title": "White",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "29"
+          },
+          {
+           "groupId": "BG001",
+           "value": "28"
+          },
+          {
+           "groupId": "BG002",
+           "value": "92"
+          },
+          {
+           "groupId": "BG003",
+           "value": "91"
+          },
+          {
+           "groupId": "BG004",
+           "value": "240"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "25"
+          },
+          {
+           "groupId": "BG001",
+           "value": "23"
+          },
+          {
+           "groupId": "BG002",
+           "value": "58"
+          },
+          {
+           "groupId": "BG003",
+           "value": "69"
+          },
+          {
+           "groupId": "BG004",
+           "value": "175"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Black or African American",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "29"
+          },
+          {
+           "groupId": "BG001",
+           "value": "28"
+          },
+          {
+           "groupId": "BG002",
+           "value": "92"
+          },
+          {
+           "groupId": "BG003",
+           "value": "91"
+          },
+          {
+           "groupId": "BG004",
+           "value": "240"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "2"
+          },
+          {
+           "groupId": "BG002",
+           "value": "27"
+          },
+          {
+           "groupId": "BG003",
+           "value": "14"
+          },
+          {
+           "groupId": "BG004",
+           "value": "44"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Asian",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "29"
+          },
+          {
+           "groupId": "BG001",
+           "value": "28"
+          },
+          {
+           "groupId": "BG002",
+           "value": "92"
+          },
+          {
+           "groupId": "BG003",
+           "value": "91"
+          },
+          {
+           "groupId": "BG004",
+           "value": "240"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "3"
+          },
+          {
+           "groupId": "BG001",
+           "value": "3"
+          },
+          {
+           "groupId": "BG002",
+           "value": "4"
+          },
+          {
+           "groupId": "BG003",
+           "value": "6"
+          },
+          {
+           "groupId": "BG004",
+           "value": "16"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "American Indian or Alaska Native",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "29"
+          },
+          {
+           "groupId": "BG001",
+           "value": "28"
+          },
+          {
+           "groupId": "BG002",
+           "value": "92"
+          },
+          {
+           "groupId": "BG003",
+           "value": "91"
+          },
+          {
+           "groupId": "BG004",
+           "value": "240"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "2"
+          },
+          {
+           "groupId": "BG004",
+           "value": "2"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Not Reported",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "29"
+          },
+          {
+           "groupId": "BG001",
+           "value": "28"
+          },
+          {
+           "groupId": "BG002",
+           "value": "92"
+          },
+          {
+           "groupId": "BG003",
+           "value": "91"
+          },
+          {
+           "groupId": "BG004",
+           "value": "240"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "3"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          },
+          {
+           "groupId": "BG004",
+           "value": "3"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Change From Baseline in Intraocular Pressure at Week 4",
+     "description": "Intraocular pressure was measured at 8 am (Hour 0) at each visit in each eye using the Goldmann applanation tonometer. A negative change from Baseline indicates a decrease (improvement) in intraocular pressure. A mixed-effects model with repeated measures (MMRM) was used for the analysis. IOP measurements obtained after initiation of non-study IOP-lowering treatment in an eye were excluded from the analysis.",
+     "populationDescription": "The intent-to-treat (ITT) population is defined as all randomized participants. Primary efficacy analysis was performed for participants enrolled in Stage 2. Overall Number of Participants / Units Analyzed reflects the number of participants and eyes with data available for the analysis.",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "Standard Error",
+     "unitOfMeasure": "mmHg",
+     "timeFrame": "Baseline and Week 4",
+     "typeUnitsAnalyzed": "Eyes",
+     "denomUnitsSelected": "Eyes",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Stage 2: SLT",
+       "description": "One 360\u00b0 administration of SLT on Day 1 followed by up to two sham bimatoprost SR administrations."
+      },
+      {
+       "id": "OG001",
+       "title": "Stage 2: Bimatoprost SR 10 \u00b5g",
+       "description": "Sham SLT on Day 1 followed by bimatoprost SR 10 \u00b5g administered on Day 4 with repeat administration at Week 16 or after Week 16 and prior to Month 12 depending on when retreatment criteria were met."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "168"
+        },
+        {
+         "groupId": "OG001",
+         "value": "170"
+        }
+       ]
+      },
+      {
+       "units": "Eyes",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "168"
+        },
+        {
+         "groupId": "OG001",
+         "value": "170"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-6.2",
+           "spread": "0.28"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-6.8",
+           "spread": "0.28"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "NON_INFERIORITY",
+       "nonInferiorityComment": "Statistical non-inferiority of Bimatoprost SR 10 \u00b5g to SLT was demonstrated if the upper limit of the 95% confidence interval (CI) for the least squares (LS) mean difference between the Bimatoprost SR 10 \u00b5g eyes and SLT eyes was \u2264 1.5 mmHg at Weeks 4, 12, and 24.\n\nClinical non-inferiority of Bimatoprost SR 10 \u00b5g to SLT was considered if the upper limit of the 95% CI was \u2264 1.0 mmHg at 2 out of the 3 visits of Weeks 4, 12, and 24.",
+       "pValue": "0.0231",
+       "statisticalMethod": "Mixed Effect Model Repeated Measurement",
+       "statisticalComment": "The model includes treatment, visit, eye, baseline IOP, treatment-by-visit, visit-by-baseline, and visit-by-eyes interactions as covariates.",
+       "paramType": "LS Mean Difference",
+       "paramValue": "-0.6",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-1.03",
+       "ciUpperLimit": "-0.08",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.24"
+      }
+     ]
+    },
+    {
+     "type": "PRIMARY",
+     "title": "Change From Baseline in Intraocular Pressure at Week 12",
+     "description": "Intraocular pressure was measured at 8 am (Hour 0) at each visit in each eye using the Goldmann applanation tonometer. A negative change from Baseline indicates a decrease (improvement) in intraocular pressure. An MMRM was used for the analysis. IOP measurements obtained after initiation of non-study IOP-lowering treatment in an eye were excluded from the analysis.",
+     "populationDescription": "The ITT population is defined as all randomized participants. Primary efficacy analysis was performed for participants enrolled in Stage 2. Overall Number of Participants / Units Analyzed reflects the number of participants and eyes with data available for the analysis.",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "Standard Error",
+     "unitOfMeasure": "mmHg",
+     "timeFrame": "Baseline and Week 12",
+     "typeUnitsAnalyzed": "Eyes",
+     "denomUnitsSelected": "Eyes",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Stage 2: SLT",
+       "description": "One 360\u00b0 administration of SLT on Day 1 followed by up to two sham bimatoprost SR administrations."
+      },
+      {
+       "id": "OG001",
+       "title": "Stage 2: Bimatoprost SR 10 \u00b5g",
+       "description": "Sham SLT on Day 1 followed by bimatoprost SR 10 \u00b5g administered on Day 4 with repeat administration at Week 16 or after Week 16 and prior to Month 12 depending on when retreatment criteria were met."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "149"
+        },
+        {
+         "groupId": "OG001",
+         "value": "156"
+        }
+       ]
+      },
+      {
+       "units": "Eyes",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "149"
+        },
+        {
+         "groupId": "OG001",
+         "value": "156"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-6.4",
+           "spread": "0.30"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-6.9",
+           "spread": "0.30"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "NON_INFERIORITY",
+       "nonInferiorityComment": "Statistical non-inferiority of Bimatoprost SR 10 \u00b5g to SLT was demonstrated if the upper limit of the 95% confidence interval (CI) for the least squares (LS) mean difference between the Bimatoprost SR 10 \u00b5g eyes and SLT eyes was \u2264 1.5 mmHg at Weeks 4, 12, and 24.\n\nClinical non-inferiority of Bimatoprost SR 10 \u00b5g to SLT was considered if the upper limit of the 95% CI was \u2264 1.0 mmHg at 2 out of the 3 visits of Weeks 4, 12, and 24.",
+       "pValue": "0.1615",
+       "statisticalMethod": "Mixed Effect Model Repeated Measurement",
+       "statisticalComment": "The model includes treatment, visit, eye, baseline IOP, treatment-by-visit, visit-by-baseline, and visit-by-eyes interactions as covariates.",
+       "paramType": "LS Mean Difference",
+       "paramValue": "-0.4",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-1.04",
+       "ciUpperLimit": "0.18",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.31"
+      }
+     ]
+    },
+    {
+     "type": "PRIMARY",
+     "title": "Change From Baseline in Intraocular Pressure at Week 24",
+     "description": "Intraocular pressure was measured at 8 am (Hour 0) at each visit in each eye using the Goldmann applanation tonometer. A negative change from Baseline indicates a decrease (improvement) in intraocular pressure. An MMRM was used for the analysis. IOP measurements obtained after initiation of non-study IOP-lowering treatment in an eye were excluded from the analysis.",
+     "populationDescription": "The ITT population is defined as all randomized participants. Primary efficacy analysis was performed for participants enrolled in Stage 2. Overall Number of Participants / Units Analyzed reflects the number of participants and eyes with data available for the analysis.",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "Standard Error",
+     "unitOfMeasure": "mmHg",
+     "timeFrame": "Baseline and Week 24",
+     "typeUnitsAnalyzed": "Eyes",
+     "denomUnitsSelected": "Eyes",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Stage 2: SLT",
+       "description": "One 360\u00b0 administration of SLT on Day 1 followed by up to two sham bimatoprost SR administrations."
+      },
+      {
+       "id": "OG001",
+       "title": "Stage 2: Bimatoprost SR 10 \u00b5g",
+       "description": "Sham SLT on Day 1 followed by bimatoprost SR 10 \u00b5g administered on Day 4 with repeat administration at Week 16 or after Week 16 and prior to Month 12 depending on when retreatment criteria were met."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "138"
+        },
+        {
+         "groupId": "OG001",
+         "value": "145"
+        }
+       ]
+      },
+      {
+       "units": "Eyes",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "138"
+        },
+        {
+         "groupId": "OG001",
+         "value": "145"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-6.5",
+           "spread": "0.28"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-6.9",
+           "spread": "0.27"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "NON_INFERIORITY",
+       "nonInferiorityComment": "Statistical non-inferiority of Bimatoprost SR 10 \u00b5g to SLT was demonstrated if the upper limit of the 95% confidence interval (CI) for the least squares (LS) mean difference between the Bimatoprost SR 10 \u00b5g eyes and SLT eyes was \u2264 1.5 mmHg at Weeks 4, 12, and 24.\n\nClinical non-inferiority of Bimatoprost SR 10 \u00b5g to SLT was considered if the upper limit of the 95% CI was \u2264 1.0 mmHg at 2 out of the 3 visits of Weeks 4, 12, and 24.",
+       "pValue": "0.1673",
+       "statisticalMethod": "Mixed Effect Model Repeated Measurement",
+       "statisticalComment": "The model includes treatment, visit, eye, baseline IOP, treatment-by-visit, visit-by-baseline, and visit-by-eyes interactions as covariates.",
+       "paramType": "LS Mean Difference",
+       "paramValue": "-0.4",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-0.97",
+       "ciUpperLimit": "0.17",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.29"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Time to Initial Use of Non-study IOP-lowering Treatment",
+     "description": "The time from the date of initial treatment to the date date of first use of non-study IOP-lowering treatment (rescue) was analyzed using the Kaplan-Meier method.\n\nIf a participant did not use any non-study IOP-lowering treatment in an eye, then the event (initial use of non-study IOP-lowering treatment) time was censored at the study exit date or the last visit date if the study exit date was not available.",
+     "populationDescription": "Participants in the ITT population enrolled in Stage 2; eyes that received study treatment are included in the analysis.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "days",
+     "timeFrame": "From first administration of study treatment to the end of study; overall median follow-up time of 728 days.",
+     "typeUnitsAnalyzed": "Eyes",
+     "denomUnitsSelected": "Eyes",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Stage 2: SLT",
+       "description": "One 360\u00b0 administration of SLT on Day 1 followed by up to two sham bimatoprost SR administrations."
+      },
+      {
+       "id": "OG001",
+       "title": "Stage 2: Bimatoprost SR 10 \u00b5g",
+       "description": "Sham SLT on Day 1 followed by bimatoprost SR 10 \u00b5g administered on Day 4 with repeat administration at Week 16 or after Week 16 and prior to Month 12 depending on when retreatment criteria were met."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "180"
+        },
+        {
+         "groupId": "OG001",
+         "value": "175"
+        }
+       ]
+      },
+      {
+       "units": "Eyes",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "180"
+        },
+        {
+         "groupId": "OG001",
+         "value": "175"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "25% percentile",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "263",
+           "lowerLimit": "167.0",
+           "upperLimit": "329.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "276",
+           "lowerLimit": "217.0",
+           "upperLimit": "323.0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "50% percentile",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "NA",
+           "lowerLimit": "736.0",
+           "upperLimit": "NA",
+           "comment": "Data could not be estimated due to the low number of events."
+          },
+          {
+           "groupId": "OG001",
+           "value": "732",
+           "lowerLimit": "496.0",
+           "upperLimit": "NA",
+           "comment": "Data could not be estimated due to the low number of events."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "75% percentile",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "NA",
+           "lowerLimit": "NA",
+           "upperLimit": "NA",
+           "comment": "Data could not be estimated due to the low number of events."
+          },
+          {
+           "groupId": "OG001",
+           "value": "NA",
+           "lowerLimit": "NA",
+           "upperLimit": "NA",
+           "comment": "Data could not be estimated due to the low number of events."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Eyes Achieving \u2265 20% Reduction in IOP From Baseline Regardless of Cycle",
+     "description": "Intraocular pressure was measured at 8 am (Hour 0) at each visit in each eye using the Goldmann applanation tonometer.\n\nFor by-cycle analyses, cycle number refers to the administration cycle for bimatoprost SR, or sham bimatoprost SR administration in SLT-treated eyes. For SLT-treated eyes cycle number does not refer to SLT administrations, because SLT was only performed once (Day 1). The Day/Week number refers to the number of days/weeks after bimatoprost SR/sham bimatoprost SR administration.\n\nIOP measurements obtained after initiation of non-study IOP-lowering treatment in an eye were excluded from the analysis.",
+     "populationDescription": "Participants/eyes enrolled in Stage 2 with available IOP data at Baseline and each time point; participants who received retreatment with bimatoprost SR/sham bimatoprost SR at or after Week 16 are not included in Cycle 1 time points from the date of retreatment.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "percentage of eyes",
+     "timeFrame": "Baseline, Day 2, Weeks 4, 8, 12, 15, 20, 24, 28, 31, 36, 40, 44, 47, 52, Months 13, 14, 15, 16, 18, 20, 22, 24",
+     "typeUnitsAnalyzed": "Eyes",
+     "denomUnitsSelected": "Eyes",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Stage 2: SLT",
+       "description": "One 360\u00b0 administration of SLT on Day 1 followed by up to two sham bimatoprost SR administrations."
+      },
+      {
+       "id": "OG001",
+       "title": "Stage 2: Bimatoprost SR 10 \u00b5g",
+       "description": "Sham SLT on Day 1 followed by bimatoprost SR 10 \u00b5g administered on Day 4 with repeat administration at Week 16 or after Week 16 and prior to Month 12 depending on when retreatment criteria were met."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "183"
+        },
+        {
+         "groupId": "OG001",
+         "value": "183"
+        }
+       ]
+      },
+      {
+       "units": "Eyes",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "183"
+        },
+        {
+         "groupId": "OG001",
+         "value": "183"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Day 2",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "171"
+          },
+          {
+           "groupId": "OG001",
+           "value": "172"
+          }
+         ]
+        },
+        {
+         "units": "Eyes",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "171"
+          },
+          {
+           "groupId": "OG001",
+           "value": "172"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "59.1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "86.6"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 4",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "168"
+          },
+          {
+           "groupId": "OG001",
+           "value": "170"
+          }
+         ]
+        },
+        {
+         "units": "Eyes",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "168"
+          },
+          {
+           "groupId": "OG001",
+           "value": "170"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "68.5"
+          },
+          {
+           "groupId": "OG001",
+           "value": "71.2"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 8",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "164"
+          },
+          {
+           "groupId": "OG001",
+           "value": "166"
+          }
+         ]
+        },
+        {
+         "units": "Eyes",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "164"
+          },
+          {
+           "groupId": "OG001",
+           "value": "166"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "64.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "75.3"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 12",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "149"
+          },
+          {
+           "groupId": "OG001",
+           "value": "156"
+          }
+         ]
+        },
+        {
+         "units": "Eyes",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "149"
+          },
+          {
+           "groupId": "OG001",
+           "value": "156"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "71.1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "71.8"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 15",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "147"
+          },
+          {
+           "groupId": "OG001",
+           "value": "152"
+          }
+         ]
+        },
+        {
+         "units": "Eyes",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "147"
+          },
+          {
+           "groupId": "OG001",
+           "value": "152"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "65.3"
+          },
+          {
+           "groupId": "OG001",
+           "value": "61.2"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 20",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "145"
+          },
+          {
+           "groupId": "OG001",
+           "value": "150"
+          }
+         ]
+        },
+        {
+         "units": "Eyes",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "145"
+          },
+          {
+           "groupId": "OG001",
+           "value": "150"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "62.8"
+          },
+          {
+           "groupId": "OG001",
+           "value": "67.3"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 24",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "138"
+          },
+          {
+           "groupId": "OG001",
+           "value": "145"
+          }
+         ]
+        },
+        {
+         "units": "Eyes",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "138"
+          },
+          {
+           "groupId": "OG001",
+           "value": "145"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "73.2"
+          },
+          {
+           "groupId": "OG001",
+           "value": "75.2"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 28",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "129"
+          },
+          {
+           "groupId": "OG001",
+           "value": "133"
+          }
+         ]
+        },
+        {
+         "units": "Eyes",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "129"
+          },
+          {
+           "groupId": "OG001",
+           "value": "133"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "72.1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "71.4"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 31",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "126"
+          },
+          {
+           "groupId": "OG001",
+           "value": "132"
+          }
+         ]
+        },
+        {
+         "units": "Eyes",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "126"
+          },
+          {
+           "groupId": "OG001",
+           "value": "132"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "67.5"
+          },
+          {
+           "groupId": "OG001",
+           "value": "62.1"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 36",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "126"
+          },
+          {
+           "groupId": "OG001",
+           "value": "128"
+          }
+         ]
+        },
+        {
+         "units": "Eyes",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "126"
+          },
+          {
+           "groupId": "OG001",
+           "value": "128"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "68.3"
+          },
+          {
+           "groupId": "OG001",
+           "value": "55.5"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 40",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "122"
+          },
+          {
+           "groupId": "OG001",
+           "value": "121"
+          }
+         ]
+        },
+        {
+         "units": "Eyes",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "122"
+          },
+          {
+           "groupId": "OG001",
+           "value": "121"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "72.1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "62.0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 44",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "116"
+          },
+          {
+           "groupId": "OG001",
+           "value": "114"
+          }
+         ]
+        },
+        {
+         "units": "Eyes",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "116"
+          },
+          {
+           "groupId": "OG001",
+           "value": "114"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "65.5"
+          },
+          {
+           "groupId": "OG001",
+           "value": "57.9"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 47",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "114"
+          },
+          {
+           "groupId": "OG001",
+           "value": "110"
+          }
+         ]
+        },
+        {
+         "units": "Eyes",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "114"
+          },
+          {
+           "groupId": "OG001",
+           "value": "110"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "83.3"
+          },
+          {
+           "groupId": "OG001",
+           "value": "70.9"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 52",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "111"
+          },
+          {
+           "groupId": "OG001",
+           "value": "110"
+          }
+         ]
+        },
+        {
+         "units": "Eyes",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "111"
+          },
+          {
+           "groupId": "OG001",
+           "value": "110"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "78.4"
+          },
+          {
+           "groupId": "OG001",
+           "value": "66.4"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Month 13",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "78"
+          },
+          {
+           "groupId": "OG001",
+           "value": "70"
+          }
+         ]
+        },
+        {
+         "units": "Eyes",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "78"
+          },
+          {
+           "groupId": "OG001",
+           "value": "70"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "73.1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "65.7"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Month 14",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "79"
+          },
+          {
+           "groupId": "OG001",
+           "value": "72"
+          }
+         ]
+        },
+        {
+         "units": "Eyes",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "79"
+          },
+          {
+           "groupId": "OG001",
+           "value": "72"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "73.4"
+          },
+          {
+           "groupId": "OG001",
+           "value": "56.9"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Month 15",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "75"
+          },
+          {
+           "groupId": "OG001",
+           "value": "67"
+          }
+         ]
+        },
+        {
+         "units": "Eyes",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "75"
+          },
+          {
+           "groupId": "OG001",
+           "value": "67"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "72.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "61.2"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Month 16",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "82"
+          },
+          {
+           "groupId": "OG001",
+           "value": "72"
+          }
+         ]
+        },
+        {
+         "units": "Eyes",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "82"
+          },
+          {
+           "groupId": "OG001",
+           "value": "72"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "76.8"
+          },
+          {
+           "groupId": "OG001",
+           "value": "70.8"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Month 18",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "72"
+          },
+          {
+           "groupId": "OG001",
+           "value": "63"
+          }
+         ]
+        },
+        {
+         "units": "Eyes",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "72"
+          },
+          {
+           "groupId": "OG001",
+           "value": "63"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "75.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "60.3"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Month 20",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "73"
+          },
+          {
+           "groupId": "OG001",
+           "value": "61"
+          }
+         ]
+        },
+        {
+         "units": "Eyes",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "73"
+          },
+          {
+           "groupId": "OG001",
+           "value": "61"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "79.5"
+          },
+          {
+           "groupId": "OG001",
+           "value": "62.3"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Month 22",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "70"
+          },
+          {
+           "groupId": "OG001",
+           "value": "55"
+          }
+         ]
+        },
+        {
+         "units": "Eyes",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "70"
+          },
+          {
+           "groupId": "OG001",
+           "value": "55"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "78.6"
+          },
+          {
+           "groupId": "OG001",
+           "value": "69.1"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Month 24",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "71"
+          },
+          {
+           "groupId": "OG001",
+           "value": "57"
+          }
+         ]
+        },
+        {
+         "units": "Eyes",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "71"
+          },
+          {
+           "groupId": "OG001",
+           "value": "57"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "73.2"
+          },
+          {
+           "groupId": "OG001",
+           "value": "66.7"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline in IOP at Weeks 8, 15, and 20",
+     "description": "IOP was measured at 8 am (Hour 0) at each visit in each eye using the Goldmann applanation tonometer. A negative change from Baseline indicates a decrease (improvement) in intraocular pressure. IOP measurements obtained after initiation of non-study IOP-lowering treatment in an eye were excluded from the analysis.",
+     "populationDescription": "Intent-to-treat poulation participants enrolled in Stage 2 with available IOP data at each time point.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "mmHg",
+     "timeFrame": "Baseline and Weeks 8, 15, and 20",
+     "typeUnitsAnalyzed": "Eyes",
+     "denomUnitsSelected": "Eyes",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Stage 2: SLT",
+       "description": "One 360\u00b0 administration of SLT on Day 1 followed by up to two sham bimatoprost SR administrations."
+      },
+      {
+       "id": "OG001",
+       "title": "Stage 2: Bimatoprost SR 10 \u00b5g",
+       "description": "Sham SLT on Day 1 followed by bimatoprost SR 10 \u00b5g administered on Day 4 with repeat administration at Week 16 or after Week 16 and prior to Month 12 depending on when retreatment criteria were met."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "183"
+        },
+        {
+         "groupId": "OG001",
+         "value": "183"
+        }
+       ]
+      },
+      {
+       "units": "Eyes",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "183"
+        },
+        {
+         "groupId": "OG001",
+         "value": "183"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Baseline",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "183"
+          },
+          {
+           "groupId": "OG001",
+           "value": "183"
+          }
+         ]
+        },
+        {
+         "units": "Eyes",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "183"
+          },
+          {
+           "groupId": "OG001",
+           "value": "183"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "25.1",
+           "spread": "3.00"
+          },
+          {
+           "groupId": "OG001",
+           "value": "25.2",
+           "spread": "2.99"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 8",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "164"
+          },
+          {
+           "groupId": "OG001",
+           "value": "166"
+          }
+         ]
+        },
+        {
+         "units": "Eyes",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "164"
+          },
+          {
+           "groupId": "OG001",
+           "value": "166"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-6.1",
+           "spread": "3.52"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-6.8",
+           "spread": "3.96"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 15",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "147"
+          },
+          {
+           "groupId": "OG001",
+           "value": "152"
+          }
+         ]
+        },
+        {
+         "units": "Eyes",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "147"
+          },
+          {
+           "groupId": "OG001",
+           "value": "152"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-6.0",
+           "spread": "3.58"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-6.0",
+           "spread": "4.36"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 20",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "145"
+          },
+          {
+           "groupId": "OG001",
+           "value": "150"
+          }
+         ]
+        },
+        {
+         "units": "Eyes",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "145"
+          },
+          {
+           "groupId": "OG001",
+           "value": "150"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-5.9",
+           "spread": "3.44"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-6.4",
+           "spread": "3.97"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "adverseEventsModule": {
+   "frequencyThreshold": "5",
+   "timeFrame": "All-cause mortality (based on all randomized participants): for an overall median follow-up time of 728 days. Adverse events (AEs; based on all treated participants*): from first dose of study drug up to Month 24 \u00b17 days. *Six participants who started treatment received SLT only (1 participant had a planned Stage 1 treatment of Bimatoprost SR 15 \u00b5g; 5 participants had a planned Stage 2 treatment of Bimatoprost SR 10 \u00b5g); these participants are included only in the SLT reporting groups.",
+   "description": "Ocular AEs (i.e., those reported for the system organ class 'eye disorders' plus those footnoted as 'ocular events') are reported for the eye that received the treatment specified. Because this is a paired-eye study, and both eyes belong to a single participant, non-ocular AEs affect both reporting groups, and are reported under both interventions.",
+   "eventGroups": [
+    {
+     "id": "EG000",
+     "title": "Stage 1: SLT",
+     "description": "Selective laser trabeculoplasty (SLT) administered on Day 1 followed by up to three sham bimatoprost SR administrations.\n\nSham bimatoprost SR was administered on Day 4 (Cycle 1) and at Week 16 (Cycle 2) and Week 32 (Cycle 3; participants who reached Week 32 prior to implementation of Protocol Amendment 3 only).",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 57,
+     "seriousNumAffected": 3,
+     "seriousNumAtRisk": 56,
+     "otherNumAffected": 41,
+     "otherNumAtRisk": 56
+    },
+    {
+     "id": "EG001",
+     "title": "Stage 1: Bimatoprost SR 15 \u00b5g",
+     "description": "Sham SLT administered on Day 1 followed by up to three bimatoprost SR 15 \u00b5g administrations.\n\nBimatoprost SR was administered on Day 4 (Cycle 1) and at Week 16 (Cycle 2) and Week 32 (Cycle 3; participants who reached Week 32 prior to implementation of Protocol Amendment 3 only).",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 57,
+     "seriousNumAffected": 3,
+     "seriousNumAtRisk": 55,
+     "otherNumAffected": 49,
+     "otherNumAtRisk": 55
+    },
+    {
+     "id": "EG002",
+     "title": "Stage 2: SLT",
+     "description": "SLT administered on Day 1 followed by up to two sham bimatoprost SR administrations.\n\nSham bimatoprost SR was administered on Day 4 (Cycle 1) and at Week 16 (Cycle 2; participants who reached Week 32 prior to implementation of Protocol Amendment 3 only).\n\nSham bimatoprost SR was administered on Day 4 (Cycle 1) and at Week 16 (Cycle 2). After implementation of Protocol Amendment 6, Cycle 2 retreatment could have occurred after Week 16 and prior to Month 12 based on when retreatment criteria were met.",
+     "deathsNumAffected": 2,
+     "deathsNumAtRisk": 183,
+     "seriousNumAffected": 18,
+     "seriousNumAtRisk": 180,
+     "otherNumAffected": 107,
+     "otherNumAtRisk": 180
+    },
+    {
+     "id": "EG003",
+     "title": "Stage 2: Bimatoprost SR 10 \u00b5g",
+     "description": "Sham SLT administered on Day 1 followed by up to two bimatoprost SR 10 \u00b5g administrations.\n\nBimatoprost SR was administered on Day 4 (Cycle 1) and at Week 16 (Cycle 2; participants who reached Week 32 prior to implementation of Protocol Amendment 3 only).\n\nBimatoprost SR was administered on Day 4 (Cycle 1) and at Week 16 (Cycle 2). After implementation of Protocol Amendment 6, Cycle 2 retreatment could have occurred after Week 16 and prior to Month 12 based on when retreatment criteria were met.",
+     "deathsNumAffected": 2,
+     "deathsNumAtRisk": 183,
+     "seriousNumAffected": 22,
+     "seriousNumAtRisk": 175,
+     "otherNumAffected": 121,
+     "otherNumAtRisk": 175
+    }
+   ],
+   "seriousEvents": [
+    {
+     "term": "ARTERIOSCLEROSIS CORONARY ARTERY",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "ATRIAL FIBRILLATION",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "CARDIAC FAILURE CONGESTIVE",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "CORONARY ARTERY DISEASE",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "CATARACT SUBCAPSULAR",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "CORNEAL ENDOTHELIAL CELL LOSS",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "CORNEAL OEDEMA",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "CORNEAL THICKENING",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "EPISCLERITIS",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "PHOTOPHOBIA",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "RETINAL VEIN OCCLUSION",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "VISION BLURRED",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "GASTROINTESTINAL HAEMORRHAGE",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "INTESTINAL OBSTRUCTION",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "NON-CARDIAC CHEST PAIN",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "BURSITIS INFECTIVE",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "COVID-19",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "PNEUMONIA",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "ARTHRALGIA",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "CERVICAL SPINAL STENOSIS",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "MUSCULAR WEAKNESS",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "OSTEOARTHRITIS",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "SPINAL OSTEOARTHRITIS",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "ADENOCARCINOMA OF COLON",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "BLADDER CANCER",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "GASTRIC CANCER",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "OESOPHAGEAL CANCER METASTATIC",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "PROSTATE CANCER",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "PROSTATE CANCER STAGE I",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "RENAL CELL CARCINOMA",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "APHASIA",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "MYELOPATHY",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "ACUTE KIDNEY INJURY",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "VOCAL CORD DISORDER",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "SKIN ULCER",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "ACCELERATED HYPERTENSION",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "HYPERTENSION",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    }
+   ],
+   "otherEvents": [
+    {
+     "term": "ANTERIOR CHAMBER CELL",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 8,
+       "numAffected": 6,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 10,
+       "numAffected": 10,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 12,
+       "numAffected": 7,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "ANTERIOR CHAMBER FLARE",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 4,
+       "numAffected": 3,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "BLEPHARITIS",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "CONJUNCTIVAL HAEMORRHAGE",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 11,
+       "numAffected": 10,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 9,
+       "numAffected": 9,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "CONJUNCTIVAL HYPERAEMIA",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 22,
+       "numAffected": 13,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 47,
+       "numAffected": 21,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 23,
+       "numAffected": 22,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 48,
+       "numAffected": 35,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "CORNEAL ENDOTHELIAL CELL LOSS",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 13,
+       "numAffected": 11,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "CORNEAL TOUCH",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "DRY EYE",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 7,
+       "numAffected": 5,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 10,
+       "numAffected": 7,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 25,
+       "numAffected": 22,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 34,
+       "numAffected": 25,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "EYE IRRITATION",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "EYE PAIN",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 7,
+       "numAffected": 6,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 11,
+       "numAffected": 6,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 5,
+       "numAffected": 4,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 19,
+       "numAffected": 15,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "FOREIGN BODY SENSATION IN EYES",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 14,
+       "numAffected": 12,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "IRITIS",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 7,
+       "numAffected": 5,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "LACRIMATION INCREASED",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 5,
+       "numAffected": 4,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "PHOTOPHOBIA",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 8,
+       "numAffected": 5,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 23,
+       "numAffected": 15,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "PUNCTATE KERATITIS",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 9,
+       "numAffected": 7,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 25,
+       "numAffected": 19,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 27,
+       "numAffected": 21,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "VISION BLURRED",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "VISUAL FIELD DEFECT",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 22,
+       "numAffected": 18,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 20,
+       "numAffected": 18,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "VITREOUS FLOATERS",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "BRONCHITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "COVID-19",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 15,
+       "numAffected": 14,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 15,
+       "numAffected": 14,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "CONJUNCTIVITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "notes": "ocular event",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 10,
+       "numAffected": 9,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "NASOPHARYNGITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 3,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 3,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 8,
+       "numAffected": 8,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 8,
+       "numAffected": 8,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "INTRAOCULAR PRESSURE INCREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "notes": "ocular event",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 6,
+       "numAffected": 5,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 8,
+       "numAffected": 8,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 41,
+       "numAffected": 33,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 55,
+       "numAffected": 43,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "HYPERGLYCAEMIA",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "OSTEOARTHRITIS",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 3,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 3,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "HEADACHE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "notes": "Stage 1 arms = ocular event",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 10,
+       "numAffected": 10,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 10,
+       "numAffected": 10,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "COUGH",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 4,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 4,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 175
+      }
+     ]
+    },
+    {
+     "term": "HYPERTENSION",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 26.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 56
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 55
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 16,
+       "numAffected": 15,
+       "numAtRisk": 180
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 16,
+       "numAffected": 15,
+       "numAtRisk": 175
+      }
+     ]
+    }
+   ]
+  },
+  "moreInfoModule": {
+   "certainAgreement": {
+    "piSponsorEmployee": false,
+    "restrictionType": "OTHER",
+    "restrictiveAgreement": true,
+    "otherDetails": "AbbVie requests that any investigator or institution that plans on presenting/publishing results disclosure, provide written notification of their request 60 days prior to their presentation/publication. AbbVie requests that no presentation/publication will be instituted until 12 months after a study is completed, or after the first presentation/publication whichever occurs first. A delay may be proposed of a presentation/publication if AbbVie needs to secure patent or proprietary protection."
+   },
+   "pointOfContact": {
+    "title": "Global Medical Services",
+    "organization": "AbbVie",
+    "email": "abbvieclinicaltrials@abbvie.com",
+    "phone": "800-633-9110"
+   }
+  }
+ },
+ "documentSection": {
+  "largeDocumentModule": {
+   "largeDocs": [
+    {
+     "typeAbbrev": "Prot",
+     "hasProtocol": true,
+     "hasSap": false,
+     "hasIcf": false,
+     "label": "Study Protocol",
+     "date": "2021-09-29",
+     "uploadDate": "2024-03-18T16:53",
+     "filename": "Prot_000.pdf",
+     "size": 2166347
+    },
+    {
+     "typeAbbrev": "SAP",
+     "hasProtocol": false,
+     "hasSap": true,
+     "hasIcf": false,
+     "label": "Statistical Analysis Plan",
+     "date": "2022-03-10",
+     "uploadDate": "2024-03-18T16:53",
+     "filename": "SAP_001.pdf",
+     "size": 1714976
+    }
+   ]
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-02",
+   "removedCountries": [
+    "Estonia"
+   ]
+  },
+  "conditionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D005902",
+     "term": "Glaucoma, Open-Angle"
+    },
+    {
+     "id": "D009798",
+     "term": "Ocular Hypertension"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D005901",
+     "term": "Glaucoma"
+    },
+    {
+     "id": "D005128",
+     "term": "Eye Diseases"
+    }
+   ]
+  }
+ },
+ "hasResults": true
+}

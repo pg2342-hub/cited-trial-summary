@@ -1,0 +1,2475 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT04492020",
+   "orgStudyIdInfo": {
+    "id": "3110-304-002"
+   },
+   "organization": {
+    "fullName": "AbbVie",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "Study to Evaluate Oral Ubrogepant in the Acute Treatment of Migraine During the Prodrome in Adult Participants",
+   "officialTitle": "A Phase 3, Multicenter, Randomized, Double-Blind, Placebo-Controlled, Crossover Study to Evaluate the Efficacy, Safety, and Tolerability of Oral Ubrogepant in the Acute Treatment of Migraine When Administered During the Prodrome",
+   "acronym": "UBR Prodrome"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2023-05",
+   "overallStatus": "COMPLETED",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2020-08-21",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2022-04-19",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2022-04-19",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2020-07-27",
+   "studyFirstSubmitQcDate": "2020-07-27",
+   "studyFirstPostDateStruct": {
+    "date": "2020-07-30",
+    "type": "ACTUAL"
+   },
+   "resultsFirstSubmitDate": "2023-04-18",
+   "resultsFirstSubmitQcDate": "2023-05-30",
+   "resultsFirstPostDateStruct": {
+    "date": "2023-05-31",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2023-05-30",
+   "lastUpdatePostDateStruct": {
+    "date": "2023-05-31",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "AbbVie",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": false,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false,
+   "isUsExport": false
+  },
+  "descriptionModule": {
+   "briefSummary": "Study to Evaluate the Efficacy, Safety, and Tolerability of Oral Ubrogepant in the Acute Treatment of Migraine When Administered During the Prodrome"
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Migraine"
+   ],
+   "keywords": [
+    "Migraine"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE3"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "CROSSOVER",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "DOUBLE",
+     "whoMasked": [
+      "PARTICIPANT",
+      "INVESTIGATOR"
+     ]
+    }
+   },
+   "enrollmentInfo": {
+    "count": 518,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "Treatment Sequence A",
+     "type": "EXPERIMENTAL",
+     "description": "Participants randomized to Treatment Sequence A will receive placebo to treat their first qualifying prodrome event and ubrogepant 100 mg to treat their second qualifying prodrome event",
+     "interventionNames": [
+      "Drug: Ubrogepant 100 mg",
+      "Drug: Placebo"
+     ]
+    },
+    {
+     "label": "Treatment Sequence B",
+     "type": "EXPERIMENTAL",
+     "description": "Participants randomized to Treatment Sequence B will receive ubrogepant 100 mg to treat their first qualifying prodrome event and placebo to treat their second qualifying prodrome event",
+     "interventionNames": [
+      "Drug: Ubrogepant 100 mg",
+      "Drug: Placebo"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "Ubrogepant 100 mg",
+     "description": "For each qualifying prodrome event, 2 compressed tablets containing 50 mg of ubrogepant will be taken orally when the participant is confident that a headache will follow within 1-6 hours",
+     "armGroupLabels": [
+      "Treatment Sequence A",
+      "Treatment Sequence B"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Placebo",
+     "description": "For each qualifying prodrome event, 2 compressed tablets containing placebo will be taken orally when the participant is confident that a headache will follow within 1-6 hours",
+     "armGroupLabels": [
+      "Treatment Sequence A",
+      "Treatment Sequence B"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Percentage of Participants Reporting Absence of Headache of Moderate/Severe Intensity Within 24 Hours Post-dose",
+     "description": "The absence of a headache of moderate/severe intensity will be recorded by the participant in an electronic diary (eDiary) within 24 hours after taking double-blind study intervention during the prodrome in order to determine the attenuation of headache. The absence of moderate or severe headache are derived based on headache record and rescue use.",
+     "timeFrame": "24 hours after taking double-blind study intervention during the prodrome"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Percentage of Participants Reporting Absence of Headache of Moderate or Severe Intensity Within 48 Hours Post-dose",
+     "description": "The absence of a headache of moderate or severe intensity will be recorded by the participant in an eDiary within 48 hours after taking double-blind study intervention during the prodrome in order to determine the prevention of headache",
+     "timeFrame": "48 hours after taking double-blind study intervention during the prodrome"
+    },
+    {
+     "measure": "Percentage of Participants Reporting Improvement in the Ability to Function Normally Over 24 Hours Post-dose",
+     "description": "The Functional Disability Scale (FDS) is a single item used to measure the participant's level to function normally. Participants will be asked to rate the performance of daily activities using 4 response options ranging from 0 (no disability, able to function normally) to 3 (severely impaired, cannot do all or most things, bed rest may be necessary) within 24 hours after taking double-blind study intervention during the prodrome",
+     "timeFrame": "24 hours after taking double-blind study intervention during the prodrome"
+    },
+    {
+     "measure": "Percentage of Participants Reporting Absence of Headache of Any Intensity Within 24 Hours Post-dose",
+     "description": "The absence of a headache of moderate/severe intensity will be recorded by the participant in an electronic diary (eDiary) within 24 hours after taking double-blind study intervention during the prodrome in order to determine the attenuation of headache. The absence of moderate or severe headache are derived based on headache record and rescue use.",
+     "timeFrame": "24 hours after taking double-blind study intervention during the prodrome"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n* At least a 1-year history of migraine with or without aura consistent with a diagnosis according to the ICHD-3 (International Classification of Headache Disorders 3rd edition)\n* Migraine onset before age 50 years\n* By history, the participant's migraines typically last between 4 and 72 hours if untreated or treated unsuccessfully and migraine episodes are separated by at least 48 hours of headache pain freedom\n* History of 2 to 8 migraine attacks per month with moderate to severe headache in each of the 3 months prior to the Screening Visit\n\nExclusion Criteria:\n\n* Difficulty distinguishing migraine headache from tension-type or other headaches\n* Participants who overuse medication for migraine defined as use of opioids or barbiturates \\> 2 days/month, triptans or ergots \u2265 10 days/month, or simple analgesics (eg, aspirin, nonsteroidal anti-inflammatory drugs (NSAIDs), acetaminophen) \u2265 15 days/month in the 3 months prior to Visit 1 per investigator's judgment\n* Has a history of migraine aura with diplopia or impairment of level of consciousness, hemiplegic migraine, or retinal migraine as defined by ICHD-3\n* A current diagnosis of chronic migraine as defined by ICHD-3 or a history of 15 or more headache days per month on average in the 6 months prior to Visit 1 in the investigator's judgment. A headache day is defined as a day in which there was any occurrence of a headache of a minimum duration of 2 hours or a headache of any duration for which acute medication was taken\n* Has a current diagnosis of new persistent daily headache, trigeminal autonomic cephalgia (eg, cluster headache), or painful cranial neuropathy as defined by ICHD-3\n* Required hospital treatment of a migraine attack 3 or more times in the 6 months prior to Visit 1\n* History of malignancy in the 5 years prior to Visit 1, except for adequately treated basal cell or squamous cell skin cancer, or in situ cervical cancer\n* History of any prior gastrointestinal conditions (eg, diarrhea syndromes, inflammatory bowel disease) that, per investigator judgment, may affect the absorption or metabolism of the study intervention; participants with prior gastric bariatric interventions (eg, Lap Band) which have been reversed are not excluded",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "18 Years",
+   "maximumAge": "75 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "overallOfficials": [
+    {
+     "name": "ABBVIE INC.",
+     "affiliation": "AbbVie",
+     "role": "STUDY_DIRECTOR"
+    }
+   ],
+   "locations": [
+    {
+     "facility": "Achieve Clinical Research, LLC /ID# 237098",
+     "city": "Birmingham",
+     "state": "Alabama",
+     "zip": "35216",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.52066,
+      "lon": -86.80249
+     }
+    },
+    {
+     "facility": "Barrow Neuro Institute /ID# 236775",
+     "city": "Phoenix",
+     "state": "Arizona",
+     "zip": "85013",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.44838,
+      "lon": -112.07404
+     }
+    },
+    {
+     "facility": "Arkansas Clinical Research /ID# 238032",
+     "city": "Little Rock",
+     "state": "Arkansas",
+     "zip": "72205",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.74648,
+      "lon": -92.28959
+     }
+    },
+    {
+     "facility": "California Headache and Balance Center /ID# 236247",
+     "city": "Fresno",
+     "state": "California",
+     "zip": "93720",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.74773,
+      "lon": -119.77237
+     }
+    },
+    {
+     "facility": "Sun Valley Research Center /ID# 236561",
+     "city": "Imperial",
+     "state": "California",
+     "zip": "92251-9401",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.84755,
+      "lon": -115.56944
+     }
+    },
+    {
+     "facility": "Wr-Pri Llc /Id# 236007",
+     "city": "Los Alamitos",
+     "state": "California",
+     "zip": "90720",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.80307,
+      "lon": -118.07256
+     }
+    },
+    {
+     "facility": "Pharmacology Research Institute (PRI) - Newport Beach (Wake) /ID# 237691",
+     "city": "Newport Beach",
+     "state": "California",
+     "zip": "92660",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.61891,
+      "lon": -117.92895
+     }
+    },
+    {
+     "facility": "Excell Research, Inc /ID# 237721",
+     "city": "Oceanside",
+     "state": "California",
+     "zip": "92056",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.19587,
+      "lon": -117.37948
+     }
+    },
+    {
+     "facility": "George J. Rederich M.D. Inc. /ID# 235769",
+     "city": "Torrance",
+     "state": "California",
+     "zip": "90505",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.83585,
+      "lon": -118.34063
+     }
+    },
+    {
+     "facility": "Diablo Clinical Research /ID# 237570",
+     "city": "Walnut Creek",
+     "state": "California",
+     "zip": "94598",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.90631,
+      "lon": -122.06496
+     }
+    },
+    {
+     "facility": "Colorado Springs Neurological Associates (CSNA) /ID# 236556",
+     "city": "Colorado Springs",
+     "state": "Colorado",
+     "zip": "80907",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.83388,
+      "lon": -104.82136
+     }
+    },
+    {
+     "facility": "Advanced Neurosciences Research, LLC /ID# 237426",
+     "city": "Fort Collins",
+     "state": "Colorado",
+     "zip": "80528",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.58526,
+      "lon": -105.08442
+     }
+    },
+    {
+     "facility": "CNS Healthcare - Jacksonville /ID# 238245",
+     "city": "Jacksonville",
+     "state": "Florida",
+     "zip": "32256-6039",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.33218,
+      "lon": -81.65565
+     }
+    },
+    {
+     "facility": "Health Awareness, Inc - Jupiter /ID# 236226",
+     "city": "Jupiter",
+     "state": "Florida",
+     "zip": "33458-7021",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.93422,
+      "lon": -80.09421
+     }
+    },
+    {
+     "facility": "Suncoast Clinical Research /ID# 236934",
+     "city": "New Port Richey",
+     "state": "Florida",
+     "zip": "34652",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.24418,
+      "lon": -82.71927
+     }
+    },
+    {
+     "facility": "Sensible Healthcare /ID# 238090",
+     "city": "Ocoee",
+     "state": "Florida",
+     "zip": "34761",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.56917,
+      "lon": -81.54396
+     }
+    },
+    {
+     "facility": "Clinical Neuroscience Solutions, Inc /ID# 236608",
+     "city": "Orlando",
+     "state": "Florida",
+     "zip": "32801-2986",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.53834,
+      "lon": -81.37924
+     }
+    },
+    {
+     "facility": "Accel Research Sites - St Petersburg Clinical Research Unit /ID# 237163",
+     "city": "St. Petersburg",
+     "state": "Florida",
+     "zip": "33709-3113",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 27.77086,
+      "lon": -82.67927
+     }
+    },
+    {
+     "facility": "University of South Florida /ID# 234387",
+     "city": "Tampa",
+     "state": "Florida",
+     "zip": "33606",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 27.94752,
+      "lon": -82.45843
+     }
+    },
+    {
+     "facility": "ForCare Clinical Research /ID# 237092",
+     "city": "Tampa",
+     "state": "Florida",
+     "zip": "33613-1244",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 27.94752,
+      "lon": -82.45843
+     }
+    },
+    {
+     "facility": "Premiere Research Institute - Palm Beach /ID# 238193",
+     "city": "West Palm Beach",
+     "state": "Florida",
+     "zip": "33407-3209",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.71534,
+      "lon": -80.05337
+     }
+    },
+    {
+     "facility": "NeuroTrials Research Inc. /ID# 237365",
+     "city": "Atlanta",
+     "state": "Georgia",
+     "zip": "30328",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.749,
+      "lon": -84.38798
+     }
+    },
+    {
+     "facility": "iResearch Atlanta, LLC /ID# 237390",
+     "city": "Decatur",
+     "state": "Georgia",
+     "zip": "30030",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.77483,
+      "lon": -84.29631
+     }
+    },
+    {
+     "facility": "Meridian Clinical Research (Neurology) - Savannah /ID# 234371",
+     "city": "Savannah",
+     "state": "Georgia",
+     "zip": "31406-2758",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.08354,
+      "lon": -81.09983
+     }
+    },
+    {
+     "facility": "Clinical Research Atlanta - Headlands LLC /ID# 234438",
+     "city": "Stockbridge",
+     "state": "Georgia",
+     "zip": "30281-9054",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.54428,
+      "lon": -84.23381
+     }
+    },
+    {
+     "facility": "Northwest Clinical Trials /ID# 234968",
+     "city": "Boise",
+     "state": "Idaho",
+     "zip": "83704",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 43.6135,
+      "lon": -116.20345
+     }
+    },
+    {
+     "facility": "Deaconess Clinic Downtown /ID# 236959",
+     "city": "Evansville",
+     "state": "Indiana",
+     "zip": "47713-1227",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.97476,
+      "lon": -87.55585
+     }
+    },
+    {
+     "facility": "PMG Research of McFarland /ID# 238271",
+     "city": "Ames",
+     "state": "Iowa",
+     "zip": "50010-5733",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.03471,
+      "lon": -93.61994
+     }
+    },
+    {
+     "facility": "Collective Medical Research /ID# 236402",
+     "city": "Overland Park",
+     "state": "Kansas",
+     "zip": "66210",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.98223,
+      "lon": -94.67079
+     }
+    },
+    {
+     "facility": "Kansas Institute of Research /ID# 236738",
+     "city": "Overland Park",
+     "state": "Kansas",
+     "zip": "66211-1363",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.98223,
+      "lon": -94.67079
+     }
+    },
+    {
+     "facility": "Boston Clinical Trials /ID# 236559",
+     "city": "Boston",
+     "state": "Massachusetts",
+     "zip": "02131-2515",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.35843,
+      "lon": -71.05977
+     }
+    },
+    {
+     "facility": "Michigan Headache & Neurological Institute (MHNI) /ID# 236565",
+     "city": "Ann Arbor",
+     "state": "Michigan",
+     "zip": "48104-5131",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.27756,
+      "lon": -83.74088
+     }
+    },
+    {
+     "facility": "Minneapolis Clinic of Neurology - Golden Valley /ID# 238162",
+     "city": "Golden Valley",
+     "state": "Minnesota",
+     "zip": "55422-4215",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 45.00969,
+      "lon": -93.34912
+     }
+    },
+    {
+     "facility": "Clinical Research Institute, Inc /ID# 238301",
+     "city": "Minneapolis",
+     "state": "Minnesota",
+     "zip": "55402-2606",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 44.97997,
+      "lon": -93.26384
+     }
+    },
+    {
+     "facility": "StudyMetrix Research /ID# 236457",
+     "city": "City of Saint Peters",
+     "state": "Missouri",
+     "zip": "63303",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.80033,
+      "lon": -90.62651
+     }
+    },
+    {
+     "facility": "Clinvest Research LLC /ID# 237908",
+     "city": "Springfield",
+     "state": "Missouri",
+     "zip": "65807",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.21533,
+      "lon": -93.29824
+     }
+    },
+    {
+     "facility": "Princeton Center for Clinical Research /ID# 235734",
+     "city": "Skillman",
+     "state": "New Jersey",
+     "zip": "08558",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.42011,
+      "lon": -74.7146
+     }
+    },
+    {
+     "facility": "Bio Behavioral Health, Inc /ID# 238212",
+     "city": "Toms River",
+     "state": "New Jersey",
+     "zip": "08755-6434",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.95373,
+      "lon": -74.19792
+     }
+    },
+    {
+     "facility": "Dent Neurosciences Research Center, Inc. /ID# 237039",
+     "city": "Amherst",
+     "state": "New York",
+     "zip": "14226",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.97839,
+      "lon": -78.79976
+     }
+    },
+    {
+     "facility": "Central New York Clinical Research /ID# 235694",
+     "city": "Manlius",
+     "state": "New York",
+     "zip": "13104",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 43.00201,
+      "lon": -75.97686
+     }
+    },
+    {
+     "facility": "Rochester Clinical Research /ID# 236842",
+     "city": "New York",
+     "state": "New York",
+     "zip": "14609",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.71427,
+      "lon": -74.00597
+     }
+    },
+    {
+     "facility": "Upstate Clinical Research Associates /ID# 238220",
+     "city": "Williamsville",
+     "state": "New York",
+     "zip": "14221-6046",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.96395,
+      "lon": -78.73781
+     }
+    },
+    {
+     "facility": "PMG Research of Charlotte /ID# 237048",
+     "city": "Charlotte",
+     "state": "North Carolina",
+     "zip": "28209",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.22709,
+      "lon": -80.84313
+     }
+    },
+    {
+     "facility": "Raleigh Neurology Associates /ID# 237138",
+     "city": "Raleigh",
+     "state": "North Carolina",
+     "zip": "27607",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.7721,
+      "lon": -78.63861
+     }
+    },
+    {
+     "facility": "CTI Clinical Research Center /ID# 237278",
+     "city": "Cincinnati",
+     "state": "Ohio",
+     "zip": "45212",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.12711,
+      "lon": -84.51439
+     }
+    },
+    {
+     "facility": "University of Cincinnati /ID# 234403",
+     "city": "Cincinnati",
+     "state": "Ohio",
+     "zip": "45267",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.12711,
+      "lon": -84.51439
+     }
+    },
+    {
+     "facility": "Aventiv Research Columbus /ID# 236837",
+     "city": "Columbus",
+     "state": "Ohio",
+     "zip": "43213",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.96118,
+      "lon": -82.99879
+     }
+    },
+    {
+     "facility": "OK Clinical Research /ID# 236675",
+     "city": "Edmond",
+     "state": "Oklahoma",
+     "zip": "73034-3257",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.65283,
+      "lon": -97.4781
+     }
+    },
+    {
+     "facility": "IPS Research Company /ID# 237674",
+     "city": "Oklahoma City",
+     "state": "Oklahoma",
+     "zip": "73106",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.46756,
+      "lon": -97.51643
+     }
+    },
+    {
+     "facility": "Summit Headlands LLC /ID# 236077",
+     "city": "Portland",
+     "state": "Oregon",
+     "zip": "97210",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 45.52345,
+      "lon": -122.67621
+     }
+    },
+    {
+     "facility": "Abington Neurological Associates - Abington /ID# 236257",
+     "city": "Abington",
+     "state": "Pennsylvania",
+     "zip": "19001",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.12067,
+      "lon": -75.11795
+     }
+    },
+    {
+     "facility": "Lehigh Center for Clinical Research /ID# 236703",
+     "city": "Allentown",
+     "state": "Pennsylvania",
+     "zip": "18104-5034",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.60843,
+      "lon": -75.49018
+     }
+    },
+    {
+     "facility": "Suburban Research Associates - Media /ID# 236698",
+     "city": "Media",
+     "state": "Pennsylvania",
+     "zip": "19063-1760",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.91678,
+      "lon": -75.38769
+     }
+    },
+    {
+     "facility": "Thomas Jefferson University Jefferson Headache Center /ID# 235821",
+     "city": "Philadelphia",
+     "state": "Pennsylvania",
+     "zip": "19107",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.95238,
+      "lon": -75.16362
+     }
+    },
+    {
+     "facility": "Frontier Clinical Research /ID# 237924",
+     "city": "Smithfield",
+     "state": "Pennsylvania",
+     "zip": "15478",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.80313,
+      "lon": -79.80783
+     }
+    },
+    {
+     "facility": "Clinical Trials of SC /ID# 237338",
+     "city": "Charleston",
+     "state": "South Carolina",
+     "zip": "29406",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.77632,
+      "lon": -79.93275
+     }
+    },
+    {
+     "facility": "WR-ClinSearch /ID# 238287",
+     "city": "Chattanooga",
+     "state": "Tennessee",
+     "zip": "37421-1605",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.04563,
+      "lon": -85.30968
+     }
+    },
+    {
+     "facility": "CNS Healthcare - Memphis /ID# 236396",
+     "city": "Memphis",
+     "state": "Tennessee",
+     "zip": "38119",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.14953,
+      "lon": -90.04898
+     }
+    },
+    {
+     "facility": "FutureSearch Trials of Neurology /ID# 236428",
+     "city": "Austin",
+     "state": "Texas",
+     "zip": "78731",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.26715,
+      "lon": -97.74306
+     }
+    },
+    {
+     "facility": "Tekton Research, Inc. /ID# 237306",
+     "city": "Austin",
+     "state": "Texas",
+     "zip": "78745",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.26715,
+      "lon": -97.74306
+     }
+    },
+    {
+     "facility": "DiscoveResearch, Inc /ID# 236273",
+     "city": "Bryan",
+     "state": "Texas",
+     "zip": "77802",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.67436,
+      "lon": -96.36996
+     }
+    },
+    {
+     "facility": "FutureSearch Trials of Dallas, LP /ID# 236276",
+     "city": "Dallas",
+     "state": "Texas",
+     "zip": "75231",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.78306,
+      "lon": -96.80667
+     }
+    },
+    {
+     "facility": "Centex Studies, Inc. - Houston /ID# 237458",
+     "city": "Houston",
+     "state": "Texas",
+     "zip": "77058",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.76328,
+      "lon": -95.36327
+     }
+    },
+    {
+     "facility": "ClinPoint Trials /ID# 236618",
+     "city": "Waxahachie",
+     "state": "Texas",
+     "zip": "75165-1430",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.38653,
+      "lon": -96.84833
+     }
+    },
+    {
+     "facility": "Advanced Research Institute /ID# 237749",
+     "city": "Ogden",
+     "state": "Utah",
+     "zip": "84403",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.223,
+      "lon": -111.97383
+     }
+    },
+    {
+     "facility": "University of Utah /ID# 237602",
+     "city": "Salt Lake City",
+     "state": "Utah",
+     "zip": "84112-5500",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.76078,
+      "lon": -111.89105
+     }
+    },
+    {
+     "facility": "Charlottesville Medical Research /ID# 237792",
+     "city": "Charlottesville",
+     "state": "Virginia",
+     "zip": "22911",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.02931,
+      "lon": -78.47668
+     }
+    },
+    {
+     "facility": "Health Research of Hampton Roads, Inc. (HRHR) /ID# 237253",
+     "city": "Newport News",
+     "state": "Virginia",
+     "zip": "23606",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.98038,
+      "lon": -76.42975
+     }
+    },
+    {
+     "facility": "Tidewater Integr Med Research /ID# 236867",
+     "city": "Virginia Beach",
+     "state": "Virginia",
+     "zip": "23451",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.85293,
+      "lon": -75.97799
+     }
+    },
+    {
+     "facility": "Sentara Neurology Specialists - Virginia Beach /ID# 234350",
+     "city": "Virginia Beach",
+     "state": "Virginia",
+     "zip": "23456-0019",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.85293,
+      "lon": -75.97799
+     }
+    },
+    {
+     "facility": "Northwest Clinical Research Center /ID# 237585",
+     "city": "Bellevue",
+     "state": "Washington",
+     "zip": "98007",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 47.61038,
+      "lon": -122.20068
+     }
+    },
+    {
+     "facility": "Seattle Clinical Research Center /ID# 236912",
+     "city": "Seattle",
+     "state": "Washington",
+     "zip": "98105",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 47.60621,
+      "lon": -122.33207
+     }
+    },
+    {
+     "facility": "Puget Sound Neurology /ID# 236322",
+     "city": "Tacoma",
+     "state": "Washington",
+     "zip": "25328",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 47.25288,
+      "lon": -122.44429
+     }
+    }
+   ]
+  },
+  "referencesModule": {
+   "references": [
+    {
+     "pmid": "39982105",
+     "type": "DERIVED",
+     "citation": "Goadsby PJ, Jurgens TP, Brand-Schieber E, Nagy K, Liu Y, Boinpally R, Stodtmann S, Trugman JM. Efficacy of ubrogepant and atogepant in males and females with migraine: A secondary analysis of randomized clinical trials. Cephalalgia. 2025 Feb;45(2):3331024251320610. doi: 10.1177/03331024251320610."
+    },
+    {
+     "pmid": "39399572",
+     "type": "DERIVED",
+     "citation": "Schwedt TJ, Lipton RB, Goadsby PJ, Chiang CC, Klein BC, Hussar C, Liu C, Yu SY, Finnegan M, Trugman JM. Characterizing Prodrome (Premonitory Phase) in Migraine: Results From the PRODROME Trial Screening Period. Neurol Clin Pract. 2025 Feb;15(1):e200359. doi: 10.1212/CPJ.0000000000200359. Epub 2024 Oct 8."
+    },
+    {
+     "pmid": "39197113",
+     "type": "DERIVED",
+     "citation": "Lipton RB, Harriott AM, Ma JY, Smith JH, Stokes J, Gandhi P, Jariwala-Parikh K, Jensen GS, Trugman JM, Dodick DW. Effect of Ubrogepant on Patient-Reported Outcomes When Administered During the Migraine Prodrome: Results From the Randomized PRODROME Trial. Neurology. 2024 Sep 24;103(6):e209745. doi: 10.1212/WNL.0000000000209745. Epub 2024 Aug 28."
+    },
+    {
+     "pmid": "37979595",
+     "type": "DERIVED",
+     "citation": "Dodick DW, Goadsby PJ, Schwedt TJ, Lipton RB, Liu C, Lu K, Yu SY, Severt L, Finnegan M, Trugman JM. Ubrogepant for the treatment of migraine attacks during the prodrome: a phase 3, multicentre, randomised, double-blind, placebo-controlled, crossover trial in the USA. Lancet. 2023 Dec 16;402(10419):2307-2316. doi: 10.1016/S0140-6736(23)01683-5. Epub 2023 Nov 15."
+    }
+   ],
+   "seeAlsoLinks": [
+    {
+     "label": "Additional information on study locations near you may be found at www.AllerganClinicalTrials.com.",
+     "url": "https://www.allerganclinicaltrials.com/,http://www.investigatordatabank.org/"
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "YES",
+   "description": "AbbVie is committed to responsible data sharing regarding the clinical trials we sponsor. This includes access to anonymized, individual and trial-level data (analysis data sets), as well as other information (e.g., protocols and clinical study reports), as long as the trials are not part of an ongoing or planned regulatory submission. This includes requests for clinical trial data for unlicensed products and indications.",
+   "infoTypes": [
+    "STUDY_PROTOCOL",
+    "SAP",
+    "CSR"
+   ],
+   "timeFrame": "For details on when studies are available for sharing, please refer to the link below",
+   "accessCriteria": "Access to this clinical trial data can be requested by any qualified researchers who engage in rigorous, independent scientific research, and will be provided following review and approval of a research proposal and Statistical Analysis Plan (SAP) and execution of a Data Use Agreement (DUA). For more information on the process, or to submit a request, visit the following link.",
+   "url": "https://vivli.org/ourmember/abbvie/"
+  }
+ },
+ "resultsSection": {
+  "participantFlowModule": {
+   "groups": [
+    {
+     "id": "FG000",
+     "title": "Treatment Sequence A",
+     "description": "Participants randomized to Treatment Sequence A will receive placebo to treat their first qualifying prodrome event and ubrogepant 100 mg to treat their second qualifying prodrome event\n\nUbrogepant 100mg: For each qualifying prodrome event, 2 compressed tablets containing 50 mg of ubrogepant will be taken orally when the participant is confident that a headache will follow within 1-6 hours\n\nPlacebo: For each qualifying prodrome event, 2 compressed tablets containing placebo will be taken orally when the participant is confident that a headache will follow within 1-6 hours"
+    },
+    {
+     "id": "FG001",
+     "title": "Treatment Sequence B",
+     "description": "Participants randomized to Treatment Sequence B will receive ubrogepant 100 mg to treat their first qualifying prodrome event and placebo to treat their second qualifying prodrome event\n\nUbrogepant 100mg: For each qualifying prodrome event, 2 compressed tablets containing 50 mg of ubrogepant will be taken orally when the participant is confident that a headache will follow within 1-6 hours\n\nPlacebo: For each qualifying prodrome event, 2 compressed tablets containing placebo will be taken orally when the participant is confident that a headache will follow within 1-6 hours"
+    }
+   ],
+   "periods": [
+    {
+     "title": "Overall Study",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "comment": "Intent-to-Treat population consists of all randomized participants",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "264"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "254"
+        }
+       ]
+      },
+      {
+       "type": "Safety Population",
+       "comment": "Safety population consists of all treated participants who take at least 1 administration of study intervention",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "247"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "233"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "223"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "215"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "41"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "39"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Adverse Event",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "3"
+        }
+       ]
+      },
+      {
+       "type": "Withdrawal by Subject",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "4"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "3"
+        }
+       ]
+      },
+      {
+       "type": "Lost to Follow-up",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "4"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "3"
+        }
+       ]
+      },
+      {
+       "type": "Protocol Violation",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "5"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "2"
+        }
+       ]
+      },
+      {
+       "type": "Lack of Qualifying Event",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "25"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "27"
+        }
+       ]
+      },
+      {
+       "type": "Non-compliance with Study Drug",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "2"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "1"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "baselineCharacteristicsModule": {
+   "populationDescription": "Safety Population consists of all treated participants who take at least 1 administration of study intervention",
+   "groups": [
+    {
+     "id": "BG000",
+     "title": "Treatment Sequence A",
+     "description": "Participants randomized to Treatment Sequence A will receive placebo to treat their first qualifying prodrome event and ubrogepant 100 mg to treat their second qualifying prodrome event\n\nUbrogepant 100mg: For each qualifying prodrome event, 2 compressed tablets containing 50 mg of ubrogepant will be taken orally when the participant is confident that a headache will follow within 1-6 hours\n\nPlacebo: For each qualifying prodrome event, 2 compressed tablets containing placebo will be taken orally when the participant is confident that a headache will follow within 1-6 hours"
+    },
+    {
+     "id": "BG001",
+     "title": "Treatment Sequence B",
+     "description": "Participants randomized to Treatment Sequence B will receive ubrogepant 100 mg to treat their first qualifying prodrome event and placebo to treat their second qualifying prodrome event\n\nUbrogepant 100mg: For each qualifying prodrome event, 2 compressed tablets containing 50 mg of ubrogepant will be taken orally when the participant is confident that a headache will follow within 1-6 hours\n\nPlacebo: For each qualifying prodrome event, 2 compressed tablets containing placebo will be taken orally when the participant is confident that a headache will follow within 1-6 hours"
+    },
+    {
+     "id": "BG002",
+     "title": "Total",
+     "description": "Total of all reporting groups"
+    }
+   ],
+   "denoms": [
+    {
+     "units": "Participants",
+     "counts": [
+      {
+       "groupId": "BG000",
+       "value": "247"
+      },
+      {
+       "groupId": "BG001",
+       "value": "233"
+      },
+      {
+       "groupId": "BG002",
+       "value": "480"
+      }
+     ]
+    }
+   ],
+   "measures": [
+    {
+     "title": "Age, Continuous",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "years",
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "41.7",
+           "spread": "12.63"
+          },
+          {
+           "groupId": "BG001",
+           "value": "42.9",
+           "spread": "13.10"
+          },
+          {
+           "groupId": "BG002",
+           "value": "42.3",
+           "spread": "12.86"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Age, Customized",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "title": "< 20",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "5"
+          },
+          {
+           "groupId": "BG001",
+           "value": "2"
+          },
+          {
+           "groupId": "BG002",
+           "value": "7"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "20 - 29",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "42"
+          },
+          {
+           "groupId": "BG001",
+           "value": "38"
+          },
+          {
+           "groupId": "BG002",
+           "value": "80"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "30 - 39",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "62"
+          },
+          {
+           "groupId": "BG001",
+           "value": "60"
+          },
+          {
+           "groupId": "BG002",
+           "value": "122"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "40 - 49",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "68"
+          },
+          {
+           "groupId": "BG001",
+           "value": "64"
+          },
+          {
+           "groupId": "BG002",
+           "value": "132"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "50 - 59",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "48"
+          },
+          {
+           "groupId": "BG001",
+           "value": "37"
+          },
+          {
+           "groupId": "BG002",
+           "value": "85"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "60 - 69",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "18"
+          },
+          {
+           "groupId": "BG001",
+           "value": "28"
+          },
+          {
+           "groupId": "BG002",
+           "value": "46"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": ">= 70",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "4"
+          },
+          {
+           "groupId": "BG001",
+           "value": "4"
+          },
+          {
+           "groupId": "BG002",
+           "value": "8"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Sex: Female, Male",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Female",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "216"
+          },
+          {
+           "groupId": "BG001",
+           "value": "205"
+          },
+          {
+           "groupId": "BG002",
+           "value": "421"
+          }
+         ]
+        },
+        {
+         "title": "Male",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "31"
+          },
+          {
+           "groupId": "BG001",
+           "value": "28"
+          },
+          {
+           "groupId": "BG002",
+           "value": "59"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ethnicity (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "17"
+          },
+          {
+           "groupId": "BG001",
+           "value": "15"
+          },
+          {
+           "groupId": "BG002",
+           "value": "32"
+          }
+         ]
+        },
+        {
+         "title": "Not Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "229"
+          },
+          {
+           "groupId": "BG001",
+           "value": "216"
+          },
+          {
+           "groupId": "BG002",
+           "value": "445"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "2"
+          },
+          {
+           "groupId": "BG002",
+           "value": "3"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Race (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "American Indian or Alaska Native",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Asian",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "7"
+          },
+          {
+           "groupId": "BG001",
+           "value": "4"
+          },
+          {
+           "groupId": "BG002",
+           "value": "11"
+          }
+         ]
+        },
+        {
+         "title": "Native Hawaiian or Other Pacific Islander",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "1"
+          },
+          {
+           "groupId": "BG002",
+           "value": "2"
+          }
+         ]
+        },
+        {
+         "title": "Black or African American",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "22"
+          },
+          {
+           "groupId": "BG001",
+           "value": "15"
+          },
+          {
+           "groupId": "BG002",
+           "value": "37"
+          }
+         ]
+        },
+        {
+         "title": "White",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "214"
+          },
+          {
+           "groupId": "BG001",
+           "value": "209"
+          },
+          {
+           "groupId": "BG002",
+           "value": "423"
+          }
+         ]
+        },
+        {
+         "title": "More than one race",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "2"
+          },
+          {
+           "groupId": "BG001",
+           "value": "4"
+          },
+          {
+           "groupId": "BG002",
+           "value": "6"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "1"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Percentage of Participants Reporting Absence of Headache of Moderate/Severe Intensity Within 24 Hours Post-dose",
+     "description": "The absence of a headache of moderate/severe intensity will be recorded by the participant in an electronic diary (eDiary) within 24 hours after taking double-blind study intervention during the prodrome in order to determine the attenuation of headache. The absence of moderate or severe headache are derived based on headache record and rescue use.",
+     "populationDescription": "The Modified Intent-to-Treat (mITT) population consists of all randomized participants with at least 1 assessment of headache occurrence within 24 hours after taking double-blind study intervention for at least 1 qualifying prodrome event during the double-blind treatment period",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "24 hours after taking double-blind study intervention during the prodrome",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Placebo: For each qualifying prodrome event, 2 compressed tablets containing placebo will be taken orally when the participant is confident that a headache will follow within 1-6 hours"
+      },
+      {
+       "id": "OG001",
+       "title": "Ubrogepant 100 mg",
+       "description": "Ubrogepant 100mg: For each qualifying prodrome event, 2 compressed tablets containing 50 mg of ubrogepant will be taken orally when the participant is confident that a headache will follow within 1-6 hours"
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "423"
+        },
+        {
+         "groupId": "OG001",
+         "value": "418"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "121"
+          },
+          {
+           "groupId": "OG001",
+           "value": "190"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<.0001",
+       "statisticalMethod": "generalized linear mixed model (GLMM)",
+       "paramType": "Odds Ratio (OR)",
+       "paramValue": "2.09",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "1.63",
+       "ciUpperLimit": "2.69"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants Reporting Absence of Headache of Moderate or Severe Intensity Within 48 Hours Post-dose",
+     "description": "The absence of a headache of moderate or severe intensity will be recorded by the participant in an eDiary within 48 hours after taking double-blind study intervention during the prodrome in order to determine the prevention of headache",
+     "populationDescription": "The Modified Intent-to-Treat (mITT) population consists of all randomized participants with at least 1 assessment of headache occurrence within 24 hours after taking double-blind study intervention for at least 1 qualifying prodrome event during the double-blind treatment period",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "48 hours after taking double-blind study intervention during the prodrome",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Placebo: For each qualifying prodrome event, 2 compressed tablets containing placebo will be taken orally when the participant is confident that a headache will follow within 1-6 hours"
+      },
+      {
+       "id": "OG001",
+       "title": "Ubrogepant 100 mg",
+       "description": "Ubrogepant 100mg: For each qualifying prodrome event, 2 compressed tablets containing 50 mg of ubrogepant will be taken orally when the participant is confident that a headache will follow within 1-6 hours"
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "407"
+        },
+        {
+         "groupId": "OG001",
+         "value": "391"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "100"
+          },
+          {
+           "groupId": "OG001",
+           "value": "159"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<.0001",
+       "statisticalMethod": "generalized linear mixed model (GLMM)",
+       "paramType": "Odds Ratio (OR)",
+       "paramValue": "2.13",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "1.63",
+       "ciUpperLimit": "2.78"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants Reporting Improvement in the Ability to Function Normally Over 24 Hours Post-dose",
+     "description": "The Functional Disability Scale (FDS) is a single item used to measure the participant's level to function normally. Participants will be asked to rate the performance of daily activities using 4 response options ranging from 0 (no disability, able to function normally) to 3 (severely impaired, cannot do all or most things, bed rest may be necessary) within 24 hours after taking double-blind study intervention during the prodrome",
+     "populationDescription": "Modified Intent-to-Treat Population (randomized participants with at least 1 assessment of headache occurrence within 24 hours after taking double-blind study intervention for at least 1 qualifying prodrome event during the double-blind treatment period) with non-missing ability to function normally assessment at each timepoint after dose.",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "24 hours after taking double-blind study intervention during the prodrome",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Placebo: For each qualifying prodrome event, 2 compressed tablets containing placebo will be taken orally when the participant is confident that a headache will follow within 1-6 hours"
+      },
+      {
+       "id": "OG001",
+       "title": "Ubrogepant 100 mg",
+       "description": "Ubrogepant 100mg: For each qualifying prodrome event, 2 compressed tablets containing 50 mg of ubrogepant will be taken orally when the participant is confident that a headache will follow within 1-6 hours"
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "449"
+        },
+        {
+         "groupId": "OG001",
+         "value": "448"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "1 Hour",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "432"
+          },
+          {
+           "groupId": "OG001",
+           "value": "418"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "title": "Responder",
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "96"
+          },
+          {
+           "groupId": "OG001",
+           "value": "107"
+          }
+         ]
+        },
+        {
+         "title": "Nonresponder",
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "336"
+          },
+          {
+           "groupId": "OG001",
+           "value": "311"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "2 Hours",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "421"
+          },
+          {
+           "groupId": "OG001",
+           "value": "422"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "title": "Responder",
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "110"
+          },
+          {
+           "groupId": "OG001",
+           "value": "156"
+          }
+         ]
+        },
+        {
+         "title": "Nonresponder",
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "311"
+          },
+          {
+           "groupId": "OG001",
+           "value": "266"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "3 Hours",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "419"
+          },
+          {
+           "groupId": "OG001",
+           "value": "412"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "title": "Responder",
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "150"
+          },
+          {
+           "groupId": "OG001",
+           "value": "199"
+          }
+         ]
+        },
+        {
+         "title": "Nonresponder",
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "269"
+          },
+          {
+           "groupId": "OG001",
+           "value": "213"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "4 Hours",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "417"
+          },
+          {
+           "groupId": "OG001",
+           "value": "415"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "title": "Responder",
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "173"
+          },
+          {
+           "groupId": "OG001",
+           "value": "245"
+          }
+         ]
+        },
+        {
+         "title": "Nonresponder",
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "244"
+          },
+          {
+           "groupId": "OG001",
+           "value": "170"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "6 Hours",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "400"
+          },
+          {
+           "groupId": "OG001",
+           "value": "395"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "title": "Responder",
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "210"
+          },
+          {
+           "groupId": "OG001",
+           "value": "266"
+          }
+         ]
+        },
+        {
+         "title": "Nonresponder",
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "190"
+          },
+          {
+           "groupId": "OG001",
+           "value": "129"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "8 Hours",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "394"
+          },
+          {
+           "groupId": "OG001",
+           "value": "388"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "title": "Responder",
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "239"
+          },
+          {
+           "groupId": "OG001",
+           "value": "291"
+          }
+         ]
+        },
+        {
+         "title": "Nonresponder",
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "155"
+          },
+          {
+           "groupId": "OG001",
+           "value": "97"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "24 Hours",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "404"
+          },
+          {
+           "groupId": "OG001",
+           "value": "413"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "title": "Responder",
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "342"
+          },
+          {
+           "groupId": "OG001",
+           "value": "367"
+          }
+         ]
+        },
+        {
+         "title": "Nonresponder",
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "62"
+          },
+          {
+           "groupId": "OG001",
+           "value": "46"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<.0001",
+       "statisticalMethod": "generalized estimating equation (GEE)",
+       "paramType": "Geometric Mean Odds Ratio",
+       "paramValue": "1.66",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "1.40",
+       "ciUpperLimit": "1.96"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants Reporting Absence of Headache of Any Intensity Within 24 Hours Post-dose",
+     "description": "The absence of a headache of moderate/severe intensity will be recorded by the participant in an electronic diary (eDiary) within 24 hours after taking double-blind study intervention during the prodrome in order to determine the attenuation of headache. The absence of moderate or severe headache are derived based on headache record and rescue use.",
+     "populationDescription": "The Modified Intent-to-Treat (mITT) population consists of all randomized participants with at least 1 assessment of headache occurrence within 24 hours after taking double-blind study intervention for at least 1 qualifying prodrome event during the double-blind treatment period",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "24 hours after taking double-blind study intervention during the prodrome",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo",
+       "description": "Placebo: For each qualifying prodrome event, 2 compressed tablets containing placebo will be taken orally when the participant is confident that a headache will follow within 1-6 hours"
+      },
+      {
+       "id": "OG001",
+       "title": "Ubrogepant 100 mg",
+       "description": "Ubrogepant 100mg: For each qualifying prodrome event, 2 compressed tablets containing 50 mg of ubrogepant will be taken orally when the participant is confident that a headache will follow within 1-6 hours"
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "439"
+        },
+        {
+         "groupId": "OG001",
+         "value": "434"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "61"
+          },
+          {
+           "groupId": "OG001",
+           "value": "103"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<.0001",
+       "statisticalMethod": "generalized linear mixed model (GLMM)",
+       "paramType": "Odds Ratio (OR)",
+       "paramValue": "1.93",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "1.39",
+       "ciUpperLimit": "2.66"
+      }
+     ]
+    }
+   ]
+  },
+  "adverseEventsModule": {
+   "frequencyThreshold": "0",
+   "timeFrame": "From first dose through 30 days after the last dose of study drug (approximately 30 days)",
+   "description": "Safety Population, all treated participants who take \u22651 administration of study intervention. Participants will be summarized according to the study intervention they actually received.",
+   "eventGroups": [
+    {
+     "id": "EG000",
+     "title": "Placebo",
+     "description": "Placebo: For each qualifying prodrome event, 2 compressed tablets containing placebo will be taken orally when the participant is confident that a headache will follow within 1-6 hours",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 462,
+     "seriousNumAffected": 1,
+     "seriousNumAtRisk": 462,
+     "otherNumAffected": 35,
+     "otherNumAtRisk": 462
+    },
+    {
+     "id": "EG001",
+     "title": "Ubrogepant 100 mg",
+     "description": "Ubrogepant 100mg: For each qualifying prodrome event, 2 compressed tablets containing 50 mg of ubrogepant will be taken orally when the participant is confident that a headache will follow within 1-6 hours",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 456,
+     "seriousNumAffected": 0,
+     "seriousNumAtRisk": 456,
+     "otherNumAffected": 50,
+     "otherNumAtRisk": 456
+    }
+   ],
+   "seriousEvents": [
+    {
+     "term": "RHABDOMYOLYSIS",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 24.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 462
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 456
+      }
+     ]
+    }
+   ],
+   "otherEvents": [
+    {
+     "term": "NAUSEA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 24.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 17,
+       "numAffected": 17,
+       "numAtRisk": 462
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 25,
+       "numAffected": 24,
+       "numAtRisk": 456
+      }
+     ]
+    },
+    {
+     "term": "FATIGUE",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 24.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 7,
+       "numAffected": 7,
+       "numAtRisk": 462
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 12,
+       "numAffected": 12,
+       "numAtRisk": 456
+      }
+     ]
+    },
+    {
+     "term": "DIZZINESS",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 24.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 14,
+       "numAffected": 14,
+       "numAtRisk": 462
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 11,
+       "numAffected": 11,
+       "numAtRisk": 456
+      }
+     ]
+    },
+    {
+     "term": "SOMNOLENCE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 24.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 462
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 11,
+       "numAffected": 11,
+       "numAtRisk": 456
+      }
+     ]
+    }
+   ]
+  },
+  "moreInfoModule": {
+   "certainAgreement": {
+    "piSponsorEmployee": false,
+    "restrictiveAgreement": false
+   },
+   "pointOfContact": {
+    "title": "Global Medical Services",
+    "organization": "AbbVie",
+    "email": "abbvieclinicaltrials@abbvie.com",
+    "phone": "800-633-9110"
+   }
+  }
+ },
+ "documentSection": {
+  "largeDocumentModule": {
+   "largeDocs": [
+    {
+     "typeAbbrev": "Prot",
+     "hasProtocol": true,
+     "hasSap": false,
+     "hasIcf": false,
+     "label": "Study Protocol",
+     "date": "2022-05-02",
+     "uploadDate": "2023-04-17T10:47",
+     "filename": "Prot_000.pdf",
+     "size": 2164945
+    },
+    {
+     "typeAbbrev": "SAP",
+     "hasProtocol": false,
+     "hasSap": true,
+     "hasIcf": false,
+     "label": "Statistical Analysis Plan",
+     "date": "2022-05-10",
+     "uploadDate": "2023-04-17T10:48",
+     "filename": "SAP_001.pdf",
+     "size": 565793
+    }
+   ]
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-02",
+   "submissionTracking": {
+    "firstMcpInfo": {
+     "postDateStruct": {
+      "date": "2023-05-12",
+      "type": "ACTUAL"
+     }
+    }
+   }
+  },
+  "conditionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D008881",
+     "term": "Migraine Disorders"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D051270",
+     "term": "Headache Disorders, Primary"
+    },
+    {
+     "id": "D020773",
+     "term": "Headache Disorders"
+    },
+    {
+     "id": "D001927",
+     "term": "Brain Diseases"
+    },
+    {
+     "id": "D002493",
+     "term": "Central Nervous System Diseases"
+    },
+    {
+     "id": "D009422",
+     "term": "Nervous System Diseases"
+    }
+   ]
+  },
+  "interventionBrowseModule": {
+   "meshes": [
+    {
+     "id": "C000615620",
+     "term": "ubrogepant"
+    }
+   ]
+  }
+ },
+ "hasResults": true
+}

@@ -1,0 +1,1134 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT05134649",
+   "orgStudyIdInfo": {
+    "id": "M21-323"
+   },
+   "organization": {
+    "fullName": "AbbVie",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "A Study To Assess the Safety of OnabotulinumtoxinA (BOTOX) Intramuscular Injection in Adult Participants With Platysma Prominence",
+   "officialTitle": "Phase 3, Multicenter Open-label Extension Study to Evaluate the Safety of BOTOX (Botulinum Toxin Type A) Purified Neurotoxin Complex for the Treatment of Platysma Prominence"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2024-11",
+   "overallStatus": "COMPLETED",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2021-11-16",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2023-08-18",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2023-08-18",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2021-11-15",
+   "studyFirstSubmitQcDate": "2021-11-15",
+   "studyFirstPostDateStruct": {
+    "date": "2021-11-26",
+    "type": "ACTUAL"
+   },
+   "resultsFirstSubmitDate": "2024-11-08",
+   "resultsFirstSubmitQcDate": "2024-11-08",
+   "resultsFirstPostDateStruct": {
+    "date": "2024-12-05",
+    "type": "ACTUAL"
+   },
+   "dispFirstSubmitDate": "2024-05-30",
+   "dispFirstPostDateStruct": {
+    "date": "2023-09-01",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2024-11-08",
+   "lastUpdatePostDateStruct": {
+    "date": "2024-12-05",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "AbbVie",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": false,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false,
+   "isUsExport": false
+  },
+  "descriptionModule": {
+   "briefSummary": "This is a Phase 3, open-label extension study to evaluate the long-term safety of repeat BOTOX treatments in adult participants with Platysma Prominence. Participants who completed the lead-in Phase 3 Study M21-309 and met eligibility requirements could enroll in this open-label extension study.\n\nPlanned study enrollment was approximately 270 participants. Participants who met treatment criteria could receive up to 3 administrations of BOTOX. Day 1 (study entry) was the same day as Day 120/study exit visit of the lead-in Phase 3 study. The first administration of study drug could occur at the Day 1 visit, and the last administration of study drug could occur at the Day 180 visit (60 days prior to Day 240/study exit). Once a subject was enrolled in this study, monthly follow-up visits occurred."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Platysma Prominence"
+   ],
+   "keywords": [
+    "Platysma Prominence",
+    "BOTOX",
+    "OnabotulinumtoxinA"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE3"
+   ],
+   "designInfo": {
+    "allocation": "NA",
+    "interventionModel": "SINGLE_GROUP",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "NONE"
+    }
+   },
+   "enrollmentInfo": {
+    "count": 292,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "BOTOX",
+     "type": "EXPERIMENTAL",
+     "description": "BOTOX (OnabotulinumtoxinA) will be injected into the platysma muscle for up to 3 Cycles during study M21-323",
+     "interventionNames": [
+      "Drug: OnabotulinumtoxinA"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "OnabotulinumtoxinA",
+     "description": "Intramuscular Injection",
+     "armGroupLabels": [
+      "BOTOX"
+     ],
+     "otherNames": [
+      "BOTOX"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Number of Participants With Adverse Events",
+     "description": "An adverse event (AE) is defined as any untoward medical occurrence in a patient or clinical investigation participant administered a pharmaceutical product which does not necessarily have a casual relationship with this treatment.",
+     "timeFrame": "371 days (from enrollment in the lead-in study M21-309 through end of study M21-323)"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n\\- Completion of all phases of the lead-in Phase 3 study (Screening Period, Treatment Period \\[randomization/treatment with 4-month follow-up visit\\] and Study Exit visit)\n\nExclusion Criteria:\n\n* Any medical condition that may put the participant at increased medical risk with exposure to BOTOX, including diagnosed myasthenia gravis, Eaton-Lambert syndrome, amyotrophic lateral sclerosis, or any other condition that might interfere with neuromuscular function\n* Participant has an anticipated need for treatment with botulinum toxin of any serotype for any indication during the study (other than study intervention)\n* Anticipated need for surgery or overnight hospitalization during the study\n* Females who are pregnant or breastfeeding and are considering becoming pregnant or donating eggs during the study\n* Known immunization or hypersensitivity to any botulinum toxin serotype\n* History of clinically significant (per investigator's judgment) drug or alcohol abuse within the last 6 months\n* Tattoos, jewelry, or clothing that cannot be removed, and that obscure the target area of interest",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "18 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "overallOfficials": [
+    {
+     "name": "ALLERGAN INC.",
+     "affiliation": "Allergan",
+     "role": "STUDY_DIRECTOR"
+    }
+   ],
+   "locations": [
+    {
+     "facility": "Advanced Research Associates - Glendale /ID# 231997",
+     "city": "Glendale",
+     "state": "Arizona",
+     "zip": "85308",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.53865,
+      "lon": -112.18599
+     }
+    },
+    {
+     "facility": "Clear Dermatology & Aesthetics Center /ID# 231990",
+     "city": "Scottsdale",
+     "state": "Arizona",
+     "zip": "85255-4134",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.50921,
+      "lon": -111.89903
+     }
+    },
+    {
+     "facility": "Clinical Testing of Beverly Hills /ID# 231986",
+     "city": "Encino",
+     "state": "California",
+     "zip": "91436-2124",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.15917,
+      "lon": -118.50119
+     }
+    },
+    {
+     "facility": "Steve Yoelin MD Medical Assoc. Inc /ID# 232004",
+     "city": "Newport Beach",
+     "state": "California",
+     "zip": "92663-3311",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.61891,
+      "lon": -117.92895
+     }
+    },
+    {
+     "facility": "Cosmetic Laser Dermatology /ID# 232414",
+     "city": "San Diego",
+     "state": "California",
+     "zip": "92121-2119",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.71571,
+      "lon": -117.16472
+     }
+    },
+    {
+     "facility": "Ava T. Shamban MD - Santa Monica. /ID# 232000",
+     "city": "Santa Monica",
+     "state": "California",
+     "zip": "90404-2208",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.01949,
+      "lon": -118.49138
+     }
+    },
+    {
+     "facility": "Art of Skin MD /ID# 231995",
+     "city": "Solana Beach",
+     "state": "California",
+     "zip": "92075-2228",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.99115,
+      "lon": -117.27115
+     }
+    },
+    {
+     "facility": "DMR Research PLLC /ID# 231998",
+     "city": "Westport",
+     "state": "Connecticut",
+     "zip": "06880-5369",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.14149,
+      "lon": -73.3579
+     }
+    },
+    {
+     "facility": "Susan H. Weinkle MD /ID# 232001",
+     "city": "Bradenton",
+     "state": "Florida",
+     "zip": "34209-5642",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 27.49893,
+      "lon": -82.57482
+     }
+    },
+    {
+     "facility": "Research Institute of the Southeast, LLC /ID# 231974",
+     "city": "West Palm Beach",
+     "state": "Florida",
+     "zip": "33401-2712",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.71534,
+      "lon": -80.05337
+     }
+    },
+    {
+     "facility": "Laser and Skin Surgery Center of Indiana /ID# 231983",
+     "city": "Indianapolis",
+     "state": "Indiana",
+     "zip": "46260-2386",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.76838,
+      "lon": -86.15804
+     }
+    },
+    {
+     "facility": "Coleman Center For Cosmetic Dermatologic Surgery /ID# 231977",
+     "city": "Metairie",
+     "state": "Louisiana",
+     "zip": "70006",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.98409,
+      "lon": -90.15285
+     }
+    },
+    {
+     "facility": "Delricht Research /ID# 231985",
+     "city": "New Orleans",
+     "state": "Louisiana",
+     "zip": "70115",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.95465,
+      "lon": -90.07507
+     }
+    },
+    {
+     "facility": "Aesthetic Center at Woodholme /ID# 231996",
+     "city": "Baltimore",
+     "state": "Maryland",
+     "zip": "21208-6391",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.29038,
+      "lon": -76.61219
+     }
+    },
+    {
+     "facility": "Maryland Dermatology Laser, Skin, & Vein Institute /ID# 232002",
+     "city": "Hunt Valley",
+     "state": "Maryland",
+     "zip": "21030-3216",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.49983,
+      "lon": -76.64108
+     }
+    },
+    {
+     "facility": "Image Dermatology, P.C. /ID# 231980",
+     "city": "Montclair",
+     "state": "New Jersey",
+     "zip": "07042",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.82593,
+      "lon": -74.20903
+     }
+    },
+    {
+     "facility": "Laser & Skin Surgery Center of New York /ID# 231982",
+     "city": "New York",
+     "state": "New York",
+     "zip": "10016-4974",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.71427,
+      "lon": -74.00597
+     }
+    },
+    {
+     "facility": "Aesthetic Solutions /ID# 231978",
+     "city": "Chapel Hill",
+     "state": "North Carolina",
+     "zip": "27517-9901",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.9132,
+      "lon": -79.05584
+     }
+    },
+    {
+     "facility": "Wilmington Dermatology Center /ID# 231981",
+     "city": "Wilmington",
+     "state": "North Carolina",
+     "zip": "28403",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.23556,
+      "lon": -77.94604
+     }
+    },
+    {
+     "facility": "Aventiv Research Dublin /ID# 231994",
+     "city": "Dublin",
+     "state": "Ohio",
+     "zip": "43016",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.09923,
+      "lon": -83.11408
+     }
+    },
+    {
+     "facility": "KGL Skin Study Center, LLC /ID# 231993",
+     "city": "Newtown Square",
+     "state": "Pennsylvania",
+     "zip": "19073-2228",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.98678,
+      "lon": -75.40103
+     }
+    },
+    {
+     "facility": "Nashville Center for Laser and Facial Surgery /ID# 231975",
+     "city": "Nashville",
+     "state": "Tennessee",
+     "zip": "37203-1513",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.16589,
+      "lon": -86.78444
+     }
+    },
+    {
+     "facility": "Dallas Plastic Surgery Institute /ID# 231999",
+     "city": "Dallas",
+     "state": "Texas",
+     "zip": "75231",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.78306,
+      "lon": -96.80667
+     }
+    },
+    {
+     "facility": "SkinDC /ID# 231989",
+     "city": "Arlington",
+     "state": "Virginia",
+     "zip": "22209",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.88101,
+      "lon": -77.10428
+     }
+    },
+    {
+     "facility": "Premier Clinical Research /ID# 232003",
+     "city": "Spokane",
+     "state": "Washington",
+     "zip": "99202",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 47.65966,
+      "lon": -117.42908
+     }
+    },
+    {
+     "facility": "Humphrey Cosmetic Dermatology /ID# 239649",
+     "city": "Vancouver",
+     "state": "British Columbia",
+     "zip": "V5Z 4E1",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 49.24966,
+      "lon": -123.11934
+     }
+    },
+    {
+     "facility": "Dermetics Cosmetic Dermatology /ID# 239650",
+     "city": "Burlington",
+     "state": "Ontario",
+     "zip": "L7N 3N2",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 43.38621,
+      "lon": -79.83713
+     }
+    },
+    {
+     "facility": "Dr Melinda Gooderham Medicine Profession /ID# 239647",
+     "city": "Cobourg",
+     "state": "Ontario",
+     "zip": "K9A 0Z4",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 43.95977,
+      "lon": -78.16515
+     }
+    },
+    {
+     "facility": "The Center For Dermatology /ID# 239651",
+     "city": "Richmond Hill",
+     "state": "Ontario",
+     "zip": "L4B 1A5",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 43.87111,
+      "lon": -79.43725
+     }
+    }
+   ]
+  },
+  "referencesModule": {
+   "seeAlsoLinks": [
+    {
+     "label": "This clinical study may be evaluating a usage that is not currently FDA approved. Please see US Prescribing Information for approved uses.",
+     "url": "https://www.rxabbvie.com/"
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "YES",
+   "description": "AbbVie is committed to responsible data sharing regarding the clinical trials we sponsor. This includes access to anonymized, individual and trial-level data (analysis data sets), as well as other information (e.g., protocols, analyses plans, clinical study reports), as long as the trials are not part of an ongoing or planned regulatory submission. This includes requests for clinical trial data for unlicensed products and indications.",
+   "infoTypes": [
+    "STUDY_PROTOCOL",
+    "SAP",
+    "CSR"
+   ],
+   "timeFrame": "For details on when studies are available for sharing visit https://vivli.org/ourmember/abbvie/",
+   "accessCriteria": "Access to this clinical trial data can be requested by any qualified researchers who engage in rigorous independent scientific research, and will be provided following review and approval of a research proposal and statistical analysis plan and execution of a data sharing statement. Data requests can be submitted at any time after approval in the US and/or EU and a primary manuscript is accepted for publication. For more information on the process, or to submit a request, visit the following link https://www.abbvieclinicaltrials.com/hcp/data-sharing/",
+   "url": "https://vivli.org/ourmember/abbvie/"
+  }
+ },
+ "resultsSection": {
+  "participantFlowModule": {
+   "preAssignmentDetails": "Safety analyses were carried out for the Safety Analysis Set (Safety Population), which consisted of all participants who received study drug in both the lead-in study and in this study (N=292).",
+   "recruitmentDetails": "A total of 292 participants were enrolled at 28 sites in the United States and Canada. All participants received at least 1 dose of open-label BOTOX and were included in the intent-to-treat (ITT) and safety populations.",
+   "groups": [
+    {
+     "id": "FG000",
+     "title": "BOTOX",
+     "description": "BOTOX (OnabotulinumtoxinA) was injected into the platysma muscle for up to 3 cycles during study M21-323."
+    }
+   ],
+   "periods": [
+    {
+     "title": "Overall Study",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "292"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "262"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "30"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Lost to Follow-up",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "12"
+        }
+       ]
+      },
+      {
+       "type": "Withdrawal by Subject",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "14"
+        }
+       ]
+      },
+      {
+       "type": "Pregnancy",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        }
+       ]
+      },
+      {
+       "type": "Other, not specified",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "3"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "baselineCharacteristicsModule": {
+   "populationDescription": "ITT Population",
+   "groups": [
+    {
+     "id": "BG000",
+     "title": "BOTOX",
+     "description": "BOTOX (OnabotulinumtoxinA) was injected into the platysma muscle for up to 3 cycles during study M21-323."
+    }
+   ],
+   "denoms": [
+    {
+     "units": "Participants",
+     "counts": [
+      {
+       "groupId": "BG000",
+       "value": "292"
+      }
+     ]
+    }
+   ],
+   "measures": [
+    {
+     "title": "Age, Categorical",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "<=18 years",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Between 18 and 65 years",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "278"
+          }
+         ]
+        },
+        {
+         "title": ">=65 years",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "14"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Age, Continuous",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "Years",
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "49.6",
+           "spread": "9.76"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Sex: Female, Male",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Female",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "273"
+          }
+         ]
+        },
+        {
+         "title": "Male",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "19"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ethnicity (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "31"
+          }
+         ]
+        },
+        {
+         "title": "Not Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "261"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Race (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "American Indian or Alaska Native",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Asian",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "15"
+          }
+         ]
+        },
+        {
+         "title": "Native Hawaiian or Other Pacific Islander",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Black or African American",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "12"
+          }
+         ]
+        },
+        {
+         "title": "White",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "265"
+          }
+         ]
+        },
+        {
+         "title": "More than one race",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Number of Participants With Adverse Events",
+     "description": "An adverse event (AE) is defined as any untoward medical occurrence in a patient or clinical investigation participant administered a pharmaceutical product which does not necessarily have a casual relationship with this treatment.",
+     "populationDescription": "Safety Analysis Set",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "371 days (from enrollment in the lead-in study M21-309 through end of study M21-323)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo (Lead-in)",
+       "description": "Participants who received placebo in M21-309 until they received their first BOTOX treatment or discontinued in M21-323."
+      },
+      {
+       "id": "OG001",
+       "title": "BOTOX (Cycle 1)",
+       "description": "Participants who received their first BOTOX treatment until they received their next BOTOX treatment or discontinued in M21-323.\n\nThe first BOTOX treatment may have been in M21-309 or M21-323."
+      },
+      {
+       "id": "OG002",
+       "title": "BOTOX (Cycle 2)",
+       "description": "Participants who received their second BOTOX treatment until they received their next BOTOX treatment or discontinued in M21-323.\n\nThe first BOTOX treatment may have been in M21-309 or M21-323."
+      },
+      {
+       "id": "OG003",
+       "title": "BOTOX (Cycle 3)",
+       "description": "Participants who received their third BOTOX treatment until they received their next BOTOX treatment or discontinued in M21-323.\n\nThe first BOTOX treatment may have been in M21-309 or M21-323."
+      },
+      {
+       "id": "OG004",
+       "title": "BOTOX (Cycle 4)",
+       "description": "Participants who received their fourth BOTOX treatment until they until they discontinued or completed M21-323.\n\nThe first BOTOX treatment was administered in M21-309."
+      },
+      {
+       "id": "OG005",
+       "title": "BOTOX (All Treatment Cycles)",
+       "description": "Participants who received at least one BOTOX treatment in either M21-309 or M21-323 and were enrolled in M21-323."
+      },
+      {
+       "id": "OG006",
+       "title": "Total",
+       "description": "Participants who received any study drug in either M21-309 or M21-323 and were enrolled in M21-323."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "151"
+        },
+        {
+         "groupId": "OG001",
+         "value": "292"
+        },
+        {
+         "groupId": "OG002",
+         "value": "268"
+        },
+        {
+         "groupId": "OG003",
+         "value": "177"
+        },
+        {
+         "groupId": "OG004",
+         "value": "54"
+        },
+        {
+         "groupId": "OG005",
+         "value": "292"
+        },
+        {
+         "groupId": "OG006",
+         "value": "292"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "33"
+          },
+          {
+           "groupId": "OG001",
+           "value": "74"
+          },
+          {
+           "groupId": "OG002",
+           "value": "46"
+          },
+          {
+           "groupId": "OG003",
+           "value": "26"
+          },
+          {
+           "groupId": "OG004",
+           "value": "11"
+          },
+          {
+           "groupId": "OG005",
+           "value": "111"
+          },
+          {
+           "groupId": "OG006",
+           "value": "127"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "adverseEventsModule": {
+   "frequencyThreshold": "2",
+   "timeFrame": "All-cause mortality and adverse event tables include events reported from enrollment in M21-323 to the end of study. The median time participants were followed was 239.0 days.",
+   "eventGroups": [
+    {
+     "id": "EG000",
+     "title": "BOTOX",
+     "description": "BOTOX (OnabotulinumtoxinA) was injected into the platysma muscle for up to 3 cycles during study M21-323.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 292,
+     "seriousNumAffected": 2,
+     "seriousNumAtRisk": 292,
+     "otherNumAffected": 42,
+     "otherNumAtRisk": 292
+    }
+   ],
+   "seriousEvents": [
+    {
+     "term": "CELLULITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "HYPONATRAEMIA",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    }
+   ],
+   "otherEvents": [
+    {
+     "term": "INJECTION SITE BRUISING",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 13,
+       "numAffected": 12,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "COVID-19",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 22,
+       "numAffected": 22,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "NASOPHARYNGITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 14,
+       "numAffected": 12,
+       "numAtRisk": 292
+      }
+     ]
+    }
+   ]
+  },
+  "moreInfoModule": {
+   "certainAgreement": {
+    "piSponsorEmployee": false,
+    "restrictionType": "OTHER",
+    "restrictiveAgreement": true,
+    "otherDetails": "AbbVie requests that any investigator or institution that plans on presenting/publishing results disclosure, provide written notification of their request 60 days prior to their presentation/publication. AbbVie requests that no presentation/publication will be instituted until 12 months after a study is completed, or after the first presentation/publication whichever occurs first. A delay may be proposed of a presentation/publication if AbbVie needs to secure patent or proprietary protection."
+   },
+   "pointOfContact": {
+    "title": "Global Medical Services",
+    "organization": "AbbVie",
+    "email": "abbvieclinicaltrials@abbvie.com",
+    "phone": "800-633-9110"
+   }
+  }
+ },
+ "documentSection": {
+  "largeDocumentModule": {
+   "largeDocs": [
+    {
+     "typeAbbrev": "Prot",
+     "hasProtocol": true,
+     "hasSap": false,
+     "hasIcf": false,
+     "label": "Study Protocol",
+     "date": "2022-11-22",
+     "uploadDate": "2024-11-07T16:14",
+     "filename": "Prot_000.pdf",
+     "size": 2279857
+    },
+    {
+     "typeAbbrev": "SAP",
+     "hasProtocol": false,
+     "hasSap": true,
+     "hasIcf": false,
+     "label": "Statistical Analysis Plan",
+     "date": "2023-07-17",
+     "uploadDate": "2024-11-07T16:15",
+     "filename": "SAP_001.pdf",
+     "size": 396273
+    }
+   ]
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-02"
+  },
+  "interventionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D019274",
+     "term": "Botulinum Toxins, Type A"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D001905",
+     "term": "Botulinum Toxins"
+    },
+    {
+     "id": "D008666",
+     "term": "Metalloendopeptidases"
+    },
+    {
+     "id": "D010450",
+     "term": "Endopeptidases"
+    },
+    {
+     "id": "D010447",
+     "term": "Peptide Hydrolases"
+    },
+    {
+     "id": "D006867",
+     "term": "Hydrolases"
+    },
+    {
+     "id": "D004798",
+     "term": "Enzymes"
+    },
+    {
+     "id": "D045762",
+     "term": "Enzymes and Coenzymes"
+    },
+    {
+     "id": "D045726",
+     "term": "Metalloproteases"
+    },
+    {
+     "id": "D001426",
+     "term": "Bacterial Proteins"
+    },
+    {
+     "id": "D011506",
+     "term": "Proteins"
+    },
+    {
+     "id": "D000602",
+     "term": "Amino Acids, Peptides, and Proteins"
+    },
+    {
+     "id": "D001427",
+     "term": "Bacterial Toxins"
+    },
+    {
+     "id": "D014118",
+     "term": "Toxins, Biological"
+    },
+    {
+     "id": "D001685",
+     "term": "Biological Factors"
+    }
+   ]
+  }
+ },
+ "hasResults": true
+}

@@ -1,0 +1,4253 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT05105841",
+   "orgStudyIdInfo": {
+    "id": "M20-353"
+   },
+   "organization": {
+    "fullName": "AbbVie",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "Study to Assess Change in Disease Activity and Adverse Events of Oral Venetoclax in Combination With Intravenous (IV) Obinutuzumab or Oral Ibrutinib in Adult Participants With Untreated Chronic Lymphocytic Leukemia (CLL)/Small Lymphocytic Lymphoma (SLL)",
+   "officialTitle": "A Phase 2 Study of the Safety and Efficacy of Venetoclax in Combination With Obinutuzumab or Ibrutinib in Japanese Subjects With Previously Untreated Chronic Lymphocytic Leukemia (CLL)/Small Lymphocytic Lymphoma (SLL)"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2026-09",
+   "overallStatus": "COMPLETED",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": true,
+    "nctId": "NCT03123029",
+    "statusForNctId": "AVAILABLE"
+   },
+   "startDateStruct": {
+    "date": "2021-11-08",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2025-10-09",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2025-10-09",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2021-10-25",
+   "studyFirstSubmitQcDate": "2021-10-25",
+   "studyFirstPostDateStruct": {
+    "date": "2021-11-03",
+    "type": "ACTUAL"
+   },
+   "resultsFirstSubmitDate": "2026-09-29",
+   "resultsFirstSubmitQcDate": "2026-09-29",
+   "resultsFirstPostDateStruct": {
+    "date": "2026-10-21",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2026-09-29",
+   "lastUpdatePostDateStruct": {
+    "date": "2026-10-21",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "AbbVie",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": false,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false,
+   "isUsExport": true
+  },
+  "descriptionModule": {
+   "briefSummary": "Chronic lymphocytic leukemia (CLL) is the most common leukemia in Western countries, representing approximately 30% of all adult leukemias. There is a large difference in proportion of malignant lymphoma between the United States (US) and Japan was seen in CLL/small lymphocytic lymphoma (SLL) (Japan, 3.2%; US, 24.1%). The purpose of this study is to assess how well venetoclax works in combination with obinutuzumab (V+G, Cohort 1) or with ibrutinib (V+I, Cohort 2) in Japanese participants with previously untreated CLL/Small Lymphocytic Lymphoma (SLL). Adverse events and change in disease activity will be assessed.\n\nVenetoclax is an approved drug for the treatment of CLL and SLL. Study doctors put the participants in 1 of 2 groups, called treatment arms, based on variable alternating assignment. Approximately 20 adult participants with previously untreated CLL/SLL will be enrolled in the study in approximately 20 sites in Japan.\n\nParticipants in group 1 will receive oral venetoclax + intravenous (IV) obinutuzumab (V+G) in 28-day cycles for a total of 12 cycles, and participants in group 2 will receive oral venetoclax + oral ibrutinib (V+I) in 28-day cycles for a total of 15 cycles.\n\nThere may be higher treatment burden for participants in this trial compared to their standard of care. Participants will attend regular visits during the study at a hospital or clinic. The effect of the treatment will be checked by medical assessments, blood tests, and checking for side effects."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Chronic Lymphocytic Leukemia (CLL)",
+    "Small Lymphocytic Lymphoma (SLL)"
+   ],
+   "keywords": [
+    "Chronic Lymphocytic Leukemia (CLL)",
+    "Small Lymphocytic Lymphoma (SLL)",
+    "Ibrutinib",
+    "Imbruvica",
+    "Venetoclax",
+    "Venclexta",
+    "Venclyxto",
+    "Obinutuzumab",
+    "GA101",
+    "Gazyva",
+    "RO5072759"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE2"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "NONE"
+    }
+   },
+   "enrollmentInfo": {
+    "count": 20,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "Venetoclax + Obinutuzumab (V+G)",
+     "type": "EXPERIMENTAL",
+     "description": "Participants will receive venetoclax + obinutuzumab for twelve 28-day cycles.",
+     "interventionNames": [
+      "Drug: Venetoclax",
+      "Drug: Obinutuzumab"
+     ]
+    },
+    {
+     "label": "Venetoclax + Ibrutinib (V+I)",
+     "type": "EXPERIMENTAL",
+     "description": "Participants will receive venetoclax + ibrutinib for fifteen 28-day cycles.",
+     "interventionNames": [
+      "Drug: Venetoclax",
+      "Drug: Ibrutinib"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "Venetoclax",
+     "description": "Oral Tablet",
+     "armGroupLabels": [
+      "Venetoclax + Ibrutinib (V+I)",
+      "Venetoclax + Obinutuzumab (V+G)"
+     ],
+     "otherNames": [
+      "Venclexta",
+      "ABT-199",
+      "GDC-0199"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Ibrutinib",
+     "description": "Oral Capsule",
+     "armGroupLabels": [
+      "Venetoclax + Ibrutinib (V+I)"
+     ],
+     "otherNames": [
+      "Imbruvica"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Obinutuzumab",
+     "description": "Intravenous (IV) Infusion",
+     "armGroupLabels": [
+      "Venetoclax + Obinutuzumab (V+G)"
+     ],
+     "otherNames": [
+      "GA101",
+      "Gazyva",
+      "RO5072759"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Complete Remission (CR) and CR With an Incomplete Marrow Recovery (CRi) Rate Per Independent Review Committee (IRC)",
+     "description": "CR+CRi rate was defined as the percentage of participants achieving a best response of CR or CRi as assessed by an IRC per 2008 International Workshop on Chronic Lymphocytic Leukemia (iwCLL) criteria for tumor response.\n\nCR required all of the following:\n\n* Group A:\n\n  * Lymphadenopathy: None \\> 1.5 centimeters\n  * Blood Lymphocytes: \\<4,000/microliter (\u03bcL)\n  * Hepatomegaly: None\n  * Splenomegaly: None\n  * Marrow: Normocellular, \\< 30% lymphocytes, no B-lymphoid nodules\n* Group B:\n\n  * Platelet Count: \\> 100,000/\u03bcL\n  * Hemoglobin: \\> 11.0 grams per deciliter (g/dL)\n  * Neutrophils: \\> 1500/\u03bcL\n\nCRi was defined as a CR with peripheral cytopenia and incomplete recovery of the bone marrow, manifested by persistent cytopenias.",
+     "timeFrame": "Up to 46 months"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "CR+CRi Rate Per Investigator Assessment",
+     "description": "CR+CRi rate was defined as the percentage of participants achieving a best response of CR or CRi as assessed by an IRC per iwCLL criteria for tumor response.\n\nCR required all of the following:\n\n* Group A:\n\n  * Lymphadenopathy: None \\> 1.5 centimeters\n  * Blood Lymphocytes: \\<4,000/\u03bcL\n  * Hepatomegaly: None\n  * Splenomegaly: None\n  * Marrow: Normocellular, \\< 30% lymphocytes, no B-lymphoid nodules\n* Group B:\n\n  * Platelet Count: \\> 100,000/\u03bcL\n  * Hemoglobin: \\> 11.0 g/dL\n  * Neutrophils: \\> 1500/\u03bcL\n\nCRi was defined as a CR with peripheral cytopenia and incomplete recovery of the bone marrow, manifested by persistent cytopenias.",
+     "timeFrame": "Up to 46 months"
+    },
+    {
+     "measure": "Overall Response Rate (ORR) Per IRC",
+     "description": "ORR was defined as the percentage of participants with a best overall response of CR, CRi, partial remission (PR) or nodular partial remission (nPR) per 2008 iwCLL criteria.\n\nPR required at Least 2 Criteria from Group A AND at least 1 Criterion from Group B:\n\n* Group A:\n\n  * Lymphadenopathy: Decrease \u2265 50%\n  * Blood Lymphocytes: Decrease \u2265 50% from baseline\n  * Hepatomegaly: Decrease \u2265 50%\n  * Splenomegaly: Decrease \u2265 50%\n  * Marrow: 50% reduction in marrow infiltrate or B-lymphoid nodules\n* Group B:\n\n  * Platelet Count: \\> 100,000/\u03bcL or increase \u2265 50% over baseline\n  * Hemoglobin: \\> 11.0 g/dL or increase \u2265 50% over baseline\n  * Neutrophils: \\> 1500/\u03bcL or increase \u2265 50% over baseline\n\nnPR was a response that met the criteria for CR, but the bone marrow biopsy showed lymphoid nodules, reflecting residual disease.",
+     "timeFrame": "Baseline up to 46 months"
+    },
+    {
+     "measure": "ORR Per Investigator Assessment",
+     "description": "ORR was defined as the percentage of participants with a best overall response of CR, CRi, PR or nPR per 2008 iwCLL criteria.",
+     "timeFrame": "Baseline up to 46 months"
+    },
+    {
+     "measure": "Progression-Free Survival (PFS) Per IRC",
+     "description": "PFS was defined as the time from the date of first dose of any study drug until the date of disease progression or death due to any cause, whichever occurred first, according to iwCLL criteria. PFS was analyzed using Kaplan-Meier methodology.",
+     "timeFrame": "Up to 46 months"
+    },
+    {
+     "measure": "PFS Per Investigator Assessment",
+     "description": "PFS was defined as the time from the date of first dose of any study drug until the date of disease progression or death due to any cause, whichever occurred first, according to iwCLL criteria. PFS was analyzed using Kaplan-Meier methodology.",
+     "timeFrame": "Up to 46 months"
+    },
+    {
+     "measure": "Duration of Response (DOR) as Assessed by IRC",
+     "description": "DOR was defined as the time from the first occurrence of overall response (CR, CRi, PR or nPR) until disease progression or death due to any cause, whichever occurred first, as determined by an IRC according to iwCLL criteria.",
+     "timeFrame": "Up to 46 months"
+    },
+    {
+     "measure": "DOR as Assessed by Investigator",
+     "description": "DOR was defined as the time from the first occurrence of overall response (CR, CRi, PR or nPR) until disease progression or death due to any cause, whichever occurred first, as determined by an IRC according to iwCLL criteria.",
+     "timeFrame": "Up to 46 months"
+    },
+    {
+     "measure": "Overall Survival (OS)",
+     "description": "OS was defined as the time from the date of the first dose of any study drug until death due to any cause.",
+     "timeFrame": "Up to 46 months"
+    },
+    {
+     "measure": "Time to Progression (TTP) as Assessed by IRC",
+     "description": "TTP was defined as the time from the date of first dose of any study drug until the date of disease progression, as determined by an IRC according to iwCLL criteria.",
+     "timeFrame": "Up to 46 months"
+    },
+    {
+     "measure": "TTP as Assessed by Investigator",
+     "description": "TTP was defined as the time from the date of first dose of any study drug until the date of disease progression, as determined by an investigator according to iwCLL criteria.",
+     "timeFrame": "Up to 46 months"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n* Adult male or female, at least \u2265 65 years old; or 20 to 64 years old and have at least 1 of the following:\n\n  * Cumulative Illness Rating Scale (CIRS) score \\> 6.\n  * Creatinine clearance (CrCl) estimated \\< 70 mL/min using Cockcroft-Gault equation.\n* Must have measurable nodal disease (by computed tomography \\[CT\\]), defined as at least one lymph node \\> 1.5 cm in longest diameter.\n* Diagnosed Chronic Lymphocytic Leukemia (CLL)/Small Lymphocytic Lymphoma (SLL) that requires treatment according to the Modified 2008 International Workshop on Chronic Lymphocytic Leukemia (iwCLL) criteria.\n\nExclusion Criteria:\n\n* Transformation of Chronic Lymphocytic Leukemia (CLL) to aggressive non-Hodgkin lymphoma (NHL; Richter's transformation or pro-lymphocytic leukemia).\n* Previous treatment history for CLL/SLL.",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "20 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "overallOfficials": [
+    {
+     "name": "ABBVIE INC.",
+     "affiliation": "AbbVie",
+     "role": "STUDY_DIRECTOR"
+    }
+   ],
+   "locations": [
+    {
+     "facility": "NHO Nagoya Medical Center /ID# 233523",
+     "city": "Nagoya",
+     "state": "Aichi-ken",
+     "zip": "460-0001",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.18147,
+      "lon": 136.90641
+     }
+    },
+    {
+     "facility": "Aichi Cancer Center Hospital /ID# 238797",
+     "city": "Nagoya",
+     "state": "Aichi-ken",
+     "zip": "464-8681",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.18147,
+      "lon": 136.90641
+     }
+    },
+    {
+     "facility": "Japanese Red Cross Aichi Medical Center Nagoya Daini Hospital /ID# 233524",
+     "city": "Nagoya",
+     "state": "Aichi-ken",
+     "zip": "466-8650",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.18147,
+      "lon": 136.90641
+     }
+    },
+    {
+     "facility": "Chiba Cancer Center /ID# 238839",
+     "city": "Chiba",
+     "state": "Chiba",
+     "zip": "260-8717",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.6,
+      "lon": 140.11667
+     }
+    },
+    {
+     "facility": "National Hospital Organization Shikoku Cancer Center /ID# 234059",
+     "city": "Matsuyama",
+     "state": "Ehime",
+     "zip": "791-0280",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 33.83916,
+      "lon": 132.76574
+     }
+    },
+    {
+     "facility": "Kyushu University Hospital /ID# 238437",
+     "city": "Fukuoka",
+     "state": "Fukuoka",
+     "zip": "812-8582",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 33.6,
+      "lon": 130.41667
+     }
+    },
+    {
+     "facility": "Hokkaido University Hospital /ID# 238377",
+     "city": "Sapporo",
+     "state": "Hokkaido",
+     "zip": "060-8648",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 43.06667,
+      "lon": 141.35
+     }
+    },
+    {
+     "facility": "Hyogo Prefectural Amagasaki General Medical Center /ID# 234082",
+     "city": "Amagasaki-shi",
+     "state": "Hy\u014dgo",
+     "zip": "660-8550",
+     "country": "Japan"
+    },
+    {
+     "facility": "Tokai University Hospital /ID# 238970",
+     "city": "Isehara",
+     "state": "Kanagawa",
+     "zip": "259-1193",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.39932,
+      "lon": 139.31019
+     }
+    },
+    {
+     "facility": "University Hospital Kyoto Prefectural University of Medicine /ID# 239883",
+     "city": "Kyoto",
+     "state": "Kyoto",
+     "zip": "602-8566",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.02107,
+      "lon": 135.75385
+     }
+    },
+    {
+     "facility": "Tohoku University Hospital /ID# 238433",
+     "city": "Sendai",
+     "state": "Miyagi",
+     "zip": "9808574",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 38.26667,
+      "lon": 140.86667
+     }
+    },
+    {
+     "facility": "Niigata University Medical & Dental Hospital /ID# 238324",
+     "city": "Niigata",
+     "state": "Niigata",
+     "zip": "951-8520",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 37.92259,
+      "lon": 139.04125
+     }
+    },
+    {
+     "facility": "Okayama University Hospital /ID# 238467",
+     "city": "Okayama",
+     "state": "Okayama-ken",
+     "zip": "700-8558",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 34.65,
+      "lon": 133.93333
+     }
+    },
+    {
+     "facility": "Kindai University Hospital /ID# 234001",
+     "city": "Sakai-shi",
+     "state": "Osaka",
+     "zip": "590-0197",
+     "country": "Japan"
+    },
+    {
+     "facility": "Osaka University Hospital /ID# 234037",
+     "city": "Suita-shi",
+     "state": "Osaka",
+     "zip": "565-0871",
+     "country": "Japan"
+    },
+    {
+     "facility": "Shimane University Hospital /ID# 234076",
+     "city": "Izumo-shi",
+     "state": "Shimane",
+     "zip": "693-8501",
+     "country": "Japan"
+    },
+    {
+     "facility": "Jichi Medical University Hospital /ID# 238434",
+     "city": "Shimotsuke-shi",
+     "state": "Tochigi",
+     "zip": "329-0498",
+     "country": "Japan"
+    },
+    {
+     "facility": "National Cancer Center Hospital /ID# 232449",
+     "city": "Chuo-ku",
+     "state": "Tokyo",
+     "zip": "104-0045",
+     "country": "Japan"
+    },
+    {
+     "facility": "The Cancer Institute Hospital Of JFCR /ID# 232450",
+     "city": "Koto-ku",
+     "state": "Tokyo",
+     "zip": "135-8550",
+     "country": "Japan"
+    },
+    {
+     "facility": "Yamagata University Hospital /ID# 234032",
+     "city": "Yamagata",
+     "state": "Yamagata",
+     "zip": "990-9585",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 38.23333,
+      "lon": 140.36667
+     }
+    }
+   ]
+  },
+  "referencesModule": {
+   "seeAlsoLinks": [
+    {
+     "label": "Related info",
+     "url": "https://www.rxabbvie.com/"
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "YES",
+   "description": "AbbVie is committed to responsible clinical trial data sharing. This includes access to anonymized, individual and trial-level data (analysis data sets), as well as other information.",
+   "infoTypes": [
+    "STUDY_PROTOCOL",
+    "SAP"
+   ],
+   "timeFrame": "For details on when studies are available for sharing visit https://vivli.org/ourmember/abbvie/",
+   "accessCriteria": "To learn more about the process, or to submit a request, visit the following link https://www.abbvieclinicaltrials.com/hcp/data-sharing/",
+   "url": "https://vivli.org/ourmember/abbvie/"
+  }
+ },
+ "resultsSection": {
+  "participantFlowModule": {
+   "groups": [
+    {
+     "id": "FG000",
+     "title": "Venetoclax + Obinutuzumab",
+     "description": "Participants received obinutuzumab 100 milligram (mg) or 1000 mg, depending on splitting rules, intravenously (IV) on Cycle 1 Day 1 (if 100 mg administered on Day 1, then 900 mg was administered on Day 2) and then 1000 mg on Days 8 and 15 of Cycle 1. For all subsequent cycles (up through the end of Cycle 6) participants received obinutuzumab 1000 mg on Day 1. Venetoclax was administered as oral tablets with a 5-step dose ramp-up beginning with a 20 mg dose (Cycle 1 Days 22 to 28) to reach the final dose of 400 mg (Cycle 2 Days 22 to 28). Venetoclax was continued at 400 mg once per day (QD) thereafter through Cycle 12. Each cycle was 28 days."
+    },
+    {
+     "id": "FG001",
+     "title": "Venetoclax + Ibrutinib",
+     "description": "Participants received ibrutinib 420 mg orally QD for 15 cycles, starting with 3 cycles of ibrutinib monotherapy. Venetoclax was administered with a 5-step dose ramp-up beginning at Cycle 4. The combination of venetoclax + ibrutinib was given for 12 cycles (through Cycle 15). Each cycle was 28 days."
+    }
+   ],
+   "periods": [
+    {
+     "title": "Overall Study",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "10"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "10"
+        }
+       ]
+      },
+      {
+       "type": "Received at Least 1 Dose of Study Drug",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "10"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "10"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "10"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "10"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "baselineCharacteristicsModule": {
+   "populationDescription": "The full analysis set (FAS) included all participants who received at least 1 dose of study drug.",
+   "groups": [
+    {
+     "id": "BG000",
+     "title": "Venetoclax + Obinutuzumab",
+     "description": "Participants received obinutuzumab 100 mg or 1000 mg, depending on splitting rules, IV on Cycle 1 Day 1 (if 100 mg administered on Day 1, then 900 mg was administered on Day 2) and then 1000 mg on Days 8 and 15 of Cycle 1. For all subsequent cycles (up through the end of Cycle 6) participants received obinutuzumab 1000 mg on Day 1. Venetoclax was administered as oral tablets with a 5-step dose ramp-up beginning with a 20 mg dose (Cycle 1 Days 22 to 28) to reach the final dose of 400 mg (Cycle 2 Days 22 to 28). Venetoclax was continued at 400 mg QD thereafter through Cycle 12. Each cycle was 28 days."
+    },
+    {
+     "id": "BG001",
+     "title": "Venetoclax + Ibrutinib",
+     "description": "Participants received ibrutinib 420 mg orally QD for 15 cycles, starting with 3 cycles of ibrutinib monotherapy. Venetoclax was administered with a 5-step dose ramp-up beginning at Cycle 4. The combination of venetoclax + ibrutinib was given for 12 cycles (through Cycle 15). Each cycle was 28 days."
+    },
+    {
+     "id": "BG002",
+     "title": "Total",
+     "description": "Total of all reporting groups"
+    }
+   ],
+   "denoms": [
+    {
+     "units": "Participants",
+     "counts": [
+      {
+       "groupId": "BG000",
+       "value": "10"
+      },
+      {
+       "groupId": "BG001",
+       "value": "10"
+      },
+      {
+       "groupId": "BG002",
+       "value": "20"
+      }
+     ]
+    }
+   ],
+   "measures": [
+    {
+     "title": "Age, Categorical",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "<=18 years",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Between 18 and 65 years",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "4"
+          },
+          {
+           "groupId": "BG001",
+           "value": "1"
+          },
+          {
+           "groupId": "BG002",
+           "value": "5"
+          }
+         ]
+        },
+        {
+         "title": ">=65 years",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "6"
+          },
+          {
+           "groupId": "BG001",
+           "value": "9"
+          },
+          {
+           "groupId": "BG002",
+           "value": "15"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Sex: Female, Male",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Female",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "4"
+          },
+          {
+           "groupId": "BG001",
+           "value": "4"
+          },
+          {
+           "groupId": "BG002",
+           "value": "8"
+          }
+         ]
+        },
+        {
+         "title": "Male",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "6"
+          },
+          {
+           "groupId": "BG001",
+           "value": "6"
+          },
+          {
+           "groupId": "BG002",
+           "value": "12"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Race (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "American Indian or Alaska Native",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Asian",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "10"
+          },
+          {
+           "groupId": "BG001",
+           "value": "10"
+          },
+          {
+           "groupId": "BG002",
+           "value": "20"
+          }
+         ]
+        },
+        {
+         "title": "Native Hawaiian or Other Pacific Islander",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Black or African American",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "White",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "More than one race",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Race/Ethnicity, Customized",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "title": "Japanese",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "10"
+          },
+          {
+           "groupId": "BG001",
+           "value": "10"
+          },
+          {
+           "groupId": "BG002",
+           "value": "20"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Chinese",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Korean",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Taiwanese",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Other",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Complete Remission (CR) and CR With an Incomplete Marrow Recovery (CRi) Rate Per Independent Review Committee (IRC)",
+     "description": "CR+CRi rate was defined as the percentage of participants achieving a best response of CR or CRi as assessed by an IRC per 2008 International Workshop on Chronic Lymphocytic Leukemia (iwCLL) criteria for tumor response.\n\nCR required all of the following:\n\n* Group A:\n\n  * Lymphadenopathy: None \\> 1.5 centimeters\n  * Blood Lymphocytes: \\<4,000/microliter (\u03bcL)\n  * Hepatomegaly: None\n  * Splenomegaly: None\n  * Marrow: Normocellular, \\< 30% lymphocytes, no B-lymphoid nodules\n* Group B:\n\n  * Platelet Count: \\> 100,000/\u03bcL\n  * Hemoglobin: \\> 11.0 grams per deciliter (g/dL)\n  * Neutrophils: \\> 1500/\u03bcL\n\nCRi was defined as a CR with peripheral cytopenia and incomplete recovery of the bone marrow, manifested by persistent cytopenias.",
+     "populationDescription": "The per-protocol population (PP) included all FAS participants who had evaluable disease at baseline and received at least 1 dose of study drug.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Up to 46 months",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Venetoclax + Obinutuzumab",
+       "description": "Participants received obinutuzumab 100 mg or 1000 mg, depending on splitting rules, IV on Cycle 1 Day 1 (if 100 mg administered on Day 1, then 900 mg was administered on Day 2) and then 1000 mg on Days 8 and 15 of Cycle 1. For all subsequent cycles (up through the end of Cycle 6) participants received obinutuzumab 1000 mg on Day 1. Venetoclax was administered as oral tablets with a 5-step dose ramp-up beginning with a 20 mg dose (Cycle 1 Days 22 to 28) to reach the final dose of 400 mg (Cycle 2 Days 22 to 28). Venetoclax was continued at 400 mg QD thereafter through Cycle 12. Each cycle was 28 days."
+      },
+      {
+       "id": "OG001",
+       "title": "Venetoclax + Ibrutinib",
+       "description": "Participants received ibrutinib 420 mg orally QD for 15 cycles, starting with 3 cycles of ibrutinib monotherapy. Venetoclax was administered with a 5-step dose ramp-up beginning at Cycle 4. The combination of venetoclax + ibrutinib was given for 12 cycles (through Cycle 15). Each cycle was 28 days."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "10"
+        },
+        {
+         "groupId": "OG001",
+         "value": "10"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "100",
+           "lowerLimit": "69.2",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "80.0",
+           "lowerLimit": "44.4",
+           "upperLimit": "97.5"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "CR+CRi Rate Per Investigator Assessment",
+     "description": "CR+CRi rate was defined as the percentage of participants achieving a best response of CR or CRi as assessed by an IRC per iwCLL criteria for tumor response.\n\nCR required all of the following:\n\n* Group A:\n\n  * Lymphadenopathy: None \\> 1.5 centimeters\n  * Blood Lymphocytes: \\<4,000/\u03bcL\n  * Hepatomegaly: None\n  * Splenomegaly: None\n  * Marrow: Normocellular, \\< 30% lymphocytes, no B-lymphoid nodules\n* Group B:\n\n  * Platelet Count: \\> 100,000/\u03bcL\n  * Hemoglobin: \\> 11.0 g/dL\n  * Neutrophils: \\> 1500/\u03bcL\n\nCRi was defined as a CR with peripheral cytopenia and incomplete recovery of the bone marrow, manifested by persistent cytopenias.",
+     "populationDescription": "FAS included all participants who received at least 1 dose of study drug.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Up to 46 months",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Venetoclax + Obinutuzumab",
+       "description": "Participants received obinutuzumab 100 mg or 1000 mg, depending on splitting rules, IV on Cycle 1 Day 1 (if 100 mg administered on Day 1, then 900 mg was administered on Day 2) and then 1000 mg on Days 8 and 15 of Cycle 1. For all subsequent cycles (up through the end of Cycle 6) participants received obinutuzumab 1000 mg on Day 1. Venetoclax was administered as oral tablets with a 5-step dose ramp-up beginning with a 20 mg dose (Cycle 1 Days 22 to 28) to reach the final dose of 400 mg (Cycle 2 Days 22 to 28). Venetoclax was continued at 400 mg QD thereafter through Cycle 12. Each cycle was 28 days."
+      },
+      {
+       "id": "OG001",
+       "title": "Venetoclax + Ibrutinib",
+       "description": "Participants received ibrutinib 420 mg orally QD for 15 cycles, starting with 3 cycles of ibrutinib monotherapy. Venetoclax was administered with a 5-step dose ramp-up beginning at Cycle 4. The combination of venetoclax + ibrutinib was given for 12 cycles (through Cycle 15). Each cycle was 28 days."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "10"
+        },
+        {
+         "groupId": "OG001",
+         "value": "10"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "90.0",
+           "lowerLimit": "55.5",
+           "upperLimit": "99.7"
+          },
+          {
+           "groupId": "OG001",
+           "value": "60.0",
+           "lowerLimit": "26.2",
+           "upperLimit": "87.8"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Overall Response Rate (ORR) Per IRC",
+     "description": "ORR was defined as the percentage of participants with a best overall response of CR, CRi, partial remission (PR) or nodular partial remission (nPR) per 2008 iwCLL criteria.\n\nPR required at Least 2 Criteria from Group A AND at least 1 Criterion from Group B:\n\n* Group A:\n\n  * Lymphadenopathy: Decrease \u2265 50%\n  * Blood Lymphocytes: Decrease \u2265 50% from baseline\n  * Hepatomegaly: Decrease \u2265 50%\n  * Splenomegaly: Decrease \u2265 50%\n  * Marrow: 50% reduction in marrow infiltrate or B-lymphoid nodules\n* Group B:\n\n  * Platelet Count: \\> 100,000/\u03bcL or increase \u2265 50% over baseline\n  * Hemoglobin: \\> 11.0 g/dL or increase \u2265 50% over baseline\n  * Neutrophils: \\> 1500/\u03bcL or increase \u2265 50% over baseline\n\nnPR was a response that met the criteria for CR, but the bone marrow biopsy showed lymphoid nodules, reflecting residual disease.",
+     "populationDescription": "PP included all FAS participants who had evaluable disease at baseline and received at least 1 dose of study drug.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Baseline up to 46 months",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Venetoclax + Obinutuzumab",
+       "description": "Participants received obinutuzumab 100 mg or 1000 mg, depending on splitting rules, IV on Cycle 1 Day 1 (if 100 mg administered on Day 1, then 900 mg was administered on Day 2) and then 1000 mg on Days 8 and 15 of Cycle 1. For all subsequent cycles (up through the end of Cycle 6) participants received obinutuzumab 1000 mg on Day 1. Venetoclax was administered as oral tablets with a 5-step dose ramp-up beginning with a 20 mg dose (Cycle 1 Days 22 to 28) to reach the final dose of 400 mg (Cycle 2 Days 22 to 28). Venetoclax was continued at 400 mg QD thereafter through Cycle 12. Each cycle was 28 days."
+      },
+      {
+       "id": "OG001",
+       "title": "Venetoclax + Ibrutinib",
+       "description": "Participants received ibrutinib 420 mg orally QD for 15 cycles, starting with 3 cycles of ibrutinib monotherapy. Venetoclax was administered with a 5-step dose ramp-up beginning at Cycle 4. The combination of venetoclax + ibrutinib was given for 12 cycles (through Cycle 15). Each cycle was 28 days."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "10"
+        },
+        {
+         "groupId": "OG001",
+         "value": "10"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "100",
+           "lowerLimit": "69.2",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "100",
+           "lowerLimit": "69.2",
+           "upperLimit": "100.0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "ORR Per Investigator Assessment",
+     "description": "ORR was defined as the percentage of participants with a best overall response of CR, CRi, PR or nPR per 2008 iwCLL criteria.",
+     "populationDescription": "FAS included all participants who received at least 1 dose of study drug.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Baseline up to 46 months",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Venetoclax + Obinutuzumab",
+       "description": "Participants received obinutuzumab 100 mg or 1000 mg, depending on splitting rules, IV on Cycle 1 Day 1 (if 100 mg administered on Day 1, then 900 mg was administered on Day 2) and then 1000 mg on Days 8 and 15 of Cycle 1. For all subsequent cycles (up through the end of Cycle 6) participants received obinutuzumab 1000 mg on Day 1. Venetoclax was administered as oral tablets with a 5-step dose ramp-up beginning with a 20 mg dose (Cycle 1 Days 22 to 28) to reach the final dose of 400 mg (Cycle 2 Days 22 to 28). Venetoclax was continued at 400 mg QD thereafter through Cycle 12. Each cycle was 28 days."
+      },
+      {
+       "id": "OG001",
+       "title": "Venetoclax + Ibrutinib",
+       "description": "Participants received ibrutinib 420 mg orally QD for 15 cycles, starting with 3 cycles of ibrutinib monotherapy. Venetoclax was administered with a 5-step dose ramp-up beginning at Cycle 4. The combination of venetoclax + ibrutinib was given for 12 cycles (through Cycle 15). Each cycle was 28 days."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "10"
+        },
+        {
+         "groupId": "OG001",
+         "value": "10"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "100",
+           "lowerLimit": "69.2",
+           "upperLimit": "100.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "90.0",
+           "lowerLimit": "55.5",
+           "upperLimit": "99.7"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Progression-Free Survival (PFS) Per IRC",
+     "description": "PFS was defined as the time from the date of first dose of any study drug until the date of disease progression or death due to any cause, whichever occurred first, according to iwCLL criteria. PFS was analyzed using Kaplan-Meier methodology.",
+     "populationDescription": "PP included all FAS participants who had evaluable disease at baseline and received at least 1 dose of study drug.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEDIAN",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "months",
+     "timeFrame": "Up to 46 months",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Venetoclax + Obinutuzumab",
+       "description": "Participants received obinutuzumab 100 mg or 1000 mg, depending on splitting rules, IV on Cycle 1 Day 1 (if 100 mg administered on Day 1, then 900 mg was administered on Day 2) and then 1000 mg on Days 8 and 15 of Cycle 1. For all subsequent cycles (up through the end of Cycle 6) participants received obinutuzumab 1000 mg on Day 1. Venetoclax was administered as oral tablets with a 5-step dose ramp-up beginning with a 20 mg dose (Cycle 1 Days 22 to 28) to reach the final dose of 400 mg (Cycle 2 Days 22 to 28). Venetoclax was continued at 400 mg QD thereafter through Cycle 12. Each cycle was 28 days."
+      },
+      {
+       "id": "OG001",
+       "title": "Venetoclax + Ibrutinib",
+       "description": "Participants received ibrutinib 420 mg orally QD for 15 cycles, starting with 3 cycles of ibrutinib monotherapy. Venetoclax was administered with a 5-step dose ramp-up beginning at Cycle 4. The combination of venetoclax + ibrutinib was given for 12 cycles (through Cycle 15). Each cycle was 28 days."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "10"
+        },
+        {
+         "groupId": "OG001",
+         "value": "10"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "NA",
+           "lowerLimit": "NA",
+           "upperLimit": "NA",
+           "comment": "Not reached due to insufficient number of events."
+          },
+          {
+           "groupId": "OG001",
+           "value": "NA",
+           "lowerLimit": "24.6",
+           "upperLimit": "NA",
+           "comment": "Not reached due to insufficient number of events."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "PFS Per Investigator Assessment",
+     "description": "PFS was defined as the time from the date of first dose of any study drug until the date of disease progression or death due to any cause, whichever occurred first, according to iwCLL criteria. PFS was analyzed using Kaplan-Meier methodology.",
+     "populationDescription": "FAS included all participants who received at least 1 dose of study drug.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEDIAN",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "months",
+     "timeFrame": "Up to 46 months",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Venetoclax + Obinutuzumab",
+       "description": "Participants received obinutuzumab 100 mg or 1000 mg, depending on splitting rules, IV on Cycle 1 Day 1 (if 100 mg administered on Day 1, then 900 mg was administered on Day 2) and then 1000 mg on Days 8 and 15 of Cycle 1. For all subsequent cycles (up through the end of Cycle 6) participants received obinutuzumab 1000 mg on Day 1. Venetoclax was administered as oral tablets with a 5-step dose ramp-up beginning with a 20 mg dose (Cycle 1 Days 22 to 28) to reach the final dose of 400 mg (Cycle 2 Days 22 to 28). Venetoclax was continued at 400 mg QD thereafter through Cycle 12. Each cycle was 28 days."
+      },
+      {
+       "id": "OG001",
+       "title": "Venetoclax + Ibrutinib",
+       "description": "Participants received ibrutinib 420 mg orally QD for 15 cycles, starting with 3 cycles of ibrutinib monotherapy. Venetoclax was administered with a 5-step dose ramp-up beginning at Cycle 4. The combination of venetoclax + ibrutinib was given for 12 cycles (through Cycle 15). Each cycle was 28 days."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "10"
+        },
+        {
+         "groupId": "OG001",
+         "value": "10"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "NA",
+           "lowerLimit": "NA",
+           "upperLimit": "NA",
+           "comment": "Not reached due to insufficient number of events."
+          },
+          {
+           "groupId": "OG001",
+           "value": "31.0",
+           "lowerLimit": "16.2",
+           "upperLimit": "NA",
+           "comment": "Not reached due to insufficient number of events."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Duration of Response (DOR) as Assessed by IRC",
+     "description": "DOR was defined as the time from the first occurrence of overall response (CR, CRi, PR or nPR) until disease progression or death due to any cause, whichever occurred first, as determined by an IRC according to iwCLL criteria.",
+     "populationDescription": "PP included all FAS participants who had evaluable disease at baseline and received at least 1 dose of study drug. Here, \"Overall Number of Participants Analyzed\" is the number of participants evaluable for this outcome measure with CR, CRi, nPR or PR.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEDIAN",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "months",
+     "timeFrame": "Up to 46 months",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Venetoclax + Obinutuzumab",
+       "description": "Participants received obinutuzumab 100 mg or 1000 mg, depending on splitting rules, IV on Cycle 1 Day 1 (if 100 mg administered on Day 1, then 900 mg was administered on Day 2) and then 1000 mg on Days 8 and 15 of Cycle 1. For all subsequent cycles (up through the end of Cycle 6) participants received obinutuzumab 1000 mg on Day 1. Venetoclax was administered as oral tablets with a 5-step dose ramp-up beginning with a 20 mg dose (Cycle 1 Days 22 to 28) to reach the final dose of 400 mg (Cycle 2 Days 22 to 28). Venetoclax was continued at 400 mg QD thereafter through Cycle 12. Each cycle was 28 days."
+      },
+      {
+       "id": "OG001",
+       "title": "Venetoclax + Ibrutinib",
+       "description": "Participants received ibrutinib 420 mg orally QD for 15 cycles, starting with 3 cycles of ibrutinib monotherapy. Venetoclax was administered with a 5-step dose ramp-up beginning at Cycle 4. The combination of venetoclax + ibrutinib was given for 12 cycles (through Cycle 15). Each cycle was 28 days."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "10"
+        },
+        {
+         "groupId": "OG001",
+         "value": "10"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "NA",
+           "lowerLimit": "NA",
+           "upperLimit": "NA",
+           "comment": "Not reached due to insufficient number of events."
+          },
+          {
+           "groupId": "OG001",
+           "value": "NA",
+           "lowerLimit": "17.3",
+           "upperLimit": "NA",
+           "comment": "Not reached due to insufficient number of events."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "DOR as Assessed by Investigator",
+     "description": "DOR was defined as the time from the first occurrence of overall response (CR, CRi, PR or nPR) until disease progression or death due to any cause, whichever occurred first, as determined by an IRC according to iwCLL criteria.",
+     "populationDescription": "FAS included all participants who received at least 1 dose of study drug. Here, \"Overall Number of Participants Analyzed\" is the number of participants evaluable for this outcome measure with CR, CRi, nPR or PR.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEDIAN",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "months",
+     "timeFrame": "Up to 46 months",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Venetoclax + Obinutuzumab",
+       "description": "Participants received obinutuzumab 100 mg or 1000 mg, depending on splitting rules, IV on Cycle 1 Day 1 (if 100 mg administered on Day 1, then 900 mg was administered on Day 2) and then 1000 mg on Days 8 and 15 of Cycle 1. For all subsequent cycles (up through the end of Cycle 6) participants received obinutuzumab 1000 mg on Day 1. Venetoclax was administered as oral tablets with a 5-step dose ramp-up beginning with a 20 mg dose (Cycle 1 Days 22 to 28) to reach the final dose of 400 mg (Cycle 2 Days 22 to 28). Venetoclax was continued at 400 mg QD thereafter through Cycle 12. Each cycle was 28 days."
+      },
+      {
+       "id": "OG001",
+       "title": "Venetoclax + Ibrutinib",
+       "description": "Participants received ibrutinib 420 mg orally QD for 15 cycles, starting with 3 cycles of ibrutinib monotherapy. Venetoclax was administered with a 5-step dose ramp-up beginning at Cycle 4. The combination of venetoclax + ibrutinib was given for 12 cycles (through Cycle 15). Each cycle was 28 days."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "10"
+        },
+        {
+         "groupId": "OG001",
+         "value": "9"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "NA",
+           "lowerLimit": "NA",
+           "upperLimit": "NA",
+           "comment": "Not reached due to insufficient number of events."
+          },
+          {
+           "groupId": "OG001",
+           "value": "NA",
+           "lowerLimit": "7.7",
+           "upperLimit": "NA",
+           "comment": "Not reached due to insufficient number of events."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Overall Survival (OS)",
+     "description": "OS was defined as the time from the date of the first dose of any study drug until death due to any cause.",
+     "populationDescription": "FAS included all participants who received at least 1 dose of study drug.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEDIAN",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "months",
+     "timeFrame": "Up to 46 months",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Venetoclax + Obinutuzumab",
+       "description": "Participants received obinutuzumab 100 mg or 1000 mg, depending on splitting rules, IV on Cycle 1 Day 1 (if 100 mg administered on Day 1, then 900 mg was administered on Day 2) and then 1000 mg on Days 8 and 15 of Cycle 1. For all subsequent cycles (up through the end of Cycle 6) participants received obinutuzumab 1000 mg on Day 1. Venetoclax was administered as oral tablets with a 5-step dose ramp-up beginning with a 20 mg dose (Cycle 1 Days 22 to 28) to reach the final dose of 400 mg (Cycle 2 Days 22 to 28). Venetoclax was continued at 400 mg QD thereafter through Cycle 12. Each cycle was 28 days."
+      },
+      {
+       "id": "OG001",
+       "title": "Venetoclax + Ibrutinib",
+       "description": "Participants received ibrutinib 420 mg orally QD for 15 cycles, starting with 3 cycles of ibrutinib monotherapy. Venetoclax was administered with a 5-step dose ramp-up beginning at Cycle 4. The combination of venetoclax + ibrutinib was given for 12 cycles (through Cycle 15). Each cycle was 28 days."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "10"
+        },
+        {
+         "groupId": "OG001",
+         "value": "10"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "NA",
+           "lowerLimit": "NA",
+           "upperLimit": "NA",
+           "comment": "Not reached due to insufficient number of events."
+          },
+          {
+           "groupId": "OG001",
+           "value": "NA",
+           "lowerLimit": "NA",
+           "upperLimit": "NA",
+           "comment": "Not reached due to insufficient number of events."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Time to Progression (TTP) as Assessed by IRC",
+     "description": "TTP was defined as the time from the date of first dose of any study drug until the date of disease progression, as determined by an IRC according to iwCLL criteria.",
+     "populationDescription": "PP included all FAS participants who had evaluable disease at baseline and received at least 1 dose of study drug.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEDIAN",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "months",
+     "timeFrame": "Up to 46 months",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Venetoclax + Obinutuzumab",
+       "description": "Participants received obinutuzumab 100 mg or 1000 mg, depending on splitting rules, IV on Cycle 1 Day 1 (if 100 mg administered on Day 1, then 900 mg was administered on Day 2) and then 1000 mg on Days 8 and 15 of Cycle 1. For all subsequent cycles (up through the end of Cycle 6) participants received obinutuzumab 1000 mg on Day 1. Venetoclax was administered as oral tablets with a 5-step dose ramp-up beginning with a 20 mg dose (Cycle 1 Days 22 to 28) to reach the final dose of 400 mg (Cycle 2 Days 22 to 28). Venetoclax was continued at 400 mg QD thereafter through Cycle 12. Each cycle was 28 days."
+      },
+      {
+       "id": "OG001",
+       "title": "Venetoclax + Ibrutinib",
+       "description": "Participants received ibrutinib 420 mg orally QD for 15 cycles, starting with 3 cycles of ibrutinib monotherapy. Venetoclax was administered with a 5-step dose ramp-up beginning at Cycle 4. The combination of venetoclax + ibrutinib was given for 12 cycles (through Cycle 15). Each cycle was 28 days."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "10"
+        },
+        {
+         "groupId": "OG001",
+         "value": "10"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "NA",
+           "lowerLimit": "NA",
+           "upperLimit": "NA",
+           "comment": "Not reached due to insufficient number of events."
+          },
+          {
+           "groupId": "OG001",
+           "value": "NA",
+           "lowerLimit": "24.6",
+           "upperLimit": "NA",
+           "comment": "Not reached due to insufficient number of events."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "TTP as Assessed by Investigator",
+     "description": "TTP was defined as the time from the date of first dose of any study drug until the date of disease progression, as determined by an investigator according to iwCLL criteria.",
+     "populationDescription": "FAS included all participants who received at least 1 dose of study drug.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEDIAN",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "months",
+     "timeFrame": "Up to 46 months",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Venetoclax + Obinutuzumab",
+       "description": "Participants received obinutuzumab 100 mg or 1000 mg, depending on splitting rules, IV on Cycle 1 Day 1 (if 100 mg administered on Day 1, then 900 mg was administered on Day 2) and then 1000 mg on Days 8 and 15 of Cycle 1. For all subsequent cycles (up through the end of Cycle 6) participants received obinutuzumab 1000 mg on Day 1. Venetoclax was administered as oral tablets with a 5-step dose ramp-up beginning with a 20 mg dose (Cycle 1 Days 22 to 28) to reach the final dose of 400 mg (Cycle 2 Days 22 to 28). Venetoclax was continued at 400 mg QD thereafter through Cycle 12. Each cycle was 28 days."
+      },
+      {
+       "id": "OG001",
+       "title": "Venetoclax + Ibrutinib",
+       "description": "Participants received ibrutinib 420 mg orally QD for 15 cycles, starting with 3 cycles of ibrutinib monotherapy. Venetoclax was administered with a 5-step dose ramp-up beginning at Cycle 4. The combination of venetoclax + ibrutinib was given for 12 cycles (through Cycle 15). Each cycle was 28 days."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "10"
+        },
+        {
+         "groupId": "OG001",
+         "value": "10"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "NA",
+           "lowerLimit": "NA",
+           "upperLimit": "NA",
+           "comment": "Not reached due to insufficient number of events."
+          },
+          {
+           "groupId": "OG001",
+           "value": "31.0",
+           "lowerLimit": "16.2",
+           "upperLimit": "NA",
+           "comment": "Not reached due to insufficient number of events."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "adverseEventsModule": {
+   "frequencyThreshold": "5",
+   "timeFrame": "All-cause mortality and adverse event tables include events reported from the start of safety data collection to the end of the study. The median time on follow-up was 1134.5 and 1172.5 days for arms Venetoclax + Obinutuzumab and Venetoclax + Ibrutinib respectively.",
+   "eventGroups": [
+    {
+     "id": "EG000",
+     "title": "Venetoclax + Obinutuzumab",
+     "description": "Participants received obinutuzumab 100 mg or 1000 mg, depending on splitting rules, IV on Cycle 1 Day 1 (if 100 mg administered on Day 1, then 900 mg was administered on Day 2) and then 1000 mg on Days 8 and 15 of Cycle 1. For all subsequent cycles (up through the end of Cycle 6) participants received obinutuzumab 1000 mg on Day 1. Venetoclax was administered as oral tablets with a 5-step dose ramp-up beginning with a 20 mg dose (Cycle 1 Days 22 to 28) to reach the final dose of 400 mg (Cycle 2 Days 22 to 28). Venetoclax was continued at 400 mg QD thereafter through Cycle 12. Each cycle was 28 days.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 10,
+     "seriousNumAffected": 5,
+     "seriousNumAtRisk": 10,
+     "otherNumAffected": 10,
+     "otherNumAtRisk": 10
+    },
+    {
+     "id": "EG001",
+     "title": "Venetoclax + Ibrutinib",
+     "description": "Participants received ibrutinib 420 mg orally QD for 15 cycles, starting with 3 cycles of ibrutinib monotherapy. Venetoclax was administered with a 5-step dose ramp-up beginning at Cycle 4. The combination of venetoclax + ibrutinib was given for 12 cycles (through Cycle 15). Each cycle was 28 days.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 10,
+     "seriousNumAffected": 3,
+     "seriousNumAtRisk": 10,
+     "otherNumAffected": 10,
+     "otherNumAtRisk": 10
+    }
+   ],
+   "seriousEvents": [
+    {
+     "term": "FEBRILE NEUTROPENIA",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "ATRIAL FIBRILLATION",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "MACULAR HOLE",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "ABSCESS LIMB",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "COVID-19",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "HEPATITIS B REACTIVATION",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "PNEUMONIA BACTERIAL",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "PNEUMONIA MYCOPLASMAL",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "BLOOD CREATINE PHOSPHOKINASE INCREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "URETEROLITHIASIS",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      }
+     ]
+    }
+   ],
+   "otherEvents": [
+    {
+     "term": "ANAEMIA",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 7,
+       "numAffected": 3,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "HYPOGLOBULINAEMIA",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "LEUKOPENIA",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 17,
+       "numAffected": 3,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "LYMPHOPENIA",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 18,
+       "numAffected": 3,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "NEUTROPENIA",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 19,
+       "numAffected": 3,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 22,
+       "numAffected": 3,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "THROMBOCYTOPENIA",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 17,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "ATRIAL FIBRILLATION",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "PALPITATIONS",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "SUPRAVENTRICULAR TACHYCARDIA",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "VENTRICULAR EXTRASYSTOLES",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "VERTIGO",
+     "organSystem": "Ear and labyrinth disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "VERTIGO POSITIONAL",
+     "organSystem": "Ear and labyrinth disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "CONJUNCTIVAL HAEMORRHAGE",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "DACRYOSTENOSIS ACQUIRED",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "ABDOMINAL PAIN UPPER",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "APHTHOUS ULCER",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "CONSTIPATION",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "DENTAL CARIES",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "DIARRHOEA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 4,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "GASTRITIS EROSIVE",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "GASTROOESOPHAGEAL REFLUX DISEASE",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "HAEMORRHOIDAL HAEMORRHAGE",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "HAEMORRHOIDS",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "LARGE INTESTINE POLYP",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "NAUSEA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 4,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 4,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "STOMATITIS",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 7,
+       "numAffected": 3,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "VOMITING",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "CHEST DISCOMFORT",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "MALAISE",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "OEDEMA",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "OEDEMA PERIPHERAL",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "PUNCTURE SITE HAEMORRHAGE",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "PYREXIA",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "HEPATIC FUNCTION ABNORMAL",
+     "organSystem": "Hepatobiliary disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "ABSCESS LIMB",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "BODY TINEA",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "COVID-19",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "COVID-19 PNEUMONIA",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "CELLULITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "CONJUNCTIVITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "CYSTITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "DERMATOPHYTOSIS OF NAIL",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "FOLLICULITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "GASTROENTERITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "GINGIVITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "HEPATITIS B REACTIVATION",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "HERPES ZOSTER",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "NASOPHARYNGITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "ORAL CANDIDIASIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "ORAL HERPES",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "PARONYCHIA",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "PERIODONTITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "PHARYNGITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "PNEUMONIA",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "PNEUMONIA FUNGAL",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "PUSTULE",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "TRACHEITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "WOUND INFECTION",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "FALL",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "INFUSION RELATED REACTION",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "INJECTION RELATED REACTION",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "ALANINE AMINOTRANSFERASE INCREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "ASPARTATE AMINOTRANSFERASE INCREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "BLOOD ALKALINE PHOSPHATASE INCREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "BLOOD CREATINE PHOSPHOKINASE INCREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "BLOOD LACTATE DEHYDROGENASE INCREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "GAMMA-GLUTAMYLTRANSFERASE INCREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "NEUTROPHIL COUNT DECREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 26,
+       "numAffected": 5,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 13,
+       "numAffected": 4,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "PLATELET COUNT DECREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 26,
+       "numAffected": 3,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "WEIGHT DECREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "WEIGHT INCREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "WHITE BLOOD CELL COUNT DECREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 6,
+       "numAffected": 3,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "DECREASED APPETITE",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "HYPERCREATININAEMIA",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "HYPERKALAEMIA",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "HYPERPHOSPHATAEMIA",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "HYPERURICAEMIA",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "HYPOALBUMINAEMIA",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "HYPOKALAEMIA",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "HYPOMAGNESAEMIA",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "HYPOPHOSPHATAEMIA",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "ARTHRITIS",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "BACK PAIN",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "JOINT STIFFNESS",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "NECK PAIN",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "OSTEOARTHRITIS",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "RHABDOMYOLYSIS",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "DYSGEUSIA",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "PERIPHERAL NERVE PARESIS",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "TREMOR",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "DELIRIUM",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "INSOMNIA",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "HAEMATURIA",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "COUGH",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "EPISTAXIS",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "HICCUPS",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "HYPOXIA",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "RHINITIS ALLERGIC",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "ALOPECIA",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "BLISTER",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "DRUG ERUPTION",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "DRY SKIN",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "ECZEMA",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "ERYTHEMA",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "HAEMORRHAGE SUBCUTANEOUS",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "ONYCHOMADESIS",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "PETECHIAE",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "PRURITUS",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "PURPURA",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "RASH",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 7,
+       "numAffected": 5,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "SKIN EXFOLIATION",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "SKIN ULCER",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "HAEMATOMA",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    },
+    {
+     "term": "HYPERTENSION",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 26.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 10
+      }
+     ]
+    }
+   ]
+  },
+  "moreInfoModule": {
+   "certainAgreement": {
+    "piSponsorEmployee": false,
+    "restrictionType": "OTHER",
+    "restrictiveAgreement": true,
+    "otherDetails": "AbbVie requests that any investigator or institution that plans on presenting/publishing results disclosure, provide written notification of their request 60 days prior to their presentation/publication. AbbVie requests that no presentation/publication will be instituted until 12 months after a study is completed, or after the first presentation/publication whichever occurs first. A delay may be proposed of a presentation/publication if AbbVie needs to secure patent or proprietary protection."
+   },
+   "pointOfContact": {
+    "title": "Global Medical Services",
+    "organization": "AbbVie",
+    "email": "abbvieclinicaltrials@abbvie.com",
+    "phone": "800-633-9110"
+   }
+  }
+ },
+ "documentSection": {
+  "largeDocumentModule": {
+   "largeDocs": [
+    {
+     "typeAbbrev": "Prot",
+     "hasProtocol": true,
+     "hasSap": false,
+     "hasIcf": false,
+     "label": "Study Protocol",
+     "date": "2024-03-19",
+     "uploadDate": "2026-09-29T11:35",
+     "filename": "Prot_000.pdf",
+     "size": 3667611
+    },
+    {
+     "typeAbbrev": "SAP",
+     "hasProtocol": false,
+     "hasSap": true,
+     "hasIcf": false,
+     "label": "Statistical Analysis Plan",
+     "date": "2024-05-07",
+     "uploadDate": "2026-09-29T11:35",
+     "filename": "SAP_001.pdf",
+     "size": 289578
+    }
+   ]
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-02"
+  },
+  "conditionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D015451",
+     "term": "Leukemia, Lymphocytic, Chronic, B-Cell"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D015448",
+     "term": "Leukemia, B-Cell"
+    },
+    {
+     "id": "D007945",
+     "term": "Leukemia, Lymphoid"
+    },
+    {
+     "id": "D007938",
+     "term": "Leukemia"
+    },
+    {
+     "id": "D009370",
+     "term": "Neoplasms by Histologic Type"
+    },
+    {
+     "id": "D009369",
+     "term": "Neoplasms"
+    },
+    {
+     "id": "D006402",
+     "term": "Hematologic Diseases"
+    },
+    {
+     "id": "D006425",
+     "term": "Hemic and Lymphatic Diseases"
+    },
+    {
+     "id": "D008232",
+     "term": "Lymphoproliferative Disorders"
+    },
+    {
+     "id": "D008206",
+     "term": "Lymphatic Diseases"
+    },
+    {
+     "id": "D007160",
+     "term": "Immunoproliferative Disorders"
+    },
+    {
+     "id": "D007154",
+     "term": "Immune System Diseases"
+    },
+    {
+     "id": "D002908",
+     "term": "Chronic Disease"
+    },
+    {
+     "id": "D020969",
+     "term": "Disease Attributes"
+    },
+    {
+     "id": "D010335",
+     "term": "Pathologic Processes"
+    },
+    {
+     "id": "D013568",
+     "term": "Pathological Conditions, Signs and Symptoms"
+    }
+   ]
+  },
+  "interventionBrowseModule": {
+   "meshes": [
+    {
+     "id": "C579720",
+     "term": "venetoclax"
+    },
+    {
+     "id": "C551803",
+     "term": "ibrutinib"
+    },
+    {
+     "id": "C543332",
+     "term": "obinutuzumab"
+    }
+   ]
+  }
+ },
+ "hasResults": true
+}

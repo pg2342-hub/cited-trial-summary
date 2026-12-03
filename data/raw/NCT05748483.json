@@ -1,0 +1,3050 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT05748483",
+   "orgStudyIdInfo": {
+    "id": "M22-061"
+   },
+   "secondaryIdInfos": [
+    {
+     "id": "2022-501172-25-00",
+     "type": "OTHER",
+     "domain": "EU CT"
+    }
+   ],
+   "organization": {
+    "fullName": "AbbVie",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "Comparative Study of Oral Atogepant Versus Oral Topiramate to Assess Adverse Events in Adult Participants With Migraine",
+   "officialTitle": "A Randomized, Double-Blind, Parallel-Group, Active Controlled Trial With Open-Label Safety Extension to Evaluate the Tolerability, Safety, and Efficacy of Atogepant Versus Topiramate in Subjects Requiring Preventive Treatment of Migraine (TEMPLE)",
+   "acronym": "ATO-TOPIRAMATE"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2026-06",
+   "overallStatus": "COMPLETED",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2023-10-07",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2025-04-28",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2026-06-02",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2023-02-20",
+   "studyFirstSubmitQcDate": "2023-02-20",
+   "studyFirstPostDateStruct": {
+    "date": "2023-02-28",
+    "type": "ACTUAL"
+   },
+   "resultsFirstSubmitDate": "2026-04-01",
+   "resultsFirstSubmitQcDate": "2026-06-26",
+   "resultsFirstPostDateStruct": {
+    "date": "2026-07-02",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2026-06-26",
+   "lastUpdatePostDateStruct": {
+    "date": "2026-07-02",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "AbbVie",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": true,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false,
+   "isUsExport": false
+  },
+  "descriptionModule": {
+   "briefSummary": "A migraine is a moderate to severe headache on one side of the head that may be accompanied by throbbing, nausea, vomiting, sensitivity to light and sound, or other symptoms. The main goal of the study is to evaluate the tolerability (how patients handle the study treatment) and safety of atogepant compared to topiramate in participants with migraine.\n\nAtogepant is a medicine currently approved for the preventive treatment of adult patients with episodic migraine (0 to 14 migraine days per month) and is being studied for the preventative treatment of migraine globally. Topiramate is an approved medication for migraine prevention. This study is conducted in 2 periods. In Period 1, participants will be randomly put into 1 of 2 groups at the start of the study to receive atogepant or topiramate. In Period 2, eligible participants will receive atogepant. Approximately 520 participants aged 18 and older will be enrolled in this study in approximately 85 sites across the world.\n\nParticipants will receive atogepant (and placebo for topiramate) or topiramate (and placebo for atogepant) for 24 weeks in Period 1. Both atogepant and placebo for atogepant are given as a tablet to take by mouth while topiramate and placebo for topiramate are given as a capsule to take by mouth. After 24 weeks, all eligible participants will receive atogepant for 52 weeks in Period 2. Participants are monitored for safety for 4 weeks after their last study treatment.\n\nThere may be higher treatment burden for participants in this trial compared to their standard of care. Participants will attend regular visits during the study at a hospital or clinic. The safety and tolerability of the treatment will be checked by medical assessments, blood tests, checking for adverse events and completing questionnaires."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Migraine"
+   ],
+   "keywords": [
+    "Migraine",
+    "Episodic migraine",
+    "Chronic migraine",
+    "Atogepant",
+    "Topiramine",
+    "QULIPTA",
+    "Migraine prophylaxis"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE3"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "QUADRUPLE",
+     "whoMasked": [
+      "PARTICIPANT",
+      "CARE_PROVIDER",
+      "INVESTIGATOR",
+      "OUTCOMES_ASSESSOR"
+     ]
+    }
+   },
+   "enrollmentInfo": {
+    "count": 545,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "Atogepant",
+     "type": "EXPERIMENTAL",
+     "description": "Participants will receive atogepant in double-blind period. From Week 25, eligible participants will receive atogepant in open-label period.",
+     "interventionNames": [
+      "Drug: Atogepant",
+      "Drug: Placebo for Topiramate"
+     ]
+    },
+    {
+     "label": "Topiramate",
+     "type": "ACTIVE_COMPARATOR",
+     "description": "Participants will receive topiramate in double-blind period. From Week 25, eligible participants will receive atogepant in open-label period.",
+     "interventionNames": [
+      "Drug: Atogepant",
+      "Drug: Placebo for Atogepant",
+      "Drug: Topiramate"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "Atogepant",
+     "description": "Oral Tablet",
+     "armGroupLabels": [
+      "Atogepant",
+      "Topiramate"
+     ],
+     "otherNames": [
+      "QULIPTA"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Placebo for Atogepant",
+     "description": "Oral Tablet",
+     "armGroupLabels": [
+      "Topiramate"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Topiramate",
+     "description": "Oral Capsule",
+     "armGroupLabels": [
+      "Topiramate"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Placebo for Topiramate",
+     "description": "Oral Capsule",
+     "armGroupLabels": [
+      "Atogepant"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Percentage of Participants Who Discontinued Treatment Due to Treatment-Emergent Adverse Events (TEAEs)",
+     "description": "An adverse event (AE) is defined as any untoward medical occurrence in a patient or clinical investigation participant administered a pharmaceutical product which does not necessarily have a causal relationship with this treatment. The investigator assesses the relationship of each event to the use of study drug. Treatment-emergent adverse events (TEAEs) are defined as any AE with an onset date on or after the date of first dose of study drug during the Double Blind (DB) treatment period; and on or before the date of last dose of study drug during the DB treatment period (including tapering off phase, if applicable) + 30 days; and before the date of first dose of study drug during the Open Label (OL) treatment period, if applicable.",
+     "timeFrame": "Week 24"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Percentage of Participants Achieving \u2265 50% Improvement (Reduction) in Mean Monthly Migraine Days (MMD) During Months 4 to 6 (DB Period)",
+     "description": "The mean monthly migraine days across Months 4 to 6 is calculated by taking the 3-month average of monthly migraine days over Months 4 to 6. The monthly migraine days is defined as the total number of recorded migraine days in the eDiary divided by the total number of days with eDiary records during each monthly period and multiplied by 28. The responder status of 50% reduction from Baseline is defined as a participant with at least a 50% reduction from Baseline in the 3-month average of monthly migraine days over Months 4 to 6.",
+     "timeFrame": "Months 4 to 6 (DB Period)"
+    },
+    {
+     "measure": "Change From Baseline in Mean Monthly Migraine Days During Months 4 to 6 (DB Period)",
+     "description": "The mean monthly migraine days across Months 4 to 6 is calculated by taking the 3-month average of monthly migraine days over Months 4 to 6. The monthly migraine days is defined as the total number of recorded migraine days in the eDiary divided by the total number of days with eDiary records during each monthly period and multiplied by 28.",
+     "timeFrame": "Baseline to Month 4 to Month 6 (DB Period)"
+    },
+    {
+     "measure": "Change From Baseline in the Total 6-Item Headache Impact Test (HIT-6) Score at Week 24",
+     "description": "The HIT-6 is a 6-item assessment used to measure the impact headaches have on a participant's ability to function on the job, at school, at home and in social situations. It assesses the effect that headaches have on normal daily life and the subject's ability to function. Responses are based on frequency using a 5-point scale ranging from \"never\" to \"always.\" The HIT-6 total score, which ranges from 36 to 78, is the sum of the responses, each of which is assigned a score ranging from 6 points (never) to 13 points (always). Negative changes from Baseline in the HIT-6 score indicate improvement.",
+     "timeFrame": "Baseline to Week 24"
+    },
+    {
+     "measure": "Change From Baseline in Migraine-Specific Quality of Life Questionnaire Version 2.1 (MSQ v2.1) Role Function - Restrictive (RFR) Domain Score At Week 24",
+     "description": "MSQ v2.1 is a 14-item questionnaire designed to measure health-related quality of life impairments attributed to migraine in the past 4 weeks. It is divided into three domains: Role Function Restrictive, Role Function Preventive, and Emotional Function domain. Participants respond to items using a 6-point scale ranging from \"none of the time\" to \"all of the time.\" Raw dimension scores are computed as a sum of item responses and rescaled to a 0 to 100 scale, where higher scores indicate better quality of life.",
+     "timeFrame": "Baseline to Week 24"
+    },
+    {
+     "measure": "Percentage of Participants Achieving a Rating of \"Much Better\" or \"Very Much Better\" Assessed by the Patient Global Impression of Change (PGIC)",
+     "description": "The Patient Global Impression of Change (PGIC) is a 7-point response scale. The participant response to the question, \"Since you started the study treatment, how would you rate the change in your overall condition?\" was assessed. Scores ranged from 1-7 on a scale of 1 (very much improved) to 7 (very much worse). Higher values represent a worse outcome.",
+     "timeFrame": "Week 24"
+    },
+    {
+     "measure": "Change From Baseline in Patient-Reported Outcomes Measurement Information System (PROMIS) Cognitive Function - Abilities Subset - Short Form 6a Version 2.0 Score",
+     "description": "The Patient Reported Outcomes Measurement Information System (PROMIS\u00ae) Cognitive Function and Cognitive Function Abilities Subset item banks assess patient perceived cognitive deficits (i.e., mental acuity, concentration, verbal and nonverbal memory, verbal fluency, and perceived changes) over the past 7 days. A 5-level response scale for all 6 items ranges from 1 (Not at all) to 5 (Very much). The raw score of PROMIS-CF is the sum of all 6 items, ranging from 6 to 30. The raw score is standardized into a T-score with a mean of 50 and standard deviation of 10. Higher scores indicate a better cognitive function.",
+     "timeFrame": "Baseline to Week 6"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n* Documented history of migraine (with or without aura) for \\>= 12 months prior to screening (Visit 1).\n* History of \\>= 4 migraine days per month who require preventive treatment of migraine and are eligible for conventional migraine prophylaxis.\n\nExclusion Criteria:\n\n* Have used topiramate or atogepant in the past.\n* Have clinically significant cardiovascular, cerebrovascular, hematologic, endocrine, pulmonary, renal, hepatic, gastrointestinal, or neurologic disease.",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "18 Years",
+   "maximumAge": "80 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "overallOfficials": [
+    {
+     "name": "ABBVIE INC.",
+     "affiliation": "AbbVie",
+     "role": "STUDY_DIRECTOR"
+    }
+   ],
+   "locations": [
+    {
+     "facility": "Medizinische Universitaet Wien /ID# 247119",
+     "city": "Vienna",
+     "state": "State of Vienna",
+     "zip": "1090",
+     "country": "Austria",
+     "geoPoint": {
+      "lat": 48.20849,
+      "lon": 16.37208
+     }
+    },
+    {
+     "facility": "Medizinische Universitaet Innsbruck /ID# 247213",
+     "city": "Innsbruck",
+     "state": "Tyrol",
+     "zip": "6020",
+     "country": "Austria",
+     "geoPoint": {
+      "lat": 47.26266,
+      "lon": 11.39454
+     }
+    },
+    {
+     "facility": "Konventhospital Barmherzige Brueder Linz /ID# 247217",
+     "city": "Linz",
+     "state": "Upper Austria",
+     "zip": "4021",
+     "country": "Austria",
+     "geoPoint": {
+      "lat": 48.30639,
+      "lon": 14.28611
+     }
+    },
+    {
+     "facility": "Universitair Ziekenhuis Brussel /ID# 246959",
+     "city": "Jette",
+     "state": "Brussels Capital",
+     "zip": "1090",
+     "country": "Belgium",
+     "geoPoint": {
+      "lat": 50.87309,
+      "lon": 4.33419
+     }
+    },
+    {
+     "facility": "Jessa Ziekenhuis /ID# 246954",
+     "city": "Hasselt",
+     "state": "Limburg",
+     "zip": "3500",
+     "country": "Belgium",
+     "geoPoint": {
+      "lat": 50.93106,
+      "lon": 5.33781
+     }
+    },
+    {
+     "facility": "UZ Gent /ID# 246957",
+     "city": "Ghent",
+     "state": "Oost-Vlaanderen",
+     "zip": "9000",
+     "country": "Belgium",
+     "geoPoint": {
+      "lat": 51.05,
+      "lon": 3.71667
+     }
+    },
+    {
+     "facility": "AZ Sint-Jan Brugge /ID# 246962",
+     "city": "Bruges",
+     "zip": "8000",
+     "country": "Belgium",
+     "geoPoint": {
+      "lat": 51.20892,
+      "lon": 3.22424
+     }
+    },
+    {
+     "facility": "CHR de la Citadelle /ID# 246964",
+     "city": "Li\u00e8ge",
+     "zip": "4000",
+     "country": "Belgium",
+     "geoPoint": {
+      "lat": 50.63373,
+      "lon": 5.56749
+     }
+    },
+    {
+     "facility": "Vancouver Island Health Authority /ID# 247733",
+     "city": "Victoria",
+     "state": "British Columbia",
+     "zip": "V8R 1J8",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 48.4359,
+      "lon": -123.35155
+     }
+    },
+    {
+     "facility": "Maritime Neurology /ID# 247728",
+     "city": "Halifax",
+     "state": "Nova Scotia",
+     "zip": "B3R 1V9",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 44.64269,
+      "lon": -63.57688
+     }
+    },
+    {
+     "facility": "Aggarwal and Associates Limited /ID# 247727",
+     "city": "Brampton",
+     "state": "Ontario",
+     "zip": "L6T 0G1",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 43.68341,
+      "lon": -79.76633
+     }
+    },
+    {
+     "facility": "CCR Ostrava, s.r.o. /ID# 245924",
+     "city": "Ostrava",
+     "state": "Ostrava-mesto",
+     "zip": "702 00",
+     "country": "Czechia",
+     "geoPoint": {
+      "lat": 49.83465,
+      "lon": 18.28204
+     }
+    },
+    {
+     "facility": "A-Shine s.r.o. /ID# 245923",
+     "city": "Pilsen",
+     "state": "Plze\u0148 Region",
+     "zip": "301 00",
+     "country": "Czechia",
+     "geoPoint": {
+      "lat": 49.74747,
+      "lon": 13.37759
+     }
+    },
+    {
+     "facility": "Praglandia /ID# 247511",
+     "city": "Prague",
+     "state": "Praha 5",
+     "zip": "150 00",
+     "country": "Czechia",
+     "geoPoint": {
+      "lat": 50.08804,
+      "lon": 14.42076
+     }
+    },
+    {
+     "facility": "NeuroHK s.r.o. /ID# 247500",
+     "city": "Hradec Kr\u00e1lov\u00e9",
+     "zip": "500 09",
+     "country": "Czechia",
+     "geoPoint": {
+      "lat": 50.20923,
+      "lon": 15.83277
+     }
+    },
+    {
+     "facility": "Pratia Pardubice a.s. /ID# 249017",
+     "city": "Pardubice",
+     "zip": "530 02",
+     "country": "Czechia",
+     "geoPoint": {
+      "lat": 50.04075,
+      "lon": 15.77659
+     }
+    },
+    {
+     "facility": "Clintrial s.r.o. /ID# 245926",
+     "city": "Prague",
+     "zip": "100 00",
+     "country": "Czechia",
+     "geoPoint": {
+      "lat": 50.08804,
+      "lon": 14.42076
+     }
+    },
+    {
+     "facility": "Pratia Prague s.r.o. /ID# 245925",
+     "city": "Prague",
+     "zip": "130 00",
+     "country": "Czechia",
+     "geoPoint": {
+      "lat": 50.08804,
+      "lon": 14.42076
+     }
+    },
+    {
+     "facility": "Fakultni Thomayerova nemocnice /ID# 249016",
+     "city": "Prague",
+     "zip": "140 59",
+     "country": "Czechia",
+     "geoPoint": {
+      "lat": 50.08804,
+      "lon": 14.42076
+     }
+    },
+    {
+     "facility": "INEP medical s.r.o. /ID# 245927",
+     "city": "Prague",
+     "zip": "186 00",
+     "country": "Czechia",
+     "geoPoint": {
+      "lat": 50.08804,
+      "lon": 14.42076
+     }
+    },
+    {
+     "facility": "Hospices Civils de Lyon (HCL) - Hopital Louis Pradel /ID# 247562",
+     "city": "Bron",
+     "state": "Rhone",
+     "zip": "69500",
+     "country": "France",
+     "geoPoint": {
+      "lat": 45.73865,
+      "lon": 4.91303
+     }
+    },
+    {
+     "facility": "CHU Clermont Ferrand - Hopital Gabriel Montpied /ID# 247561",
+     "city": "Clermont-Ferrand",
+     "zip": "63000",
+     "country": "France",
+     "geoPoint": {
+      "lat": 45.77969,
+      "lon": 3.08682
+     }
+    },
+    {
+     "facility": "AP-HP - Groupe Hospitalier 10e - Hopital Lariboisiere /ID# 249244",
+     "city": "Paris",
+     "zip": "75010",
+     "country": "France",
+     "geoPoint": {
+      "lat": 48.85341,
+      "lon": 2.3488
+     }
+    },
+    {
+     "facility": "Studienzentrum fuer Neurologie und Psychiatrie /ID# 249236",
+     "city": "B\u00f6blingen",
+     "state": "Baden-Wurttemberg",
+     "zip": "71034",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 48.68212,
+      "lon": 9.01171
+     }
+    },
+    {
+     "facility": "Universitaetsklinikum Tuebingen /ID# 246043",
+     "city": "T\u00fcbingen",
+     "state": "Baden-Wurttemberg",
+     "zip": "72076",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 48.52266,
+      "lon": 9.05222
+     }
+    },
+    {
+     "facility": "Neuropoint GmbH /ID# 246038",
+     "city": "Ulm",
+     "state": "Baden-Wurttemberg",
+     "zip": "89073",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 48.39841,
+      "lon": 9.99155
+     }
+    },
+    {
+     "facility": "Neuropraxis Muenchen Sued /ID# 246045",
+     "city": "Unterhaching",
+     "state": "Bavaria",
+     "zip": "82008",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 48.06598,
+      "lon": 11.61564
+     }
+    },
+    {
+     "facility": "Gesundheitszentrum Hoppegarten /ID# 249242",
+     "city": "Hoppegarten",
+     "state": "Brandenburg",
+     "zip": "15366",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 52.51667,
+      "lon": 13.66667
+     }
+    },
+    {
+     "facility": "Praxis fuer Neurologie, Psychiatrie und Psychotherapie /ID# 248427",
+     "city": "Bad Homburg",
+     "state": "Hesse",
+     "zip": "61348",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 50.22683,
+      "lon": 8.61816
+     }
+    },
+    {
+     "facility": "Kopfschmerzzentrum - Frankfurt /ID# 248686",
+     "city": "Frankfurt am Main",
+     "state": "Hesse",
+     "zip": "65929",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 50.11552,
+      "lon": 8.68417
+     }
+    },
+    {
+     "facility": "Klinische Forschung Hannover-Mitte GmbH /ID# 248565",
+     "city": "Hanover",
+     "state": "Lower Saxony",
+     "zip": "30159",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 52.37052,
+      "lon": 9.73322
+     }
+    },
+    {
+     "facility": "Studienzentrum Nord-West /ID# 246039",
+     "city": "Westerstede",
+     "state": "Lower Saxony",
+     "zip": "26655",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 53.25682,
+      "lon": 7.92737
+     }
+    },
+    {
+     "facility": "Klinische Forschung Schwerin GmbH /ID# 248074",
+     "city": "Schwerin",
+     "state": "Mecklenburg-Vorpommern",
+     "zip": "19055",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 53.62937,
+      "lon": 11.41316
+     }
+    },
+    {
+     "facility": "ZNS Siegen /ID# 251180",
+     "city": "Siegen",
+     "state": "North Rhine-Westphalia",
+     "zip": "57076",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 50.87481,
+      "lon": 8.02431
+     }
+    },
+    {
+     "facility": "Krankenhaus der Barmherzigen Br\u00fcder Trier /ID# 248564",
+     "city": "Trier",
+     "state": "Rhineland-Palatinate",
+     "zip": "54292",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 49.75565,
+      "lon": 6.63935
+     }
+    },
+    {
+     "facility": "Pharmakologisches Studienzentrum Chemnitz GmbH /ID# 246030",
+     "city": "Chemnitz",
+     "state": "Saxony",
+     "zip": "09111",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 50.8357,
+      "lon": 12.92922
+     }
+    },
+    {
+     "facility": "Universitaetsklinikum Carl Gustav Carus Dresden /ID# 246040",
+     "city": "Dresden",
+     "state": "Saxony",
+     "zip": "01307",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.05089,
+      "lon": 13.73832
+     }
+    },
+    {
+     "facility": "Ambenet Hausarztpraxis /ID# 246028",
+     "city": "Leipzig",
+     "state": "Saxony",
+     "zip": "04107",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.33962,
+      "lon": 12.37129
+     }
+    },
+    {
+     "facility": "Schmerzklinik Kiel /ID# 246037",
+     "city": "Kiel",
+     "state": "Schleswig-Holstein",
+     "zip": "24149",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 54.32133,
+      "lon": 10.13489
+     }
+    },
+    {
+     "facility": "Neurologisches Facharztzentrum Berlin /ID# 248064",
+     "city": "Berlin",
+     "zip": "10713",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 52.52437,
+      "lon": 13.41053
+     }
+    },
+    {
+     "facility": "Charite Universitaetsklinikum Berlin - Campus Virchow /ID# 246029",
+     "city": "Berlin",
+     "zip": "13353",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 52.52437,
+      "lon": 13.41053
+     }
+    },
+    {
+     "facility": "NeuroZentrum Bielefeld /ID# 250758",
+     "city": "Bielefeld",
+     "zip": "33647",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 52.03333,
+      "lon": 8.53333
+     }
+    },
+    {
+     "facility": "Neuro Centrum Odenwald /ID# 248067",
+     "city": "Erbach im Odenwald",
+     "zip": "64711",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 49.66148,
+      "lon": 8.99402
+     }
+    },
+    {
+     "facility": "Universitaetsklinikum Essen /ID# 246033",
+     "city": "Essen",
+     "zip": "45147",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.45657,
+      "lon": 7.01228
+     }
+    },
+    {
+     "facility": "Universitaetsmedizin Greifswald /ID# 248574",
+     "city": "Greifswald",
+     "zip": "17475",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 54.08905,
+      "lon": 13.40244
+     }
+    },
+    {
+     "facility": "Klinische Forschung Hamburg GmbH /ID# 248620",
+     "city": "Hamburg",
+     "zip": "20253",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 53.55073,
+      "lon": 9.99302
+     }
+    },
+    {
+     "facility": "Neurologische Gemeinschaftspraxis Kassel und Vellmar /ID# 248085",
+     "city": "Kassel",
+     "zip": "34121",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.31667,
+      "lon": 9.5
+     }
+    },
+    {
+     "facility": "Lewis Neurologie /ID# 250498",
+     "city": "Stuttgart",
+     "zip": "70178",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 48.78232,
+      "lon": 9.17702
+     }
+    },
+    {
+     "facility": "MIND Clinic /ID# 247867",
+     "city": "Budapest",
+     "zip": "1024",
+     "country": "Hungary",
+     "geoPoint": {
+      "lat": 47.49835,
+      "lon": 19.04045
+     }
+    },
+    {
+     "facility": "Clinexpert Kft /ID# 247868",
+     "city": "Budapest",
+     "zip": "1033",
+     "country": "Hungary",
+     "geoPoint": {
+      "lat": 47.49835,
+      "lon": 19.04045
+     }
+    },
+    {
+     "facility": "Semmelweis Egyetem /ID# 248428",
+     "city": "Budapest",
+     "zip": "1085",
+     "country": "Hungary",
+     "geoPoint": {
+      "lat": 47.49835,
+      "lon": 19.04045
+     }
+    },
+    {
+     "facility": "S-Medicon Kft /ID# 247682",
+     "city": "Budapest",
+     "zip": "1138",
+     "country": "Hungary",
+     "geoPoint": {
+      "lat": 47.49835,
+      "lon": 19.04045
+     }
+    },
+    {
+     "facility": "Debreceni Egeszsegugyi Kozpontja /ID# 247549",
+     "city": "Debrecen",
+     "zip": "4025",
+     "country": "Hungary",
+     "geoPoint": {
+      "lat": 47.53167,
+      "lon": 21.62444
+     }
+    },
+    {
+     "facility": "Meir Medical Center /ID# 247261",
+     "city": "Kfar Saba",
+     "state": "Central District",
+     "zip": "4428164",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 32.175,
+      "lon": 34.90694
+     }
+    },
+    {
+     "facility": "Hillel Yaffe Medical Center /ID# 247258",
+     "city": "Hadera",
+     "state": "H_efa",
+     "zip": "38100",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 32.44192,
+      "lon": 34.9039
+     }
+    },
+    {
+     "facility": "Shaare Zedek Medical Center /ID# 247259",
+     "city": "Jerusalem",
+     "state": "Jerusalem",
+     "zip": "91031",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 31.76904,
+      "lon": 35.21633
+     }
+    },
+    {
+     "facility": "Soroka University Medical Center /ID# 247260",
+     "city": "Beersheba",
+     "state": "Southern District",
+     "zip": "8410101",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 31.25181,
+      "lon": 34.7913
+     }
+    },
+    {
+     "facility": "Azienda Ospedaliero Universitaria Careggi /ID# 247575",
+     "city": "Florence",
+     "state": "Firenze",
+     "zip": "50134",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 43.77925,
+      "lon": 11.24626
+     }
+    },
+    {
+     "facility": "Azienda Ospedaliera Universitaria Luigi Vanvitelli /ID# 247576",
+     "city": "Naples",
+     "state": "Napoli",
+     "zip": "80138",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 40.85216,
+      "lon": 14.26811
+     }
+    },
+    {
+     "facility": "IRCCS San Raffaele /ID# 247573",
+     "city": "Rome",
+     "state": "Roma",
+     "zip": "00163",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 41.89193,
+      "lon": 12.51133
+     }
+    },
+    {
+     "facility": "Azienda Ospedaliero-Universitaria di Modena /ID# 247578",
+     "city": "Modena",
+     "zip": "41124",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 44.64783,
+      "lon": 10.92539
+     }
+    },
+    {
+     "facility": "Fondazione Mondino Istituto Neurologico Nazionale a Carattere Scientifico IRCCS /ID# 247579",
+     "city": "Pavia",
+     "zip": "27100",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 45.19205,
+      "lon": 9.15917
+     }
+    },
+    {
+     "facility": "Fondazione Policlinico Universitario Campus Bio-Medico /ID# 247580",
+     "city": "Roma",
+     "zip": "00128",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 44.99364,
+      "lon": 11.10642
+     }
+    },
+    {
+     "facility": "Solumed Centrum Medyczne /ID# 247317",
+     "city": "Poznan",
+     "state": "Greater Poland Voivodeship",
+     "zip": "60-529",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 52.40692,
+      "lon": 16.92993
+     }
+    },
+    {
+     "facility": "Clinical Research Center Sp. z.o.o. Medic-R sp. k /ID# 247323",
+     "city": "Poznan",
+     "state": "Greater Poland Voivodeship",
+     "zip": "61-731",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 52.40692,
+      "lon": 16.92993
+     }
+    },
+    {
+     "facility": "Vitamed Galaj i Cichomski Sp.j. /ID# 247314",
+     "city": "Bydgoszcz",
+     "state": "Kuyavian-Pomeranian Voivodeship",
+     "zip": "85-079",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 53.1235,
+      "lon": 18.00762
+     }
+    },
+    {
+     "facility": "Athleticomed Sp. z o.o /ID# 250790",
+     "city": "Bydgoszcz",
+     "state": "Kuyavian-Pomeranian Voivodeship",
+     "zip": "85-752",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 53.1235,
+      "lon": 18.00762
+     }
+    },
+    {
+     "facility": "Instytut Zdrowia Dr Boczarska Jedynak /ID# 247315",
+     "city": "O\u015bwi\u0119cim",
+     "state": "Lesser Poland Voivodeship",
+     "zip": "32-600",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 50.03437,
+      "lon": 19.21037
+     }
+    },
+    {
+     "facility": "Indywidualna Praktyka Lekarska dr hab. med. Anna Szczepanska-Szerej /ID# 247298",
+     "city": "Lublin",
+     "state": "Lublin Voivodeship",
+     "zip": "20-582",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 51.25058,
+      "lon": 22.57009
+     }
+    },
+    {
+     "facility": "RCMed Oddzial Sochaczew /ID# 247378",
+     "city": "Sochaczew",
+     "state": "Masovian Voivodeship",
+     "zip": "96-500",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 52.22944,
+      "lon": 20.23838
+     }
+    },
+    {
+     "facility": "ETG Neuroscience Sp. z o.o. /ID# 247331",
+     "city": "Warsaw",
+     "state": "Masovian Voivodeship",
+     "zip": "02-677",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 52.22977,
+      "lon": 21.01178
+     }
+    },
+    {
+     "facility": "Silmedic Sp. z o.o. /ID# 247376",
+     "city": "Katowice",
+     "state": "Silesian Voivodeship",
+     "zip": "40-282",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 50.2597,
+      "lon": 19.02173
+     }
+    },
+    {
+     "facility": "Hospital Garcia de Orta /ID# 247163",
+     "city": "Almada",
+     "state": "Set\u00fabal District",
+     "zip": "2805-267",
+     "country": "Portugal",
+     "geoPoint": {
+      "lat": 38.67902,
+      "lon": -9.1569
+     }
+    },
+    {
+     "facility": "2CA-Braga, Hospital de Braga /ID# 247165",
+     "city": "Braga",
+     "zip": "4710-243",
+     "country": "Portugal",
+     "geoPoint": {
+      "lat": 41.5514,
+      "lon": -8.42311
+     }
+    },
+    {
+     "facility": "Hospital da Luz Lisboa /ID# 247168",
+     "city": "Lisbon",
+     "zip": "1500-650",
+     "country": "Portugal",
+     "geoPoint": {
+      "lat": 38.72509,
+      "lon": -9.1498
+     }
+    },
+    {
+     "facility": "Unidade Local de Saude de Santa Maria, EPE /ID# 247167",
+     "city": "Lisbon",
+     "zip": "1649-035",
+     "country": "Portugal",
+     "geoPoint": {
+      "lat": 38.72509,
+      "lon": -9.1498
+     }
+    },
+    {
+     "facility": "Hospital Prof. Doutor Fernando Fonseca, EPE /ID# 247172",
+     "city": "Lisbon",
+     "zip": "2720-276",
+     "country": "Portugal",
+     "geoPoint": {
+      "lat": 38.72509,
+      "lon": -9.1498
+     }
+    },
+    {
+     "facility": "Unidade Local de Sa\u00fade de Matosinhos, EPE /ID# 247169",
+     "city": "Matosinhos Municipality",
+     "zip": "4464-513",
+     "country": "Portugal",
+     "geoPoint": {
+      "lat": 41.18207,
+      "lon": -8.68908
+     }
+    },
+    {
+     "facility": "The Adam Practice /ID# 248880",
+     "city": "Poole",
+     "state": "Dorset",
+     "zip": "BH15 4JQ",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 50.71429,
+      "lon": -1.98458
+     }
+    },
+    {
+     "facility": "Duplicate_NHS Greater Glasgow and Clyde /ID# 247979",
+     "city": "Glasgow",
+     "state": "Scotland",
+     "zip": "G12 0XH",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 55.86515,
+      "lon": -4.25763
+     }
+    },
+    {
+     "facility": "West Walk Surgery /ID# 252855",
+     "city": "Bristol",
+     "zip": "BS37 4AX",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.45523,
+      "lon": -2.59665
+     }
+    }
+   ]
+  },
+  "referencesModule": {
+   "references": [
+    {
+     "pmid": "42492556",
+     "type": "DERIVED",
+     "citation": "Reuter U, Dycke AV, Versijpt J, Holle-Lee D, Farkas MK, Tepper SJ, Forero G, Luo L, Guo H, Cohen E, Dabruzzo B, Gandhi P, Nagy K. Tolerability, safety, and efficacy of atogepant versus topiramate in adults with migraine (TEMPLE): a randomised, head-to-head, phase 3b trial. Lancet Neurol. 2026 Sep;25(9):806-817. doi: 10.1016/S1474-4422(26)00214-0. Epub 2026 Jul 23."
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "YES",
+   "description": "AbbVie is committed to responsible clinical trial data sharing. This includes access to anonymized, individual and trial-level data (analysis data sets), as well as other information.",
+   "infoTypes": [
+    "STUDY_PROTOCOL",
+    "SAP",
+    "CSR"
+   ],
+   "timeFrame": "For details on when studies are available for sharing visit https://vivli.org/ourmember/abbvie/",
+   "accessCriteria": "To learn more about the process, or to submit a request, visit the following link https://www.abbvieclinicaltrials.com/hcp/data-sharing/",
+   "url": "https://vivli.org/ourmember/abbvie/"
+  }
+ },
+ "resultsSection": {
+  "participantFlowModule": {
+   "groups": [
+    {
+     "id": "FG000",
+     "title": "DB: Topiramate",
+     "description": "Double Blind Period (DB):\n\nParticipants will receive topiramate oral capsule (up to highest dose tolerated: 50, 75, or 100 mg/day) either once daily (QD) or twice daily (BID) and placebo for atogepant oral tablet for 24 weeks."
+    },
+    {
+     "id": "FG001",
+     "title": "DB: Atogepant",
+     "description": "Double Blind Period (DB):\n\nParticipants will receive atogepant 60 mg oral tablets once daily (QD) and placebo for topiramate for 24 weeks."
+    },
+    {
+     "id": "FG002",
+     "title": "OL: Atogepant",
+     "description": "Open Label (OL) Period:\n\nStarting at week 25, eligible participants from either arm the DB period will receive atogepant 60 mg oral tablets QD for 52 weeks."
+    }
+   ],
+   "periods": [
+    {
+     "title": "Double Blind (DB) Period",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "272"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "273"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Treated",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "267"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "273"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "230"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "241"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "42"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "32"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Lost to Follow-up",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "2"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "2"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Withdrawal by Subject",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "30"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "26"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Other",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "10"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "4"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Open Label (OL) Period",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "457"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "457"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Ongoing at Time of Analysis",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "457"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "baselineCharacteristicsModule": {
+   "populationDescription": "ITT - Intent-to-Treat Population includes all randomized subjects.",
+   "groups": [
+    {
+     "id": "BG000",
+     "title": "Topiramate",
+     "description": "Double Blind Period (DB):\n\nParticipants will receive topiramate oral capsule (up to highest dose tolerated: 50, 75, or 100 mg/day) either once daily (QD) or twice daily (BID) and placebo for atogepant oral tablet for 24 weeks."
+    },
+    {
+     "id": "BG001",
+     "title": "Atogepant",
+     "description": "Double Blind Period (DB):\n\nParticipants will receive atogepant 60 mg oral tablets once daily (QD) and placebo for topiramate for 24 weeks."
+    },
+    {
+     "id": "BG002",
+     "title": "Total",
+     "description": "Total of all reporting groups"
+    }
+   ],
+   "denoms": [
+    {
+     "units": "Participants",
+     "counts": [
+      {
+       "groupId": "BG000",
+       "value": "272"
+      },
+      {
+       "groupId": "BG001",
+       "value": "273"
+      },
+      {
+       "groupId": "BG002",
+       "value": "545"
+      }
+     ]
+    }
+   ],
+   "measures": [
+    {
+     "title": "Age, Continuous",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "years",
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "40.1",
+           "spread": "12.29"
+          },
+          {
+           "groupId": "BG001",
+           "value": "39.2",
+           "spread": "11.91"
+          },
+          {
+           "groupId": "BG002",
+           "value": "39.7",
+           "spread": "12.10"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Sex: Female, Male",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Female",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "244"
+          },
+          {
+           "groupId": "BG001",
+           "value": "240"
+          },
+          {
+           "groupId": "BG002",
+           "value": "484"
+          }
+         ]
+        },
+        {
+         "title": "Male",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "28"
+          },
+          {
+           "groupId": "BG001",
+           "value": "33"
+          },
+          {
+           "groupId": "BG002",
+           "value": "61"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ethnicity (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "11"
+          },
+          {
+           "groupId": "BG001",
+           "value": "12"
+          },
+          {
+           "groupId": "BG002",
+           "value": "23"
+          }
+         ]
+        },
+        {
+         "title": "Not Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "261"
+          },
+          {
+           "groupId": "BG001",
+           "value": "261"
+          },
+          {
+           "groupId": "BG002",
+           "value": "522"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Race (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "American Indian or Alaska Native",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "1"
+          },
+          {
+           "groupId": "BG002",
+           "value": "1"
+          }
+         ]
+        },
+        {
+         "title": "Asian",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "8"
+          },
+          {
+           "groupId": "BG001",
+           "value": "4"
+          },
+          {
+           "groupId": "BG002",
+           "value": "12"
+          }
+         ]
+        },
+        {
+         "title": "Native Hawaiian or Other Pacific Islander",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "1"
+          },
+          {
+           "groupId": "BG002",
+           "value": "1"
+          }
+         ]
+        },
+        {
+         "title": "Black or African American",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "2"
+          },
+          {
+           "groupId": "BG001",
+           "value": "3"
+          },
+          {
+           "groupId": "BG002",
+           "value": "5"
+          }
+         ]
+        },
+        {
+         "title": "White",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "261"
+          },
+          {
+           "groupId": "BG001",
+           "value": "261"
+          },
+          {
+           "groupId": "BG002",
+           "value": "522"
+          }
+         ]
+        },
+        {
+         "title": "More than one race",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "3"
+          },
+          {
+           "groupId": "BG002",
+           "value": "4"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Percentage of Participants Who Discontinued Treatment Due to Treatment-Emergent Adverse Events (TEAEs)",
+     "description": "An adverse event (AE) is defined as any untoward medical occurrence in a patient or clinical investigation participant administered a pharmaceutical product which does not necessarily have a causal relationship with this treatment. The investigator assesses the relationship of each event to the use of study drug. Treatment-emergent adverse events (TEAEs) are defined as any AE with an onset date on or after the date of first dose of study drug during the Double Blind (DB) treatment period; and on or before the date of last dose of study drug during the DB treatment period (including tapering off phase, if applicable) + 30 days; and before the date of first dose of study drug during the Open Label (OL) treatment period, if applicable.",
+     "populationDescription": "Safety Population 1 - All participants who received at least 1 dose of study treatment during the DB treatment period. Here, 'Overall Number of Participants Analyzed' is the number of participants evaluable for this Endpoint.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Week 24",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Topiramate",
+       "description": "Double Blind Period (DB):\n\nParticipants will receive topiramate oral capsule (up to highest dose tolerated: 50, 75, or 100 mg/day) either once daily (QD) or twice daily (BID) and placebo for atogepant oral tablet for 24 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Atogepant",
+       "description": "Double Blind Period (DB):\n\nParticipants will receive atogepant 60 mg oral tablets once daily (QD) and placebo for topiramate for 24 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "267"
+        },
+        {
+         "groupId": "OG001",
+         "value": "273"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "29.6"
+          },
+          {
+           "groupId": "OG001",
+           "value": "12.1"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "pValueComment": "p-value is based on Miettinen and Nurminen (MN) method adjusting for Chronic Migraine (CM) status at baseline.",
+       "statisticalMethod": "Miettinen and Nurminen Method",
+       "paramType": "Relative Risk",
+       "paramValue": "0.41",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.28",
+       "ciUpperLimit": "0.59"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants Achieving \u2265 50% Improvement (Reduction) in Mean Monthly Migraine Days (MMD) During Months 4 to 6 (DB Period)",
+     "description": "The mean monthly migraine days across Months 4 to 6 is calculated by taking the 3-month average of monthly migraine days over Months 4 to 6. The monthly migraine days is defined as the total number of recorded migraine days in the eDiary divided by the total number of days with eDiary records during each monthly period and multiplied by 28. The responder status of 50% reduction from Baseline is defined as a participant with at least a 50% reduction from Baseline in the 3-month average of monthly migraine days over Months 4 to 6.",
+     "populationDescription": "Modified Intent-to-Treat (mITT) Population - all randomized participants who received at least 1 dose of study drug, had an evaluable baseline period of eDiary data and had at least 1 evaluable post-baseline 4-week (1 month) period of eDiary data within 24 weeks after the first dose of study drug (Month 1 to Month 6), regardless of whether on study drug or off study drug.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Months 4 to 6 (DB Period)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Topiramate",
+       "description": "Double Blind Period (DB):\n\nParticipants will receive topiramate oral capsule (up to highest dose tolerated: 50, 75, or 100 mg/day) either once daily (QD) or twice daily (BID) and placebo for atogepant oral tablet for 24 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Atogepant",
+       "description": "Double Blind Period (DB):\n\nParticipants will receive atogepant 60 mg oral tablets once daily (QD) and placebo for topiramate for 24 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "257"
+        },
+        {
+         "groupId": "OG001",
+         "value": "270"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "39.3"
+          },
+          {
+           "groupId": "OG001",
+           "value": "64.1"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "statisticalMethod": "Miettinen and Nurminen (MN) method",
+       "paramType": "Relative Risk",
+       "paramValue": "1.63",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "1.37",
+       "ciUpperLimit": "1.95"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline in Mean Monthly Migraine Days During Months 4 to 6 (DB Period)",
+     "description": "The mean monthly migraine days across Months 4 to 6 is calculated by taking the 3-month average of monthly migraine days over Months 4 to 6. The monthly migraine days is defined as the total number of recorded migraine days in the eDiary divided by the total number of days with eDiary records during each monthly period and multiplied by 28.",
+     "populationDescription": "Modified Intent-to-Treat (mITT) Population - all randomized participants who received at least 1 dose of study drug, had an evaluable baseline period of eDiary data and had at least 1 evaluable post-baseline 4-week (1 month) period of eDiary data within 24 weeks after the first dose of study drug (Month 1 to Month 6), regardless of whether on study drug or off study drug. Here, 'Overall Number of Participants Analyzed' is the number of participants evaluable for this Endpoint.",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "Standard Error",
+     "unitOfMeasure": "mean monthly migraine days",
+     "timeFrame": "Baseline to Month 4 to Month 6 (DB Period)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Topiramate",
+       "description": "Double Blind Period (DB):\n\nParticipants will receive topiramate oral capsule (up to highest dose tolerated: 50, 75, or 100 mg/day) either once daily (QD) or twice daily (BID) and placebo for atogepant oral tablet for 24 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Atogepant",
+       "description": "Double Blind Period (DB):\n\nParticipants will receive atogepant 60 mg oral tablets once daily (QD) and placebo for topiramate for 24 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "236"
+        },
+        {
+         "groupId": "OG001",
+         "value": "245"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-4.49",
+           "spread": "0.268"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-6.27",
+           "spread": "0.263"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "statisticalMethod": "Mixed-effect Model Repeated Measurement",
+       "paramType": "LS Mean of Difference",
+       "paramValue": "-1.78",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-2.52",
+       "ciUpperLimit": "-1.04",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.375"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline in the Total 6-Item Headache Impact Test (HIT-6) Score at Week 24",
+     "description": "The HIT-6 is a 6-item assessment used to measure the impact headaches have on a participant's ability to function on the job, at school, at home and in social situations. It assesses the effect that headaches have on normal daily life and the subject's ability to function. Responses are based on frequency using a 5-point scale ranging from \"never\" to \"always.\" The HIT-6 total score, which ranges from 36 to 78, is the sum of the responses, each of which is assigned a score ranging from 6 points (never) to 13 points (always). Negative changes from Baseline in the HIT-6 score indicate improvement.",
+     "populationDescription": "Modified Intent-to-Treat (mITT) Population - all randomized participants who received at least 1 dose of study drug, had an evaluable baseline period of eDiary data and had at least 1 evaluable post-baseline 4-week (1 month) period of eDiary data within 24 weeks after the first dose of study drug (Month 1 to Month 6), regardless of whether on study drug or off study drug. Here, 'Overall Number of Participants Analyzed' is the number of participants evaluable for this Endpoint.",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "Standard Error",
+     "unitOfMeasure": "score on a scale",
+     "timeFrame": "Baseline to Week 24",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Topiramate",
+       "description": "Double Blind Period (DB):\n\nParticipants will receive topiramate oral capsule (up to highest dose tolerated: 50, 75, or 100 mg/day) either once daily (QD) or twice daily (BID) and placebo for atogepant oral tablet for 24 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Atogepant",
+       "description": "Double Blind Period (DB):\n\nParticipants will receive atogepant 60 mg oral tablets once daily (QD) and placebo for topiramate for 24 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "218"
+        },
+        {
+         "groupId": "OG001",
+         "value": "227"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-7.4",
+           "spread": "0.58"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-11.7",
+           "spread": "0.57"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "statisticalMethod": "Mixed-effect Model Repeated Measurement",
+       "paramType": "LS Mean of Difference",
+       "paramValue": "-4.3",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-5.79",
+       "ciUpperLimit": "-2.72",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.78"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline in Migraine-Specific Quality of Life Questionnaire Version 2.1 (MSQ v2.1) Role Function - Restrictive (RFR) Domain Score At Week 24",
+     "description": "MSQ v2.1 is a 14-item questionnaire designed to measure health-related quality of life impairments attributed to migraine in the past 4 weeks. It is divided into three domains: Role Function Restrictive, Role Function Preventive, and Emotional Function domain. Participants respond to items using a 6-point scale ranging from \"none of the time\" to \"all of the time.\" Raw dimension scores are computed as a sum of item responses and rescaled to a 0 to 100 scale, where higher scores indicate better quality of life.",
+     "populationDescription": "Modified Intent-to-Treat (mITT) Population - all randomized participants who received at least 1 dose of study drug, had an evaluable baseline period of eDiary data and had at least 1 evaluable post-baseline 4-week (1 month) period of eDiary data within 24 weeks after the first dose of study drug (Month 1 to Month 6), regardless of whether on study drug or off study drug. Here, 'Overall Number of Participants Analyzed' is the number of participants evaluable for this Endpoint.",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "Standard Error",
+     "unitOfMeasure": "units on a scale",
+     "timeFrame": "Baseline to Week 24",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Topiramate",
+       "description": "Double Blind Period (DB):\n\nParticipants will receive topiramate oral capsule (up to highest dose tolerated: 50, 75, or 100 mg/day) either once daily (QD) or twice daily (BID) and placebo for atogepant oral tablet for 24 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Atogepant",
+       "description": "Double Blind Period (DB):\n\nParticipants will receive atogepant 60 mg oral tablets once daily (QD) and placebo for topiramate for 24 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "217"
+        },
+        {
+         "groupId": "OG001",
+         "value": "226"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "23.1",
+           "spread": "1.43"
+          },
+          {
+           "groupId": "OG001",
+           "value": "33.5",
+           "spread": "1.40"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "statisticalMethod": "Mixed-effect Model Repeated Measurement",
+       "paramType": "LS Mean of Difference",
+       "paramValue": "10.4",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "6.59",
+       "ciUpperLimit": "14.18",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "1.93"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants Achieving a Rating of \"Much Better\" or \"Very Much Better\" Assessed by the Patient Global Impression of Change (PGIC)",
+     "description": "The Patient Global Impression of Change (PGIC) is a 7-point response scale. The participant response to the question, \"Since you started the study treatment, how would you rate the change in your overall condition?\" was assessed. Scores ranged from 1-7 on a scale of 1 (very much improved) to 7 (very much worse). Higher values represent a worse outcome.",
+     "populationDescription": "Modified Intent-to-Treat (mITT) Population - all randomized participants who received at least 1 dose of study drug, had an evaluable baseline period of eDiary data and had at least 1 evaluable post-baseline 4-week (1 month) period of eDiary data within 24 weeks after the first dose of study drug (Month 1 to Month 6), regardless of whether on study drug or off study drug.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Week 24",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Topiramate",
+       "description": "Double Blind Period (DB):\n\nParticipants will receive topiramate oral capsule (up to highest dose tolerated: 50, 75, or 100 mg/day) either once daily (QD) or twice daily (BID) and placebo for atogepant oral tablet for 24 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Atogepant",
+       "description": "Double Blind Period (DB):\n\nParticipants will receive atogepant 60 mg oral tablets once daily (QD) and placebo for topiramate for 24 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "257"
+        },
+        {
+         "groupId": "OG001",
+         "value": "270"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "37.4"
+          },
+          {
+           "groupId": "OG001",
+           "value": "68.9"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "statisticalMethod": "Miettinen and Nurminen (MN) method",
+       "paramType": "Relative Risk",
+       "paramValue": "1.85",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "1.55",
+       "ciUpperLimit": "2.22"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline in Patient-Reported Outcomes Measurement Information System (PROMIS) Cognitive Function - Abilities Subset - Short Form 6a Version 2.0 Score",
+     "description": "The Patient Reported Outcomes Measurement Information System (PROMIS\u00ae) Cognitive Function and Cognitive Function Abilities Subset item banks assess patient perceived cognitive deficits (i.e., mental acuity, concentration, verbal and nonverbal memory, verbal fluency, and perceived changes) over the past 7 days. A 5-level response scale for all 6 items ranges from 1 (Not at all) to 5 (Very much). The raw score of PROMIS-CF is the sum of all 6 items, ranging from 6 to 30. The raw score is standardized into a T-score with a mean of 50 and standard deviation of 10. Higher scores indicate a better cognitive function.",
+     "populationDescription": "Modified Intent-to-Treat (mITT) Population - all randomized participants who received at least 1 dose of study drug, had an evaluable baseline period of eDiary data and had at least 1 evaluable post-baseline 4-week (1 month) period of eDiary data within 24 weeks after the first dose of study drug (Month 1 to Month 6), regardless of whether on study drug or off study drug. Here, 'Overall Number of Participants Analyzed' is the number of participants evaluable for this Endpoint.",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "Standard Error",
+     "unitOfMeasure": "T-score",
+     "timeFrame": "Baseline to Week 6",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Topiramate",
+       "description": "Double Blind Period (DB):\n\nParticipants will receive topiramate oral capsule (up to highest dose tolerated: 50, 75, or 100 mg/day) either once daily (QD) or twice daily (BID) and placebo for atogepant oral tablet for 24 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Atogepant",
+       "description": "Double Blind Period (DB):\n\nParticipants will receive atogepant 60 mg oral tablets once daily (QD) and placebo for topiramate for 24 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "142"
+        },
+        {
+         "groupId": "OG001",
+         "value": "184"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.2",
+           "spread": "0.64"
+          },
+          {
+           "groupId": "OG001",
+           "value": "5.2",
+           "spread": "0.60"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "statisticalMethod": "Mixed-effect Model Repeated Measurement",
+       "paramType": "LS Mean of Difference",
+       "paramValue": "5.0",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "3.35",
+       "ciUpperLimit": "6.69",
+       "dispersionType": "STANDARD_ERROR_OF_MEAN",
+       "dispersionValue": "0.85"
+      }
+     ]
+    }
+   ]
+  },
+  "adverseEventsModule": {
+   "frequencyThreshold": "5",
+   "timeFrame": "All-cause mortality and adverse event tables include events reported from the time of informed consent until time of interim analysis. The median time on follow-up (or mean time participants were followed) was 168.0, 168.0, and 166.0 days for arms DB: Atogepant, DB: Topiramate, and OL: Atogepant, respectively.",
+   "eventGroups": [
+    {
+     "id": "EG000",
+     "title": "DB: Topiramate",
+     "description": "Double Blind Period (DB):\n\nParticipants will receive topiramate oral capsule (up to highest dose tolerated: 50, 75, or 100 mg/day) either once daily (QD) or twice daily (BID) and placebo for atogepant oral tablet for 24 weeks.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 272,
+     "seriousNumAffected": 3,
+     "seriousNumAtRisk": 272,
+     "otherNumAffected": 189,
+     "otherNumAtRisk": 272
+    },
+    {
+     "id": "EG001",
+     "title": "DB: Atogepant",
+     "description": "Double Blind Period (DB):\n\nParticipants will receive atogepant 60 mg oral tablets once daily (QD) and placebo for topiramate for 24 weeks.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 273,
+     "seriousNumAffected": 7,
+     "seriousNumAtRisk": 273,
+     "otherNumAffected": 154,
+     "otherNumAtRisk": 273
+    },
+    {
+     "id": "EG002",
+     "title": "OL: Atogepant",
+     "description": "Open Label (OL) Period:\n\nStarting at week 25, eligible participants from either arm the DB period will receive atogepant 60 mg oral tablets QD for 52 weeks.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 457,
+     "seriousNumAffected": 8,
+     "seriousNumAtRisk": 457,
+     "otherNumAffected": 61,
+     "otherNumAtRisk": 457
+    }
+   ],
+   "seriousEvents": [
+    {
+     "term": "BRADYCARDIA",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 272
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 273
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 457
+      }
+     ]
+    },
+    {
+     "term": "COLITIS",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 272
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 273
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 457
+      }
+     ]
+    },
+    {
+     "term": "DYSPEPSIA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 272
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 273
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 457
+      }
+     ]
+    },
+    {
+     "term": "INFLAMMATION",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 272
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 273
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 457
+      }
+     ]
+    },
+    {
+     "term": "ANAPHYLACTIC REACTION",
+     "organSystem": "Immune system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 272
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 273
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 457
+      }
+     ]
+    },
+    {
+     "term": "APPENDICITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 272
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 273
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 457
+      }
+     ]
+    },
+    {
+     "term": "PYELONEPHRITIS ACUTE",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 272
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 273
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 457
+      }
+     ]
+    },
+    {
+     "term": "CARTILAGE INJURY",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 272
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 273
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 457
+      }
+     ]
+    },
+    {
+     "term": "EPICONDYLITIS",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 272
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 273
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 457
+      }
+     ]
+    },
+    {
+     "term": "ULNA FRACTURE",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 272
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 273
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 457
+      }
+     ]
+    },
+    {
+     "term": "BACK PAIN",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 272
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 273
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 457
+      }
+     ]
+    },
+    {
+     "term": "GLIOMA",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 272
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 273
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 457
+      }
+     ]
+    },
+    {
+     "term": "HEADACHE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 272
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 273
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 457
+      }
+     ]
+    },
+    {
+     "term": "MIGRAINE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 272
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 273
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 457
+      }
+     ]
+    },
+    {
+     "term": "THUNDERCLAP HEADACHE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 272
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 273
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 457
+      }
+     ]
+    },
+    {
+     "term": "MIXED ANXIETY AND DEPRESSIVE DISORDER",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 272
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 273
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 457
+      }
+     ]
+    },
+    {
+     "term": "RENAL FAILURE",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 272
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 273
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 457
+      }
+     ]
+    },
+    {
+     "term": "UTEROVAGINAL PROLAPSE",
+     "organSystem": "Reproductive system and breast disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 272
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 273
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 457
+      }
+     ]
+    }
+   ],
+   "otherEvents": [
+    {
+     "term": "CONSTIPATION",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 14,
+       "numAffected": 13,
+       "numAtRisk": 272
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 30,
+       "numAffected": 27,
+       "numAtRisk": 273
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 25,
+       "numAffected": 25,
+       "numAtRisk": 457
+      }
+     ]
+    },
+    {
+     "term": "NAUSEA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 48,
+       "numAffected": 44,
+       "numAtRisk": 272
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 59,
+       "numAffected": 54,
+       "numAtRisk": 273
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 11,
+       "numAffected": 10,
+       "numAtRisk": 457
+      }
+     ]
+    },
+    {
+     "term": "FATIGUE",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 42,
+       "numAffected": 38,
+       "numAtRisk": 272
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 46,
+       "numAffected": 42,
+       "numAtRisk": 273
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 457
+      }
+     ]
+    },
+    {
+     "term": "NASOPHARYNGITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 43,
+       "numAffected": 36,
+       "numAtRisk": 272
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 37,
+       "numAffected": 31,
+       "numAtRisk": 273
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 22,
+       "numAffected": 19,
+       "numAtRisk": 457
+      }
+     ]
+    },
+    {
+     "term": "DECREASED APPETITE",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 27,
+       "numAffected": 27,
+       "numAtRisk": 272
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 37,
+       "numAffected": 34,
+       "numAtRisk": 273
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 7,
+       "numAffected": 7,
+       "numAtRisk": 457
+      }
+     ]
+    },
+    {
+     "term": "DISTURBANCE IN ATTENTION",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 26,
+       "numAffected": 26,
+       "numAtRisk": 272
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 22,
+       "numAffected": 19,
+       "numAtRisk": 273
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 457
+      }
+     ]
+    },
+    {
+     "term": "DIZZINESS",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 29,
+       "numAffected": 28,
+       "numAtRisk": 272
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 25,
+       "numAffected": 21,
+       "numAtRisk": 273
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 457
+      }
+     ]
+    },
+    {
+     "term": "HYPOAESTHESIA",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 17,
+       "numAffected": 15,
+       "numAtRisk": 272
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 273
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 457
+      }
+     ]
+    },
+    {
+     "term": "PARAESTHESIA",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 129,
+       "numAffected": 110,
+       "numAtRisk": 272
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 16,
+       "numAffected": 14,
+       "numAtRisk": 273
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 457
+      }
+     ]
+    }
+   ]
+  },
+  "moreInfoModule": {
+   "certainAgreement": {
+    "piSponsorEmployee": false,
+    "restrictionType": "OTHER",
+    "restrictiveAgreement": true,
+    "otherDetails": "AbbVie requests that any investigator or institution that plans on presenting/publishing results disclosure, provide written notification of their request 60 days prior to their presentation/publication. AbbVie requests that no presentation/publication will be instituted until 12 months after a study is completed, or after the first presentation/publication whichever occurs first. A delay may be proposed of a presentation/publication if AbbVie needs to secure patent or proprietary protection."
+   },
+   "pointOfContact": {
+    "title": "Global Medical Services",
+    "organization": "AbbVie",
+    "email": "abbvieclinicaltrials@abbvie.com",
+    "phone": "800-633-9110"
+   }
+  }
+ },
+ "documentSection": {
+  "largeDocumentModule": {
+   "largeDocs": [
+    {
+     "typeAbbrev": "Prot",
+     "hasProtocol": true,
+     "hasSap": false,
+     "hasIcf": false,
+     "label": "Study Protocol",
+     "date": "2024-09-17",
+     "uploadDate": "2026-04-01T14:27",
+     "filename": "Prot_000.pdf",
+     "size": 2781794
+    },
+    {
+     "typeAbbrev": "SAP",
+     "hasProtocol": false,
+     "hasSap": true,
+     "hasIcf": false,
+     "label": "Statistical Analysis Plan",
+     "date": "2025-04-23",
+     "uploadDate": "2026-04-01T14:25",
+     "filename": "SAP_001.pdf",
+     "size": 617590
+    }
+   ]
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-02",
+   "submissionTracking": {
+    "firstMcpInfo": {
+     "postDateStruct": {
+      "date": "2026-04-22",
+      "type": "ACTUAL"
+     }
+    }
+   }
+  },
+  "conditionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D008881",
+     "term": "Migraine Disorders"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D051270",
+     "term": "Headache Disorders, Primary"
+    },
+    {
+     "id": "D020773",
+     "term": "Headache Disorders"
+    },
+    {
+     "id": "D001927",
+     "term": "Brain Diseases"
+    },
+    {
+     "id": "D002493",
+     "term": "Central Nervous System Diseases"
+    },
+    {
+     "id": "D009422",
+     "term": "Nervous System Diseases"
+    }
+   ]
+  },
+  "interventionBrowseModule": {
+   "meshes": [
+    {
+     "id": "C000718987",
+     "term": "atogepant"
+    },
+    {
+     "id": "D000077236",
+     "term": "Topiramate"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D005632",
+     "term": "Fructose"
+    },
+    {
+     "id": "D006601",
+     "term": "Hexoses"
+    },
+    {
+     "id": "D009005",
+     "term": "Monosaccharides"
+    },
+    {
+     "id": "D000073893",
+     "term": "Sugars"
+    },
+    {
+     "id": "D002241",
+     "term": "Carbohydrates"
+    },
+    {
+     "id": "D007661",
+     "term": "Ketoses"
+    }
+   ]
+  }
+ },
+ "hasResults": true
+}

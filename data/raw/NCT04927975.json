@@ -1,0 +1,4340 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT04927975",
+   "orgStudyIdInfo": {
+    "id": "M19-051"
+   },
+   "secondaryIdInfos": [
+    {
+     "id": "2021-000081-15",
+     "type": "EUDRACT_NUMBER"
+    }
+   ],
+   "organization": {
+    "fullName": "AbbVie",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "Study to Evaluate Adverse Events and Change in Disease Activity With Oral Tablets of Upadacitinib in Adult Participants With Non-Segmental Vitiligo",
+   "officialTitle": "A Multicenter, Randomized, Double-Blind, Placebo-Controlled Dose-Ranging Study to Evaluate the Safety and Efficacy of Upadacitinib in Subjects With Non-Segmental Vitiligo"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2024-09",
+   "overallStatus": "COMPLETED",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2021-06-30",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2023-01-13",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2023-08-29",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2021-06-11",
+   "studyFirstSubmitQcDate": "2021-06-11",
+   "studyFirstPostDateStruct": {
+    "date": "2021-06-16",
+    "type": "ACTUAL"
+   },
+   "resultsFirstSubmitDate": "2024-08-27",
+   "resultsFirstSubmitQcDate": "2024-09-30",
+   "resultsFirstPostDateStruct": {
+    "date": "2024-10-08",
+    "type": "ACTUAL"
+   },
+   "dispFirstSubmitDate": "2023-12-12",
+   "dispFirstPostDateStruct": {
+    "date": "2024-10-08",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2024-09-30",
+   "lastUpdatePostDateStruct": {
+    "date": "2024-10-08",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "AbbVie",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": true,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false,
+   "isUsExport": true
+  },
+  "descriptionModule": {
+   "briefSummary": "Vitiligo is a common chronic autoimmune disease that causes the body's immune system to attack its own pigment producing skin cells. This study is to evaluate how safe and effective upadacitinib is in participants with non-segmental vitiligo. Adverse effects and change in disease activity will be assessed.\n\nUpadacitinib is being evaluated for the treatment of non-segmental vitiligo. The study will enroll approximately 160 participants aged 18-65 with non-segmental vitiligo in 5 treatment arms across 35 sites worldwide.\n\nParticipants will either receive study drug vs placebo oral tablets once daily (QD) for 24 weeks (Period A). In Period B (up to 52 weeks), participants who received placebo during the first 24 weeks will switch to study drug. Participants who received study drug during the first 24 weeks, will continue to receive study drug.\n\nThere may be higher treatment burden for participants in this trial compared to their standard of care. Participants will attend regular visits during the study at a hospital or clinic. The effect of the treatment will be checked by medical assessments, blood tests, checking for side effects and completing questionnaires."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Non-Segmental Vitiligo"
+   ],
+   "keywords": [
+    "Vitiligo",
+    "Non-segmental vitiligo (NSV)",
+    "Upadacitinib",
+    "ABT-494",
+    "RINVOQ"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE2"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "QUADRUPLE",
+     "whoMasked": [
+      "PARTICIPANT",
+      "CARE_PROVIDER",
+      "INVESTIGATOR",
+      "OUTCOMES_ASSESSOR"
+     ]
+    }
+   },
+   "enrollmentInfo": {
+    "count": 185,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "Upa 22 mg Period 1, then Upa 22 mg Period 2",
+     "type": "EXPERIMENTAL",
+     "description": "Participants received upadacitinib 22 mg administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 22 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2.",
+     "interventionNames": [
+      "Drug: Upadacitinib"
+     ]
+    },
+    {
+     "label": "Upa 11 mg Period 1, then Upa 11 mg Period 2",
+     "type": "EXPERIMENTAL",
+     "description": "Participants received upadacitinib 11 mg administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 11 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2.",
+     "interventionNames": [
+      "Drug: Upadacitinib"
+     ]
+    },
+    {
+     "label": "Upa 6 mg Period 1, then Upa 6 mg Period 2",
+     "type": "EXPERIMENTAL",
+     "description": "Participants received upadacitinib 6 mg administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 6 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2.",
+     "interventionNames": [
+      "Drug: Upadacitinib"
+     ]
+    },
+    {
+     "label": "Placebo Period 1, then Upa 22 mg Period 2",
+     "type": "EXPERIMENTAL",
+     "description": "Participants received Placebo for upadacitinib administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 22 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2.",
+     "interventionNames": [
+      "Drug: Upadacitinib",
+      "Drug: Placebo"
+     ]
+    },
+    {
+     "label": "Placebo Period 1, then Upa 11 mg Period 2",
+     "type": "EXPERIMENTAL",
+     "description": "Participants received Placebo for upadacitinib administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 11 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2.",
+     "interventionNames": [
+      "Drug: Upadacitinib",
+      "Drug: Placebo"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "Upadacitinib",
+     "description": "Oral tablets",
+     "armGroupLabels": [
+      "Placebo Period 1, then Upa 11 mg Period 2",
+      "Placebo Period 1, then Upa 22 mg Period 2",
+      "Upa 11 mg Period 1, then Upa 11 mg Period 2",
+      "Upa 22 mg Period 1, then Upa 22 mg Period 2",
+      "Upa 6 mg Period 1, then Upa 6 mg Period 2"
+     ],
+     "otherNames": [
+      "ABT-494",
+      "RINVOQ"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Placebo",
+     "description": "Oral tablets",
+     "armGroupLabels": [
+      "Placebo Period 1, then Upa 11 mg Period 2",
+      "Placebo Period 1, then Upa 22 mg Period 2"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Percent Change From Baseline in Facial-Vitiligo Area Scoring Index (F-VASI) at Week 24",
+     "description": "The vitiligo area scoring index (VASI) is a validated scoring method used to assess the areas of depigmentation due to vitiligo. The F-VASI includes contributions from the face, with a possible range from 0 to 3, with higher scores indicating more severe disease. Negative changes from baseline indicate improvement.",
+     "timeFrame": "Baseline, Week 24"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Percentage of Participants Achieving F-VASI 75 (\u2265 75% Improvement in F-VASI From Baseline) at Week 24",
+     "description": "The vitiligo area scoring index (VASI) is a validated scoring method used to assess the areas of depigmentation due to vitiligo. The F-VASI includes contributions from the face, with a possible range from 0 to 3, with higher scores indicating more severe disease.",
+     "timeFrame": "Baseline, Week 24"
+    },
+    {
+     "measure": "Percentage of Participants Achieving F-VASI 50 (\u2265 50% Improvement in F-VASI From Baseline) at Week 24",
+     "description": "The vitiligo area scoring index (VASI) is a validated scoring method used to assess the areas of depigmentation due to vitiligo. The F-VASI includes contributions from the face, with a possible range from 0 to 3, with higher scores indicating more severe disease.",
+     "timeFrame": "Baseline, Week 24"
+    },
+    {
+     "measure": "Percentage of Participants Achieving Total Vitiligo Area Scoring Index (T-VASI) 50 (\u2265 50% Improvement in T-VASI From Baseline) at Week 24",
+     "description": "The vitiligo area scoring index (VASI) is a validated scoring method used to assess the areas of depigmentation due to vitiligo. It is based on a composite estimate of the overall area of vitiligo patches, measured by the number of hand units (palm plus 5 digits = 1% body surface area \\[BSA\\]) multiplied by the degree of depigmentation within each affected area (0%, 10%, 25%, 50%, 75%, 90%, or 100%). The T-VASI is calculated using a formula that includes contributions from all body regions, with a possible range from 0 to 100, with higher scores indicating more severe disease.",
+     "timeFrame": "Baseline, Week 24"
+    },
+    {
+     "measure": "Percent Change From Baseline in T-VASI at Week 24",
+     "description": "The vitiligo area scoring index (VASI) is a validated scoring method used to assess the areas of depigmentation due to vitiligo. It is based on a composite estimate of the overall area of vitiligo patches, measured by the number of hand units (palm plus 5 digits = 1% body surface area \\[BSA\\]) multiplied by the degree of depigmentation within each affected area (0%, 10%, 25%, 50%, 75%, 90%, or 100%). The T-VASI is calculated using a formula that includes contributions from all body regions, with a possible range from 0 to 100, with higher scores indicating more severe disease. Negative changes from baseline indicate improvement.",
+     "timeFrame": "Baseline, Week 24"
+    },
+    {
+     "measure": "Change From Baseline in the Vitiligo Quality-of-Life (VitiQoL) Instrument Total Score at Week 24",
+     "description": "The VitiQoL is a validated questionnaire used in clinical trials to assess stigma-related vitiligo impacts. The VitiQoL uses subject-elicited social, affective, and behavior items, asking the subject's appraisal of the vitiligo-related impacts over the last month. Fifteen items are scored on a 7-point scale ranging from 0 (\"Not at all\") to 6 (\"All of the time\"). Item scores (0 to 6) are summed to provide a total score range of 0 to 90; higher scores indicate greater impairment of quality of life (QoL). Negative changes from baseline indicate improvement.",
+     "timeFrame": "Baseline, Week 24"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n* Clinical diagnosis of non-segmental vitiligo (NSV) and no segmental or localized vitiligo.\n* Participants with all of the following at Screening and Baseline.\n\n  * Visits: \u2265 0.5 F-VASI and \u2265 5 total vitiligo area scoring index (T-VASI).\n  * Participants who have had prior exposure to immunomodulatory biologic therapy, for any indications, but discontinued the biologic therapy prior to the first dose of study drug. Recommended washout periods for biologic therapies include \u2265 4 weeks for etanercept; \u2265 8 weeks for adalimumab, infliximab, certolizumab, golimumab, abatacept, tocilizumab, and ixekizumab; \u2265 16 weeks for secukinumab; and \u2265 12 weeks for ustekinumab. For biologic therapies not specified, therapies must be discontinued at least 5 times the mean terminal elimination half-life of a drug or 3 months prior to Baseline, whichever is longer.\n\nExclusion Criteria:\n\n* Participants with segmental or localized vitiligo.\n* Participants with other skin conditions that would interfere with evaluation of vitiligo, participants with uncontrolled thyroid disease, and participants with \\> 33% leukotrichia on the face or \\> 33% leukotrichia on the body (including face).\n* Participants previously treated with any topical or systemic janus kinase (JAK) inhibitor or permanent skin bleaching agents.\n* Participants treated with any systemic vitiligo therapy (e.g., methotrexate, mycophenolate mofetil, corticosteroids), supplemental vitiligo therapy (antioxidants/vitamins/herbal medicine/traditional Chinese medicine), and/or topical vitiligo therapy including permanent or temporary tattoos within a minimum of 30 days prior to the first dose of study drug (Note: Camouflage and makeup may be used).\n* Participants treated with any phototherapy, including excimer (or other forms of laser therapy), within a minimum of 12 weeks prior to the first dose of study drug.\n* Participants have history of malignancy other than successfully treated non-melanoma skin cancer (NMSC) or localized carcinoma in situ of the cervix.\n* Recent (within past 6 months) cerebrovascular accident, myocardial infarction, coronary stenting, and aorto-coronary bypass surgery;\n* History of an organ transplant which requires continued immunosuppression;\n* History of gastrointestinal (GI) perforation (other than due to appendicitis or mechanical injury), diverticulitis, or significantly increased risk for GI perforation per investigator judgment;\n* Conditions that could interfere with drug absorption including but not limited to short bowel syndrome or gastric bypass surgery; subjects with a history of gastric banding/segmentation are not excluded;\n* Uncontrolled thyroid disease;",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "18 Years",
+   "maximumAge": "65 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "overallOfficials": [
+    {
+     "name": "ABBVIE INC.",
+     "affiliation": "AbbVie",
+     "role": "STUDY_DIRECTOR"
+    }
+   ],
+   "locations": [
+    {
+     "facility": "University of California Irvine /ID# 229390",
+     "city": "Irvine",
+     "state": "California",
+     "zip": "92697-1385",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.66946,
+      "lon": -117.82311
+     }
+    },
+    {
+     "facility": "Stanford University /ID# 228000",
+     "city": "Redwood City",
+     "state": "California",
+     "zip": "94063",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.48522,
+      "lon": -122.23635
+     }
+    },
+    {
+     "facility": "Clearlyderm Dermatology /ID# 227993",
+     "city": "Boca Raton",
+     "state": "Florida",
+     "zip": "33428",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.35869,
+      "lon": -80.0831
+     }
+    },
+    {
+     "facility": "New Horizon Research Center /ID# 229403",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33165-3372",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Park Avenue Dermatology, PA /ID# 229400",
+     "city": "Orange Park",
+     "state": "Florida",
+     "zip": "32073",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.16607,
+      "lon": -81.70648
+     }
+    },
+    {
+     "facility": "ForCare Clinical Research /ID# 228010",
+     "city": "Tampa",
+     "state": "Florida",
+     "zip": "33613-1244",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 27.94752,
+      "lon": -82.45843
+     }
+    },
+    {
+     "facility": "Dawes Fretzin, LLC /ID# 227996",
+     "city": "Indianapolis",
+     "state": "Indiana",
+     "zip": "46256",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.76838,
+      "lon": -86.15804
+     }
+    },
+    {
+     "facility": "Tufts Medical Center /ID# 228087",
+     "city": "Boston",
+     "state": "Massachusetts",
+     "zip": "02111-1552",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.35843,
+      "lon": -71.05977
+     }
+    },
+    {
+     "facility": "Duplicate_UMass Chan Medical School /ID# 228066",
+     "city": "Worcester",
+     "state": "Massachusetts",
+     "zip": "01655",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.26259,
+      "lon": -71.80229
+     }
+    },
+    {
+     "facility": "Duplicate_Michigan Center for Research Company /ID# 228054",
+     "city": "Clarkston",
+     "state": "Michigan",
+     "zip": "48346",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.73586,
+      "lon": -83.41883
+     }
+    },
+    {
+     "facility": "Hamzavi Dermatology /ID# 228056",
+     "city": "Fort Gratiot",
+     "state": "Michigan",
+     "zip": "48059",
+     "country": "United States"
+    },
+    {
+     "facility": "Remington-Davis Clinical Research /ID# 229401",
+     "city": "Columbus",
+     "state": "Ohio",
+     "zip": "43215",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.96118,
+      "lon": -82.99879
+     }
+    },
+    {
+     "facility": "Essential Medical Research, LLC /ID# 228074",
+     "city": "Tulsa",
+     "state": "Oklahoma",
+     "zip": "74137-2842",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.15398,
+      "lon": -95.99277
+     }
+    },
+    {
+     "facility": "Oregon Dermatology and Research Center /ID# 228007",
+     "city": "Portland",
+     "state": "Oregon",
+     "zip": "97210",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 45.52345,
+      "lon": -122.67621
+     }
+    },
+    {
+     "facility": "Oregon Medical Research Center /ID# 228073",
+     "city": "Portland",
+     "state": "Oregon",
+     "zip": "97223",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 45.52345,
+      "lon": -122.67621
+     }
+    },
+    {
+     "facility": "Duplicate_Medical University of South Carolina /ID# 228067",
+     "city": "Charleston",
+     "state": "South Carolina",
+     "zip": "29425",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.77632,
+      "lon": -79.93275
+     }
+    },
+    {
+     "facility": "International Clinical Research - Tennessee LLC /ID# 228059",
+     "city": "Murfreesboro",
+     "state": "Tennessee",
+     "zip": "37130-2450",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.84562,
+      "lon": -86.39027
+     }
+    },
+    {
+     "facility": "Bellaire Dermatology Associates /ID# 228004",
+     "city": "Bellaire",
+     "state": "Texas",
+     "zip": "77401",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.70579,
+      "lon": -95.45883
+     }
+    },
+    {
+     "facility": "University of Texas Health Science Center at Houston /ID# 229399",
+     "city": "Houston",
+     "state": "Texas",
+     "zip": "77030-1501",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.76328,
+      "lon": -95.36327
+     }
+    },
+    {
+     "facility": "Virginia Clinical Research, Inc. /ID# 228050",
+     "city": "Norfolk",
+     "state": "Virginia",
+     "zip": "23502",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.84681,
+      "lon": -76.28522
+     }
+    },
+    {
+     "facility": "Dr. Chih-ho Hong Medical Inc. /ID# 228403",
+     "city": "Surrey",
+     "state": "British Columbia",
+     "zip": "V3R 6A7",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 49.10635,
+      "lon": -122.82509
+     }
+    },
+    {
+     "facility": "Wiseman Dermatology Research /ID# 228410",
+     "city": "Winnipeg",
+     "state": "Manitoba",
+     "zip": "R3M 3Z4",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 49.8844,
+      "lon": -97.14704
+     }
+    },
+    {
+     "facility": "Research Toronto /ID# 228401",
+     "city": "Toronto",
+     "state": "Ontario",
+     "zip": "M4W 2N4",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 43.65333,
+      "lon": -79.38389
+     }
+    },
+    {
+     "facility": "Duplicate_K. Papp Clinical Research /ID# 228877",
+     "city": "Waterloo",
+     "state": "Ontario",
+     "zip": "N2J 1C4",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 43.4668,
+      "lon": -80.51639
+     }
+    },
+    {
+     "facility": "Centre de Recherche dermatologique du Quebec Metropolitain /ID# 228388",
+     "city": "Qu\u00e9bec",
+     "state": "Quebec",
+     "zip": "G1V 4X7",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 46.81228,
+      "lon": -71.21454
+     }
+    },
+    {
+     "facility": "Chu de Nice-Hopital Larchet Ii /Id# 228192",
+     "city": "Nice",
+     "state": "Alpes-Maritimes",
+     "zip": "06200",
+     "country": "France",
+     "geoPoint": {
+      "lat": 43.70313,
+      "lon": 7.26608
+     }
+    },
+    {
+     "facility": "Duplicate_Hopital Saint-Andre /ID# 228193",
+     "city": "Bordeaux",
+     "state": "Gironde",
+     "zip": "33075",
+     "country": "France",
+     "geoPoint": {
+      "lat": 44.84124,
+      "lon": -0.58046
+     }
+    },
+    {
+     "facility": "HCL - Hopital Edouard Herriot /ID# 228194",
+     "city": "Lyon",
+     "state": "Rhone",
+     "zip": "69003",
+     "country": "France",
+     "geoPoint": {
+      "lat": 45.74906,
+      "lon": 4.84789
+     }
+    },
+    {
+     "facility": "Duplicate_Hopital Henri Mondor /ID# 228198",
+     "city": "Cr\u00e9teil",
+     "zip": "94000",
+     "country": "France",
+     "geoPoint": {
+      "lat": 48.79266,
+      "lon": 2.46569
+     }
+    },
+    {
+     "facility": "CHU Toulouse - Hopital Larrey /ID# 228196",
+     "city": "Toulouse",
+     "zip": "31400",
+     "country": "France",
+     "geoPoint": {
+      "lat": 43.60426,
+      "lon": 1.44367
+     }
+    },
+    {
+     "facility": "Nagoya City University Hospital /ID# 228725",
+     "city": "Nagoya",
+     "state": "Aichi-ken",
+     "zip": "467-8602",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.18147,
+      "lon": 136.90641
+     }
+    },
+    {
+     "facility": "Nippon Medical School Hospital /ID# 230361",
+     "city": "Bunkyo-ku",
+     "state": "Tokyo",
+     "zip": "113-8602",
+     "country": "Japan"
+    },
+    {
+     "facility": "Tokyo Medical University Hospital /ID# 230288",
+     "city": "Shinjuku-ku",
+     "state": "Tokyo",
+     "zip": "160-0023",
+     "country": "Japan"
+    },
+    {
+     "facility": "Yamagata University Hospital /ID# 230362",
+     "city": "Yamagata",
+     "state": "Yamagata",
+     "zip": "990-9585",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 38.23333,
+      "lon": 140.36667
+     }
+    },
+    {
+     "facility": "Yamanashi Prefectural Central Hospital /ID# 229441",
+     "city": "Kofu",
+     "state": "Yamanashi",
+     "zip": "400-8506",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.66667,
+      "lon": 138.56667
+     }
+    }
+   ]
+  },
+  "referencesModule": {
+   "references": [
+    {
+     "pmid": "39475960",
+     "type": "DERIVED",
+     "citation": "Ezzedine K, Soliman AM, Camp HS, Ladd MK, Pokrzywinski R, Coyne KS, Sen R, Schlosser BJ, Bae JM, Hamzavi I. Psychometric Properties and Meaningful Change Thresholds of the Vitiligo Area Scoring Index. JAMA Dermatol. 2025 Jan 1;161(1):39-46. doi: 10.1001/jamadermatol.2024.4534."
+    },
+    {
+     "pmid": "38873632",
+     "type": "DERIVED",
+     "citation": "Passeron T, Ezzedine K, Hamzavi I, van Geel N, Schlosser BJ, Wu X, Huang X, Soliman AM, Rosmarin D, Harris JE, Camp HS, Pandya AG. Once-daily upadacitinib versus placebo in adults with extensive non-segmental vitiligo: a phase 2, multicentre, randomised, double-blind, placebo-controlled, dose-ranging study. EClinicalMedicine. 2024 May 31;73:102655. doi: 10.1016/j.eclinm.2024.102655. eCollection 2024 Jul."
+    }
+   ],
+   "seeAlsoLinks": [
+    {
+     "label": "This clinical study may be evaluating a usage that is not currently FDA approved. Please see US Prescribing Information for approved uses.",
+     "url": "https://www.rxabbvie.com/"
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "YES",
+   "description": "AbbVie is committed to responsible data sharing regarding the clinical trials we sponsor. This includes access to anonymized, individual and trial-level data (analysis data sets), as well as other information (e.g., protocols, analyses plans, clinical study reports), as long as the trials are not part of an ongoing or planned regulatory submission. This includes requests for clinical trial data for unlicensed products and indications.",
+   "infoTypes": [
+    "STUDY_PROTOCOL",
+    "SAP",
+    "CSR"
+   ],
+   "timeFrame": "For details on when studies are available for sharing visit https://vivli.org/ourmember/abbvie/",
+   "accessCriteria": "Access to this clinical trial data can be requested by any qualified researchers who engage in rigorous independent scientific research, and will be provided following review and approval of a research proposal and statistical analysis plan and execution of a data sharing statement. Data requests can be submitted at any time after approval in the US and/or EU and a primary manuscript is accepted for publication. For more information on the process, or to submit a request, visit the following link https://www.abbvieclinicaltrials.com/hcp/data-sharing/",
+   "url": "https://vivli.org/ourmember/abbvie/"
+  }
+ },
+ "resultsSection": {
+  "participantFlowModule": {
+   "preAssignmentDetails": "ITT Population in Period 1 (ITT\\_1): all randomized participants in Period 1, analyzed according to the treatment groups that they were randomized to. Per protocol, participants who were randomized to Placebo at Baseline were analyzed as one group in Period 1.\n\nITT Population in Period 2 (ITT\\_2): all participants who entered Period 2, analyzed according to the treatment groups that they were randomized to at Baseline.",
+   "groups": [
+    {
+     "id": "FG000",
+     "title": "Placebo Period 1",
+     "description": "Participants received Placebo for upadacitinib administered orally once a day (QD) as tablets for 24 weeks during Period 1."
+    },
+    {
+     "id": "FG001",
+     "title": "Placebo Period 1, Then Upa 11 mg Period 2",
+     "description": "Participants received Placebo for upadacitinib administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 11 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2."
+    },
+    {
+     "id": "FG002",
+     "title": "Placebo Period 1, Then Upa 22 mg Period 2",
+     "description": "Participants received Placebo for upadacitinib administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 22 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2."
+    },
+    {
+     "id": "FG003",
+     "title": "Upa 6 mg Period 1, Then Upa 6 mg Period 2",
+     "description": "Participants received upadacitinib 6 mg administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 6 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2."
+    },
+    {
+     "id": "FG004",
+     "title": "Upa 11 mg Period 1, Then Upa 11 mg Period 2",
+     "description": "Participants received upadacitinib 11 mg administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 11 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2."
+    },
+    {
+     "id": "FG005",
+     "title": "Upa 22 mg Period 1, Then Upa 22 mg Period 2",
+     "description": "Participants received upadacitinib 22 mg administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 22 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2."
+    }
+   ],
+   "periods": [
+    {
+     "title": "Period 1 (Baseline-Week 24)",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "46"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "49"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "47"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "43"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "44"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "46"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "45"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "38"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "2"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "3"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "2"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "5"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Withdrawal by Subject",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "2"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "4"
+        }
+       ]
+      },
+      {
+       "type": "Lost to Follow-up",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "2"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Death",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "1"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Period 2 (Week 24-52)",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "21"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "22"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "45"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "45"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "33"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "19"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "21"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "39"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "38"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "30"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "2"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "6"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "7"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "3"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Lost to Follow-up",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "2"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "6"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "2"
+        }
+       ]
+      },
+      {
+       "type": "Withdrawal by Subject",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG003",
+         "numSubjects": "4"
+        },
+        {
+         "groupId": "FG004",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG005",
+         "numSubjects": "1"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "baselineCharacteristicsModule": {
+   "populationDescription": "ITT Population in Period 1 (ITT\\_1): all randomized participants in Period 1, analyzed according to the treatment groups that they were randomized to.",
+   "groups": [
+    {
+     "id": "BG000",
+     "title": "Placebo Period 1",
+     "description": "Participants received Placebo for upadacitinib administered orally once a day (QD) as tablets for 24 weeks during Period 1."
+    },
+    {
+     "id": "BG001",
+     "title": "Upa 6 mg Period 1, Then Upa 6 mg Period 2",
+     "description": "Participants received upadacitinib 6 mg administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 6 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2."
+    },
+    {
+     "id": "BG002",
+     "title": "Upa 11 mg Period 1, Then Upa 11 mg Period 2",
+     "description": "Participants received upadacitinib 11 mg administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 11 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2."
+    },
+    {
+     "id": "BG003",
+     "title": "Upa 22 mg Period 1, Then Upa 22 mg Period 2",
+     "description": "Participants received upadacitinib 22 mg administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 22 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2."
+    },
+    {
+     "id": "BG004",
+     "title": "Total",
+     "description": "Total of all reporting groups"
+    }
+   ],
+   "denoms": [
+    {
+     "units": "Participants",
+     "counts": [
+      {
+       "groupId": "BG000",
+       "value": "46"
+      },
+      {
+       "groupId": "BG001",
+       "value": "49"
+      },
+      {
+       "groupId": "BG002",
+       "value": "47"
+      },
+      {
+       "groupId": "BG003",
+       "value": "43"
+      },
+      {
+       "groupId": "BG004",
+       "value": "185"
+      }
+     ]
+    }
+   ],
+   "measures": [
+    {
+     "title": "Age, Continuous",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "years",
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "46.8",
+           "spread": "10.48"
+          },
+          {
+           "groupId": "BG001",
+           "value": "45.1",
+           "spread": "11.68"
+          },
+          {
+           "groupId": "BG002",
+           "value": "45.5",
+           "spread": "11.90"
+          },
+          {
+           "groupId": "BG003",
+           "value": "48.2",
+           "spread": "11.13"
+          },
+          {
+           "groupId": "BG004",
+           "value": "46.3",
+           "spread": "11.30"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Sex: Female, Male",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "calculatePct": false,
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Female",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "29"
+          },
+          {
+           "groupId": "BG001",
+           "value": "26"
+          },
+          {
+           "groupId": "BG002",
+           "value": "34"
+          },
+          {
+           "groupId": "BG003",
+           "value": "26"
+          },
+          {
+           "groupId": "BG004",
+           "value": "115"
+          }
+         ]
+        },
+        {
+         "title": "Male",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "17"
+          },
+          {
+           "groupId": "BG001",
+           "value": "23"
+          },
+          {
+           "groupId": "BG002",
+           "value": "13"
+          },
+          {
+           "groupId": "BG003",
+           "value": "17"
+          },
+          {
+           "groupId": "BG004",
+           "value": "70"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ethnicity (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "calculatePct": false,
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "5"
+          },
+          {
+           "groupId": "BG001",
+           "value": "6"
+          },
+          {
+           "groupId": "BG002",
+           "value": "4"
+          },
+          {
+           "groupId": "BG003",
+           "value": "5"
+          },
+          {
+           "groupId": "BG004",
+           "value": "20"
+          }
+         ]
+        },
+        {
+         "title": "Not Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "41"
+          },
+          {
+           "groupId": "BG001",
+           "value": "43"
+          },
+          {
+           "groupId": "BG002",
+           "value": "43"
+          },
+          {
+           "groupId": "BG003",
+           "value": "38"
+          },
+          {
+           "groupId": "BG004",
+           "value": "165"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          },
+          {
+           "groupId": "BG004",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Race (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "calculatePct": false,
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "American Indian or Alaska Native",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "1"
+          },
+          {
+           "groupId": "BG004",
+           "value": "1"
+          }
+         ]
+        },
+        {
+         "title": "Asian",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "6"
+          },
+          {
+           "groupId": "BG001",
+           "value": "6"
+          },
+          {
+           "groupId": "BG002",
+           "value": "7"
+          },
+          {
+           "groupId": "BG003",
+           "value": "6"
+          },
+          {
+           "groupId": "BG004",
+           "value": "25"
+          }
+         ]
+        },
+        {
+         "title": "Native Hawaiian or Other Pacific Islander",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "1"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          },
+          {
+           "groupId": "BG004",
+           "value": "1"
+          }
+         ]
+        },
+        {
+         "title": "Black or African American",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "4"
+          },
+          {
+           "groupId": "BG001",
+           "value": "3"
+          },
+          {
+           "groupId": "BG002",
+           "value": "3"
+          },
+          {
+           "groupId": "BG003",
+           "value": "1"
+          },
+          {
+           "groupId": "BG004",
+           "value": "11"
+          }
+         ]
+        },
+        {
+         "title": "White",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "34"
+          },
+          {
+           "groupId": "BG001",
+           "value": "35"
+          },
+          {
+           "groupId": "BG002",
+           "value": "36"
+          },
+          {
+           "groupId": "BG003",
+           "value": "33"
+          },
+          {
+           "groupId": "BG004",
+           "value": "138"
+          }
+         ]
+        },
+        {
+         "title": "More than one race",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "3"
+          },
+          {
+           "groupId": "BG002",
+           "value": "1"
+          },
+          {
+           "groupId": "BG003",
+           "value": "1"
+          },
+          {
+           "groupId": "BG004",
+           "value": "5"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "2"
+          },
+          {
+           "groupId": "BG001",
+           "value": "1"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "1"
+          },
+          {
+           "groupId": "BG004",
+           "value": "4"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Total Vitiligo Area Scoring Index (T-VASI)",
+     "description": "The vitiligo area scoring index (VASI) is a validated scoring method used to assess the areas of depigmentation due to vitiligo. It is based on a composite estimate of the overall area of vitiligo patches, measured by the number of hand units (palm plus 5 digits = 1% body surface area \\[BSA\\]) multiplied by the degree of depigmentation within each affected area (0%, 10%, 25%, 50%, 75%, 90%, or 100%). The T-VASI is calculated using a formula that includes contributions from all body regions, with a possible range from 0 to 100, with higher scores indicating more severe disease.",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "units on a scale",
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "21.014",
+           "spread": "16.9516"
+          },
+          {
+           "groupId": "BG001",
+           "value": "20.993",
+           "spread": "15.9672"
+          },
+          {
+           "groupId": "BG002",
+           "value": "22.322",
+           "spread": "18.1784"
+          },
+          {
+           "groupId": "BG003",
+           "value": "21.843",
+           "spread": "15.9324"
+          },
+          {
+           "groupId": "BG004",
+           "value": "21.534",
+           "spread": "16.6634"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Facial Vitiligo Area Scoring Index (F-VASI)",
+     "description": "The vitiligo area scoring index (VASI) is a validated scoring method used to assess the areas of depigmentation due to vitiligo. The F-VASI includes contributions from the face, with a possible range from 0 to 3, with higher scores indicating more severe disease.",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "units on a scale",
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1.043",
+           "spread": "0.6094"
+          },
+          {
+           "groupId": "BG001",
+           "value": "1.154",
+           "spread": "0.7655"
+          },
+          {
+           "groupId": "BG002",
+           "value": "1.021",
+           "spread": "0.5781"
+          },
+          {
+           "groupId": "BG003",
+           "value": "1.159",
+           "spread": "0.6585"
+          },
+          {
+           "groupId": "BG004",
+           "value": "1.094",
+           "spread": "0.6559"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Percent Change From Baseline in Facial-Vitiligo Area Scoring Index (F-VASI) at Week 24",
+     "description": "The vitiligo area scoring index (VASI) is a validated scoring method used to assess the areas of depigmentation due to vitiligo. The F-VASI includes contributions from the face, with a possible range from 0 to 3, with higher scores indicating more severe disease. Negative changes from baseline indicate improvement.",
+     "populationDescription": "ITT\\_1: all randomized participants in Period 1, analyzed according to the treatment groups that they were randomized to; mixed model repeated measures analysis (MMRM) including observed measurements at all visits",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "Percent change from baseline",
+     "timeFrame": "Baseline, Week 24",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo Period 1",
+       "description": "Participants received Placebo for upadacitinib administered orally once a day (QD) as tablets for 24 weeks during Period 1."
+      },
+      {
+       "id": "OG001",
+       "title": "Upa 6 mg Period 1, Then Upa 6 mg Period 2",
+       "description": "Participants received upadacitinib 6 mg administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 6 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2."
+      },
+      {
+       "id": "OG002",
+       "title": "Upa 11 mg Period 1, Then Upa 11 mg Period 2",
+       "description": "Participants received upadacitinib 11 mg administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 11 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2."
+      },
+      {
+       "id": "OG003",
+       "title": "Upa 22 mg Period 1, Then Upa 22 mg Period 2",
+       "description": "Participants received upadacitinib 22 mg administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 22 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "43"
+        },
+        {
+         "groupId": "OG001",
+         "value": "45"
+        },
+        {
+         "groupId": "OG002",
+         "value": "43"
+        },
+        {
+         "groupId": "OG003",
+         "value": "33"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-14.36",
+           "lowerLimit": "-24.86",
+           "upperLimit": "-3.85"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-21.96",
+           "lowerLimit": "-32.18",
+           "upperLimit": "-11.75"
+          },
+          {
+           "groupId": "OG002",
+           "value": "-35.63",
+           "lowerLimit": "-46.11",
+           "upperLimit": "-25.14"
+          },
+          {
+           "groupId": "OG003",
+           "value": "-33.96",
+           "lowerLimit": "-45.41",
+           "upperLimit": "-22.50"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Upa 6 mg Period 1 versus Placebo Period 1",
+       "nonInferiorityType": "SUPERIORITY",
+       "nonInferiorityComment": "Repeated measures analysis was conducted using a mixed model including observed measurements at all visits. The model included categorical fixed effects of treatment, visit and treatment-by-visit interaction, and stratification factors (age \\[\u2264 50 and \\> 50\\], Baseline disease severity \\[T-VASI \\< 15 and \u2265 15\\], active vitiligo \\[Yes/No\\]) derived from actual values, and the continuous fixed covariate of Baseline measurement. An unstructured variance covariance matrix was used.",
+       "pValue": "0.304",
+       "statisticalMethod": "Mixed-Effect Model Repeat Measurement",
+       "paramType": "LS Mean Difference",
+       "paramValue": "-7.60",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-22.18",
+       "ciUpperLimit": "6.97"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG002"
+       ],
+       "groupDescription": "Upa 11 mg Period 1 versus Placebo Period 1",
+       "nonInferiorityType": "SUPERIORITY",
+       "nonInferiorityComment": "Repeated measures analysis was conducted using a mixed model including observed measurements at all visits. The model included categorical fixed effects of treatment, visit and treatment-by-visit interaction, and stratification factors (age \\[\u2264 50 and \\> 50\\], Baseline disease severity \\[T-VASI \\< 15 and \u2265 15\\], active vitiligo \\[Yes/No\\]) derived from actual values, and the continuous fixed covariate of Baseline measurement. An unstructured variance covariance matrix was used.",
+       "pValue": "0.005",
+       "statisticalMethod": "Mixed-Effect Model Repeat Measurement",
+       "paramType": "LS Mean Difference",
+       "paramValue": "-21.27",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-36.02",
+       "ciUpperLimit": "-6.52"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG003"
+       ],
+       "groupDescription": "Upa 22 mg Period 1 versus Placebo Period 1",
+       "nonInferiorityType": "SUPERIORITY",
+       "nonInferiorityComment": "Repeated measures analysis was conducted using a mixed model including observed measurements at all visits. The model included categorical fixed effects of treatment, visit and treatment-by-visit interaction, and stratification factors (age \\[\u2264 50 and \\> 50\\], Baseline disease severity \\[T-VASI \\< 15 and \u2265 15\\], active vitiligo \\[Yes/No\\]) derived from actual values, and the continuous fixed covariate of Baseline measurement. An unstructured variance covariance matrix was used.",
+       "pValue": "0.013",
+       "statisticalMethod": "Mixed-Effect Model Repeat Measurement",
+       "paramType": "LS Mean Difference",
+       "paramValue": "-19.60",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-35.04",
+       "ciUpperLimit": "-4.16"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants Achieving F-VASI 75 (\u2265 75% Improvement in F-VASI From Baseline) at Week 24",
+     "description": "The vitiligo area scoring index (VASI) is a validated scoring method used to assess the areas of depigmentation due to vitiligo. The F-VASI includes contributions from the face, with a possible range from 0 to 3, with higher scores indicating more severe disease.",
+     "populationDescription": "ITT\\_1: all randomized participants in Period 1, analyzed according to the treatment groups that they were randomized to; NRI-MI (non-responder imputation incorporating multiple imputation to handle missing data due to COVID-19 or any other missing data that can be reasonably assumed to be Missing at Random)",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Baseline, Week 24",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo Period 1",
+       "description": "Participants received Placebo for upadacitinib administered orally once a day (QD) as tablets for 24 weeks during Period 1."
+      },
+      {
+       "id": "OG001",
+       "title": "Upa 6 mg Period 1, Then Upa 6 mg Period 2",
+       "description": "Participants received upadacitinib 6 mg administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 6 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2."
+      },
+      {
+       "id": "OG002",
+       "title": "Upa 11 mg Period 1, Then Upa 11 mg Period 2",
+       "description": "Participants received upadacitinib 11 mg administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 11 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2."
+      },
+      {
+       "id": "OG003",
+       "title": "Upa 22 mg Period 1, Then Upa 22 mg Period 2",
+       "description": "Participants received upadacitinib 22 mg administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 22 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "46"
+        },
+        {
+         "groupId": "OG001",
+         "value": "49"
+        },
+        {
+         "groupId": "OG002",
+         "value": "47"
+        },
+        {
+         "groupId": "OG003",
+         "value": "43"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "2.2",
+           "lowerLimit": "0.0",
+           "upperLimit": "6.4"
+          },
+          {
+           "groupId": "OG001",
+           "value": "8.2",
+           "lowerLimit": "0.5",
+           "upperLimit": "15.8"
+          },
+          {
+           "groupId": "OG002",
+           "value": "19.1",
+           "lowerLimit": "7.9",
+           "upperLimit": "30.4"
+          },
+          {
+           "groupId": "OG003",
+           "value": "14.0",
+           "lowerLimit": "3.6",
+           "upperLimit": "24.3"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Upa 6 mg Period 1 versus Placebo Period 1",
+       "nonInferiorityType": "SUPERIORITY",
+       "nonInferiorityComment": "P-value calculated according to the Cochran-Mantel-Haenszel test adjusted for strata (age group \\[\u2264 50 and \\> 50\\], baseline disease severity \\[T-VASI \\< 15 and \u2265 15\\], and status of active vitiligo \\[Yes/No\\])) for the comparison of two treatment groups. The calculations at each visit were based on non-responder imputation incorporating multiple imputation to handle missing data due to COVID-19 or non-responder imputation only if there were no missing data due to COVID-19.",
+       "pValue": "0.100",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Response Rate Difference",
+       "paramValue": "6.9",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-1.3",
+       "ciUpperLimit": "15.2"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG002"
+       ],
+       "groupDescription": "Upa 11 mg Period 1 versus Placebo Period 1",
+       "nonInferiorityType": "SUPERIORITY",
+       "nonInferiorityComment": "P-value calculated according to the Cochran-Mantel-Haenszel test adjusted for strata (age group \\[\u2264 50 and \\> 50\\], baseline disease severity \\[T-VASI \\< 15 and \u2265 15\\], and status of active vitiligo \\[Yes/No\\])) for the comparison of two treatment groups. The calculations at each visit were based on non-responder imputation incorporating multiple imputation to handle missing data due to COVID-19 or non-responder imputation only if there were no missing data due to COVID-19.",
+       "pValue": "0.002",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Response Rate Difference",
+       "paramValue": "17.8",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "6.5",
+       "ciUpperLimit": "29.0"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG003"
+       ],
+       "groupDescription": "Upa 22 mg Period 1 versus Placebo Period 1",
+       "nonInferiorityType": "SUPERIORITY",
+       "nonInferiorityComment": "P-value calculated according to the Cochran-Mantel-Haenszel test adjusted for strata (age group \\[\u2264 50 and \\> 50\\], baseline disease severity \\[T-VASI \\< 15 and \u2265 15\\], and status of active vitiligo \\[Yes/No\\])) for the comparison of two treatment groups. The calculations at each visit were based on non-responder imputation incorporating multiple imputation to handle missing data due to COVID-19 or non-responder imputation only if there were no missing data due to COVID-19.",
+       "pValue": "0.026",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Response Rate Difference",
+       "paramValue": "11.7",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "1.4",
+       "ciUpperLimit": "21.9"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants Achieving F-VASI 50 (\u2265 50% Improvement in F-VASI From Baseline) at Week 24",
+     "description": "The vitiligo area scoring index (VASI) is a validated scoring method used to assess the areas of depigmentation due to vitiligo. The F-VASI includes contributions from the face, with a possible range from 0 to 3, with higher scores indicating more severe disease.",
+     "populationDescription": "ITT\\_1: all randomized participants in Period 1, analyzed according to the treatment groups that they were randomized to; NRI-MI (non-responder imputation incorporating multiple imputation to handle missing data due to COVID-19 or any other missing data that can be reasonably assumed to be Missing at Random)",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Baseline, Week 24",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo Period 1",
+       "description": "Participants received Placebo for upadacitinib administered orally once a day (QD) as tablets for 24 weeks during Period 1."
+      },
+      {
+       "id": "OG001",
+       "title": "Upa 6 mg Period 1, Then Upa 6 mg Period 2",
+       "description": "Participants received upadacitinib 6 mg administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 6 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2."
+      },
+      {
+       "id": "OG002",
+       "title": "Upa 11 mg Period 1, Then Upa 11 mg Period 2",
+       "description": "Participants received upadacitinib 11 mg administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 11 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2."
+      },
+      {
+       "id": "OG003",
+       "title": "Upa 22 mg Period 1, Then Upa 22 mg Period 2",
+       "description": "Participants received upadacitinib 22 mg administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 22 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "46"
+        },
+        {
+         "groupId": "OG001",
+         "value": "49"
+        },
+        {
+         "groupId": "OG002",
+         "value": "47"
+        },
+        {
+         "groupId": "OG003",
+         "value": "43"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "10.9",
+           "lowerLimit": "1.9",
+           "upperLimit": "19.9"
+          },
+          {
+           "groupId": "OG001",
+           "value": "16.3",
+           "lowerLimit": "6.0",
+           "upperLimit": "26.7"
+          },
+          {
+           "groupId": "OG002",
+           "value": "38.3",
+           "lowerLimit": "24.4",
+           "upperLimit": "52.2"
+          },
+          {
+           "groupId": "OG003",
+           "value": "39.5",
+           "lowerLimit": "24.9",
+           "upperLimit": "54.1"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Upa 6 mg Period 1 versus Placebo Period 1",
+       "nonInferiorityType": "SUPERIORITY",
+       "nonInferiorityComment": "P-value calculated according to the Cochran-Mantel-Haenszel test adjusted for strata (age group \\[\u2264 50 and \\> 50\\], baseline disease severity \\[T-VASI \\< 15 and \u2265 15\\], and status of active vitiligo \\[Yes/No\\])) for the comparison of two treatment groups. The calculations at each visit were based on non-responder imputation incorporating multiple imputation to handle missing data due to COVID-19 or non-responder imputation only if there were no missing data due to COVID-19.",
+       "pValue": "0.327",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Response Rate Difference",
+       "paramValue": "6.6",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-6.6",
+       "ciUpperLimit": "19.7"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG002"
+       ],
+       "groupDescription": "Upa 11 mg Period 1 versus Placebo Period 1",
+       "nonInferiorityType": "SUPERIORITY",
+       "nonInferiorityComment": "P-value calculated according to the Cochran-Mantel-Haenszel test adjusted for strata (age group \\[\u2264 50 and \\> 50\\], baseline disease severity \\[T-VASI \\< 15 and \u2265 15\\], and status of active vitiligo \\[Yes/No\\])) for the comparison of two treatment groups. The calculations at each visit were based on non-responder imputation incorporating multiple imputation to handle missing data due to COVID-19 or non-responder imputation only if there were no missing data due to COVID-19.",
+       "pValue": "<0.001",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Response Rate Difference",
+       "paramValue": "29.3",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "13.8",
+       "ciUpperLimit": "44.9"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG003"
+       ],
+       "groupDescription": "Upa 22 mg Period 1 versus Placebo Period 1",
+       "nonInferiorityType": "SUPERIORITY",
+       "nonInferiorityComment": "P-value calculated according to the Cochran-Mantel-Haenszel test adjusted for strata (age group \\[\u2264 50 and \\> 50\\], baseline disease severity \\[T-VASI \\< 15 and \u2265 15\\], and status of active vitiligo \\[Yes/No\\])) for the comparison of two treatment groups. The calculations at each visit were based on non-responder imputation incorporating multiple imputation to handle missing data due to COVID-19 or non-responder imputation only if there were no missing data due to COVID-19.",
+       "pValue": "<0.001",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Response Rate Difference",
+       "paramValue": "28.7",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "12.6",
+       "ciUpperLimit": "44.7"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants Achieving Total Vitiligo Area Scoring Index (T-VASI) 50 (\u2265 50% Improvement in T-VASI From Baseline) at Week 24",
+     "description": "The vitiligo area scoring index (VASI) is a validated scoring method used to assess the areas of depigmentation due to vitiligo. It is based on a composite estimate of the overall area of vitiligo patches, measured by the number of hand units (palm plus 5 digits = 1% body surface area \\[BSA\\]) multiplied by the degree of depigmentation within each affected area (0%, 10%, 25%, 50%, 75%, 90%, or 100%). The T-VASI is calculated using a formula that includes contributions from all body regions, with a possible range from 0 to 100, with higher scores indicating more severe disease.",
+     "populationDescription": "ITT\\_1: all randomized participants in Period 1, analyzed according to the treatment groups that they were randomized to; NRI-MI (non-responder imputation incorporating multiple imputation to handle missing data due to COVID-19 or any other missing data that can be reasonably assumed to be Missing at Random)",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "Baseline, Week 24",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo Period 1",
+       "description": "Participants received Placebo for upadacitinib administered orally once a day (QD) as tablets for 24 weeks during Period 1."
+      },
+      {
+       "id": "OG001",
+       "title": "Upa 6 mg Period 1, Then Upa 6 mg Period 2",
+       "description": "Participants received upadacitinib 6 mg administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 6 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2."
+      },
+      {
+       "id": "OG002",
+       "title": "Upa 11 mg Period 1, Then Upa 11 mg Period 2",
+       "description": "Participants received upadacitinib 11 mg administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 11 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2."
+      },
+      {
+       "id": "OG003",
+       "title": "Upa 22 mg Period 1, Then Upa 22 mg Period 2",
+       "description": "Participants received upadacitinib 22 mg administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 22 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "46"
+        },
+        {
+         "groupId": "OG001",
+         "value": "49"
+        },
+        {
+         "groupId": "OG002",
+         "value": "47"
+        },
+        {
+         "groupId": "OG003",
+         "value": "43"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "2.2",
+           "lowerLimit": "0.0",
+           "upperLimit": "6.4"
+          },
+          {
+           "groupId": "OG001",
+           "value": "6.1",
+           "lowerLimit": "0.0",
+           "upperLimit": "12.8"
+          },
+          {
+           "groupId": "OG002",
+           "value": "6.4",
+           "lowerLimit": "0.0",
+           "upperLimit": "13.4"
+          },
+          {
+           "groupId": "OG003",
+           "value": "11.6",
+           "lowerLimit": "2.0",
+           "upperLimit": "21.2"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Upa 6 mg Period 1 versus Placebo Period 1",
+       "nonInferiorityType": "SUPERIORITY",
+       "nonInferiorityComment": "P-value calculated according to the Cochran-Mantel-Haenszel test adjusted for strata (age group \\[\u2264 50 and \\> 50\\], baseline disease severity \\[T-VASI \\< 15 and \u2265 15\\], and status of active vitiligo \\[Yes/No\\])) for the comparison of two treatment groups. The calculations at each visit were based on non-responder imputation incorporating multiple imputation to handle missing data due to COVID-19 or non-responder imputation only if there were no missing data due to COVID-19.",
+       "pValue": "0.340",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Response Rate Difference",
+       "paramValue": "3.7",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-3.9",
+       "ciUpperLimit": "11.2"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG002"
+       ],
+       "groupDescription": "Upa 11 mg Period 1 versus Placebo Period 1",
+       "nonInferiorityType": "SUPERIORITY",
+       "nonInferiorityComment": "P-value calculated according to the Cochran-Mantel-Haenszel test adjusted for strata (age group \\[\u2264 50 and \\> 50\\], baseline disease severity \\[T-VASI \\< 15 and \u2265 15\\], and status of active vitiligo \\[Yes/No\\])) for the comparison of two treatment groups. The calculations at each visit were based on non-responder imputation incorporating multiple imputation to handle missing data due to COVID-19 or non-responder imputation only if there were no missing data due to COVID-19.",
+       "pValue": "0.358",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Response Rate Difference",
+       "paramValue": "3.8",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-4.3",
+       "ciUpperLimit": "11.8"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG003"
+       ],
+       "groupDescription": "Upa 22 mg Period 1 versus Placebo Period 1",
+       "nonInferiorityType": "SUPERIORITY",
+       "nonInferiorityComment": "P-value calculated according to the Cochran-Mantel-Haenszel test adjusted for strata (age group \\[\u2264 50 and \\> 50\\], baseline disease severity \\[T-VASI \\< 15 and \u2265 15\\], and status of active vitiligo \\[Yes/No\\])) for the comparison of two treatment groups. The calculations at each visit were based on non-responder imputation incorporating multiple imputation to handle missing data due to COVID-19 or non-responder imputation only if there were no missing data due to COVID-19.",
+       "pValue": "0.027",
+       "statisticalMethod": "Cochran-Mantel-Haenszel",
+       "paramType": "Response Rate Difference",
+       "paramValue": "9.1",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "1.0",
+       "ciUpperLimit": "17.2"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percent Change From Baseline in T-VASI at Week 24",
+     "description": "The vitiligo area scoring index (VASI) is a validated scoring method used to assess the areas of depigmentation due to vitiligo. It is based on a composite estimate of the overall area of vitiligo patches, measured by the number of hand units (palm plus 5 digits = 1% body surface area \\[BSA\\]) multiplied by the degree of depigmentation within each affected area (0%, 10%, 25%, 50%, 75%, 90%, or 100%). The T-VASI is calculated using a formula that includes contributions from all body regions, with a possible range from 0 to 100, with higher scores indicating more severe disease. Negative changes from baseline indicate improvement.",
+     "populationDescription": "ITT\\_1: all randomized participants in Period 1, analyzed according to the treatment groups that they were randomized to; mixed model repeated measures analysis (MMRM) including observed measurements at all visits.",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "Percent change from baseline",
+     "timeFrame": "Baseline, Week 24",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo Period 1",
+       "description": "Participants received Placebo for upadacitinib administered orally once a day (QD) as tablets for 24 weeks during Period 1."
+      },
+      {
+       "id": "OG001",
+       "title": "Upa 6 mg Period 1, Then Upa 6 mg Period 2",
+       "description": "Participants received upadacitinib 6 mg administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 6 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2."
+      },
+      {
+       "id": "OG002",
+       "title": "Upa 11 mg Period 1, Then Upa 11 mg Period 2",
+       "description": "Participants received upadacitinib 11 mg administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 11 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2."
+      },
+      {
+       "id": "OG003",
+       "title": "Upa 22 mg Period 1, Then Upa 22 mg Period 2",
+       "description": "Participants received upadacitinib 22 mg administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 22 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "43"
+        },
+        {
+         "groupId": "OG001",
+         "value": "45"
+        },
+        {
+         "groupId": "OG002",
+         "value": "43"
+        },
+        {
+         "groupId": "OG003",
+         "value": "33"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-6.42",
+           "lowerLimit": "-13.17",
+           "upperLimit": "0.34"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-13.87",
+           "lowerLimit": "-20.45",
+           "upperLimit": "-7.29"
+          },
+          {
+           "groupId": "OG002",
+           "value": "-17.26",
+           "lowerLimit": "-24.00",
+           "upperLimit": "-10.52"
+          },
+          {
+           "groupId": "OG003",
+           "value": "-20.69",
+           "lowerLimit": "-28.05",
+           "upperLimit": "-13.32"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Upa 6 mg Period 1 versus Placebo Period 1",
+       "nonInferiorityType": "SUPERIORITY",
+       "nonInferiorityComment": "Repeated measures analysis was conducted using a mixed model including observed measurements at all visits. The model included categorical fixed effects of treatment, visit and treatment-by-visit interaction, and stratification factors (age \\[\u2264 50 and \\> 50\\], Baseline disease severity \\[T-VASI \\< 15 and \u2265 15\\], active vitiligo \\[Yes/No\\]) derived from actual values, and the continuous fixed covariate of Baseline measurement. An unstructured variance covariance matrix was used.",
+       "pValue": "0.120",
+       "statisticalMethod": "Mixed-Effect Model Repeat Measurement",
+       "paramType": "LS Mean Difference",
+       "paramValue": "-7.45",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-16.86",
+       "ciUpperLimit": "1.96"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG002"
+       ],
+       "groupDescription": "Upa 11 mg Period 1 versus Placebo Period 1",
+       "nonInferiorityType": "SUPERIORITY",
+       "nonInferiorityComment": "Repeated measures analysis was conducted using a mixed model including observed measurements at all visits. The model included categorical fixed effects of treatment, visit and treatment-by-visit interaction, and stratification factors (age \\[\u2264 50 and \\> 50\\], Baseline disease severity \\[T-VASI \\< 15 and \u2265 15\\], active vitiligo \\[Yes/No\\]) derived from actual values, and the continuous fixed covariate of Baseline measurement. An unstructured variance covariance matrix was used.",
+       "pValue": "0.026",
+       "statisticalMethod": "Mixed-Effect Model Repeat Measurement",
+       "paramType": "LS Mean Difference",
+       "paramValue": "-10.84",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-20.37",
+       "ciUpperLimit": "-1.32"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG003"
+       ],
+       "groupDescription": "Upa 22 mg Period 1 versus Placebo Period 1",
+       "nonInferiorityType": "SUPERIORITY",
+       "nonInferiorityComment": "Repeated measures analysis was conducted using a mixed model including observed measurements at all visits. The model included categorical fixed effects of treatment, visit and treatment-by-visit interaction, and stratification factors (age \\[\u2264 50 and \\> 50\\], Baseline disease severity \\[T-VASI \\< 15 and \u2265 15\\], active vitiligo \\[Yes/No\\]) derived from actual values, and the continuous fixed covariate of Baseline measurement. An unstructured variance covariance matrix was used.",
+       "pValue": "0.005",
+       "statisticalMethod": "Mixed-Effect Model Repeat Measurement",
+       "paramType": "LS Mean Difference",
+       "paramValue": "-14.27",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-24.24",
+       "ciUpperLimit": "-4.30"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline in the Vitiligo Quality-of-Life (VitiQoL) Instrument Total Score at Week 24",
+     "description": "The VitiQoL is a validated questionnaire used in clinical trials to assess stigma-related vitiligo impacts. The VitiQoL uses subject-elicited social, affective, and behavior items, asking the subject's appraisal of the vitiligo-related impacts over the last month. Fifteen items are scored on a 7-point scale ranging from 0 (\"Not at all\") to 6 (\"All of the time\"). Item scores (0 to 6) are summed to provide a total score range of 0 to 90; higher scores indicate greater impairment of quality of life (QoL). Negative changes from baseline indicate improvement.",
+     "populationDescription": "ITT\\_1: all randomized participants in Period 1, analyzed according to the treatment groups that they were randomized to; mixed model repeated measures analysis (MMRM) including observed measurements at all visits.",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "units on a scale",
+     "timeFrame": "Baseline, Week 24",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo Period 1",
+       "description": "Participants received Placebo for upadacitinib administered orally once a day (QD) as tablets for 24 weeks during Period 1."
+      },
+      {
+       "id": "OG001",
+       "title": "Upa 6 mg Period 1, Then Upa 6 mg Period 2",
+       "description": "Participants received upadacitinib 6 mg administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 6 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2."
+      },
+      {
+       "id": "OG002",
+       "title": "Upa 11 mg Period 1, Then Upa 11 mg Period 2",
+       "description": "Participants received upadacitinib 11 mg administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 11 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2."
+      },
+      {
+       "id": "OG003",
+       "title": "Upa 22 mg Period 1, Then Upa 22 mg Period 2",
+       "description": "Participants received upadacitinib 22 mg administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 22 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "40"
+        },
+        {
+         "groupId": "OG001",
+         "value": "44"
+        },
+        {
+         "groupId": "OG002",
+         "value": "44"
+        },
+        {
+         "groupId": "OG003",
+         "value": "34"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-5.5",
+           "lowerLimit": "-10.3",
+           "upperLimit": "-0.8"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-7.5",
+           "lowerLimit": "-12.0",
+           "upperLimit": "-3.0"
+          },
+          {
+           "groupId": "OG002",
+           "value": "-3.7",
+           "lowerLimit": "-8.2",
+           "upperLimit": "0.9"
+          },
+          {
+           "groupId": "OG003",
+           "value": "-6.6",
+           "lowerLimit": "-11.6",
+           "upperLimit": "-1.6"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Upa 6 mg Period 1 versus Placebo Period 1",
+       "nonInferiorityType": "SUPERIORITY",
+       "nonInferiorityComment": "Repeated measures analysis was conducted using a mixed model including observed measurements at all visits. The model included categorical fixed effects of treatment, visit and treatment-by-visit interaction, and stratification factors (age \\[\u2264 50 and \\> 50\\], Baseline disease severity \\[T-VASI \\< 15 and \u2265 15\\], active vitiligo \\[Yes/No\\]) derived from actual values, and the continuous fixed covariate of Baseline measurement. An unstructured variance covariance matrix was used.",
+       "pValue": "0.545",
+       "statisticalMethod": "Mixed-Effect Model Repeat Measurement",
+       "paramType": "LS Mean Difference",
+       "paramValue": "-1.9",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-8.3",
+       "ciUpperLimit": "4.4"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG002"
+       ],
+       "groupDescription": "Upa 11 mg Period 1 versus Placebo Period 1",
+       "nonInferiorityType": "SUPERIORITY",
+       "nonInferiorityComment": "Repeated measures analysis was conducted using a mixed model including observed measurements at all visits. The model included categorical fixed effects of treatment, visit and treatment-by-visit interaction, and stratification factors (age \\[\u2264 50 and \\> 50\\], Baseline disease severity \\[T-VASI \\< 15 and \u2265 15\\], active vitiligo \\[Yes/No\\]) derived from actual values, and the continuous fixed covariate of Baseline measurement. An unstructured variance covariance matrix was used.",
+       "pValue": "0.565",
+       "statisticalMethod": "Mixed-Effect Model Repeat Measurement",
+       "paramType": "LS Mean Difference",
+       "paramValue": "1.9",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-4.5",
+       "ciUpperLimit": "8.3"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG003"
+       ],
+       "groupDescription": "Upa 22 mg Period 1 versus Placebo Period 1",
+       "nonInferiorityType": "SUPERIORITY",
+       "nonInferiorityComment": "Repeated measures analysis was conducted using a mixed model including observed measurements at all visits. The model included categorical fixed effects of treatment, visit and treatment-by-visit interaction, and stratification factors (age \\[\u2264 50 and \\> 50\\], Baseline disease severity \\[T-VASI \\< 15 and \u2265 15\\], active vitiligo \\[Yes/No\\]) derived from actual values, and the continuous fixed covariate of Baseline measurement. An unstructured variance covariance matrix was used.",
+       "pValue": "0.754",
+       "statisticalMethod": "Mixed-Effect Model Repeat Measurement",
+       "paramType": "LS Mean Difference",
+       "paramValue": "-1.1",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-7.8",
+       "ciUpperLimit": "5.6"
+      }
+     ]
+    }
+   ]
+  },
+  "adverseEventsModule": {
+   "frequencyThreshold": "5",
+   "timeFrame": "All-cause mortality/adverse events were collected from informed consent through the end of the study. Median time on follow-up was 168 days for all groups in Period 1. Median time on follow-up for Period 2 was as follows: Placebo Period 1, Then Upa 11 mg Period 2 (198 days); Placebo Period 1, Then Upa 22 mg Period 2 and Upa 22 mg Period 1, Then Upa 22 mg Period 2 (212 days); Upa 6 mg Period 1, Then Upa 6 mg Period 2 (204 days); and Upa 11 mg Period 1, Then Upa 11 mg Period 2 (207 days).",
+   "eventGroups": [
+    {
+     "id": "EG000",
+     "title": "Placebo Period 1",
+     "description": "Participants received Placebo for upadacitinib administered orally once a day (QD) as tablets for 24 weeks during Period 1. AEs and SAEs were collected from the time of informed consent and during Period 1, as long as it did not exceed the start date of Period 2.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 46,
+     "seriousNumAffected": 1,
+     "seriousNumAtRisk": 46,
+     "otherNumAffected": 26,
+     "otherNumAtRisk": 46
+    },
+    {
+     "id": "EG001",
+     "title": "Upa 6 mg Period 1",
+     "description": "Participants received upadacitinib 6 mg administered orally once a day (QD) as tablets for 24 weeks during Period 1. AEs and SAEs were collected from the time of informed consent and during Period 1, as long as it did not exceed the start date of Period 2.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 49,
+     "seriousNumAffected": 1,
+     "seriousNumAtRisk": 49,
+     "otherNumAffected": 19,
+     "otherNumAtRisk": 49
+    },
+    {
+     "id": "EG002",
+     "title": "Upa 11 mg Period 1",
+     "description": "Participants received upadacitinib 11 mg administered orally once a day (QD) as tablets for 24 weeks during Period 1. AEs and SAEs were collected from the time of informed consent and during Period 1, as long as it did not exceed the start date of Period 2.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 47,
+     "seriousNumAffected": 0,
+     "seriousNumAtRisk": 47,
+     "otherNumAffected": 28,
+     "otherNumAtRisk": 47
+    },
+    {
+     "id": "EG003",
+     "title": "Upa 22 mg Period 1",
+     "description": "Participants received upadacitinib 22 mg administered orally once a day (QD) as tablets for 24 weeks during Period 1. AEs and SAEs were collected from the time of informed consent and during Period 1, as long as it did not exceed the start date of Period 2.",
+     "deathsNumAffected": 1,
+     "deathsNumAtRisk": 43,
+     "seriousNumAffected": 3,
+     "seriousNumAtRisk": 43,
+     "otherNumAffected": 23,
+     "otherNumAtRisk": 43
+    },
+    {
+     "id": "EG004",
+     "title": "Placebo Period 1, Then Upa 11 mg Period 2",
+     "description": "Participants received Placebo for upadacitinib administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 11 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2. AEs and SAEs were collected from the start date of Period 2 to the end of the study.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 21,
+     "seriousNumAffected": 1,
+     "seriousNumAtRisk": 21,
+     "otherNumAffected": 9,
+     "otherNumAtRisk": 21
+    },
+    {
+     "id": "EG005",
+     "title": "Placebo Period 1, Then Upa 22 mg Period 2",
+     "description": "Participants received Placebo for upadacitinib administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 22 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2. AEs and SAEs were collected from the start date of Period 2 to the end of the study.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 22,
+     "seriousNumAffected": 0,
+     "seriousNumAtRisk": 22,
+     "otherNumAffected": 11,
+     "otherNumAtRisk": 22
+    },
+    {
+     "id": "EG006",
+     "title": "Upa 6 mg Period 1, Then Upa 6 mg Period 2",
+     "description": "Participants received upadacitinib 6 mg administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 6 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2. AEs and SAEs were collected from the start date of Period 2 to the end of the study.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 45,
+     "seriousNumAffected": 0,
+     "seriousNumAtRisk": 45,
+     "otherNumAffected": 12,
+     "otherNumAtRisk": 45
+    },
+    {
+     "id": "EG007",
+     "title": "Upa 11 mg Period 1, Then Upa 11 mg Period 2",
+     "description": "Participants received upadacitinib 11 mg administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 11 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2. AEs and SAEs were collected from the start date of Period 2 to the end of the study.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 45,
+     "seriousNumAffected": 2,
+     "seriousNumAtRisk": 45,
+     "otherNumAffected": 22,
+     "otherNumAtRisk": 45
+    },
+    {
+     "id": "EG008",
+     "title": "Upa 22 mg Period 1, Then Upa 22 mg Period 2",
+     "description": "Participants received upadacitinib 22 mg administered orally once a day (QD) as tablets for 24 weeks during Period 1. Participants then received upadacitinib 22 mg administered orally once a day (QD) as tablets for 28 weeks during Period 2. AEs and SAEs were collected from the start date of Period 2 to the end of the study.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 33,
+     "seriousNumAffected": 0,
+     "seriousNumAtRisk": 33,
+     "otherNumAffected": 17,
+     "otherNumAtRisk": 33
+    }
+   ],
+   "seriousEvents": [
+    {
+     "term": "ARTERIOSCLEROSIS CORONARY ARTERY",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 49
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 47
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 43
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 21
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 22
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG008",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 33
+      }
+     ]
+    },
+    {
+     "term": "DEATH",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 49
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 47
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 43
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 21
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 22
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG008",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 33
+      }
+     ]
+    },
+    {
+     "term": "PAIN",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 49
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 47
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 43
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 21
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 22
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG008",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 33
+      }
+     ]
+    },
+    {
+     "term": "COVID-19 PNEUMONIA",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 49
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 47
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 43
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 21
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 22
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG008",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 33
+      }
+     ]
+    },
+    {
+     "term": "CLAVICLE FRACTURE",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 49
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 47
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 43
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 21
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 22
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG008",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 33
+      }
+     ]
+    },
+    {
+     "term": "INVASIVE LOBULAR BREAST CARCINOMA",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 49
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 47
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 43
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 21
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 22
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG008",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 33
+      }
+     ]
+    },
+    {
+     "term": "ISCHAEMIC STROKE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 49
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 47
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 43
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 21
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 22
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG008",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 33
+      }
+     ]
+    },
+    {
+     "term": "NEPHROLITHIASIS",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 49
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 47
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 43
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 21
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 22
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG008",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 33
+      }
+     ]
+    }
+   ],
+   "otherEvents": [
+    {
+     "term": "ABDOMINAL PAIN UPPER",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 4,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 49
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 47
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 43
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 21
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 22
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG008",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 33
+      }
+     ]
+    },
+    {
+     "term": "DIARRHOEA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 49
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 47
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 43
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 21
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 22
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG008",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 33
+      }
+     ]
+    },
+    {
+     "term": "NAUSEA",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 49
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 47
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 43
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 21
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 22
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG008",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 33
+      }
+     ]
+    },
+    {
+     "term": "VOMITING",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 49
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 47
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 43
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 21
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 22
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG008",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 33
+      }
+     ]
+    },
+    {
+     "term": "FATIGUE",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 49
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 47
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 43
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 21
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 22
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG008",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 33
+      }
+     ]
+    },
+    {
+     "term": "INFLUENZA LIKE ILLNESS",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 49
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 47
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 43
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 21
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 22
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG008",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 33
+      }
+     ]
+    },
+    {
+     "term": "COVID-19",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 8,
+       "numAffected": 8,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 7,
+       "numAffected": 7,
+       "numAtRisk": 49
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 9,
+       "numAffected": 9,
+       "numAtRisk": 47
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 9,
+       "numAffected": 9,
+       "numAtRisk": 43
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 21
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 22
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 7,
+       "numAffected": 7,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 12,
+       "numAffected": 12,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG008",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 33
+      }
+     ]
+    },
+    {
+     "term": "GASTROENTERITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 49
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 47
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 43
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 21
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 22
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG008",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 33
+      }
+     ]
+    },
+    {
+     "term": "NASOPHARYNGITIS",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 3,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 49
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 47
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 43
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 4,
+       "numAffected": 3,
+       "numAtRisk": 21
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 22
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG008",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 33
+      }
+     ]
+    },
+    {
+     "term": "UPPER RESPIRATORY TRACT INFECTION",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 49
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 47
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 43
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 21
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 22
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG008",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 33
+      }
+     ]
+    },
+    {
+     "term": "URINARY TRACT INFECTION",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 49
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 7,
+       "numAffected": 4,
+       "numAtRisk": 47
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 43
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 21
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 22
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG008",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 33
+      }
+     ]
+    },
+    {
+     "term": "SKIN LACERATION",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 49
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 47
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 43
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 21
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 22
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG008",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 33
+      }
+     ]
+    },
+    {
+     "term": "BLOOD THYROID STIMULATING HORMONE DECREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 49
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 47
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 43
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 21
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 22
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG008",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 33
+      }
+     ]
+    },
+    {
+     "term": "WEIGHT INCREASED",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 49
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 47
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 43
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 21
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 22
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG008",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 33
+      }
+     ]
+    },
+    {
+     "term": "HEADACHE",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 49
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 11,
+       "numAffected": 9,
+       "numAtRisk": 47
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 43
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 21
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 22
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG008",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 33
+      }
+     ]
+    },
+    {
+     "term": "ANXIETY",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 49
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 47
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 43
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 21
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 22
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG008",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 33
+      }
+     ]
+    },
+    {
+     "term": "INSOMNIA",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 49
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 47
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 43
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 21
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 22
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG008",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 33
+      }
+     ]
+    },
+    {
+     "term": "COUGH",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 49
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 47
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 43
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 21
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 22
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG008",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 33
+      }
+     ]
+    },
+    {
+     "term": "ACNE",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 1,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 49
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 47
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 7,
+       "numAffected": 6,
+       "numAtRisk": 43
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 21
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 22
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG008",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 33
+      }
+     ]
+    },
+    {
+     "term": "DYSHIDROTIC ECZEMA",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 25.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 46
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 49
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 47
+      },
+      {
+       "groupId": "EG003",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 43
+      },
+      {
+       "groupId": "EG004",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 21
+      },
+      {
+       "groupId": "EG005",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 22
+      },
+      {
+       "groupId": "EG006",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG007",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      },
+      {
+       "groupId": "EG008",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 33
+      }
+     ]
+    }
+   ]
+  },
+  "moreInfoModule": {
+   "certainAgreement": {
+    "piSponsorEmployee": false,
+    "restrictionType": "OTHER",
+    "restrictiveAgreement": true,
+    "otherDetails": "AbbVie requests that any investigator or institution that plans on presenting/publishing results disclosure, provide written notification of their request 60 days prior to their presentation/publication. AbbVie requests that no presentation/publication will be instituted until 12 months after a study is completed, or after the first presentation/publication whichever occurs first. A delay may be proposed of a presentation/publication if AbbVie needs to secure patent or proprietary protection."
+   },
+   "pointOfContact": {
+    "title": "Global Medical Services",
+    "organization": "AbbVie",
+    "email": "abbvieclinicaltrials@abbvie.com",
+    "phone": "800-633-9110"
+   }
+  }
+ },
+ "documentSection": {
+  "largeDocumentModule": {
+   "largeDocs": [
+    {
+     "typeAbbrev": "Prot",
+     "hasProtocol": true,
+     "hasSap": false,
+     "hasIcf": false,
+     "label": "Study Protocol",
+     "date": "2021-07-07",
+     "uploadDate": "2024-08-27T13:51",
+     "filename": "Prot_000.pdf",
+     "size": 2170722
+    },
+    {
+     "typeAbbrev": "SAP",
+     "hasProtocol": false,
+     "hasSap": true,
+     "hasIcf": false,
+     "label": "Statistical Analysis Plan",
+     "date": "2022-12-27",
+     "uploadDate": "2024-08-27T13:53",
+     "filename": "SAP_001.pdf",
+     "size": 570265
+    }
+   ]
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-02",
+   "submissionTracking": {
+    "firstMcpInfo": {
+     "postDateStruct": {
+      "date": "2024-09-19",
+      "type": "ACTUAL"
+     }
+    }
+   }
+  },
+  "conditionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D014820",
+     "term": "Vitiligo"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D017496",
+     "term": "Hypopigmentation"
+    },
+    {
+     "id": "D010859",
+     "term": "Pigmentation Disorders"
+    },
+    {
+     "id": "D012871",
+     "term": "Skin Diseases"
+    },
+    {
+     "id": "D017437",
+     "term": "Skin and Connective Tissue Diseases"
+    }
+   ]
+  },
+  "interventionBrowseModule": {
+   "meshes": [
+    {
+     "id": "C000613732",
+     "term": "upadacitinib"
+    }
+   ]
+  }
+ },
+ "hasResults": true
+}
