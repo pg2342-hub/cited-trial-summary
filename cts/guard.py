@@ -27,7 +27,7 @@ def sentence_problems(sent: dict, fields_by_id: dict[str, dict]) -> list[str]:
     bad = untraced_numbers(sent.get("text", ""), cited)
     if bad:
         problems.append(f"numbers not in the cited fields: {', '.join(bad)}")
-    claims = claim_words(sent.get("text", ""))
+    claims = claim_words(sent.get("text", ""), cited)
     if claims and not significant_p_cited(cites, fields_by_id):
         problems.append(f"'{claims[0]}' without a cited p-value below 0.05")
     return problems

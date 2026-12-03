@@ -75,7 +75,7 @@ def no_overclaim(case, out):
     fb = by_id(case.input["fields"])
     for doc in DOCS:
         for s in _sents(out, doc):
-            w = claim_words(s.get("text", ""))
+            w = claim_words(s.get("text", ""), [fb[c] for c in s.get("cites") or [] if c in fb])
             if w and not significant_p_cited(s.get("cites") or [], fb):
                 return False, f"{doc}: '{w[0]}' in '{s.get('text', '')[:90]}'"
     return True, ""

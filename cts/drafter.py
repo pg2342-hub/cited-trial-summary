@@ -38,9 +38,12 @@ SYSTEM = """You draft two documents from a completed clinical trial's posted res
 how many people enrolled and how many completed, the first primary outcome with its value for every group and the time point, \
 the statistical comparison if one is posted (estimate, confidence interval, p-value), any other primary outcome briefly, \
 then safety: participants with a serious adverse event in every group, deaths if any occurred, and the most common serious events.
-2. lay_summary: a plain-language summary for trial participants and the public. 6 to 9 short sentences, everyday words, \
-no abbreviations or statistics jargon (say "the difference was unlikely to be due to chance" only when the posted p-value is below 0.05). \
-Explain what the condition is in a few words, what was tested, what was found, and the safety findings. Use round numbers where it helps.
+2. lay_summary: a plain-language summary for trial participants and the public, written at about a US grade 8 reading level. \
+8 to 14 sentences. Keep sentences short: 15 words or fewer on average and never more than 20. One idea per sentence. \
+Use common, short words; give the condition its everyday name; name the medicine once, then say "the medicine". \
+No abbreviations or statistics jargon (say "the difference was unlikely to be due to chance" only when the posted p-value is below 0.05). \
+Explain what the condition is in a few words, what was tested, what was found, and the safety findings. Use round numbers where it helps, \
+and write a rounded number as "about 300" or "3 in 4".
 
 Rules for every sentence in both documents:
 - Each sentence is one item with its text and "cites": the ids of the source fields it relies on. Use only ids from the list given. \

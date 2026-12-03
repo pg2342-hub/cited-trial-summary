@@ -46,3 +46,24 @@ def test_fk_grade_orders_plain_and_dense():
     plain = "The medicine helped more people than the dummy pill. Most side effects were mild."
     dense = "Upadacitinib demonstrated statistically significant improvements in radiographic progression versus methotrexate monotherapy."
     assert fk_grade(plain) < fk_grade(dense)
+
+
+def test_plain_language_forms_trace():
+    enr = [{"id": "STUDY.enrollment", "label": "Participants enrolled (actual)", "value": "304"}]
+    assert untraced_numbers("About 300 people took part.", enr) == []
+    assert untraced_numbers("Exactly 300 people took part.", enr) == ["300"]
+    assert untraced_numbers("About 250 people took part.", enr) == ["250"]
+    pct = [{"id": "P1.OG000.value", "label": "Primary outcome 1, Drug (percent)", "value": "72.4"}]
+    assert untraced_numbers("About 3 in 4 people improved.", pct) == []
+    assert "2" in untraced_numbers("About 1 in 2 people improved.", pct)
+    assert untraced_numbers("Rates were 72.4% (95% CI 60 to 80).", pct + [{"id": "P1.A1.estimate", "label": "e", "value": "60 to 80"}]) == []
+
+
+def test_totals_across_groups_and_half_up():
+    flow = [{"id": "FLOW.FG000.completed", "label": "A: completed", "value": "223"},
+            {"id": "FLOW.FG001.completed", "label": "B: completed", "value": "215"},
+            {"id": "FLOW.FG002.completed", "label": "C: completed", "value": "10"}]
+    assert untraced_numbers("In all, 448 completed.", flow) == []
+    assert untraced_numbers("In all, 449 completed.", flow) == ["449"]
+    half = [{"id": "P1.OG000.value", "label": "x", "value": "62.50"}]
+    assert untraced_numbers("About 63 in every 100 reached the goal.", half) == []

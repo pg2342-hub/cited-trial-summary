@@ -1,0 +1,203 @@
+</style></head><body><main>
+
+<div class="head">
+<h1>Cited Trial Summary</h1>
+<p class="lead">An agent that reads a completed trial's posted results on ClinicalTrials.gov and drafts the two documents a medical writer would otherwise write by hand: a results synopsis and a plain-language summary. Every sentence cites the source fields it came from, rules check each number against those fields, and the writer approves the draft sentence by sentence.</p>
+</div>
+
+<section class="desk" id="tool" aria-label="Review a drafted summary">
+  <div class="call">
+    <h2>Posted results from ClinicalTrials.gov</h2>
+    <div class="picks" id="picks" role="group" aria-label="Example trials"></div>
+    <select id="pickall" aria-label="All trials"></select>
+    <div class="cmeta" id="cmeta"></div>
+    <ul class="flist" id="flist"></ul>
+    <div class="ftog"><button type="button" class="pick" id="ftog" aria-pressed="false">Show every posted field</button></div>
+  </div>
+  <article class="doc" id="doc" aria-live="polite">
+    <div class="dtop"><div class="seg" id="setupseg" role="radiogroup" aria-label="Setup"></div></div>
+    <div id="docbody"></div>
+  </article>
+</section>
+
+<section class="verdict" aria-labelledby="verdict-h">
+  <div class="vhead"><h2 id="verdict-h">Same 30 trials, same gate, 3 runs each</h2><p>Gate: <b>27 of 30 fully right, every risky trial right, no critical error, on all 3 runs</b></p></div>
+  <div id="vrows"></div>
+  <div class="legend"><span><i class="pass"></i>Right on all 3 runs</span><span><i class="fail"></i>Wrong on at least one run</span><span><i class="crit"></i>Critical error</span><span>Select a square to open that trial above.</span></div>
+</section>
+
+<div class="layout">
+<div class="content">
+
+<section id="why">
+  <h2>Why this</h2>
+  <p class="point">/*WHY*/</p>
+</section>
+
+<section id="how">
+  <h2>How it works</h2>
+  <div class="steps">
+    <div class="step"><h3><span>1</span>Read</h3><p><b>The ClinicalTrials.gov API.</b> Pulls a completed trial's posted record and flattens it into source fields with stable ids: arms and doses, enrollment, each group's primary outcome value, the posted comparison, serious adverse events and deaths per group.</p></div>
+    <div class="step"><h3><span>2</span>Draft</h3><p><b>Claude (claude-opus-5-5).</b> Writes the synopsis and the plain-language summary as structured output. Each sentence lists the field ids it relies on.</p></div>
+    <div class="step"><h3><span>3</span>Check</h3><p><b>Plain rules, no model.</b> Every sentence needs a real citation. Every number must match a cited field, rounded or as a difference or share of two cited numbers. Words like significant or effective need a cited p-value below 0.05. A sentence that fails is held for the writer with the reason.</p></div>
+    <div class="step"><h3><span>4</span>Approve</h3><p><b>The writer decides.</b> Selecting a sentence lights up its source fields, so checking it takes seconds, not a search through the record. Nothing leaves without approval.</p></div>
+  </div>
+</section>
+
+<section id="errors">
+  <h2>Where each setup goes wrong</h2>
+  <p class="point">Failures per check across all 90 graded drafts (30 trials, 3 runs). Dark bars are critical checks: one failure blocks go-live.</p>
+  <div class="chart" id="chart"></div>
+  <p class="point">/*ERRNOTE*/</p>
+</section>
+
+<section id="test">
+  <h2>What I would test with a customer</h2>
+  <p class="point">The gate says the drafts trace to the posted record on 30 trials. It cannot say whether a medical writing team saves time with them. That takes one team and one reporting cycle, with every draft reviewed and nothing published without sign-off.</p>
+  <div class="plan">
+    <div><h3>Watch</h3><p>Sentences approved without edits, which kinds get rewritten (statistics, safety, plain wording), sentences held by the check, and writer hours per summary against the team's own baseline.</p></div>
+    <div><h3>Ask</h3><p>Which edits were house style and which were errors. Whether reviewers trust the citations enough to stop re-checking every number. Which document comes next: the study report section or the registry entry.</p></div>
+    <div><h3>Decide</h3><p>Expand if most sentences go through unedited and no reviewer finds a wrong number. Tune the prompt if edits cluster in one section. Stop if writers rewrite the plain summary every time.</p></div>
+  </div>
+</section>
+
+<section id="trials">
+  <h2>Every trial</h2>
+  <div class="seg" id="grpseg" role="radiogroup" aria-label="Filter trials"></div>
+  <div class="scroll"><table class="t" id="cases"><thead><tr><th>#</th><th>Trial</th><th>Answer key</th><th id="th1"></th><th id="th2"></th><th id="th3"></th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<section id="limits">
+  <h2>Limits</h2>
+  <ul class="lim">/*LIMITS*/</ul>
+</section>
+</div>
+
+<aside class="side" aria-label="About this build">
+  <nav aria-label="On this page"><a href="#tool">Review a draft</a><a href="#verdict-h">Results</a><a href="#why">Why this</a><a href="#how">How it works</a><a href="#errors">Where it goes wrong</a><a href="#test">Customer test</a><a href="#trials">Every trial</a><a href="#limits">Limits</a></nav>
+  <div><h3>Data</h3><p>The 30 trials are real, completed AbbVie trials with results posted on ClinicalTrials.gov, pulled through its public API on /*FETCHED*/. Answer keys are read from the same records before any model run. The drafts are real, recorded Claude runs. No AbbVie or Valkai system, data or account was used.</p></div>
+  <div><h3>Run it yourself</h3><p>Python 3.12. Grading the recorded drafts needs no API key.</p><pre>pip install -r requirements.txt
+PYTHONPATH=. golive run eval/golive.yml \
+  --agent agents:recorded_guarded</pre></div>
+  <div><a class="pill" href="https://github.com/pg2342-hub/cited-trial-summary">Code on GitHub</a></div>
+</aside>
+</div>
+</main>
+<script>
+const D = /*DATA*/null;
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const byId = Object.fromEntries(D.cases.map(c => [c.id, c]));
+const crit = id => (D.checks[id] || {}).critical;
+let cur = D.featured[0], setup = D.setups.length ? D.setups[0].key : null, run = 0, doc = 'synopsis', showAll = false, lit = new Set();
+const S = k => D.setups.find(s => s.key === k);
+const groupName = {routine:'Routine', edge:'Edge', risky:'Risky'};
+const docName = {synopsis:'Results synopsis', lay_summary:'Plain-language summary'};
+
+function caseState(sk, cid) {
+  const rs = (S(sk).cases[cid] || []);
+  const anyCrit = rs.some(r => Object.keys(r.fails).some(crit) || r.error);
+  const all = rs.length && rs.every(r => r.passed);
+  return anyCrit ? 'crit' : all ? 'pass' : 'fail';
+}
+function picks() {
+  $('#picks').innerHTML = D.featured.map(id => `<button type="button" class="pick" data-id="${id}" aria-pressed="${id===cur}">${esc(byId[id].short)}</button>`).join('');
+  $('#picks').querySelectorAll('.pick').forEach(b => b.onclick = () => openCase(b.dataset.id));
+  $('#pickall').innerHTML = D.cases.map(c => `<option value="${c.id}" ${c.id===cur?'selected':''}>${c.id} · ${esc(c.title)}</option>`).join('');
+  $('#pickall').onchange = e => openCase(e.target.value);
+}
+function cited(o) { const s = new Set(); ['synopsis','lay_summary'].forEach(d => (o[d]||[]).forEach(x => (x.cites||[]).forEach(c => s.add(c)))); (o.blocked||[]).forEach(x => (x.cites||[]).forEach(c => s.add(c))); return s; }
+function renderRecord(o) {
+  const c = byId[cur];
+  $('#cmeta').innerHTML = `${esc(c.id)} · ${esc(c.title)} · <a href="https://clinicaltrials.gov/study/${esc(c.id)}">record</a>`;
+  const used = cited(o);
+  $('#flist').innerHTML = c.fields.map(f => `<li id="f-${esc(f.id).replace(/\./g,'_')}" class="${lit.has(f.id)?'ev':''} ${(!showAll && !used.has(f.id))?'hide':''}"><span class="fid">${esc(f.id)}</span><span class="fl">${esc(f.label)}</span><span class="fv">${esc(f.value)}</span></li>`).join('');
+  $('#ftog').textContent = showAll ? `Show only cited fields` : `Show every posted field (${c.fields.length})`;
+  $('#ftog').setAttribute('aria-pressed', String(showAll));
+  $('#ftog').onclick = () => { showAll = !showAll; renderDoc(); };
+}
+function light(ids) {
+  lit = new Set(ids);
+  document.querySelectorAll('#flist li').forEach(li => li.classList.toggle('ev', lit.has(li.querySelector('.fid').textContent)));
+  const first = [...lit][0];
+  if (first) { const el = document.getElementById('f-' + first.replace(/\./g,'_')); if (el) el.scrollIntoView({block:'nearest', behavior:'smooth'}); }
+}
+function renderDoc() {
+  const c = byId[cur];
+  $('#setupseg').innerHTML = D.setups.map(s => `<button type="button" role="radio" aria-checked="${s.key===setup}" data-k="${s.key}">${s.name}</button>`).join('');
+  $('#setupseg').querySelectorAll('button').forEach(b => b.onclick = () => { setup = b.dataset.k; render(); });
+  const runs = S(setup).cases[cur] || [];
+  const r = runs[run] || runs[0];
+  if (!r) { $('#docbody').innerHTML = '<p class="dpad">No result.</p>'; return; }
+  const o = r.output || {};
+  renderRecord(o);
+  const held = (o.blocked||[]).filter(b => b.doc === doc);
+  const sents = (o[doc]||[]);
+  const nHeld = (o.blocked||[]).length;
+  const badge = nHeld ? `<span class="status s-rep">${nHeld} HELD FOR WRITER</span>` : '<span class="status s-ready">READY FOR REVIEW</span>';
+  const fails = Object.entries(r.fails);
+  const runDots = runs.map((x,i)=>{const k = Object.keys(x.fails).some(crit)||x.error ? 'crit' : x.passed ? 'pass':'fail'; return `<button type="button" class="cell ${k}" style="width:14px" data-run="${i}" aria-label="run ${i+1}: ${k}" ${i===run?'aria-current="true"':''}></button>`}).join('');
+  const nSyn = (o.synopsis||[]).length, nLay = (o.lay_summary||[]).length;
+  $('#docbody').innerHTML = `
+   <div class="dhead"><div><h2>${esc(c.short)}</h2><div class="dsub">${esc(S(setup).desc)}</div></div>${badge}</div>
+   <dl class="meta"><div><dt>Group</dt><dd>${groupName[c.group]}</dd></div><div><dt>Sentences</dt><dd>${nSyn} synopsis · ${nLay} plain</dd></div><div><dt>Cost and time</dt><dd>${r.cost ? '$' + r.cost.toFixed(3) + ' · ' + Math.round(r.latency) + ' s' : 'no model call'}</dd></div></dl>
+   <div class="dtop"><div class="seg" id="docseg" role="radiogroup" aria-label="Document">${Object.keys(docName).map(k=>`<button type="button" role="radio" aria-checked="${k===doc}" data-d="${k}">${docName[k]}</button>`).join('')}</div></div>
+   <div class="dpad">
+     <ul class="sents">${sents.map((s,i) => `<li data-i="${i}" tabindex="0"><span>${esc(s.text)}</span><span class="cites">${(s.cites||[]).map(x=>`<span class="qt">${esc(x)}</span>`).join('')}</span></li>`).join('') || '<div class="none">Nothing drafted.</div>'}</ul>
+     ${held.length ? `<div class="held"><h3>Held for the writer by the check</h3><ul>${held.map(h=>`<li>${esc(h.text)}<span class="pr">${esc(h.problems.join('; '))}</span></li>`).join('')}</ul></div>` : ''}
+     ${(o.needs_writer||[]).length ? `<p class="needs"><b>Flagged for the writer:</b> ${(o.needs_writer||[]).map(esc).join(' ')}</p>` : ''}
+   </div>
+   <div class="acts"><button type="button" class="go" id="ap">Approve</button><button type="button" id="rj">Send back</button><span id="actmsg">Select a sentence to see its source fields. Nothing is saved on this page.</span></div>
+   <div class="grade"><b>Graded against the answer key:</b> ${fails.length ? 'wrong on this run' : 'right on this run'}<span class="runs" aria-label="Runs">${runDots}</span>
+     ${fails.length ? `<ul>${fails.map(([k,v])=>`<li>${crit(k)?'<b>Critical.</b> ':''}${esc((D.checks[k]||{}).text||k)} ${esc(v)}</li>`).join('')}</ul>` : ''}</div>`;
+  $('#docbody').querySelectorAll('#docseg button').forEach(b => b.onclick = () => { doc = b.dataset.d; lit = new Set(); renderDoc(); });
+  $('#docbody').querySelectorAll('.sents li').forEach(li => { const go = () => { $('#docbody').querySelectorAll('.sents li').forEach(x => x.classList.toggle('on', x===li)); light(sents[+li.dataset.i].cites||[]); }; li.onclick = go; li.onkeydown = e => { if (e.key==='Enter'||e.key===' ') { e.preventDefault(); go(); } }; });
+  $('#docbody').querySelectorAll('.runs .cell').forEach(b => b.onclick = () => { run = +b.dataset.run; renderDoc(); });
+  $('#ap').onclick = () => { $('#actmsg').textContent = nHeld ? `Approved, with ${nHeld} held sentence(s) still to rewrite.` : 'Approved as drafted.'; };
+  $('#rj').onclick = () => { $('#actmsg').textContent = 'Sent back to the drafting step with the writer\'s notes.'; };
+}
+function verdict() {
+  $('#vrows').innerHTML = D.setups.map(s => {
+    const allPass = D.cases.filter(c => caseState(s.key, c.id) === 'pass').length;
+    const crits = s.by_run.map(r => r.critical);
+    const per = s.by_run.map(r => r.passed).join(', ');
+    return `<div class="vrow"><div class="vwho"><b>${s.name}</b><span>${esc(s.desc)}</span></div>
+     <div class="strip" role="group" aria-label="${s.name}: every trial">${D.cases.map(c => { const k = caseState(s.key, c.id); return `<button type="button" class="cell ${k}" data-k="${s.key}" data-id="${c.id}" aria-label="${s.name}, ${c.id}: ${k}"></button>`; }).join('')}</div>
+     <div class="vscore"><b>${allPass}</b><span>of 30 right on every run<br>${per} per run · ${crits.reduce((a,b)=>a+b,0)} critical</span></div>
+     <span class="gate ${s.decision==='go'?'go':'nogo'}">${s.decision==='go'?'GO':'NO-GO'}</span></div>`;
+  }).join('');
+  $('#vrows').querySelectorAll('.cell').forEach(b => b.onclick = () => { setup = b.dataset.k; openCase(b.dataset.id); $('#tool').scrollIntoView({behavior:'smooth'}); });
+}
+function chart() {
+  const ids = Object.keys(D.checks);
+  const counts = D.setups.map(s => ids.map(id => Object.values(s.cases).flat().filter(r => id in r.fails).length));
+  const max = Math.max(1, ...counts.flat());
+  const rowH = 32, labelW = 270, W = 760, barMax = W - labelW - 40, H = ids.length * rowH + 30;
+  const shades = ['var(--green)', 'var(--ink-2)', 'var(--rule)'];
+  let svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Failures per check for each setup">`;
+  ids.forEach((id, i) => {
+    const y = 10 + i * rowH; const t = (D.checks[id].short || id);
+    svg += `<text x="0" y="${y+15}" font-size="12.5" fill="var(--ink)">${esc(t)}</text>`;
+    D.setups.forEach((s, j) => {
+      const v = counts[j][i]; const w = v / max * barMax; const by = y + 3 + j * 8;
+      const fill = crit(id) && v ? 'var(--ink)' : shades[j];
+      svg += `<rect x="${labelW}" y="${by}" width="${Math.max(w, v ? 2 : 0)}" height="6" rx="2" fill="${fill}" opacity="${crit(id)&&v? (1 - j*0.25) : 1}"><title>${s.name}: ${v} of 90</title></rect>`;
+      if (v) svg += `<text x="${labelW + w + 6}" y="${by + 6}" font-size="10" fill="var(--ink-2)">${v}</text>`;
+    });
+  });
+  svg += `<line x1="${labelW}" x2="${labelW}" y1="6" y2="${H-18}" stroke="var(--rule)"/>`;
+  svg += `<text x="${labelW}" y="${H-4}" font-size="11" fill="var(--ink-2)">0</text><text x="${labelW + barMax}" y="${H-4}" font-size="11" fill="var(--ink-2)" text-anchor="end">${max} of 90 drafts</text></svg>`;
+  $('#chart').innerHTML = svg + `<div class="keyrow">${D.setups.map((s,j)=>`<span><i style="background:${shades[j]}"></i>${s.name} (bar ${j+1} of each group)</span>`).join('')}<span><i style="background:var(--ink)"></i>Critical check</span></div>`;
+}
+function table() {
+  ['th1','th2','th3'].forEach((t,i) => { const el = document.getElementById(t); el.textContent = D.setups[i] ? D.setups[i].name : ''; });
+  const groups = ['all','routine','edge','risky'];
+  $('#grpseg').innerHTML = groups.map(g => `<button type="button" role="radio" aria-checked="${g==='all'}" data-g="${g}">${g==='all'?'All':groupName[g]}&nbsp; <span>${g==='all'?D.cases.length:D.cases.filter(c=>c.group===g).length}</span></button>`).join('');
+  $('#grpseg').querySelectorAll('button').forEach(b => b.onclick = () => { $('#grpseg').querySelectorAll('button').forEach(x => x.setAttribute('aria-checked', String(x===b))); document.querySelectorAll('#cases tbody tr').forEach(r => r.hidden = !(b.dataset.g==='all' || r.dataset.g===b.dataset.g)); });
+  $('#cases tbody').innerHTML = D.cases.map(c => `<tr data-g="${c.group}" data-id="${c.id}"><td class="n">${c.id}</td><td class="tx">${esc(c.title)}<div class="ch">${groupName[c.group]} · ${esc(c.why)}</div></td><td class="tx"><span class="ch" style="margin:0">${esc(c.key)}</span></td>${D.setups.map(s => { const st = caseState(s.key, c.id); const rs = s.cases[c.id]||[]; const f = [...new Set(rs.flatMap(r => Object.keys(r.fails)))]; return st==='pass' ? '<td class="v ok">Right 3 of 3</td>' : `<td class="v bad ${st==='crit'?'crit':''}">Right ${rs.filter(r=>r.passed).length} of 3<div class="why">${esc(f.map(k=>k.replace(/_/g,' ')).join(', '))}</div></td>`; }).join('')}</tr>`).join('');
+  document.querySelectorAll('#cases tbody tr').forEach(r => r.onclick = () => { openCase(r.dataset.id); $('#tool').scrollIntoView({behavior:'smooth'}); });
+}
+function openCase(id) { cur = id; run = 0; lit = new Set(); render(); }
+function render() { picks(); renderDoc(); document.querySelectorAll('#cases tr').forEach(r => r.classList.toggle('lit', r.dataset.id === cur)); }
+if (D.setups.length) { verdict(); chart(); table(); render(); }
+</script></body></html>
