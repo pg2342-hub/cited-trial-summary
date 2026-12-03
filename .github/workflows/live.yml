@@ -17,14 +17,10 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -r requirements.txt
-      - name: Record Claude drafts (claude-opus-5-5, every trial x 3 runs)
+      - name: Record Claude drafts (claude-opus-5-5, every trial x 3 runs, 8 in parallel)
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: |
-          rm -f recordings/claude.jsonl
-          set +e
-          PYTHONPATH=. golive run eval/golive.yml --agent agents:claude_plain --record recordings/claude.jsonl --out reports/plain
-          echo "plain exit $?"
+        run: PYTHONPATH=. python scripts/record.py 3 8 | tee recordings/record_log.txt
       - name: Grade every setup from the recording
         run: |
           set +e

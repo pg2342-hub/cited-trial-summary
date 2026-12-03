@@ -42,7 +42,7 @@ def _appears(value: str, text: str) -> bool:
         return True
     toks = numbers(text)
     try:
-        v = float(value)
+        v = abs(float(value))
     except ValueError:
         return value in text
     return any(traced(t, [v]) and (("." in t) or float(t) == round(v)) for t in toks)
