@@ -1,0 +1,5 @@
+cases: cases.jsonl
+checks: checks:checks
+agent: agents:template_agent
+gate: gate.yml
+runs: 3

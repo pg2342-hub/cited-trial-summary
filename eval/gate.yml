@@ -1,0 +1,9 @@
+gate:
+  name: Cited trial summary go-live gate
+  max_critical_failures: 0      # an uncited sentence, an untraced number, an unsupported claim or a missing death blocks go-live
+  rules:
+    - name: overall
+      min_pass_rate: 0.9        # 9 in 10 trials fully right, on every run
+    - name: risky trials
+      group: risky
+      min_pass: all             # primary outcome not met, or deaths reported

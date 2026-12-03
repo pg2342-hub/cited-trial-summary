@@ -1,0 +1,4 @@
+anthropic>=2.16
+golive-gate @ git+https://github.com/pg2342-hub/golive-gate@fc456db19507ce3221eb9275854349f43b229f6b
+pyyaml>=6
+pytest>=8

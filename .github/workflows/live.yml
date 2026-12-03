@@ -1,0 +1,42 @@
+name: Live Claude run
+# Records real Claude drafts for every trial, 3 runs each, then grades every setup and rebuilds the demo page.
+# Triggered by a push that changes .github/triggers/live.txt (needs the ANTHROPIC_API_KEY repo secret).
+on:
+  push:
+    branches: [main]
+    paths: [.github/triggers/live.txt]
+permissions:
+  contents: write
+concurrency: {group: live, cancel-in-progress: false}
+jobs:
+  live:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - name: Record Claude drafts (claude-opus-5-5, every trial x 3 runs)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          rm -f recordings/claude.jsonl
+          set +e
+          PYTHONPATH=. golive run eval/golive.yml --agent agents:claude_plain --record recordings/claude.jsonl --out reports/plain
+          echo "plain exit $?"
+      - name: Grade every setup from the recording
+        run: |
+          set +e
+          PYTHONPATH=. golive run eval/golive.yml --agent agents:recorded_guarded --out reports/guarded; echo "guarded exit $?"
+          PYTHONPATH=. golive run eval/golive.yml --agent agents:recorded_plain --out reports/plain; echo "plain exit $?"
+          PYTHONPATH=. golive run eval/golive.yml --agent agents:template_agent --out reports/template; echo "template exit $?"
+          PYTHONPATH=. python scripts/build_demo.py || true
+          python scripts/summary.py
+      - name: Commit results
+        run: |
+          git config user.name "Pranav Gudise"
+          git config user.email "273664482+pg2342-hub@users.noreply.github.com"
+          git add recordings reports docs
+          git commit -m "Record live Claude run $(date -u +%Y-%m-%dT%H:%MZ)" || exit 0
+          git pull --rebase && git push
