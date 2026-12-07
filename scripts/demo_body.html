@@ -182,7 +182,7 @@ function chart() {
       const v = counts[j][i]; const w = v / max * barMax; const by = y + 3 + j * 8;
       const fill = crit(id) && v ? 'var(--ink)' : shades[j];
       svg += `<rect x="${labelW}" y="${by}" width="${Math.max(w, v ? 2 : 0)}" height="6" rx="2" fill="${fill}" opacity="${crit(id)&&v? (1 - j*0.25) : 1}"><title>${s.name}: ${v} of 90</title></rect>`;
-      if (v) svg += `<text x="${labelW + w + 6}" y="${by + 6}" font-size="10" fill="var(--ink-2)">${v}</text>`;
+      if (v) svg += `<text x="${labelW + w + 6}" y="${by + 6}" font-size="12" fill="var(--ink-2)">${v}</text>`;
     });
   });
   svg += `<line x1="${labelW}" x2="${labelW}" y1="6" y2="${H-18}" stroke="var(--rule)"/>`;
