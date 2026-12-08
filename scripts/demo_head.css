@@ -181,3 +181,6 @@ ul.lim li{margin-bottom:10px}
  .sents .cites{justify-content:flex-start;max-width:none}
  .dhead h2{font-size:22px}.dhead{flex-wrap:wrap}
 }
+
+h1,h2,h3{text-wrap:balance!important}
+.scroll{max-height:720px;overflow:auto}
